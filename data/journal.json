@@ -2,6 +2,30 @@
   "about": "Running record of what we have done on the desk: every change, test and decision, newest first. Entries are only ever added, never edited or removed. Add one entry per working session (see CLAUDE.md).",
   "entries": [
     {
+      "date": "2026-11-29",
+      "title": "02:52 desk update: news refresh",
+      "did": [
+        "Refreshed market block, stories, briefs and calendar; two independent verification rounds (69 claims checked, 4 removed). Unlock loop skipped (checked 04:18 UTC 28 Nov, under 24h)."
+      ],
+      "found": [
+        "No new WLFI development after 16:00 UTC: Binance's review of its forced WLFI futures closures has no published result; CoinDesk now the main source (low near $0.016, reserve wallet sold 12,121 ETH at an estimated $19.26M loss).",
+        "November spot bitcoin fund outflows about $5.78B, above June's $4.51B record (crypto.news).",
+        "CrowdStrike already reported on 23 Nov and cancelled its 1 Dec call (StockTitan); removed from the calendar. Average hourly earnings consensus could not be confirmed; removed.",
+        "CME FedWatch (25 Nov, via MarketSpeaker): 97.8% probability of a 25bp hike on 9 Dec."
+      ],
+      "decided": [
+        "Dropped the Bybit postmortem and CZ complacency briefs because their pages could not be opened by the checker this run.",
+        "Dropped the 'reduce-only' WLFIUSDT claim: neither cited TokenPost page supports it.",
+        "Fed row timed at the 2:30pm press conference, the only time on the Fed's calendar page; added Moscow Exchange crypto launch (1 Dec) and Binance SAFU swap, Malaysia ETF and XRP fund briefs.",
+        "ETH 24h change left blank: the page read showed no sign."
+      ],
+      "files": [
+        "data/news.json",
+        "data/unlocks.json (scores only)",
+        "data/journal.json"
+      ]
+    },
+    {
       "date": "2026-11-28",
       "title": "22:52 desk update: news refresh",
       "did": [
