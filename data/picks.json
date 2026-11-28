@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T09:02:03Z",
+ "generatedAt": "2026-11-28T21:08:41Z",
  "rules": {
   "version": "v5",
   "frozenOn": "2026-11-25",
@@ -442,12 +442,12 @@
    "where": [],
    "alsoListed": [],
    "venueNotes": [
-    "Bitget: different asset: price 344.5 vs ~7.17 (CoinGecko's price)",
-    "Gate: different asset: price 345.1 vs ~7.17 (CoinGecko's price)",
-    "Bybit: different asset: price 343.4 vs ~7.17 (CoinGecko's price)"
+    "Bitget: different asset: price 344.5 vs ~7.15 (CoinGecko's price)",
+    "Gate: different asset: price 345.1 vs ~7.15 (CoinGecko's price)",
+    "Bybit: different asset: price 345.1 vs ~7.15 (CoinGecko's price)"
    ],
    "venueCheck": {
-    "at": "2026-11-28 09:02 UTC",
+    "at": "2026-11-28 21:08 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -460,7 +460,7 @@
     "unreachable": []
    },
    "call": "SKIP",
-   "why": "can't short it: no Binance perp, and Bitget / Gate / Bybit's ADI is a different asset (price doesn't match); no other allowed exchange lists the real token (all 7 checked 2026-11-28 09:02 UTC)",
+   "why": "can't short it: no Binance perp, and Bitget / Gate / Bybit's ADI is a different asset (price doesn't match); no other allowed exchange lists the real token (all 7 checked 2026-11-28 21:08 UTC)",
    "practice": null
   }
  ],
