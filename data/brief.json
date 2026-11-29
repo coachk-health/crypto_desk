@@ -1,9 +1,9 @@
 {
- "made": "2026-11-29 08:57 UTC",
- "day": "2026-11-29",
+ "made": "2026-11-29 21:25 UTC",
+ "day": "2026-11-30",
  "rules": "v5, frozen 25 Nov 2026: only unlocks we can short. Short 25%+ unlocks, or first insider unlocks with open interest down 10%+; skip anything up 30%+ going in. Short the day -7 open, stop 12%, target 35%, out day +14. Short on Binance; if Binance has no perp, on OKX, Bitget, Gate, Hyperliquid or KuCoin (never MEXC), only where the price confirms it's the same token.",
  "shortable": {
-  "checkedAt": "2026-11-29 08:57 UTC",
+  "checkedAt": "2026-11-29 21:25 UTC",
   "counts": {
    "yes": 73,
    "no": 7,
@@ -29,9 +29,9 @@
     "token": "ADI",
     "date": "2026-12-09",
     "notes": [
-     "Bitget: different asset: price 345.8 vs ~7.15 (CoinGecko's price)",
-     "Gate: different asset: price 347.6 vs ~7.15 (CoinGecko's price)",
-     "Bybit: different asset: price 345.3 vs ~7.15 (CoinGecko's price)"
+     "Bitget: different asset: price 345.8 vs ~7.12 (CoinGecko's price)",
+     "Gate: different asset: price 347.6 vs ~7.12 (CoinGecko's price)",
+     "Bybit: different asset: price 347.1 vs ~7.12 (CoinGecko's price)"
     ]
    },
    {
@@ -154,7 +154,7 @@
    ],
    "alsoListed": [],
    "venueNotes": [],
-   "daysToEntry": 3
+   "daysToEntry": 2
   },
   {
    "id": "CYS|2026-12-11",
@@ -188,7 +188,7 @@
    ],
    "alsoListed": [],
    "venueNotes": [],
-   "daysToEntry": 5
+   "daysToEntry": 4
   },
   {
    "id": "US|2026-12-11",
@@ -222,7 +222,7 @@
    ],
    "alsoListed": [],
    "venueNotes": [],
-   "daysToEntry": 5
+   "daysToEntry": 4
   },
   {
    "id": "LIT|2026-12-27",
@@ -258,7 +258,7 @@
    ],
    "alsoListed": [],
    "venueNotes": [],
-   "daysToEntry": 21
+   "daysToEntry": 20
   },
   {
    "id": "KITE|2026-11-03",
@@ -394,8 +394,8 @@
    "pumpPct": null,
    "oiChangePct": null,
    "call": "SKIP",
-   "why": "can't short it: no Binance perp, and Bitget / Gate / Bybit's ADI is a different asset (price doesn't match); no other allowed exchange lists the real token (all 7 checked 2026-11-29 08:57 UTC)",
-   "action": "Skip: can't short it: no Binance perp, and Bitget / Gate / Bybit's ADI is a different asset (price doesn't match); no other allowed exchange lists the real token (all 7 checked 2026-11-29 08:57 UTC).",
+   "why": "can't short it: no Binance perp, and Bitget / Gate / Bybit's ADI is a different asset (price doesn't match); no other allowed exchange lists the real token (all 7 checked 2026-11-29 21:25 UTC)",
+   "action": "Skip: can't short it: no Binance perp, and Bitget / Gate / Bybit's ADI is a different asset (price doesn't match); no other allowed exchange lists the real token (all 7 checked 2026-11-29 21:25 UTC).",
    "entry": null,
    "stop": null,
    "target": null,
@@ -406,11 +406,11 @@
    "where": [],
    "alsoListed": [],
    "venueNotes": [
-    "Bitget: different asset: price 345.8 vs ~7.15 (CoinGecko's price)",
-    "Gate: different asset: price 347.6 vs ~7.15 (CoinGecko's price)",
-    "Bybit: different asset: price 345.3 vs ~7.15 (CoinGecko's price)"
+    "Bitget: different asset: price 345.8 vs ~7.13 (CoinGecko's price)",
+    "Gate: different asset: price 347.6 vs ~7.13 (CoinGecko's price)",
+    "Bybit: different asset: price 347.1 vs ~7.13 (CoinGecko's price)"
    ],
-   "daysToEntry": 3
+   "daysToEntry": 2
   },
   {
    "id": "KNTQ|2026-12-27",
@@ -426,8 +426,8 @@
    "pumpPct": null,
    "oiChangePct": null,
    "call": "SKIP",
-   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-11-29 08:57 UTC; MEXC is never used)",
-   "action": "Skip: can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-11-29 08:57 UTC; MEXC is never used).",
+   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-11-29 21:25 UTC; MEXC is never used)",
+   "action": "Skip: can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-11-29 21:25 UTC; MEXC is never used).",
    "entry": null,
    "stop": null,
    "target": null,
@@ -438,7 +438,7 @@
    "where": [],
    "alsoListed": [],
    "venueNotes": [],
-   "daysToEntry": 21
+   "daysToEntry": 20
   }
  ],
  "record": [

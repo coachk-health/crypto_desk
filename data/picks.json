@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T08:57:13Z",
+ "generatedAt": "2026-11-29T21:25:24Z",
  "rules": {
   "version": "v5",
   "frozenOn": "2026-11-25",
@@ -477,12 +477,12 @@
    "where": [],
    "alsoListed": [],
    "venueNotes": [
-    "Bitget: different asset: price 345.8 vs ~7.15 (CoinGecko's price)",
-    "Gate: different asset: price 347.6 vs ~7.15 (CoinGecko's price)",
-    "Bybit: different asset: price 345.3 vs ~7.15 (CoinGecko's price)"
+    "Bitget: different asset: price 345.8 vs ~7.13 (CoinGecko's price)",
+    "Gate: different asset: price 347.6 vs ~7.13 (CoinGecko's price)",
+    "Bybit: different asset: price 347.1 vs ~7.13 (CoinGecko's price)"
    ],
    "venueCheck": {
-    "at": "2026-11-29 08:57 UTC",
+    "at": "2026-11-29 21:25 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -495,7 +495,7 @@
     "unreachable": []
    },
    "call": "SKIP",
-   "why": "can't short it: no Binance perp, and Bitget / Gate / Bybit's ADI is a different asset (price doesn't match); no other allowed exchange lists the real token (all 7 checked 2026-11-29 08:57 UTC)",
+   "why": "can't short it: no Binance perp, and Bitget / Gate / Bybit's ADI is a different asset (price doesn't match); no other allowed exchange lists the real token (all 7 checked 2026-11-29 21:25 UTC)",
    "practice": null
   },
   {
@@ -514,7 +514,7 @@
    "alsoListed": [],
    "venueNotes": [],
    "venueCheck": {
-    "at": "2026-11-29 08:57 UTC",
+    "at": "2026-11-29 21:25 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -527,7 +527,7 @@
     "unreachable": []
    },
    "call": "SKIP",
-   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-11-29 08:57 UTC; MEXC is never used)",
+   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-11-29 21:25 UTC; MEXC is never used)",
    "practice": null
   }
  ],
