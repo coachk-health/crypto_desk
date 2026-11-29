@@ -49499,6 +49499,60 @@
     "notes": "The monthly rhythm on the 20th is confirmed: PANews 25.71M on 20 Dec 2025 at 11:00 UTC, and BeInCrypto/Coinotag 25.71M on 20 Sep 2026 with the 13.42/10.63/1.67 split, which fills the missing Sep amount. LayerZero's own blog says the Sep 2025 buyback cut the Strategic Partner monthly unlock from 15M to 12.7M, so 25.71M is a tracker figure that may be about 2.4M too high. The blog also says the repurchased FTX tokens were returned to Strategic Partners, so that 1.67M belongs in investors, not other.",
     "checkedAt": "2026-10-26T11:51:16Z"
    }
+  },
+  {
+   "token": "PROS",
+   "name": "Pharos",
+   "coingeckoId": "pharos-network",
+   "events": [
+    {
+     "date": "2026-11-28",
+     "timeUTC": null,
+     "amountTokens": 9850833,
+     "amountHow": "from the live page's researched row",
+     "type": "linear-monthly",
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.469,
+      "ecosystem": 0.531,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Pharos unlocks (read 28 Nov 2026): 28 Nov 2026, 9,850,833 PROS, Foundation 53.1% / Community 46.9%; previous 28 Oct 2026",
+       "url": "https://app.tokenomics.com/tokenomics/pharos/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "KuCoin News (Odaily): 1B supply; team and private sale 12-month lock then 36-month linear; some incentive/treasury allocations run 48-60 months",
+       "url": "https://www.kucoin.com/news/flash/pharos-launches-pros-token-model-with-1-billion-initial-supply-and-6-month-zero-inflation",
+       "kind": "news",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist Pharos: allocation table (Investors 20%, Team 20%, Ecosystem & Community 20%, Foundation 16%, ...); unlock event table did not load",
+       "url": "https://tokenomist.ai/pharos-network",
+       "kind": "aggregator",
+       "confirms": []
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 3.7,
+      "confidence": 37,
+      "scoredAt": "2026-11-29T00:07:18Z"
+     }
+    }
+   ],
+   "harvested": true
   }
  ],
  "dropped": [

@@ -8,7 +8,7 @@
    "last": "2026-11-14",
    "uPre7": -2.0,
    "uPost7": 0.78,
-   "uPost14": 1.43,
+   "uPost14": 0.01,
    "uAround": -0.88,
    "shortWin": 67,
    "shortMedian": 1.24
@@ -1033,6 +1033,16 @@
    "shortWin": 70,
    "shortMedian": 2.83
   },
+  "GRVT": {
+   "n": 1,
+   "last": "2026-08-29",
+   "uPre7": -42.24,
+   "uPost7": -1.76,
+   "uPost14": 6.43,
+   "uAround": -38.52,
+   "shortWin": 100,
+   "shortMedian": 43.25
+  },
   "CONX": {
    "n": 5,
    "last": "2026-08-15",
@@ -1565,6 +1575,12 @@
    "cgGapMedianPct": 0.1,
    "cgGapMaxPct": 5.3
   },
+  "ARIA": {
+   "source": "binance-futures",
+   "symbol": "ARIAUSDT",
+   "cgGapMedianPct": 0.4,
+   "cgGapMaxPct": 6.2
+  },
   "AT": {
    "source": "binance-futures",
    "symbol": "ATUSDT",
@@ -1823,6 +1839,12 @@
    "cgGapMedianPct": 0.2,
    "cgGapMaxPct": 3.6
   },
+  "GRVT": {
+   "source": "binance-futures",
+   "symbol": "GRVTUSDT",
+   "cgGapMedianPct": 0.2,
+   "cgGapMaxPct": 7.7
+  },
   "GUN": {
    "source": "binance-futures",
    "symbol": "GUNUSDT",
@@ -1912,6 +1934,12 @@
    "symbol": "IOUSDT",
    "cgGapMedianPct": 0.1,
    "cgGapMaxPct": 5.9
+  },
+  "IRYS": {
+   "source": "binance-futures",
+   "symbol": "IRYSUSDT",
+   "cgGapMedianPct": 0.3,
+   "cgGapMaxPct": 5.5
   },
   "JCT": {
    "source": "binance-futures",
@@ -2195,6 +2223,12 @@
    "cgGapMedianPct": 0.3,
    "cgGapMaxPct": 9.5
   },
+  "RYO": {
+   "source": "coingecko",
+   "symbol": null,
+   "cgGapMedianPct": null,
+   "cgGapMaxPct": null
+  },
   "SAHARA": {
    "source": "binance-futures",
    "symbol": "SAHARAUSDT",
@@ -2349,7 +2383,7 @@
    "source": "binance-futures",
    "symbol": "WALUSDT",
    "cgGapMedianPct": 0.2,
-   "cgGapMaxPct": 160.3
+   "cgGapMaxPct": 19.2
   },
   "WBT": {
    "source": "coingecko",
@@ -2441,23 +2475,11 @@
    "cgGapMedianPct": 0.1,
    "cgGapMaxPct": 3.4
   },
-  "ARIA": {
-   "source": "binance-futures",
-   "symbol": "ARIAUSDT",
-   "cgGapMedianPct": 0.4,
-   "cgGapMaxPct": 6.2
-  },
-  "RYO": {
+  "PROS": {
    "source": "coingecko",
    "symbol": null,
    "cgGapMedianPct": null,
    "cgGapMaxPct": null
-  },
-  "IRYS": {
-   "source": "binance-futures",
-   "symbol": "IRYSUSDT",
-   "cgGapMedianPct": 0.3,
-   "cgGapMaxPct": 5.5
   }
  },
  "gridSpec": {
@@ -2476,7 +2498,7 @@
    14
   ]
  },
- "generatedAt": "2026-11-28T09:26:13Z",
+ "generatedAt": "2026-11-29T03:06:59Z",
  "window": {
   "pre": 30,
   "post": 14
@@ -2485,25 +2507,25 @@
  "method": "Each move is the token's price change relative to Bitcoin over the same days, from Binance perpetual-futures daily candles where the token trades there (else Binance spot, else CoinGecko), using the price at 00:00 UTC (day 0 is the unlock date, so its price is from before the unlock). CoinGecko's own history was wrong for some tokens on some days, so it is only the last resort. Grades use the same rules as the live page, with size, trading volume and circulating supply taken from CoinGecko as they were the day before each unlock. Monthly tranches of the same token overlap: the 30 days before one unlock include the 14 days after the previous one. 'Beyond normal' compares each unlock's three weeks (7 days before to 14 after) with the token's own average three-week drift against Bitcoin over the whole year, so a token that slides all year is not blamed on its unlock. For tokens that unlock every month that average already contains unlocks, so this measure understates their effect. Dollar moves are plain USD price changes. Short results are the % gained by shorting at the entry day's price and covering at the exit day's price, before fees and funding; 'worst move against you' is the highest daily close while the short was open, so intraday spikes were worse. 'Edge over random timing' subtracts the median result of shorting the same token for the same number of days starting on every day of the year. Ranges are 90% ranges for the median, found by resampling whole tokens (not single unlocks), because one token's monthly tranches move together.",
  "groups": {
   "All unlocks": {
-   "n": 944,
-   "tokens": 150,
+   "n": 945,
+   "tokens": 151,
    "small": false,
    "median": {
     "pre30": -8.64,
     "pre7": -2.74,
-    "post7": -2.3,
-    "post14": -4.1,
-    "around": -6.85,
+    "post7": -2.31,
+    "post14": -4.08,
+    "around": -6.86,
     "beyondNormal": -0.58,
-    "normal21": -5.86,
+    "normal21": -5.88,
     "uPre30": -10.3,
-    "uPre14": -4.79,
-    "uPre7": -2.35,
-    "uPre3": -1.85,
-    "uPost3": -1.29,
+    "uPre14": -4.8,
+    "uPre7": -2.36,
+    "uPre3": -1.86,
+    "uPost3": -1.28,
     "uPost7": -2.38,
     "uPost14": -4.87,
-    "uAround": -7.46
+    "uAround": -7.51
    },
    "pctDown": {
     "pre30": 70,
@@ -2524,20 +2546,20 @@
    },
    "range90": {
     "post14": [
-     -4.9,
+     -4.85,
      -3.45
     ],
     "around": [
-     -7.39,
+     -7.4,
      -6.18
     ],
     "beyondNormal": [
-     -1.35,
+     -1.4,
      0.3
     ],
     "uPre7": [
-     -3.12,
-     -1.71
+     -3.11,
+     -1.72
     ],
     "uPost7": [
      -2.97,
@@ -2545,58 +2567,58 @@
     ],
     "uPost14": [
      -5.61,
-     -4.12
+     -4.09
     ],
     "uAround": [
-     -8.62,
-     -6.27
+     -8.71,
+     -6.31
     ]
    },
    "pathUsd": {
     "-30": 11.49,
-    "-29": 11.45,
-    "-28": 9.78,
-    "-27": 9.65,
-    "-26": 9.58,
-    "-25": 8.93,
-    "-24": 8.89,
-    "-23": 8.22,
-    "-22": 7.89,
-    "-21": 8.59,
-    "-20": 8.3,
-    "-19": 7.3,
-    "-18": 6.38,
-    "-17": 6.4,
+    "-29": 11.46,
+    "-28": 9.79,
+    "-27": 9.69,
+    "-26": 9.63,
+    "-25": 8.94,
+    "-24": 8.91,
+    "-23": 8.3,
+    "-22": 7.9,
+    "-21": 8.67,
+    "-20": 8.36,
+    "-19": 7.31,
+    "-18": 6.4,
+    "-17": 6.45,
     "-16": 6.06,
-    "-15": 5.46,
-    "-14": 5.03,
-    "-13": 4.49,
-    "-12": 4.23,
+    "-15": 5.48,
+    "-14": 5.04,
+    "-13": 4.56,
+    "-12": 4.25,
     "-11": 4.21,
-    "-10": 3.79,
-    "-9": 3.07,
+    "-10": 3.8,
+    "-9": 3.1,
     "-8": 3.59,
     "-7": 2.41,
     "-6": 2.34,
     "-5": 2.19,
-    "-4": 2.34,
-    "-3": 1.89,
-    "-2": 1.17,
-    "-1": 0.8,
+    "-4": 2.38,
+    "-3": 1.9,
+    "-2": 1.18,
+    "-1": 0.81,
     "0": 0.0,
     "1": -0.56,
     "2": -1.13,
-    "3": -1.29,
+    "3": -1.28,
     "4": -1.75,
-    "5": -1.88,
-    "6": -2.16,
+    "5": -1.89,
+    "6": -2.15,
     "7": -2.38,
-    "8": -3.04,
-    "9": -3.79,
-    "10": -3.98,
-    "11": -3.92,
-    "12": -4.45,
-    "13": -4.76,
+    "8": -3.03,
+    "9": -3.78,
+    "10": -3.96,
+    "11": -3.9,
+    "12": -4.44,
+    "13": -4.74,
     "14": -4.87
    },
    "grid": {
@@ -2642,7 +2664,7 @@
     "-30:14": {
      "n": 939,
      "median": 12.63,
-     "mean": 5.21,
+     "mean": 5.22,
      "win": 69,
      "maeMedian": 13.35,
      "mae90": 66.8,
@@ -2653,206 +2675,206 @@
      ]
     },
     "-14:0": {
-     "n": 941,
-     "median": 4.79,
-     "mean": 1.27,
+     "n": 942,
+     "median": 4.8,
+     "mean": 1.32,
      "win": 62,
-     "maeMedian": 6.14,
+     "maeMedian": 6.13,
      "mae90": 32.97,
-     "edge": -0.33,
+     "edge": -0.31,
      "edgeRange": [
       -0.94,
-      0.43
+      0.45
      ]
     },
     "-14:3": {
-     "n": 941,
+     "n": 942,
      "median": 6.34,
-     "mean": 1.34,
+     "mean": 1.39,
      "win": 62,
      "maeMedian": 6.96,
      "mae90": 37.31,
      "edge": -0.65,
      "edgeRange": [
-      -1.36,
-      0.11
+      -1.21,
+      0.09
      ]
     },
     "-14:7": {
-     "n": 941,
-     "median": 6.91,
-     "mean": 0.34,
+     "n": 942,
+     "median": 6.97,
+     "mean": 0.39,
      "win": 62,
-     "maeMedian": 8.26,
+     "maeMedian": 8.23,
      "mae90": 43.25,
-     "edge": -0.65,
+     "edge": -0.62,
      "edgeRange": [
-      -2.09,
+      -2.07,
       0.21
      ]
     },
     "-14:14": {
-     "n": 941,
-     "median": 8.42,
-     "mean": 2.31,
+     "n": 942,
+     "median": 8.49,
+     "mean": 2.35,
      "win": 64,
      "maeMedian": 9.75,
      "mae90": 49.82,
-     "edge": -0.18,
+     "edge": -0.05,
      "edgeRange": [
-      -0.69,
+      -0.68,
       0.62
      ]
     },
     "-7:0": {
-     "n": 944,
-     "median": 2.35,
-     "mean": 0.65,
+     "n": 945,
+     "median": 2.36,
+     "mean": 0.69,
      "win": 60,
      "maeMedian": 3.67,
      "mae90": 19.27,
      "edge": -0.41,
      "edgeRange": [
-      -1.02,
-      0.34
+      -1.06,
+      0.37
      ]
     },
     "-7:3": {
-     "n": 944,
+     "n": 945,
      "median": 3.46,
-     "mean": 0.73,
+     "mean": 0.78,
      "win": 61,
      "maeMedian": 4.8,
      "mae90": 23.72,
-     "edge": -0.41,
+     "edge": -0.39,
      "edgeRange": [
-      -1.15,
+      -1.13,
       0.33
      ]
     },
     "-7:7": {
-     "n": 944,
+     "n": 945,
      "median": 5.21,
-     "mean": -0.64,
+     "mean": -0.59,
      "win": 61,
-     "maeMedian": 6.39,
+     "maeMedian": 6.38,
      "mae90": 29.36,
      "edge": -0.56,
      "edgeRange": [
-      -1.41,
+      -1.3,
       0.36
      ]
     },
     "-7:14": {
-     "n": 944,
-     "median": 7.46,
-     "mean": 1.4,
+     "n": 945,
+     "median": 7.51,
+     "mean": 1.44,
      "win": 65,
      "maeMedian": 8.44,
      "mae90": 36.43,
-     "edge": -0.1,
+     "edge": -0.09,
      "edgeRange": [
-      -0.84,
-      0.71
+      -0.81,
+      0.73
      ]
     },
     "-3:0": {
-     "n": 944,
-     "median": 1.85,
-     "mean": 0.96,
+     "n": 945,
+     "median": 1.86,
+     "mean": 0.98,
      "win": 61,
-     "maeMedian": 1.21,
+     "maeMedian": 1.2,
      "mae90": 10.31,
      "edge": 0.52,
      "edgeRange": [
-      0.2,
-      0.94
+      0.21,
+      0.95
      ]
     },
     "-3:3": {
-     "n": 944,
-     "median": 2.76,
-     "mean": 1.47,
+     "n": 945,
+     "median": 2.8,
+     "mean": 1.48,
      "win": 62,
-     "maeMedian": 2.96,
+     "maeMedian": 2.95,
      "mae90": 17.3,
-     "edge": 0.32,
+     "edge": 0.35,
      "edgeRange": [
-      -0.26,
-      1.16
+      -0.19,
+      1.15
      ]
     },
     "-3:7": {
-     "n": 944,
-     "median": 4.29,
-     "mean": 0.8,
+     "n": 945,
+     "median": 4.3,
+     "mean": 0.81,
      "win": 62,
      "maeMedian": 4.55,
      "mae90": 25.15,
-     "edge": 0.01,
+     "edge": 0.02,
      "edgeRange": [
-      -0.66,
-      0.98
+      -0.76,
+      1.03
      ]
     },
     "-3:14": {
-     "n": 944,
-     "median": 6.72,
-     "mean": 3.18,
+     "n": 945,
+     "median": 6.73,
+     "mean": 3.19,
      "win": 65,
-     "maeMedian": 6.94,
+     "maeMedian": 6.93,
      "mae90": 33.56,
-     "edge": -0.03,
+     "edge": 0.05,
      "edgeRange": [
       -0.7,
-      0.76
+      0.83
      ]
     },
     "-1:0": {
-     "n": 944,
-     "median": 0.79,
-     "mean": 0.53,
+     "n": 945,
+     "median": 0.8,
+     "mean": 0.54,
      "win": 58,
      "maeMedian": 0.0,
      "mae90": 5.19,
      "edge": 0.35,
      "edgeRange": [
       0.15,
-      0.55
+      0.57
      ]
     },
     "-1:3": {
-     "n": 944,
+     "n": 945,
      "median": 2.04,
      "mean": 0.8,
      "win": 60,
-     "maeMedian": 1.8,
+     "maeMedian": 1.79,
      "mae90": 14.12,
-     "edge": 0.29,
+     "edge": 0.3,
      "edgeRange": [
-      -0.19,
-      0.68
+      -0.16,
+      0.64
      ]
     },
     "-1:7": {
-     "n": 944,
-     "median": 3.25,
+     "n": 945,
+     "median": 3.26,
      "mean": 0.26,
      "win": 60,
      "maeMedian": 3.6,
      "mae90": 23.05,
      "edge": 0.01,
      "edgeRange": [
-      -0.53,
-      0.64
+      -0.5,
+      0.63
      ]
     },
     "-1:14": {
-     "n": 944,
-     "median": 5.63,
-     "mean": 2.6,
+     "n": 945,
+     "median": 5.61,
+     "mean": 2.59,
      "win": 62,
-     "maeMedian": 6.32,
+     "maeMedian": 6.3,
      "mae90": 33.7,
      "edge": -0.45,
      "edgeRange": [
@@ -2861,135 +2883,135 @@
      ]
     },
     "0:3": {
-     "n": 944,
-     "median": 1.29,
+     "n": 945,
+     "median": 1.28,
      "mean": 0.27,
      "win": 58,
-     "maeMedian": 1.29,
+     "maeMedian": 1.31,
      "mae90": 12.78,
      "edge": 0.02,
      "edgeRange": [
-      -0.42,
-      0.55
+      -0.44,
+      0.56
      ]
     },
     "0:7": {
-     "n": 944,
+     "n": 945,
      "median": 2.38,
      "mean": -0.22,
      "win": 59,
-     "maeMedian": 3.72,
+     "maeMedian": 3.76,
      "mae90": 22.28,
-     "edge": -0.56,
+     "edge": -0.55,
      "edgeRange": [
       -1.03,
       0.13
      ]
     },
     "0:14": {
-     "n": 944,
+     "n": 945,
      "median": 4.87,
      "mean": 2.03,
      "win": 61,
      "maeMedian": 6.23,
      "mae90": 33.72,
-     "edge": -0.93,
+     "edge": -0.82,
      "edgeRange": [
-      -1.58,
+      -1.57,
       -0.01
      ]
     }
    },
-   "medianLowDayUsd": 1.0,
+   "medianLowDayUsd": 1,
    "lowDayCountsUsd": {
     "30-8 days before": 349,
     "final week before": 89,
     "unlock day": 16,
-    "days 1-7 after": 143,
+    "days 1-7 after": 144,
     "days 8-14 after": 347
    },
-   "medianLowDay": 5.0,
+   "medianLowDay": 5,
    "lowDayCounts": {
     "30-8 days before": 290,
     "final week before": 84,
     "unlock day": 18,
-    "days 1-7 after": 151,
+    "days 1-7 after": 152,
     "days 8-14 after": 401
    },
    "path": {
     "-30": 9.46,
-    "-29": 9.29,
-    "-28": 9.04,
-    "-27": 8.46,
-    "-26": 8.09,
-    "-25": 7.65,
-    "-24": 7.32,
-    "-23": 7.49,
-    "-22": 7.01,
+    "-29": 9.3,
+    "-28": 9.06,
+    "-27": 8.47,
+    "-26": 8.12,
+    "-25": 7.66,
+    "-24": 7.34,
+    "-23": 7.5,
+    "-22": 7.09,
     "-21": 7.9,
     "-20": 7.21,
-    "-19": 6.13,
+    "-19": 6.14,
     "-18": 6.0,
-    "-17": 5.3,
-    "-16": 5.04,
-    "-15": 4.7,
-    "-14": 4.75,
-    "-13": 4.52,
+    "-17": 5.33,
+    "-16": 5.05,
+    "-15": 4.71,
+    "-14": 4.78,
+    "-13": 4.54,
     "-12": 4.14,
     "-11": 3.72,
     "-10": 3.57,
-    "-9": 3.26,
+    "-9": 3.28,
     "-8": 3.13,
-    "-7": 2.81,
-    "-6": 2.52,
-    "-5": 2.25,
+    "-7": 2.82,
+    "-6": 2.56,
+    "-5": 2.26,
     "-4": 2.15,
     "-3": 1.75,
-    "-2": 1.13,
-    "-1": 0.72,
+    "-2": 1.14,
+    "-1": 0.73,
     "0": 0.0,
-    "1": -0.64,
+    "1": -0.63,
     "2": -0.85,
-    "3": -1.43,
+    "3": -1.44,
     "4": -1.48,
     "5": -1.94,
-    "6": -2.18,
-    "7": -2.3,
-    "8": -2.7,
-    "9": -2.92,
+    "6": -2.19,
+    "7": -2.31,
+    "8": -2.71,
+    "9": -2.93,
     "10": -3.31,
-    "11": -3.44,
-    "12": -4.34,
-    "13": -4.4,
-    "14": -4.1
+    "11": -3.42,
+    "12": -4.32,
+    "13": -4.39,
+    "14": -4.08
    }
   },
   "Grade: High": {
-   "n": 348,
-   "tokens": 80,
+   "n": 349,
+   "tokens": 81,
    "small": false,
    "median": {
     "pre30": -8.72,
-    "pre7": -2.42,
-    "post7": -2.13,
-    "post14": -4.45,
+    "pre7": -2.43,
+    "post7": -2.18,
+    "post14": -4.44,
     "around": -6.53,
-    "beyondNormal": -0.67,
+    "beyondNormal": -0.69,
     "normal21": -5.18,
     "uPre30": -10.5,
-    "uPre14": -5.06,
-    "uPre7": -1.69,
+    "uPre14": -5.08,
+    "uPre7": -1.74,
     "uPre3": -1.67,
     "uPost3": -1.29,
     "uPost7": -2.52,
-    "uPost14": -5.02,
-    "uAround": -6.67
+    "uPost14": -4.99,
+    "uAround": -6.78
    },
    "pctDown": {
     "pre30": 69,
     "pre7": 63,
     "post7": 60,
-    "post14": 64,
+    "post14": 63,
     "around": 70,
     "beyondNormal": 52,
     "normal21": 92,
@@ -3005,79 +3027,79 @@
    "range90": {
     "post14": [
      -5.58,
-     -3.43
+     -3.38
     ],
     "around": [
      -7.39,
-     -5.32
+     -5.37
     ],
     "beyondNormal": [
-     -2.21,
+     -2.04,
      0.98
     ],
     "uPre7": [
-     -2.93,
-     -0.91
+     -2.94,
+     -0.93
     ],
     "uPost7": [
      -3.5,
-     -1.56
+     -1.57
     ],
     "uPost14": [
-     -6.62,
-     -4.09
+     -6.37,
+     -3.93
     ],
     "uAround": [
-     -7.95,
+     -7.98,
      -5.47
     ]
    },
    "pathUsd": {
     "-30": 11.73,
-    "-29": 12.12,
-    "-28": 9.76,
-    "-27": 10.28,
-    "-26": 10.79,
-    "-25": 10.23,
-    "-24": 9.75,
+    "-29": 12.14,
+    "-28": 9.81,
+    "-27": 10.62,
+    "-26": 10.89,
+    "-25": 10.31,
+    "-24": 9.85,
     "-23": 9.11,
-    "-22": 8.47,
-    "-21": 9.92,
-    "-20": 9.74,
+    "-22": 8.54,
+    "-21": 10.07,
+    "-20": 9.75,
     "-19": 8.09,
-    "-18": 7.35,
+    "-18": 7.37,
     "-17": 7.33,
-    "-16": 6.34,
-    "-15": 4.89,
-    "-14": 5.33,
-    "-13": 3.44,
-    "-12": 4.19,
-    "-11": 4.12,
-    "-10": 4.21,
-    "-9": 3.71,
-    "-8": 3.09,
-    "-7": 1.72,
-    "-6": 1.36,
+    "-16": 6.42,
+    "-15": 5.15,
+    "-14": 5.35,
+    "-13": 3.48,
+    "-12": 4.23,
+    "-11": 4.23,
+    "-10": 4.33,
+    "-9": 3.73,
+    "-8": 3.13,
+    "-7": 1.77,
+    "-6": 1.42,
     "-5": 2.11,
-    "-4": 1.86,
+    "-4": 1.88,
     "-3": 1.69,
     "-2": 0.89,
-    "-1": 1.15,
+    "-1": 1.16,
     "0": 0.0,
-    "1": -0.4,
-    "2": -1.1,
+    "1": -0.39,
+    "2": -1.09,
     "3": -1.29,
-    "4": -1.42,
-    "5": -1.65,
-    "6": -2.09,
+    "4": -1.47,
+    "5": -1.76,
+    "6": -2.08,
     "7": -2.52,
-    "8": -3.6,
-    "9": -3.74,
-    "10": -3.9,
-    "11": -3.54,
-    "12": -4.66,
+    "8": -3.54,
+    "9": -3.68,
+    "10": -3.87,
+    "11": -3.43,
+    "12": -4.58,
     "13": -5.0,
-    "14": -5.02
+    "14": -4.99
    },
    "grid": {
     "-30:0": {
@@ -3133,76 +3155,76 @@
      ]
     },
     "-14:0": {
-     "n": 348,
-     "median": 5.06,
-     "mean": 1.28,
+     "n": 349,
+     "median": 5.08,
+     "mean": 1.41,
      "win": 62,
-     "maeMedian": 6.33,
+     "maeMedian": 6.28,
      "mae90": 29.71,
-     "edge": 0.01,
+     "edge": 0.02,
      "edgeRange": [
-      -0.98,
-      1.14
+      -0.94,
+      1.17
      ]
     },
     "-14:3": {
-     "n": 348,
-     "median": 6.25,
-     "mean": 0.92,
+     "n": 349,
+     "median": 6.44,
+     "mean": 1.05,
      "win": 62,
-     "maeMedian": 7.1,
+     "maeMedian": 7.07,
      "mae90": 35.44,
-     "edge": -0.62,
+     "edge": -0.61,
      "edgeRange": [
-      -1.79,
-      1.49
+      -1.77,
+      1.57
      ]
     },
     "-14:7": {
-     "n": 348,
-     "median": 6.77,
-     "mean": -1.46,
-     "win": 61,
+     "n": 349,
+     "median": 6.9,
+     "mean": -1.33,
+     "win": 62,
      "maeMedian": 8.77,
      "mae90": 40.23,
-     "edge": -0.99,
+     "edge": -0.98,
      "edgeRange": [
-      -3.12,
-      0.64
+      -3.07,
+      0.7
      ]
     },
     "-14:14": {
-     "n": 348,
-     "median": 8.63,
-     "mean": 1.17,
+     "n": 349,
+     "median": 8.84,
+     "mean": 1.29,
      "win": 65,
-     "maeMedian": 9.47,
+     "maeMedian": 9.43,
      "mae90": 43.64,
-     "edge": -0.23,
+     "edge": -0.18,
      "edgeRange": [
       -1.23,
-      1.74
+      1.45
      ]
     },
     "-7:0": {
-     "n": 348,
-     "median": 1.69,
-     "mean": -1.09,
+     "n": 349,
+     "median": 1.74,
+     "mean": -0.97,
      "win": 58,
-     "maeMedian": 3.69,
+     "maeMedian": 3.68,
      "mae90": 16.6,
-     "edge": -0.75,
+     "edge": -0.69,
      "edgeRange": [
-      -1.71,
+      -1.73,
       0.21
      ]
     },
     "-7:3": {
-     "n": 348,
-     "median": 3.16,
-     "mean": -1.78,
-     "win": 59,
-     "maeMedian": 4.91,
+     "n": 349,
+     "median": 3.17,
+     "mean": -1.65,
+     "win": 60,
+     "maeMedian": 4.85,
      "mae90": 21.81,
      "edge": -1.0,
      "edgeRange": [
@@ -3211,237 +3233,237 @@
      ]
     },
     "-7:7": {
-     "n": 348,
-     "median": 4.08,
-     "mean": -5.33,
-     "win": 59,
-     "maeMedian": 7.02,
+     "n": 349,
+     "median": 4.12,
+     "mean": -5.19,
+     "win": 60,
+     "maeMedian": 7.0,
      "mae90": 27.53,
-     "edge": -1.58,
+     "edge": -1.52,
      "edgeRange": [
       -2.64,
       0.16
      ]
     },
     "-7:14": {
-     "n": 348,
-     "median": 6.67,
-     "mean": -2.98,
+     "n": 349,
+     "median": 6.78,
+     "mean": -2.86,
      "win": 64,
-     "maeMedian": 8.52,
+     "maeMedian": 8.49,
      "mae90": 35.55,
-     "edge": -0.64,
+     "edge": -0.62,
      "edgeRange": [
       -1.81,
-      0.11
+      0.26
      ]
     },
     "-3:0": {
-     "n": 348,
+     "n": 349,
      "median": 1.67,
-     "mean": 0.69,
+     "mean": 0.74,
      "win": 59,
-     "maeMedian": 1.48,
+     "maeMedian": 1.46,
      "mae90": 9.37,
-     "edge": 0.26,
+     "edge": 0.27,
      "edgeRange": [
-      -0.31,
-      0.71
+      -0.4,
+      0.74
      ]
     },
     "-3:3": {
-     "n": 348,
-     "median": 2.54,
-     "mean": 0.88,
+     "n": 349,
+     "median": 2.55,
+     "mean": 0.93,
      "win": 59,
-     "maeMedian": 3.34,
+     "maeMedian": 3.32,
      "mae90": 16.65,
      "edge": 0.0,
      "edgeRange": [
-      -0.93,
-      1.14
+      -1.03,
+      1.16
      ]
     },
     "-3:7": {
-     "n": 348,
-     "median": 3.63,
-     "mean": -0.68,
+     "n": 349,
+     "median": 3.67,
+     "mean": -0.63,
      "win": 60,
-     "maeMedian": 5.36,
+     "maeMedian": 5.35,
      "mae90": 25.35,
-     "edge": -0.28,
+     "edge": -0.24,
      "edgeRange": [
-      -1.86,
-      1.21
+      -1.92,
+      1.29
      ]
     },
     "-3:14": {
-     "n": 348,
-     "median": 6.5,
-     "mean": 2.41,
+     "n": 349,
+     "median": 6.58,
+     "mean": 2.44,
      "win": 65,
-     "maeMedian": 7.85,
+     "maeMedian": 7.79,
      "mae90": 31.75,
-     "edge": -0.7,
+     "edge": -0.66,
      "edgeRange": [
       -2.07,
-      0.34
+      0.47
      ]
     },
     "-1:0": {
-     "n": 348,
+     "n": 349,
      "median": 1.15,
-     "mean": 0.72,
+     "mean": 0.73,
      "win": 60,
      "maeMedian": 0.0,
      "mae90": 5.2,
-     "edge": 0.53,
+     "edge": 0.54,
      "edgeRange": [
-      0.17,
+      0.2,
       1.04
      ]
     },
     "-1:3": {
-     "n": 348,
-     "median": 2.18,
-     "mean": 0.96,
+     "n": 349,
+     "median": 2.33,
+     "mean": 0.97,
      "win": 57,
-     "maeMedian": 2.04,
+     "maeMedian": 1.96,
      "mae90": 14.04,
-     "edge": 0.55,
+     "edge": 0.58,
      "edgeRange": [
       -0.59,
-      1.5
+      1.56
      ]
     },
     "-1:7": {
-     "n": 348,
-     "median": 3.61,
-     "mean": -0.17,
+     "n": 349,
+     "median": 3.63,
+     "mean": -0.15,
      "win": 59,
-     "maeMedian": 3.84,
+     "maeMedian": 3.81,
      "mae90": 23.59,
-     "edge": 0.12,
+     "edge": 0.2,
      "edgeRange": [
-      -0.68,
+      -0.72,
       1.36
      ]
     },
     "-1:14": {
-     "n": 348,
+     "n": 349,
      "median": 6.27,
-     "mean": 2.45,
+     "mean": 2.44,
      "win": 65,
-     "maeMedian": 6.86,
+     "maeMedian": 6.85,
      "mae90": 32.4,
-     "edge": 0.1,
+     "edge": 0.03,
      "edgeRange": [
-      -1.52,
-      1.63
+      -1.76,
+      1.56
      ]
     },
     "0:3": {
-     "n": 348,
+     "n": 349,
      "median": 1.29,
      "mean": 0.24,
      "win": 57,
      "maeMedian": 1.46,
      "mae90": 13.36,
-     "edge": 0.3,
+     "edge": 0.25,
      "edgeRange": [
-      -0.59,
+      -0.55,
       0.89
      ]
     },
     "0:7": {
-     "n": 348,
+     "n": 349,
      "median": 2.52,
      "mean": -0.87,
      "win": 58,
-     "maeMedian": 4.0,
+     "maeMedian": 4.01,
      "mae90": 22.38,
-     "edge": -0.58,
+     "edge": -0.55,
      "edgeRange": [
-      -1.22,
-      1.06
+      -1.24,
+      0.9
      ]
     },
     "0:14": {
-     "n": 348,
-     "median": 5.02,
-     "mean": 1.66,
+     "n": 349,
+     "median": 4.99,
+     "mean": 1.64,
      "win": 62,
-     "maeMedian": 6.29,
+     "maeMedian": 6.31,
      "mae90": 33.72,
-     "edge": -0.89,
+     "edge": -1.04,
      "edgeRange": [
       -1.74,
       0.9
      ]
     }
    },
-   "medianLowDayUsd": 0.5,
+   "medianLowDayUsd": 1,
    "lowDayCountsUsd": {
     "30-8 days before": 130,
     "final week before": 34,
     "unlock day": 10,
-    "days 1-7 after": 52,
+    "days 1-7 after": 53,
     "days 8-14 after": 122
    },
-   "medianLowDay": 5.0,
+   "medianLowDay": 5,
    "lowDayCounts": {
     "30-8 days before": 106,
     "final week before": 32,
     "unlock day": 10,
-    "days 1-7 after": 51,
+    "days 1-7 after": 52,
     "days 8-14 after": 149
    },
    "path": {
     "-30": 9.55,
-    "-29": 9.12,
-    "-28": 9.4,
-    "-27": 9.22,
-    "-26": 9.16,
+    "-29": 9.17,
+    "-28": 9.45,
+    "-27": 9.26,
+    "-26": 9.25,
     "-25": 9.23,
-    "-24": 8.12,
-    "-23": 8.11,
-    "-22": 7.86,
-    "-21": 8.27,
-    "-20": 7.81,
-    "-19": 6.84,
-    "-18": 6.42,
-    "-17": 6.39,
-    "-16": 5.69,
-    "-15": 4.82,
-    "-14": 5.03,
-    "-13": 3.98,
-    "-12": 3.58,
-    "-11": 3.82,
-    "-10": 3.25,
-    "-9": 3.3,
-    "-8": 3.23,
-    "-7": 2.48,
-    "-6": 1.79,
-    "-5": 1.96,
-    "-4": 1.96,
-    "-3": 1.31,
-    "-2": 1.09,
+    "-24": 8.16,
+    "-23": 8.13,
+    "-22": 7.87,
+    "-21": 8.29,
+    "-20": 7.88,
+    "-19": 6.85,
+    "-18": 6.45,
+    "-17": 6.44,
+    "-16": 5.72,
+    "-15": 5.04,
+    "-14": 5.09,
+    "-13": 4.01,
+    "-12": 3.6,
+    "-11": 3.84,
+    "-10": 3.3,
+    "-9": 3.33,
+    "-8": 3.33,
+    "-7": 2.49,
+    "-6": 1.81,
+    "-5": 1.98,
+    "-4": 1.97,
+    "-3": 1.32,
+    "-2": 1.11,
     "-1": 0.79,
     "0": 0.0,
-    "1": -0.55,
-    "2": -0.67,
+    "1": -0.53,
+    "2": -0.66,
     "3": -1.39,
-    "4": -0.76,
+    "4": -0.78,
     "5": -1.94,
-    "6": -2.07,
-    "7": -2.13,
-    "8": -2.75,
-    "9": -3.12,
-    "10": -3.35,
-    "11": -3.47,
+    "6": -2.09,
+    "7": -2.18,
+    "8": -2.82,
+    "9": -3.17,
+    "10": -3.33,
+    "11": -3.39,
     "12": -3.91,
     "13": -4.38,
-    "14": -4.45
+    "14": -4.44
    }
   },
   "Grade: Low": {
@@ -4376,7 +4398,7 @@
     "-14": 5.63,
     "-13": 4.66,
     "-12": 4.67,
-    "-11": 4.19,
+    "-11": 4.14,
     "-10": 4.45,
     "-9": 3.29,
     "-8": 3.53,
@@ -5042,13 +5064,13 @@
     "-30:14": {
      "n": 150,
      "median": 11.98,
-     "mean": -0.91,
+     "mean": -0.89,
      "win": 68,
      "maeMedian": 13.41,
      "mae90": 88.15,
      "edge": 4.53,
      "edgeRange": [
-      -2.6,
+      -2.21,
       7.92
      ]
     },
@@ -5094,11 +5116,11 @@
     "-14:14": {
      "n": 151,
      "median": 7.38,
-     "mean": -0.62,
-     "win": 63,
+     "mean": -0.61,
+     "win": 64,
      "maeMedian": 13.12,
      "mae90": 70.82,
-     "edge": 0.54,
+     "edge": 0.62,
      "edgeRange": [
       -1.92,
       3.54
@@ -5111,7 +5133,7 @@
      "win": 64,
      "maeMedian": 4.0,
      "mae90": 23.72,
-     "edge": 0.62,
+     "edge": 0.58,
      "edgeRange": [
       -0.83,
       2.21
@@ -5126,7 +5148,7 @@
      "mae90": 32.41,
      "edge": 2.12,
      "edgeRange": [
-      -0.34,
+      -0.28,
       4.65
      ]
     },
@@ -5146,7 +5168,7 @@
     "-7:14": {
      "n": 151,
      "median": 8.94,
-     "mean": 3.0,
+     "mean": 3.02,
      "win": 67,
      "maeMedian": 7.64,
      "mae90": 53.9,
@@ -5176,7 +5198,7 @@
      "win": 70,
      "maeMedian": 2.53,
      "mae90": 23.69,
-     "edge": 1.87,
+     "edge": 1.88,
      "edgeRange": [
       0.44,
       4.26
@@ -5198,13 +5220,13 @@
     "-3:14": {
      "n": 151,
      "median": 7.32,
-     "mean": 2.96,
-     "win": 65,
+     "mean": 2.97,
+     "win": 66,
      "maeMedian": 5.24,
      "mae90": 58.07,
      "edge": 1.57,
      "edgeRange": [
-      0.08,
+      0.25,
       4.42
      ]
     },
@@ -5250,13 +5272,13 @@
     "-1:14": {
      "n": 151,
      "median": 7.38,
-     "mean": 2.79,
+     "mean": 2.81,
      "win": 62,
      "maeMedian": 5.19,
      "mae90": 48.22,
      "edge": 1.4,
      "edgeRange": [
-      -1.19,
+      -0.84,
       3.63
      ]
     },
@@ -5289,13 +5311,13 @@
     "0:14": {
      "n": 151,
      "median": 5.88,
-     "mean": 2.63,
+     "mean": 2.65,
      "win": 62,
      "maeMedian": 6.09,
      "mae90": 37.21,
      "edge": 1.4,
      "edgeRange": [
-      -2.07,
+      -1.79,
       4.47
      ]
     }
@@ -5542,7 +5564,7 @@
      "edge": 1.81,
      "edgeRange": [
       -2.81,
-      5.93
+      5.92
      ]
     },
     "-14:3": {
@@ -5568,7 +5590,7 @@
      "edge": 5.16,
      "edgeRange": [
       -2.92,
-      14.13
+      13.8
      ]
     },
     "-14:14": {
@@ -5591,7 +5613,7 @@
      "win": 56,
      "maeMedian": 3.14,
      "mae90": 18.87,
-     "edge": 1.0,
+     "edge": 0.98,
      "edgeRange": [
       -2.91,
       5.88
@@ -5620,7 +5642,7 @@
      "edge": 1.38,
      "edgeRange": [
       -6.04,
-      9.34
+      9.32
      ]
     },
     "-7:14": {
@@ -5710,7 +5732,7 @@
      "mae90": 15.76,
      "edge": 1.57,
      "edgeRange": [
-      1.15,
+      1.14,
       5.01
      ]
     },
@@ -5892,8 +5914,8 @@
      -2.83
     ],
     "beyondNormal": [
-     -0.84,
-     3.29
+     -0.42,
+     3.36
     ],
     "uPre7": [
      -3.14,
@@ -6097,7 +6119,7 @@
      "win": 61,
      "maeMedian": 6.7,
      "mae90": 30.49,
-     "edge": -1.29,
+     "edge": -1.43,
      "edgeRange": [
       -3.11,
       1.32
@@ -6482,7 +6504,7 @@
     "-30:14": {
      "n": 72,
      "median": 16.07,
-     "mean": 10.84,
+     "mean": 10.87,
      "win": 69,
      "maeMedian": 9.09,
      "mae90": 65.95,
@@ -6534,11 +6556,11 @@
     "-14:14": {
      "n": 72,
      "median": 7.96,
-     "mean": 10.18,
-     "win": 68,
+     "mean": 10.2,
+     "win": 69,
      "maeMedian": 7.53,
      "mae90": 36.07,
-     "edge": -1.0,
+     "edge": -0.53,
      "edgeRange": [
       -1.86,
       1.86
@@ -6586,7 +6608,7 @@
     "-7:14": {
      "n": 72,
      "median": 7.7,
-     "mean": 10.87,
+     "mean": 10.9,
      "win": 74,
      "maeMedian": 5.08,
      "mae90": 26.4,
@@ -6638,11 +6660,11 @@
     "-3:14": {
      "n": 72,
      "median": 9.81,
-     "mean": 9.22,
-     "win": 72,
+     "mean": 9.25,
+     "win": 74,
      "maeMedian": 3.5,
      "mae90": 20.75,
-     "edge": 1.0,
+     "edge": 1.24,
      "edgeRange": [
       -0.66,
       3.17
@@ -6683,20 +6705,20 @@
      "mae90": 18.56,
      "edge": 0.67,
      "edgeRange": [
-      -2.19,
+      -2.18,
       2.37
      ]
     },
     "-1:14": {
      "n": 72,
      "median": 6.31,
-     "mean": 7.18,
+     "mean": 7.21,
      "win": 64,
      "maeMedian": 3.91,
      "mae90": 24.31,
-     "edge": -0.48,
+     "edge": -0.47,
      "edgeRange": [
-      -1.8,
+      -1.7,
       3.53
      ]
     },
@@ -6729,13 +6751,13 @@
     "0:14": {
      "n": 72,
      "median": 5.42,
-     "mean": 6.45,
+     "mean": 6.48,
      "win": 65,
      "maeMedian": 4.93,
      "mae90": 27.46,
      "edge": -0.37,
      "edgeRange": [
-      -2.07,
+      -1.52,
       2.54
      ]
     }
@@ -6805,25 +6827,25 @@
    }
   },
   "Who receives: mixed": {
-   "n": 281,
-   "tokens": 44,
+   "n": 282,
+   "tokens": 45,
    "small": false,
    "median": {
     "pre30": -8.41,
-    "pre7": -2.71,
-    "post7": -1.8,
-    "post14": -4.12,
-    "around": -6.78,
-    "beyondNormal": 0.64,
+    "pre7": -2.73,
+    "post7": -1.81,
+    "post14": -4.06,
+    "around": -6.82,
+    "beyondNormal": 0.6,
     "normal21": -6.59,
     "uPre30": -9.3,
-    "uPre14": -5.54,
-    "uPre7": -2.38,
-    "uPre3": -2.13,
-    "uPost3": -0.93,
-    "uPost7": -1.52,
-    "uPost14": -4.07,
-    "uAround": -7.54
+    "uPre14": -5.74,
+    "uPre7": -2.44,
+    "uPre3": -2.16,
+    "uPost3": -0.88,
+    "uPost7": -1.55,
+    "uPost14": -4.06,
+    "uAround": -7.62
    },
    "pctDown": {
     "pre30": 68,
@@ -6845,11 +6867,11 @@
    "range90": {
     "post14": [
      -5.58,
-     -3.17
+     -3.12
     ],
     "around": [
-     -7.66,
-     -5.18
+     -7.77,
+     -5.13
     ],
     "beyondNormal": [
      -1.04,
@@ -6857,67 +6879,67 @@
     ],
     "uPre7": [
      -3.34,
-     -1.49
+     -1.53
     ],
     "uPost7": [
-     -2.47,
+     -2.31,
      -0.26
     ],
     "uPost14": [
-     -5.59,
-     -2.86
+     -5.37,
+     -2.85
     ],
     "uAround": [
      -9.86,
-     -4.85
+     -4.78
     ]
    },
    "pathUsd": {
     "-30": 10.26,
-    "-29": 10.29,
-    "-28": 8.87,
-    "-27": 9.18,
-    "-26": 9.71,
+    "-29": 10.65,
+    "-28": 9.01,
+    "-27": 9.19,
+    "-26": 9.74,
     "-25": 9.91,
-    "-24": 9.73,
-    "-23": 8.98,
-    "-22": 8.76,
-    "-21": 9.28,
-    "-20": 8.44,
-    "-19": 7.58,
-    "-18": 6.5,
-    "-17": 6.78,
+    "-24": 9.85,
+    "-23": 9.07,
+    "-22": 8.81,
+    "-21": 9.49,
+    "-20": 8.48,
+    "-19": 7.6,
+    "-18": 6.53,
+    "-17": 6.96,
     "-16": 6.55,
-    "-15": 6.86,
-    "-14": 5.87,
-    "-13": 5.45,
-    "-12": 4.54,
+    "-15": 7.08,
+    "-14": 6.09,
+    "-13": 5.46,
+    "-12": 4.55,
     "-11": 4.51,
-    "-10": 4.08,
-    "-9": 3.0,
-    "-8": 4.7,
-    "-7": 2.44,
+    "-10": 4.17,
+    "-9": 3.01,
+    "-8": 4.71,
+    "-7": 2.5,
     "-6": 2.66,
-    "-5": 2.34,
-    "-4": 2.62,
-    "-3": 2.18,
-    "-2": 1.12,
-    "-1": 1.04,
+    "-5": 2.49,
+    "-4": 2.63,
+    "-3": 2.21,
+    "-2": 1.13,
+    "-1": 1.06,
     "0": 0.0,
     "1": -0.69,
-    "2": -1.13,
-    "3": -0.93,
-    "4": -1.2,
-    "5": -1.3,
+    "2": -1.11,
+    "3": -0.88,
+    "4": -1.22,
+    "5": -1.36,
     "6": -1.09,
-    "7": -1.52,
-    "8": -2.05,
-    "9": -2.97,
-    "10": -3.42,
-    "11": -2.83,
-    "12": -3.47,
-    "13": -3.67,
-    "14": -4.07
+    "7": -1.55,
+    "8": -2.0,
+    "9": -2.94,
+    "10": -3.4,
+    "11": -2.79,
+    "12": -3.31,
+    "13": -3.65,
+    "14": -4.06
    },
    "grid": {
     "-30:0": {
@@ -6973,315 +6995,315 @@
      ]
     },
     "-14:0": {
-     "n": 280,
-     "median": 5.54,
-     "mean": 3.31,
+     "n": 281,
+     "median": 5.74,
+     "mean": 3.46,
      "win": 62,
      "maeMedian": 6.0,
-     "mae90": 33.96,
-     "edge": 0.01,
+     "mae90": 33.47,
+     "edge": 0.02,
      "edgeRange": [
-      -1.01,
-      1.8
+      -0.94,
+      1.56
      ]
     },
     "-14:3": {
-     "n": 280,
-     "median": 7.1,
-     "mean": 2.64,
+     "n": 281,
+     "median": 7.2,
+     "mean": 2.79,
      "win": 63,
-     "maeMedian": 6.56,
-     "mae90": 36.46,
-     "edge": -0.46,
+     "maeMedian": 6.55,
+     "mae90": 35.85,
+     "edge": -0.41,
      "edgeRange": [
-      -2.01,
-      1.13
+      -1.91,
+      1.06
      ]
     },
     "-14:7": {
-     "n": 280,
-     "median": 7.48,
-     "mean": 1.26,
+     "n": 281,
+     "median": 7.68,
+     "mean": 1.43,
      "win": 62,
-     "maeMedian": 7.69,
-     "mae90": 41.5,
-     "edge": -0.99,
+     "maeMedian": 7.66,
+     "mae90": 40.32,
+     "edge": -0.98,
      "edgeRange": [
       -3.5,
-      1.14
+      1.32
      ]
     },
     "-14:14": {
-     "n": 280,
-     "median": 8.66,
-     "mean": 4.68,
+     "n": 281,
+     "median": 8.75,
+     "mean": 4.81,
      "win": 62,
      "maeMedian": 9.05,
-     "mae90": 43.25,
-     "edge": -0.58,
+     "mae90": 42.95,
+     "edge": -0.48,
      "edgeRange": [
       -2.41,
-      1.39
+      1.54
      ]
     },
     "-7:0": {
-     "n": 281,
-     "median": 2.38,
-     "mean": 2.52,
+     "n": 282,
+     "median": 2.44,
+     "mean": 2.66,
      "win": 61,
-     "maeMedian": 3.59,
+     "maeMedian": 3.58,
      "mae90": 18.99,
-     "edge": -0.0,
+     "edge": 0.01,
      "edgeRange": [
       -0.96,
       0.86
      ]
     },
     "-7:3": {
-     "n": 281,
+     "n": 282,
      "median": 3.72,
-     "mean": 2.45,
+     "mean": 2.6,
      "win": 63,
-     "maeMedian": 4.52,
+     "maeMedian": 4.49,
      "mae90": 19.95,
-     "edge": -0.61,
+     "edge": -0.6,
      "edgeRange": [
-      -2.21,
-      0.92
+      -1.58,
+      1.03
      ]
     },
     "-7:7": {
-     "n": 281,
-     "median": 5.45,
-     "mean": 0.87,
+     "n": 282,
+     "median": 5.54,
+     "mean": 1.02,
      "win": 60,
-     "maeMedian": 6.68,
+     "maeMedian": 6.44,
      "mae90": 26.05,
-     "edge": -0.59,
+     "edge": -0.55,
      "edgeRange": [
-      -2.47,
-      1.3
+      -2.42,
+      1.65
      ]
     },
     "-7:14": {
-     "n": 281,
-     "median": 7.54,
-     "mean": 4.12,
+     "n": 282,
+     "median": 7.62,
+     "mean": 4.24,
      "win": 66,
-     "maeMedian": 8.39,
+     "maeMedian": 8.34,
      "mae90": 31.65,
-     "edge": -0.41,
+     "edge": -0.33,
      "edgeRange": [
-      -1.4,
-      1.27
+      -1.17,
+      1.25
      ]
     },
     "-3:0": {
-     "n": 281,
-     "median": 2.13,
-     "mean": 1.99,
+     "n": 282,
+     "median": 2.16,
+     "mean": 2.04,
      "win": 66,
-     "maeMedian": 0.69,
+     "maeMedian": 0.67,
      "mae90": 9.37,
      "edge": 1.04,
      "edgeRange": [
       0.41,
-      1.75
+      1.73
      ]
     },
     "-3:3": {
-     "n": 281,
-     "median": 3.36,
-     "mean": 2.18,
+     "n": 282,
+     "median": 3.39,
+     "mean": 2.23,
      "win": 66,
-     "maeMedian": 2.03,
+     "maeMedian": 1.99,
      "mae90": 13.88,
-     "edge": 1.19,
+     "edge": 1.28,
      "edgeRange": [
-      -0.0,
+      -0.03,
       2.1
      ]
     },
     "-3:7": {
-     "n": 281,
-     "median": 4.27,
-     "mean": 0.74,
+     "n": 282,
+     "median": 4.29,
+     "mean": 0.8,
      "win": 63,
      "maeMedian": 3.23,
      "mae90": 18.69,
-     "edge": -0.24,
+     "edge": -0.22,
      "edgeRange": [
-      -1.86,
+      -1.46,
       2.74
      ]
     },
     "-3:14": {
-     "n": 281,
-     "median": 6.67,
-     "mean": 4.15,
+     "n": 282,
+     "median": 6.7,
+     "mean": 4.17,
      "win": 70,
-     "maeMedian": 5.43,
+     "maeMedian": 5.42,
      "mae90": 27.83,
-     "edge": -0.15,
+     "edge": -0.14,
      "edgeRange": [
-      -1.44,
-      1.16
+      -1.4,
+      1.1
      ]
     },
     "-1:0": {
-     "n": 281,
-     "median": 1.03,
-     "mean": 0.99,
+     "n": 282,
+     "median": 1.04,
+     "mean": 1.0,
      "win": 60,
      "maeMedian": 0.0,
      "mae90": 4.77,
-     "edge": 0.46,
+     "edge": 0.51,
      "edgeRange": [
-      0.23,
-      0.97
+      0.26,
+      0.96
      ]
     },
     "-1:3": {
-     "n": 281,
-     "median": 2.35,
-     "mean": 0.54,
-     "win": 60,
-     "maeMedian": 1.67,
+     "n": 282,
+     "median": 2.38,
+     "mean": 0.56,
+     "win": 61,
+     "maeMedian": 1.7,
      "mae90": 11.52,
-     "edge": 0.53,
+     "edge": 0.54,
      "edgeRange": [
-      -0.58,
-      1.68
+      -0.54,
+      1.72
      ]
     },
     "-1:7": {
-     "n": 281,
-     "median": 2.47,
-     "mean": -0.78,
+     "n": 282,
+     "median": 2.49,
+     "mean": -0.76,
      "win": 57,
-     "maeMedian": 3.72,
+     "maeMedian": 3.66,
      "mae90": 18.07,
-     "edge": -0.63,
+     "edge": -0.55,
      "edgeRange": [
       -1.54,
-      0.95
+      1.09
      ]
     },
     "-1:14": {
-     "n": 281,
-     "median": 5.07,
-     "mean": 2.62,
+     "n": 282,
+     "median": 4.83,
+     "mean": 2.6,
      "win": 65,
-     "maeMedian": 6.08,
+     "maeMedian": 6.06,
      "mae90": 25.24,
-     "edge": -0.9,
+     "edge": -0.99,
      "edgeRange": [
       -2.62,
-      0.58
+      0.5
      ]
     },
     "0:3": {
-     "n": 281,
-     "median": 0.93,
-     "mean": -0.46,
+     "n": 282,
+     "median": 0.88,
+     "mean": -0.45,
      "win": 56,
      "maeMedian": 1.33,
      "mae90": 11.4,
-     "edge": -0.4,
+     "edge": -0.3,
      "edgeRange": [
-      -1.1,
-      0.76
+      -1.08,
+      0.65
      ]
     },
     "0:7": {
-     "n": 281,
-     "median": 1.52,
-     "mean": -1.57,
+     "n": 282,
+     "median": 1.55,
+     "mean": -1.56,
      "win": 56,
-     "maeMedian": 4.16,
+     "maeMedian": 4.17,
      "mae90": 19.05,
-     "edge": -1.17,
+     "edge": -1.14,
      "edgeRange": [
-      -2.11,
-      -0.17
+      -2.01,
+      -0.1
      ]
     },
     "0:14": {
-     "n": 281,
-     "median": 4.07,
-     "mean": 1.66,
+     "n": 282,
+     "median": 4.06,
+     "mean": 1.63,
      "win": 62,
-     "maeMedian": 6.47,
+     "maeMedian": 6.45,
      "mae90": 26.66,
-     "edge": -1.63,
+     "edge": -1.71,
      "edgeRange": [
-      -3.4,
-      -0.31
+      -3.47,
+      -0.37
      ]
     }
    },
-   "medianLowDayUsd": 0,
+   "medianLowDayUsd": 0.5,
    "lowDayCountsUsd": {
     "30-8 days before": 104,
     "final week before": 29,
     "unlock day": 8,
-    "days 1-7 after": 39,
+    "days 1-7 after": 40,
     "days 8-14 after": 101
    },
-   "medianLowDay": 4,
+   "medianLowDay": 4.0,
    "lowDayCounts": {
     "30-8 days before": 90,
     "final week before": 25,
     "unlock day": 9,
-    "days 1-7 after": 41,
+    "days 1-7 after": 42,
     "days 8-14 after": 116
    },
    "path": {
     "-30": 9.19,
-    "-29": 7.89,
-    "-28": 7.76,
-    "-27": 7.72,
-    "-26": 7.12,
-    "-25": 7.55,
-    "-24": 7.79,
-    "-23": 8.46,
-    "-22": 7.04,
-    "-21": 7.67,
-    "-20": 7.06,
-    "-19": 5.79,
-    "-18": 5.67,
-    "-17": 5.53,
-    "-16": 5.16,
-    "-15": 5.03,
-    "-14": 5.85,
-    "-13": 4.38,
-    "-12": 4.39,
+    "-29": 7.95,
+    "-28": 7.81,
+    "-27": 7.83,
+    "-26": 7.18,
+    "-25": 7.66,
+    "-24": 7.81,
+    "-23": 8.57,
+    "-22": 7.15,
+    "-21": 7.7,
+    "-20": 7.09,
+    "-19": 5.9,
+    "-18": 5.78,
+    "-17": 5.66,
+    "-16": 5.21,
+    "-15": 5.14,
+    "-14": 5.91,
+    "-13": 4.4,
+    "-12": 4.4,
     "-11": 4.42,
-    "-10": 3.35,
-    "-9": 3.29,
+    "-10": 3.58,
+    "-9": 3.54,
     "-8": 3.46,
-    "-7": 2.78,
-    "-6": 2.72,
+    "-7": 2.79,
+    "-6": 2.75,
     "-5": 2.13,
-    "-4": 2.11,
-    "-3": 2.16,
-    "-2": 1.11,
-    "-1": 0.62,
+    "-4": 2.12,
+    "-3": 2.17,
+    "-2": 1.12,
+    "-1": 0.65,
     "0": 0.0,
-    "1": -0.79,
-    "2": -0.73,
+    "1": -0.78,
+    "2": -0.72,
     "3": -1.52,
-    "4": -1.21,
+    "4": -1.25,
     "5": -2.08,
-    "6": -1.71,
-    "7": -1.8,
-    "8": -1.79,
-    "9": -2.79,
-    "10": -3.24,
-    "11": -3.05,
-    "12": -3.78,
-    "13": -4.83,
-    "14": -4.12
+    "6": -1.76,
+    "7": -1.81,
+    "8": -1.84,
+    "9": -2.8,
+    "10": -3.17,
+    "11": -3.02,
+    "12": -3.77,
+    "13": -4.8,
+    "14": -4.06
    }
   },
   "Who receives: other": {
@@ -7721,7 +7743,7 @@
      "edge": -0.61,
      "edgeRange": [
       -4.37,
-      6.16
+      5.95
      ]
     },
     "-30:7": {
@@ -7731,7 +7753,7 @@
      "win": 59,
      "maeMedian": 10.93,
      "mae90": 66.28,
-     "edge": 3.32,
+     "edge": 2.93,
      "edgeRange": [
       -2.26,
       7.6
@@ -8994,7 +9016,7 @@
     "-14": 5.6,
     "-13": 4.64,
     "-12": 4.08,
-    "-11": 4.22,
+    "-11": 4.21,
     "-10": 3.89,
     "-9": 3.15,
     "-8": 3.44,
@@ -9023,30 +9045,30 @@
    }
   },
   "Size vs circulating: 10% or more": {
-   "n": 132,
-   "tokens": 65,
+   "n": 133,
+   "tokens": 66,
    "small": false,
    "median": {
     "pre30": -10.31,
-    "pre7": -4.61,
-    "post7": -2.13,
-    "post14": -3.68,
-    "around": -7.44,
-    "beyondNormal": -3.31,
+    "pre7": -4.72,
+    "post7": -2.22,
+    "post14": -3.66,
+    "around": -7.46,
+    "beyondNormal": -3.35,
     "normal21": -6.22,
     "uPre30": -9.65,
-    "uPre14": -3.2,
-    "uPre7": -3.92,
-    "uPre3": -2.48,
-    "uPost3": -0.46,
-    "uPost7": -1.55,
-    "uPost14": -5.21,
-    "uAround": -9.47
+    "uPre14": -3.42,
+    "uPre7": -4.12,
+    "uPre3": -2.67,
+    "uPost3": -0.47,
+    "uPost7": -1.63,
+    "uPost14": -4.8,
+    "uAround": -9.52
    },
    "pctDown": {
     "pre30": 68,
     "pre7": 71,
-    "post7": 55,
+    "post7": 56,
     "post14": 61,
     "around": 73,
     "beyondNormal": 59,
@@ -9054,88 +9076,88 @@
     "uPre30": 65,
     "uPre14": 60,
     "uPre7": 67,
-    "uPre3": 64,
+    "uPre3": 65,
     "uPost3": 54,
-    "uPost7": 55,
+    "uPost7": 56,
     "uPost14": 59,
     "uAround": 72
    },
    "range90": {
     "post14": [
      -5.89,
-     -1.94
+     -1.6
     ],
     "around": [
-     -9.59,
-     -6.18
+     -9.78,
+     -6.37
     ],
     "beyondNormal": [
-     -6.03,
-     -0.36
+     -6.04,
+     -0.51
     ],
     "uPre7": [
-     -5.55,
-     -2.26
+     -5.62,
+     -2.28
     ],
     "uPost7": [
-     -3.07,
-     0.35
+     -2.72,
+     0.21
     ],
     "uPost14": [
      -8.61,
-     -1.06
+     -0.79
     ],
     "uAround": [
-     -11.97,
-     -7.37
+     -12.04,
+     -7.12
     ]
    },
    "pathUsd": {
     "-30": 10.68,
-    "-29": 10.66,
+    "-29": 10.84,
     "-28": 7.45,
-    "-27": 10.36,
-    "-26": 9.86,
-    "-25": 9.19,
-    "-24": 7.94,
-    "-23": 8.44,
-    "-22": 10.08,
-    "-21": 8.41,
-    "-20": 7.87,
+    "-27": 10.62,
+    "-26": 9.98,
+    "-25": 9.9,
+    "-24": 8.13,
+    "-23": 8.73,
+    "-22": 10.41,
+    "-21": 8.8,
+    "-20": 7.94,
     "-19": 7.47,
-    "-18": 4.99,
-    "-17": 6.55,
-    "-16": 6.03,
-    "-15": 5.69,
-    "-14": 3.3,
-    "-13": 3.74,
-    "-12": 4.26,
-    "-11": 4.38,
-    "-10": 4.91,
-    "-9": 4.62,
-    "-8": 4.75,
-    "-7": 4.08,
-    "-6": 3.77,
-    "-5": 2.79,
-    "-4": 3.31,
-    "-3": 2.54,
-    "-2": 2.36,
-    "-1": 0.8,
+    "-18": 5.15,
+    "-17": 6.75,
+    "-16": 6.35,
+    "-15": 5.93,
+    "-14": 3.54,
+    "-13": 3.78,
+    "-12": 4.29,
+    "-11": 4.46,
+    "-10": 5.0,
+    "-9": 4.71,
+    "-8": 4.87,
+    "-7": 4.3,
+    "-6": 3.85,
+    "-5": 2.89,
+    "-4": 3.35,
+    "-3": 2.75,
+    "-2": 2.37,
+    "-1": 0.89,
     "0": 0.0,
-    "1": -0.01,
-    "2": -0.54,
-    "3": -0.46,
-    "4": -1.37,
-    "5": -1.32,
-    "6": -0.7,
-    "7": -1.55,
-    "8": -3.04,
-    "9": -1.95,
-    "10": -3.69,
-    "11": -4.42,
-    "12": -4.54,
-    "13": -3.78,
-    "14": -5.21
+    "1": 0.03,
+    "2": -0.44,
+    "3": -0.47,
+    "4": -1.57,
+    "5": -1.44,
+    "6": -0.75,
+    "7": -1.63,
+    "8": -2.85,
+    "9": -1.86,
+    "10": -3.53,
+    "11": -4.35,
+    "12": -4.53,
+    "13": -3.74,
+    "14": -4.8
    },
    "grid": {
     "-30:0": {
@@ -9191,315 +9213,315 @@
      ]
     },
     "-14:0": {
-     "n": 131,
-     "median": 3.2,
-     "mean": 2.26,
+     "n": 132,
+     "median": 3.42,
+     "mean": 2.59,
      "win": 60,
-     "maeMedian": 7.2,
+     "maeMedian": 7.14,
      "mae90": 40.32,
-     "edge": -1.12,
+     "edge": -1.03,
      "edgeRange": [
       -3.46,
-      1.16
+      1.56
      ]
     },
     "-14:3": {
-     "n": 131,
-     "median": 5.13,
-     "mean": 2.19,
+     "n": 132,
+     "median": 5.78,
+     "mean": 2.52,
      "win": 63,
-     "maeMedian": 7.64,
+     "maeMedian": 7.63,
      "mae90": 47.54,
-     "edge": 0.22,
+     "edge": 0.42,
      "edgeRange": [
-      -2.45,
+      -2.49,
       2.14
      ]
     },
     "-14:7": {
-     "n": 131,
-     "median": 7.68,
-     "mean": 0.66,
+     "n": 132,
+     "median": 8.0,
+     "mean": 1.01,
      "win": 61,
-     "maeMedian": 10.53,
+     "maeMedian": 9.89,
      "mae90": 52.75,
-     "edge": 0.53,
+     "edge": 0.68,
      "edgeRange": [
-      -2.84,
-      3.43
+      -2.52,
+      3.93
      ]
     },
     "-14:14": {
-     "n": 131,
-     "median": 7.47,
-     "mean": 3.86,
+     "n": 132,
+     "median": 7.57,
+     "mean": 4.15,
      "win": 65,
-     "maeMedian": 12.06,
+     "maeMedian": 11.98,
      "mae90": 60.26,
      "edge": 0.62,
      "edgeRange": [
-      -1.09,
-      2.28
+      -1.06,
+      3.74
      ]
     },
     "-7:0": {
-     "n": 132,
-     "median": 3.92,
-     "mean": 4.64,
+     "n": 133,
+     "median": 4.12,
+     "mean": 4.92,
      "win": 67,
-     "maeMedian": 2.71,
+     "maeMedian": 2.63,
      "mae90": 18.59,
-     "edge": 1.77,
+     "edge": 1.79,
      "edgeRange": [
-      0.15,
-      3.19
+      0.21,
+      3.27
      ]
     },
     "-7:3": {
-     "n": 132,
-     "median": 6.08,
-     "mean": 5.35,
+     "n": 133,
+     "median": 6.18,
+     "mean": 5.63,
      "win": 72,
-     "maeMedian": 3.41,
+     "maeMedian": 3.39,
      "mae90": 28.65,
-     "edge": 2.41,
+     "edge": 2.65,
      "edgeRange": [
-      0.45,
-      4.8
+      0.29,
+      4.89
      ]
     },
     "-7:7": {
-     "n": 132,
-     "median": 7.86,
-     "mean": 4.0,
+     "n": 133,
+     "median": 7.92,
+     "mean": 4.29,
      "win": 67,
-     "maeMedian": 4.61,
+     "maeMedian": 4.53,
      "mae90": 34.24,
-     "edge": 2.16,
+     "edge": 2.19,
      "edgeRange": [
-      0.6,
-      5.96
+      1.06,
+      6.26
      ]
     },
     "-7:14": {
-     "n": 132,
-     "median": 9.47,
-     "mean": 6.98,
+     "n": 133,
+     "median": 9.52,
+     "mean": 7.21,
      "win": 72,
-     "maeMedian": 5.5,
+     "maeMedian": 5.29,
      "mae90": 44.85,
-     "edge": 2.31,
+     "edge": 2.39,
      "edgeRange": [
-      0.2,
-      3.84
+      0.43,
+      4.14
      ]
     },
     "-3:0": {
-     "n": 132,
-     "median": 2.48,
-     "mean": 0.58,
-     "win": 64,
-     "maeMedian": 0.72,
+     "n": 133,
+     "median": 2.67,
+     "mean": 0.7,
+     "win": 65,
+     "maeMedian": 0.64,
      "mae90": 11.22,
-     "edge": 1.74,
+     "edge": 1.75,
      "edgeRange": [
       0.09,
-      2.89
+      3.03
      ]
     },
     "-3:3": {
-     "n": 132,
-     "median": 2.52,
-     "mean": 1.59,
+     "n": 133,
+     "median": 2.53,
+     "mean": 1.7,
      "win": 67,
-     "maeMedian": 2.83,
+     "maeMedian": 2.68,
      "mae90": 20.37,
-     "edge": 0.88,
+     "edge": 1.05,
      "edgeRange": [
-      -0.72,
-      1.88
+      -0.61,
+      1.94
      ]
     },
     "-3:7": {
-     "n": 132,
-     "median": 3.89,
-     "mean": 0.07,
+     "n": 133,
+     "median": 4.15,
+     "mean": 0.2,
      "win": 59,
      "maeMedian": 4.37,
      "mae90": 40.23,
-     "edge": 0.19,
+     "edge": 0.2,
      "edgeRange": [
-      -2.05,
-      3.25
+      -1.87,
+      3.15
      ]
     },
     "-3:14": {
-     "n": 132,
-     "median": 6.99,
-     "mean": 3.7,
+     "n": 133,
+     "median": 7.13,
+     "mean": 3.76,
      "win": 65,
-     "maeMedian": 6.81,
+     "maeMedian": 6.7,
      "mae90": 53.19,
-     "edge": 0.51,
+     "edge": 0.57,
      "edgeRange": [
-      -2.9,
-      1.87
+      -2.64,
+      1.97
      ]
     },
     "-1:0": {
-     "n": 132,
-     "median": 0.79,
-     "mean": 0.69,
-     "win": 61,
+     "n": 133,
+     "median": 0.88,
+     "mean": 0.71,
+     "win": 62,
      "maeMedian": 0.0,
      "mae90": 4.99,
-     "edge": 0.53,
+     "edge": 0.61,
      "edgeRange": [
-      0.01,
+      0.04,
       1.32
      ]
     },
     "-1:3": {
-     "n": 132,
-     "median": 0.8,
-     "mean": 0.49,
+     "n": 133,
+     "median": 0.81,
+     "mean": 0.52,
      "win": 53,
-     "maeMedian": 1.69,
+     "maeMedian": 1.73,
      "mae90": 18.77,
-     "edge": -0.69,
+     "edge": -0.68,
      "edgeRange": [
       -2.32,
-      0.99
+      1.43
      ]
     },
     "-1:7": {
-     "n": 132,
-     "median": 1.8,
-     "mean": -1.03,
+     "n": 133,
+     "median": 1.87,
+     "mean": -0.98,
      "win": 56,
-     "maeMedian": 3.99,
+     "maeMedian": 3.72,
      "mae90": 37.52,
-     "edge": -0.94,
+     "edge": -0.86,
      "edgeRange": [
       -2.25,
-      1.12
+      1.25
      ]
     },
     "-1:14": {
-     "n": 132,
-     "median": 6.74,
-     "mean": 2.47,
-     "win": 61,
-     "maeMedian": 6.65,
+     "n": 133,
+     "median": 6.65,
+     "mean": 2.43,
+     "win": 60,
+     "maeMedian": 6.57,
      "mae90": 50.74,
-     "edge": -0.48,
+     "edge": -0.51,
      "edgeRange": [
-      -2.71,
-      2.12
+      -2.44,
+      1.95
      ]
     },
     "0:3": {
-     "n": 132,
-     "median": 0.46,
-     "mean": -0.22,
+     "n": 133,
+     "median": 0.47,
+     "mean": -0.21,
      "win": 54,
-     "maeMedian": 2.45,
+     "maeMedian": 2.73,
      "mae90": 14.75,
-     "edge": -0.38,
+     "edge": -0.35,
      "edgeRange": [
-      -1.25,
-      1.05
+      -1.35,
+      0.99
      ]
     },
     "0:7": {
-     "n": 132,
-     "median": 1.55,
-     "mean": -1.78,
-     "win": 55,
-     "maeMedian": 4.95,
+     "n": 133,
+     "median": 1.63,
+     "mean": -1.76,
+     "win": 56,
+     "maeMedian": 5.01,
      "mae90": 31.63,
-     "edge": -1.18,
+     "edge": -1.11,
      "edgeRange": [
-      -2.93,
-      0.09
+      -2.9,
+      -0.06
      ]
     },
     "0:14": {
-     "n": 132,
-     "median": 5.21,
-     "mean": 1.78,
+     "n": 133,
+     "median": 4.8,
+     "mean": 1.72,
      "win": 59,
-     "maeMedian": 6.96,
+     "maeMedian": 6.94,
      "mae90": 43.22,
-     "edge": -0.17,
+     "edge": -0.28,
      "edgeRange": [
-      -2.57,
-      4.02
+      -2.73,
+      4.09
      ]
     }
    },
-   "medianLowDayUsd": 2.5,
+   "medianLowDayUsd": 3,
    "lowDayCountsUsd": {
     "30-8 days before": 45,
     "final week before": 9,
     "unlock day": 3,
-    "days 1-7 after": 25,
+    "days 1-7 after": 26,
     "days 8-14 after": 50
    },
-   "medianLowDay": 3.0,
+   "medianLowDay": 3,
    "lowDayCounts": {
     "30-8 days before": 40,
     "final week before": 10,
     "unlock day": 1,
-    "days 1-7 after": 26,
+    "days 1-7 after": 27,
     "days 8-14 after": 55
    },
    "path": {
     "-30": 11.5,
-    "-29": 10.64,
-    "-28": 8.57,
-    "-27": 9.0,
-    "-26": 8.87,
-    "-25": 10.93,
-    "-24": 8.59,
-    "-23": 8.52,
-    "-22": 9.32,
-    "-21": 8.82,
-    "-20": 6.33,
-    "-19": 7.77,
-    "-18": 5.57,
-    "-17": 5.95,
-    "-16": 5.33,
-    "-15": 5.34,
-    "-14": 4.31,
-    "-13": 4.75,
-    "-12": 6.32,
-    "-11": 5.23,
-    "-10": 3.7,
-    "-9": 4.18,
-    "-8": 5.11,
-    "-7": 4.83,
-    "-6": 4.02,
-    "-5": 3.58,
-    "-4": 3.33,
-    "-3": 2.6,
-    "-2": 2.13,
-    "-1": 0.78,
+    "-29": 11.33,
+    "-28": 8.62,
+    "-27": 9.11,
+    "-26": 9.05,
+    "-25": 11.11,
+    "-24": 8.99,
+    "-23": 9.02,
+    "-22": 9.39,
+    "-21": 9.04,
+    "-20": 6.87,
+    "-19": 7.84,
+    "-18": 5.71,
+    "-17": 6.2,
+    "-16": 5.44,
+    "-15": 5.44,
+    "-14": 4.53,
+    "-13": 5.05,
+    "-12": 6.36,
+    "-11": 5.25,
+    "-10": 3.72,
+    "-9": 4.28,
+    "-8": 5.13,
+    "-7": 4.95,
+    "-6": 4.14,
+    "-5": 3.65,
+    "-4": 3.34,
+    "-3": 2.65,
+    "-2": 2.19,
+    "-1": 0.83,
     "0": 0.0,
-    "1": -0.56,
-    "2": -1.59,
-    "3": -1.89,
-    "4": -1.61,
-    "5": -1.44,
-    "6": -0.69,
-    "7": -2.13,
-    "8": -2.76,
-    "9": -1.76,
-    "10": -2.98,
-    "11": -3.63,
-    "12": -5.08,
-    "13": -3.71,
-    "14": -3.68
+    "1": -0.51,
+    "2": -1.5,
+    "3": -1.86,
+    "4": -1.68,
+    "5": -1.51,
+    "6": -0.84,
+    "7": -2.22,
+    "8": -2.8,
+    "9": -2.1,
+    "10": -2.96,
+    "11": -3.55,
+    "12": -5.04,
+    "13": -3.64,
+    "14": -3.66
    }
   },
   "Size vs circulating: 5-10%": {
@@ -9653,20 +9675,20 @@
      "mae90": 74.96,
      "edge": 0.71,
      "edgeRange": [
-      -1.82,
+      -1.59,
       3.72
      ]
     },
     "-30:14": {
      "n": 217,
      "median": 12.7,
-     "mean": -1.84,
+     "mean": -1.83,
      "win": 71,
      "maeMedian": 13.4,
      "mae90": 76.14,
      "edge": 1.61,
      "edgeRange": [
-      -1.7,
+      -1.63,
       4.35
      ]
     },
@@ -9712,11 +9734,11 @@
     "-14:14": {
      "n": 217,
      "median": 9.53,
-     "mean": -2.53,
-     "win": 64,
+     "mean": -2.52,
+     "win": 65,
      "maeMedian": 9.71,
      "mae90": 57.7,
-     "edge": 0.43,
+     "edge": 0.49,
      "edgeRange": [
       -1.64,
       1.89
@@ -9770,7 +9792,7 @@
      "mae90": 46.92,
      "edge": -0.55,
      "edgeRange": [
-      -1.71,
+      -1.5,
       0.95
      ]
     },
@@ -9797,7 +9819,7 @@
      "edge": 0.6,
      "edgeRange": [
       -0.31,
-      1.79
+      1.8
      ]
     },
     "-3:7": {
@@ -9810,17 +9832,17 @@
      "edge": 0.0,
      "edgeRange": [
       -1.94,
-      2.29
+      2.32
      ]
     },
     "-3:14": {
      "n": 217,
      "median": 7.04,
-     "mean": 3.33,
-     "win": 67,
+     "mean": 3.34,
+     "win": 68,
      "maeMedian": 6.86,
      "mae90": 30.8,
-     "edge": 0.29,
+     "edge": 0.35,
      "edgeRange": [
       -1.12,
       1.83
@@ -9874,7 +9896,7 @@
      "mae90": 28.84,
      "edge": 0.69,
      "edgeRange": [
-      -0.63,
+      -0.61,
       2.71
      ]
     },
@@ -9907,13 +9929,13 @@
     "0:14": {
      "n": 217,
      "median": 5.14,
-     "mean": 2.5,
+     "mean": 2.51,
      "win": 63,
      "maeMedian": 6.15,
      "mae90": 32.14,
      "edge": -0.03,
      "edgeRange": [
-      -1.52,
+      -1.5,
       1.31
      ]
     }
@@ -11065,7 +11087,7 @@
      "win": 52,
      "maeMedian": 12.79,
      "mae90": 81.59,
-     "edge": 4.26,
+     "edge": 4.33,
      "edgeRange": [
       -17.76,
       8.68
@@ -11078,7 +11100,7 @@
      "win": 70,
      "maeMedian": 12.79,
      "mae90": 81.59,
-     "edge": 6.06,
+     "edge": 5.95,
      "edgeRange": [
       -0.22,
       9.0
@@ -11091,7 +11113,7 @@
      "win": 67,
      "maeMedian": 13.37,
      "mae90": 81.59,
-     "edge": 3.32,
+     "edge": 2.93,
      "edgeRange": [
       -11.34,
       6.76
@@ -11197,7 +11219,7 @@
      "mae90": 60.82,
      "edge": 2.74,
      "edgeRange": [
-      -6.21,
+      -6.2,
       9.57
      ]
     },
@@ -11221,7 +11243,7 @@
      "win": 56,
      "maeMedian": 1.18,
      "mae90": 29.9,
-     "edge": 0.44,
+     "edge": 0.46,
      "edgeRange": [
       -3.75,
       3.65
@@ -11247,7 +11269,7 @@
      "win": 56,
      "maeMedian": 5.0,
      "mae90": 58.87,
-     "edge": 2.48,
+     "edge": 2.53,
      "edgeRange": [
       -5.07,
       9.04
@@ -11262,7 +11284,7 @@
      "mae90": 68.17,
      "edge": 6.29,
      "edgeRange": [
-      2.17,
+      2.22,
       11.7
      ]
     },
@@ -11340,7 +11362,7 @@
      "mae90": 36.05,
      "edge": 1.1,
      "edgeRange": [
-      -7.96,
+      -7.91,
       5.67
      ]
     },
@@ -11433,7 +11455,7 @@
     "post14": -1.79,
     "around": -8.81,
     "beyondNormal": -3.94,
-    "normal21": -1.39,
+    "normal21": -1.81,
     "uPre30": -2.46,
     "uPre14": -1.99,
     "uPre7": -1.72,
@@ -11547,8 +11569,8 @@
      "mae90": 76.14,
      "edge": 0.04,
      "edgeRange": [
-      -5.44,
-      7.6
+      -5.51,
+      7.53
      ]
     },
     "-30:3": {
@@ -11560,7 +11582,7 @@
      "mae90": 94.14,
      "edge": 0.85,
      "edgeRange": [
-      -5.76,
+      -6.17,
       9.75
      ]
     },
@@ -11574,13 +11596,13 @@
      "edge": 2.57,
      "edgeRange": [
       -2.46,
-      11.4
+      11.32
      ]
     },
     "-30:14": {
      "n": 25,
      "median": 7.38,
-     "mean": 7.72,
+     "mean": 7.8,
      "win": 72,
      "maeMedian": 10.27,
      "mae90": 94.14,
@@ -11597,7 +11619,7 @@
      "win": 60,
      "maeMedian": 7.26,
      "mae90": 43.25,
-     "edge": 1.52,
+     "edge": 1.53,
      "edgeRange": [
       -7.53,
       5.69
@@ -11612,7 +11634,7 @@
      "mae90": 51.16,
      "edge": 0.63,
      "edgeRange": [
-      -9.49,
+      -9.79,
       4.89
      ]
     },
@@ -11625,20 +11647,20 @@
      "mae90": 51.16,
      "edge": 1.63,
      "edgeRange": [
-      -6.21,
+      -6.3,
       10.38
      ]
     },
     "-14:14": {
      "n": 25,
      "median": 5.78,
-     "mean": 6.1,
-     "win": 64,
+     "mean": 6.18,
+     "win": 68,
      "maeMedian": 7.52,
      "mae90": 51.16,
-     "edge": 2.59,
+     "edge": 2.5,
      "edgeRange": [
-      -1.32,
+      0.67,
       12.39
      ]
     },
@@ -11662,10 +11684,10 @@
      "win": 68,
      "maeMedian": 2.64,
      "mae90": 28.05,
-     "edge": 3.04,
+     "edge": 3.03,
      "edgeRange": [
       1.26,
-      6.84
+      6.86
      ]
     },
     "-7:7": {
@@ -11675,20 +11697,20 @@
      "win": 72,
      "maeMedian": 2.64,
      "mae90": 28.05,
-     "edge": 6.18,
+     "edge": 6.11,
      "edgeRange": [
       0.6,
-      8.8
+      8.84
      ]
     },
     "-7:14": {
      "n": 25,
      "median": 10.02,
-     "mean": 9.28,
+     "mean": 9.36,
      "win": 80,
      "maeMedian": 2.64,
      "mae90": 28.05,
-     "edge": 6.46,
+     "edge": 6.37,
      "edgeRange": [
       1.3,
       17.34
@@ -11703,8 +11725,8 @@
      "mae90": 6.0,
      "edge": 1.73,
      "edgeRange": [
-      -0.39,
-      4.42
+      -0.45,
+      4.44
      ]
     },
     "-3:3": {
@@ -11716,7 +11738,7 @@
      "mae90": 12.34,
      "edge": 1.37,
      "edgeRange": [
-      -0.87,
+      -0.89,
       4.89
      ]
     },
@@ -11736,8 +11758,8 @@
     "-3:14": {
      "n": 25,
      "median": 8.76,
-     "mean": 7.16,
-     "win": 76,
+     "mean": 7.24,
+     "win": 80,
      "maeMedian": 1.19,
      "mae90": 30.07,
      "edge": 3.33,
@@ -11755,7 +11777,7 @@
      "mae90": 7.95,
      "edge": 0.01,
      "edgeRange": [
-      -0.17,
+      -0.2,
       2.17
      ]
     },
@@ -11768,7 +11790,7 @@
      "mae90": 27.58,
      "edge": 0.67,
      "edgeRange": [
-      -2.02,
+      -2.04,
       6.88
      ]
     },
@@ -11788,14 +11810,14 @@
     "-1:14": {
      "n": 25,
      "median": 7.01,
-     "mean": 4.13,
+     "mean": 4.21,
      "win": 68,
      "maeMedian": 2.6,
      "mae90": 37.52,
      "edge": 1.47,
      "edgeRange": [
-      -0.66,
-      10.7
+      -0.61,
+      10.63
      ]
     },
     "0:3": {
@@ -11805,7 +11827,7 @@
      "win": 64,
      "maeMedian": 0.91,
      "mae90": 5.69,
-     "edge": 0.62,
+     "edge": 0.56,
      "edgeRange": [
       -0.04,
       3.71
@@ -11818,7 +11840,7 @@
      "win": 60,
      "maeMedian": 1.92,
      "mae90": 35.1,
-     "edge": 3.59,
+     "edge": 3.51,
      "edgeRange": [
       -0.31,
       6.09
@@ -11827,14 +11849,14 @@
     "0:14": {
      "n": 25,
      "median": 7.61,
-     "mean": 4.03,
+     "mean": 4.11,
      "win": 76,
      "maeMedian": 2.07,
      "mae90": 35.1,
-     "edge": 3.63,
+     "edge": 3.45,
      "edgeRange": [
       0.81,
-      11.26
+      11.22
      ]
     }
    },
@@ -11903,25 +11925,25 @@
    }
   },
   "Size vs daily trading: under 0.25 days": {
-   "n": 644,
-   "tokens": 93,
+   "n": 645,
+   "tokens": 94,
    "small": false,
    "median": {
     "pre30": -9.16,
     "pre7": -3.38,
-    "post7": -2.09,
-    "post14": -3.88,
-    "around": -6.62,
-    "beyondNormal": -0.07,
+    "post7": -2.15,
+    "post14": -3.86,
+    "around": -6.67,
+    "beyondNormal": -0.09,
     "normal21": -6.04,
     "uPre30": -10.41,
-    "uPre14": -5.7,
-    "uPre7": -2.78,
-    "uPre3": -1.97,
-    "uPost3": -1.21,
-    "uPost7": -2.08,
+    "uPre14": -5.71,
+    "uPre7": -2.8,
+    "uPre3": -1.99,
+    "uPost3": -1.2,
+    "uPost7": -2.07,
     "uPost14": -4.26,
-    "uAround": -6.68
+    "uAround": -6.7
    },
    "pctDown": {
     "pre30": 71,
@@ -11942,79 +11964,79 @@
    },
    "range90": {
     "post14": [
-     -4.79,
+     -4.75,
      -3.17
     ],
     "around": [
-     -7.24,
-     -5.65
+     -7.2,
+     -5.67
     ],
     "beyondNormal": [
-     -1.08,
+     -1.14,
      0.64
     ],
     "uPre7": [
-     -3.7,
+     -3.77,
      -1.88
     ],
     "uPost7": [
-     -2.64,
-     -1.51
+     -2.63,
+     -1.52
     ],
     "uPost14": [
-     -5.15,
-     -3.38
+     -5.06,
+     -3.37
     ],
     "uAround": [
      -8.05,
-     -5.46
+     -5.47
     ]
    },
    "pathUsd": {
     "-30": 11.62,
-    "-29": 11.97,
+    "-29": 12.06,
     "-28": 9.89,
-    "-27": 9.83,
-    "-26": 9.91,
-    "-25": 9.22,
-    "-24": 9.32,
-    "-23": 8.48,
-    "-22": 8.2,
-    "-21": 9.14,
-    "-20": 8.72,
-    "-19": 7.64,
-    "-18": 7.2,
-    "-17": 6.92,
+    "-27": 9.87,
+    "-26": 9.93,
+    "-25": 9.26,
+    "-24": 9.41,
+    "-23": 8.54,
+    "-22": 8.33,
+    "-21": 9.18,
+    "-20": 8.73,
+    "-19": 7.69,
+    "-18": 7.23,
+    "-17": 6.93,
     "-16": 6.55,
-    "-15": 6.23,
-    "-14": 6.04,
+    "-15": 6.26,
+    "-14": 6.06,
     "-13": 5.04,
-    "-12": 4.56,
-    "-11": 4.22,
-    "-10": 3.93,
-    "-9": 3.02,
-    "-8": 3.81,
-    "-7": 2.86,
+    "-12": 4.57,
+    "-11": 4.25,
+    "-10": 3.94,
+    "-9": 3.04,
+    "-8": 3.82,
+    "-7": 2.88,
     "-6": 2.43,
-    "-5": 2.34,
-    "-4": 2.52,
-    "-3": 2.01,
-    "-2": 1.44,
-    "-1": 0.88,
+    "-5": 2.4,
+    "-4": 2.55,
+    "-3": 2.03,
+    "-2": 1.47,
+    "-1": 0.89,
     "0": 0.0,
     "1": -0.5,
     "2": -1.15,
-    "3": -1.21,
+    "3": -1.2,
     "4": -1.69,
     "5": -1.43,
-    "6": -1.38,
-    "7": -2.08,
-    "8": -2.66,
-    "9": -3.29,
-    "10": -3.51,
-    "11": -3.42,
-    "12": -4.05,
-    "13": -3.94,
+    "6": -1.39,
+    "7": -2.07,
+    "8": -2.65,
+    "9": -3.23,
+    "10": -3.49,
+    "11": -3.39,
+    "12": -4.04,
+    "13": -3.9,
     "14": -4.26
    },
    "grid": {
@@ -12071,315 +12093,315 @@
      ]
     },
     "-14:0": {
-     "n": 644,
-     "median": 5.7,
-     "mean": 2.13,
+     "n": 645,
+     "median": 5.71,
+     "mean": 2.2,
      "win": 64,
-     "maeMedian": 5.79,
+     "maeMedian": 5.77,
      "mae90": 29.23,
-     "edge": -0.36,
+     "edge": -0.33,
      "edgeRange": [
-      -1.27,
-      0.45
+      -1.07,
+      0.42
      ]
     },
     "-14:3": {
-     "n": 644,
-     "median": 6.67,
-     "mean": 2.05,
+     "n": 645,
+     "median": 6.7,
+     "mean": 2.12,
      "win": 64,
-     "maeMedian": 6.7,
+     "maeMedian": 6.62,
      "mae90": 30.51,
      "edge": -0.84,
      "edgeRange": [
-      -1.59,
-      0.03
+      -1.52,
+      0.05
      ]
     },
     "-14:7": {
-     "n": 644,
+     "n": 645,
      "median": 6.9,
-     "mean": 1.21,
+     "mean": 1.28,
      "win": 63,
      "maeMedian": 8.05,
      "mae90": 36.97,
-     "edge": -1.35,
+     "edge": -1.28,
      "edgeRange": [
-      -2.52,
-      0.02
+      -2.65,
+      0.11
      ]
     },
     "-14:14": {
-     "n": 644,
-     "median": 7.96,
-     "mean": 2.8,
+     "n": 645,
+     "median": 8.07,
+     "mean": 2.86,
      "win": 64,
-     "maeMedian": 9.68,
+     "maeMedian": 9.65,
      "mae90": 44.78,
      "edge": -0.61,
      "edgeRange": [
       -1.73,
-      0.35
+      0.38
      ]
     },
     "-7:0": {
-     "n": 644,
-     "median": 2.78,
-     "mean": 0.74,
+     "n": 645,
+     "median": 2.8,
+     "mean": 0.81,
      "win": 60,
-     "maeMedian": 3.4,
+     "maeMedian": 3.39,
      "mae90": 19.07,
-     "edge": -0.52,
+     "edge": -0.41,
      "edgeRange": [
-      -1.39,
-      0.55
+      -1.34,
+      0.46
      ]
     },
     "-7:3": {
-     "n": 644,
+     "n": 645,
      "median": 3.37,
-     "mean": 0.57,
+     "mean": 0.64,
      "win": 62,
      "maeMedian": 4.52,
      "mae90": 22.46,
-     "edge": -0.72,
+     "edge": -0.67,
      "edgeRange": [
-      -1.56,
-      0.05
+      -1.58,
+      0.01
      ]
     },
     "-7:7": {
-     "n": 644,
-     "median": 4.69,
-     "mean": -0.81,
+     "n": 645,
+     "median": 4.7,
+     "mean": -0.74,
      "win": 61,
-     "maeMedian": 5.99,
+     "maeMedian": 5.98,
      "mae90": 28.34,
-     "edge": -1.03,
+     "edge": -1.01,
      "edgeRange": [
       -2.36,
-      0.0
+      0.09
      ]
     },
     "-7:14": {
-     "n": 644,
-     "median": 6.68,
-     "mean": 0.61,
+     "n": 645,
+     "median": 6.7,
+     "mean": 0.67,
      "win": 64,
-     "maeMedian": 8.29,
+     "maeMedian": 8.28,
      "mae90": 34.06,
-     "edge": -1.0,
+     "edge": -0.95,
      "edgeRange": [
       -2.08,
-      -0.1
+      -0.09
      ]
     },
     "-3:0": {
-     "n": 644,
-     "median": 1.97,
-     "mean": 1.35,
+     "n": 645,
+     "median": 1.99,
+     "mean": 1.37,
      "win": 64,
      "maeMedian": 1.0,
      "mae90": 10.74,
-     "edge": 0.47,
+     "edge": 0.49,
      "edgeRange": [
-      0.21,
-      0.94
+      0.2,
+      0.93
      ]
     },
     "-3:3": {
-     "n": 644,
-     "median": 2.62,
-     "mean": 1.66,
+     "n": 645,
+     "median": 2.64,
+     "mean": 1.68,
      "win": 62,
-     "maeMedian": 2.78,
+     "maeMedian": 2.77,
      "mae90": 16.8,
      "edge": 0.05,
      "edgeRange": [
-      -0.67,
-      1.0
+      -0.71,
+      1.05
      ]
     },
     "-3:7": {
-     "n": 644,
-     "median": 4.14,
-     "mean": 1.36,
+     "n": 645,
+     "median": 4.17,
+     "mean": 1.39,
      "win": 62,
-     "maeMedian": 4.56,
+     "maeMedian": 4.51,
      "mae90": 23.53,
      "edge": -0.47,
      "edgeRange": [
-      -1.28,
-      0.57
+      -1.27,
+      0.53
      ]
     },
     "-3:14": {
-     "n": 644,
-     "median": 6.22,
-     "mean": 3.25,
+     "n": 645,
+     "median": 6.23,
+     "mean": 3.26,
      "win": 64,
-     "maeMedian": 7.45,
+     "maeMedian": 7.42,
      "mae90": 31.6,
-     "edge": -0.92,
+     "edge": -0.91,
      "edgeRange": [
-      -2.31,
+      -2.22,
       0.1
      ]
     },
     "-1:0": {
-     "n": 644,
-     "median": 0.87,
-     "mean": 0.68,
+     "n": 645,
+     "median": 0.88,
+     "mean": 0.69,
      "win": 58,
      "maeMedian": 0.0,
      "mae90": 4.8,
      "edge": 0.35,
      "edgeRange": [
-      0.14,
-      0.61
+      0.15,
+      0.63
      ]
     },
     "-1:3": {
-     "n": 644,
-     "median": 2.11,
-     "mean": 0.93,
+     "n": 645,
+     "median": 2.14,
+     "mean": 0.94,
      "win": 60,
-     "maeMedian": 1.86,
+     "maeMedian": 1.85,
      "mae90": 13.92,
-     "edge": -0.01,
+     "edge": -0.0,
      "edgeRange": [
-      -0.52,
+      -0.55,
       0.59
      ]
     },
     "-1:7": {
-     "n": 644,
-     "median": 2.91,
-     "mean": 0.9,
+     "n": 645,
+     "median": 2.93,
+     "mean": 0.91,
      "win": 60,
      "maeMedian": 3.81,
      "mae90": 20.13,
-     "edge": -0.49,
+     "edge": -0.48,
      "edgeRange": [
-      -1.05,
+      -1.12,
       0.14
      ]
     },
     "-1:14": {
-     "n": 644,
-     "median": 4.5,
-     "mean": 2.71,
+     "n": 645,
+     "median": 4.46,
+     "mean": 2.7,
      "win": 61,
-     "maeMedian": 6.54,
+     "maeMedian": 6.5,
      "mae90": 31.99,
-     "edge": -1.35,
+     "edge": -1.37,
      "edgeRange": [
-      -2.54,
+      -2.64,
       -0.47
      ]
     },
     "0:3": {
-     "n": 644,
-     "median": 1.21,
+     "n": 645,
+     "median": 1.2,
      "mean": 0.21,
      "win": 59,
-     "maeMedian": 1.25,
+     "maeMedian": 1.27,
      "mae90": 12.28,
      "edge": -0.18,
      "edgeRange": [
-      -0.69,
+      -0.71,
       0.48
      ]
     },
     "0:7": {
-     "n": 644,
-     "median": 2.08,
+     "n": 645,
+     "median": 2.07,
      "mean": 0.21,
      "win": 59,
-     "maeMedian": 3.97,
+     "maeMedian": 3.99,
      "mae90": 21.1,
-     "edge": -1.02,
+     "edge": -1.0,
      "edgeRange": [
-      -1.27,
-      -0.17
+      -1.29,
+      -0.21
      ]
     },
     "0:14": {
-     "n": 644,
+     "n": 645,
      "median": 4.26,
-     "mean": 1.94,
+     "mean": 1.93,
      "win": 60,
-     "maeMedian": 6.6,
+     "maeMedian": 6.58,
      "mae90": 32.14,
-     "edge": -1.77,
+     "edge": -1.79,
      "edgeRange": [
-      -2.54,
-      -0.91
+      -2.52,
+      -1.17
      ]
     }
    },
-   "medianLowDayUsd": 1.0,
+   "medianLowDayUsd": 1,
    "lowDayCountsUsd": {
     "30-8 days before": 237,
     "final week before": 63,
     "unlock day": 13,
-    "days 1-7 after": 98,
+    "days 1-7 after": 99,
     "days 8-14 after": 233
    },
-   "medianLowDay": 5.0,
+   "medianLowDay": 5,
    "lowDayCounts": {
     "30-8 days before": 192,
     "final week before": 54,
     "unlock day": 14,
-    "days 1-7 after": 114,
+    "days 1-7 after": 115,
     "days 8-14 after": 270
    },
    "path": {
     "-30": 10.07,
-    "-29": 9.98,
-    "-28": 9.13,
-    "-27": 8.73,
-    "-26": 8.65,
-    "-25": 8.04,
-    "-24": 7.95,
-    "-23": 8.3,
+    "-29": 10.01,
+    "-28": 9.15,
+    "-27": 8.8,
+    "-26": 8.68,
+    "-25": 8.12,
+    "-24": 8.02,
+    "-23": 8.4,
     "-22": 7.78,
-    "-21": 8.45,
-    "-20": 8.16,
+    "-21": 8.48,
+    "-20": 8.21,
     "-19": 7.14,
-    "-18": 6.76,
-    "-17": 6.27,
-    "-16": 5.75,
-    "-15": 6.03,
+    "-18": 6.77,
+    "-17": 6.3,
+    "-16": 5.79,
+    "-15": 6.06,
     "-14": 5.98,
-    "-13": 5.2,
-    "-12": 4.83,
-    "-11": 4.48,
-    "-10": 4.46,
-    "-9": 3.52,
-    "-8": 3.45,
+    "-13": 5.22,
+    "-12": 4.85,
+    "-11": 4.55,
+    "-10": 4.48,
+    "-9": 3.54,
+    "-8": 3.46,
     "-7": 3.5,
     "-6": 2.85,
-    "-5": 2.39,
-    "-4": 2.37,
-    "-3": 2.08,
-    "-2": 1.33,
-    "-1": 0.84,
+    "-5": 2.43,
+    "-4": 2.39,
+    "-3": 2.09,
+    "-2": 1.34,
+    "-1": 0.83,
     "0": 0.0,
-    "1": -0.55,
-    "2": -0.79,
-    "3": -1.29,
-    "4": -1.44,
-    "5": -1.69,
-    "6": -2.13,
-    "7": -2.09,
-    "8": -2.54,
-    "9": -2.63,
+    "1": -0.54,
+    "2": -0.78,
+    "3": -1.31,
+    "4": -1.46,
+    "5": -1.7,
+    "6": -2.14,
+    "7": -2.15,
+    "8": -2.57,
+    "9": -2.65,
     "10": -3.01,
     "11": -3.24,
-    "12": -4.03,
+    "12": -3.88,
     "13": -4.12,
-    "14": -3.88
+    "14": -3.86
    }
   },
   "Kind: first insider unlock": {
@@ -12863,25 +12885,25 @@
    }
   },
   "Kind: routine tranche": {
-   "n": 881,
-   "tokens": 133,
+   "n": 882,
+   "tokens": 134,
    "small": false,
    "median": {
     "pre30": -8.25,
     "pre7": -2.58,
-    "post7": -2.2,
-    "post14": -4.02,
-    "around": -6.7,
-    "beyondNormal": -0.31,
+    "post7": -2.21,
+    "post14": -4.0,
+    "around": -6.72,
+    "beyondNormal": -0.32,
     "normal21": -5.86,
     "uPre30": -9.86,
-    "uPre14": -4.77,
-    "uPre7": -2.01,
-    "uPre3": -1.78,
-    "uPost3": -1.2,
-    "uPost7": -2.36,
-    "uPost14": -4.72,
-    "uAround": -7.12
+    "uPre14": -4.78,
+    "uPre7": -2.02,
+    "uPre3": -1.79,
+    "uPost3": -1.19,
+    "uPost7": -2.34,
+    "uPost14": -4.71,
+    "uAround": -7.13
    },
    "pctDown": {
     "pre30": 69,
@@ -12902,80 +12924,80 @@
    },
    "range90": {
     "post14": [
-     -4.83,
-     -3.34
+     -4.75,
+     -3.31
     ],
     "around": [
-     -7.13,
-     -5.81
+     -7.14,
+     -5.82
     ],
     "beyondNormal": [
-     -0.98,
+     -1.04,
      0.51
     ],
     "uPre7": [
      -2.8,
-     -1.47
+     -1.46
     ],
     "uPost7": [
-     -2.9,
-     -1.93
+     -2.87,
+     -1.9
     ],
     "uPost14": [
-     -5.44,
-     -4.06
+     -5.43,
+     -4.01
     ],
     "uAround": [
-     -8.21,
-     -5.82
+     -8.33,
+     -5.81
     ]
    },
    "pathUsd": {
     "-30": 10.94,
-    "-29": 11.2,
-    "-28": 9.14,
-    "-27": 9.17,
-    "-26": 9.16,
-    "-25": 8.62,
-    "-24": 8.18,
+    "-29": 11.22,
+    "-28": 9.33,
+    "-27": 9.18,
+    "-26": 9.2,
+    "-25": 8.66,
+    "-24": 8.22,
     "-23": 7.97,
-    "-22": 7.28,
-    "-21": 8.19,
-    "-20": 7.72,
-    "-19": 6.79,
+    "-22": 7.33,
+    "-21": 8.28,
+    "-20": 7.79,
+    "-19": 6.81,
     "-18": 6.06,
-    "-17": 6.29,
-    "-16": 5.62,
-    "-15": 5.32,
-    "-14": 5.01,
-    "-13": 4.09,
-    "-12": 3.71,
+    "-17": 6.3,
+    "-16": 5.64,
+    "-15": 5.35,
+    "-14": 5.02,
+    "-13": 4.12,
+    "-12": 3.74,
     "-11": 3.94,
-    "-10": 3.57,
-    "-9": 2.85,
-    "-8": 3.26,
-    "-7": 2.05,
-    "-6": 2.16,
+    "-10": 3.58,
+    "-9": 2.87,
+    "-8": 3.27,
+    "-7": 2.06,
+    "-6": 2.17,
     "-5": 2.11,
-    "-4": 2.14,
+    "-4": 2.15,
     "-3": 1.81,
     "-2": 1.15,
     "-1": 0.71,
     "0": 0.0,
-    "1": -0.52,
-    "2": -1.12,
-    "3": -1.2,
+    "1": -0.51,
+    "2": -1.1,
+    "3": -1.19,
     "4": -1.69,
-    "5": -1.89,
-    "6": -2.1,
-    "7": -2.36,
-    "8": -3.03,
-    "9": -3.68,
-    "10": -3.99,
-    "11": -3.96,
+    "5": -1.91,
+    "6": -2.09,
+    "7": -2.34,
+    "8": -3.0,
+    "9": -3.63,
+    "10": -3.98,
+    "11": -3.95,
     "12": -4.42,
     "13": -4.74,
-    "14": -4.72
+    "14": -4.71
    },
    "grid": {
     "-30:0": {
@@ -13031,163 +13053,163 @@
      ]
     },
     "-14:0": {
-     "n": 879,
-     "median": 4.77,
-     "mean": 0.77,
+     "n": 880,
+     "median": 4.78,
+     "mean": 0.82,
      "win": 61,
-     "maeMedian": 6.14,
+     "maeMedian": 6.13,
      "mae90": 32.97,
      "edge": -0.45,
      "edgeRange": [
-      -1.23,
-      0.38
+      -1.2,
+      0.45
      ]
     },
     "-14:3": {
-     "n": 879,
-     "median": 6.06,
-     "mean": 0.77,
+     "n": 880,
+     "median": 6.11,
+     "mean": 0.82,
      "win": 62,
-     "maeMedian": 7.02,
+     "maeMedian": 6.99,
      "mae90": 36.97,
-     "edge": -0.82,
+     "edge": -0.78,
      "edgeRange": [
       -1.59,
-      -0.05
+      0.07
      ]
     },
     "-14:7": {
-     "n": 879,
-     "median": 6.54,
-     "mean": -0.21,
+     "n": 880,
+     "median": 6.58,
+     "mean": -0.15,
      "win": 62,
-     "maeMedian": 8.26,
+     "maeMedian": 8.23,
      "mae90": 42.95,
-     "edge": -1.01,
+     "edge": -0.99,
      "edgeRange": [
-      -2.29,
-      0.01
+      -2.16,
+      0.15
      ]
     },
     "-14:14": {
-     "n": 879,
-     "median": 8.07,
-     "mean": 1.69,
+     "n": 880,
+     "median": 8.09,
+     "mean": 1.74,
      "win": 64,
-     "maeMedian": 9.91,
+     "maeMedian": 9.85,
      "mae90": 49.78,
-     "edge": -0.33,
+     "edge": -0.29,
      "edgeRange": [
-      -1.04,
-      0.5
+      -0.89,
+      0.52
      ]
     },
     "-7:0": {
-     "n": 881,
-     "median": 2.01,
-     "mean": 0.18,
+     "n": 882,
+     "median": 2.02,
+     "mean": 0.23,
      "win": 59,
-     "maeMedian": 3.67,
+     "maeMedian": 3.64,
      "mae90": 19.39,
-     "edge": -0.72,
+     "edge": -0.71,
      "edgeRange": [
-      -1.42,
-      0.01
+      -1.41,
+      0.16
      ]
     },
     "-7:3": {
-     "n": 881,
+     "n": 882,
      "median": 3.17,
-     "mean": 0.19,
+     "mean": 0.24,
      "win": 60,
-     "maeMedian": 4.81,
+     "maeMedian": 4.8,
      "mae90": 23.52,
      "edge": -0.77,
      "edgeRange": [
       -1.51,
-      -0.1
+      -0.04
      ]
     },
     "-7:7": {
-     "n": 881,
-     "median": 4.66,
-     "mean": -1.17,
+     "n": 882,
+     "median": 4.67,
+     "mean": -1.12,
      "win": 61,
-     "maeMedian": 6.57,
+     "maeMedian": 6.55,
      "mae90": 28.97,
-     "edge": -0.86,
+     "edge": -0.85,
      "edgeRange": [
-      -1.96,
-      0.0
+      -2.1,
+      0.12
      ]
     },
     "-7:14": {
-     "n": 881,
-     "median": 7.12,
-     "mean": 0.77,
+     "n": 882,
+     "median": 7.13,
+     "mean": 0.81,
      "win": 64,
-     "maeMedian": 8.62,
+     "maeMedian": 8.6,
      "mae90": 36.43,
-     "edge": -0.41,
+     "edge": -0.4,
      "edgeRange": [
-      -1.4,
-      0.23
+      -1.26,
+      0.34
      ]
     },
     "-3:0": {
-     "n": 881,
-     "median": 1.78,
-     "mean": 0.66,
+     "n": 882,
+     "median": 1.79,
+     "mean": 0.67,
      "win": 61,
-     "maeMedian": 1.28,
+     "maeMedian": 1.26,
      "mae90": 10.31,
      "edge": 0.43,
      "edgeRange": [
-      0.01,
+      0.03,
       0.83
      ]
     },
     "-3:3": {
-     "n": 881,
-     "median": 2.53,
-     "mean": 1.15,
+     "n": 882,
+     "median": 2.54,
+     "mean": 1.16,
      "win": 61,
      "maeMedian": 3.15,
      "mae90": 17.38,
-     "edge": 0.05,
+     "edge": 0.06,
      "edgeRange": [
-      -0.54,
-      0.8
+      -0.5,
+      0.89
      ]
     },
     "-3:7": {
-     "n": 881,
-     "median": 4.11,
-     "mean": 0.55,
+     "n": 882,
+     "median": 4.13,
+     "mean": 0.57,
      "win": 62,
-     "maeMedian": 4.79,
+     "maeMedian": 4.76,
      "mae90": 25.11,
      "edge": -0.21,
      "edgeRange": [
-      -1.18,
+      -0.96,
       0.91
      ]
     },
     "-3:14": {
-     "n": 881,
-     "median": 6.28,
-     "mean": 2.85,
+     "n": 882,
+     "median": 6.34,
+     "mean": 2.86,
      "win": 64,
-     "maeMedian": 7.2,
+     "maeMedian": 7.18,
      "mae90": 33.56,
-     "edge": -0.46,
+     "edge": -0.31,
      "edgeRange": [
-      -1.15,
-      0.54
+      -1.18,
+      0.68
      ]
     },
     "-1:0": {
-     "n": 881,
+     "n": 882,
      "median": 0.71,
      "mean": 0.32,
      "win": 57,
@@ -13196,15 +13218,15 @@
      "edge": 0.26,
      "edgeRange": [
       0.01,
-      0.46
+      0.44
      ]
     },
     "-1:3": {
-     "n": 881,
-     "median": 1.8,
-     "mean": 0.58,
-     "win": 59,
-     "maeMedian": 1.87,
+     "n": 882,
+     "median": 1.82,
+     "mean": 0.59,
+     "win": 60,
+     "maeMedian": 1.86,
      "mae90": 14.11,
      "edge": 0.08,
      "edgeRange": [
@@ -13213,34 +13235,34 @@
      ]
     },
     "-1:7": {
-     "n": 881,
-     "median": 3.17,
-     "mean": 0.14,
+     "n": 882,
+     "median": 3.18,
+     "mean": 0.15,
      "win": 60,
-     "maeMedian": 3.81,
+     "maeMedian": 3.8,
      "mae90": 22.5,
      "edge": -0.01,
      "edgeRange": [
-      -0.63,
-      0.53
+      -0.59,
+      0.55
      ]
     },
     "-1:14": {
-     "n": 881,
+     "n": 882,
      "median": 5.32,
      "mean": 2.37,
      "win": 62,
-     "maeMedian": 6.61,
+     "maeMedian": 6.59,
      "mae90": 33.84,
-     "edge": -0.62,
+     "edge": -0.61,
      "edgeRange": [
       -1.34,
-      0.42
+      0.41
      ]
     },
     "0:3": {
-     "n": 881,
-     "median": 1.2,
+     "n": 882,
+     "median": 1.19,
      "mean": 0.27,
      "win": 58,
      "maeMedian": 1.31,
@@ -13248,12 +13270,12 @@
      "edge": -0.04,
      "edgeRange": [
       -0.46,
-      0.48
+      0.46
      ]
     },
     "0:7": {
-     "n": 881,
-     "median": 2.36,
+     "n": 882,
+     "median": 2.34,
      "mean": -0.1,
      "win": 59,
      "maeMedian": 3.76,
@@ -13261,85 +13283,85 @@
      "edge": -0.51,
      "edgeRange": [
       -1.02,
-      0.2
+      0.16
      ]
     },
     "0:14": {
-     "n": 881,
-     "median": 4.72,
-     "mean": 2.02,
+     "n": 882,
+     "median": 4.71,
+     "mean": 2.01,
      "win": 61,
-     "maeMedian": 6.23,
+     "maeMedian": 6.25,
      "mae90": 33.72,
      "edge": -1.23,
      "edgeRange": [
-      -1.75,
-      -0.01
+      -1.62,
+      -0.06
      ]
     }
    },
-   "medianLowDayUsd": 1,
+   "medianLowDayUsd": 1.0,
    "lowDayCountsUsd": {
     "30-8 days before": 331,
     "final week before": 83,
     "unlock day": 14,
-    "days 1-7 after": 128,
+    "days 1-7 after": 129,
     "days 8-14 after": 325
    },
-   "medianLowDay": 5,
+   "medianLowDay": 5.0,
    "lowDayCounts": {
     "30-8 days before": 274,
     "final week before": 78,
     "unlock day": 17,
-    "days 1-7 after": 135,
+    "days 1-7 after": 136,
     "days 8-14 after": 377
    },
    "path": {
     "-30": 8.99,
-    "-29": 8.97,
+    "-29": 9.05,
     "-28": 8.86,
     "-27": 8.29,
-    "-26": 7.77,
-    "-25": 7.43,
+    "-26": 7.78,
+    "-25": 7.44,
     "-24": 7.16,
-    "-23": 6.96,
+    "-23": 6.97,
     "-22": 6.66,
-    "-21": 7.47,
-    "-20": 6.88,
-    "-19": 5.95,
-    "-18": 5.7,
+    "-21": 7.48,
+    "-20": 6.9,
+    "-19": 5.96,
+    "-18": 5.74,
     "-17": 5.29,
-    "-16": 4.81,
+    "-16": 4.82,
     "-15": 4.59,
     "-14": 4.75,
-    "-13": 4.24,
-    "-12": 3.82,
+    "-13": 4.26,
+    "-12": 3.88,
     "-11": 3.48,
     "-10": 3.53,
-    "-9": 3.02,
+    "-9": 3.03,
     "-8": 2.91,
     "-7": 2.65,
-    "-6": 2.27,
-    "-5": 2.05,
-    "-4": 2.08,
+    "-6": 2.29,
+    "-5": 2.06,
+    "-4": 2.09,
     "-3": 1.63,
     "-2": 1.08,
-    "-1": 0.67,
+    "-1": 0.68,
     "0": 0.0,
     "1": -0.59,
-    "2": -0.82,
-    "3": -1.37,
+    "2": -0.81,
+    "3": -1.38,
     "4": -1.4,
     "5": -1.89,
     "6": -2.14,
-    "7": -2.2,
+    "7": -2.21,
     "8": -2.65,
     "9": -2.86,
-    "10": -3.24,
-    "11": -3.42,
-    "12": -4.17,
-    "13": -4.38,
-    "14": -4.02
+    "10": -3.23,
+    "11": -3.41,
+    "12": -4.12,
+    "13": -4.37,
+    "14": -4.0
    }
   },
   "Setup: everything else": {
@@ -13430,7 +13452,7 @@
     "-14": 5.35,
     "-13": 4.86,
     "-12": 4.47,
-    "-11": 4.08,
+    "-11": 4.03,
     "-10": 3.59,
     "-9": 2.83,
     "-8": 3.19,
@@ -13478,7 +13500,7 @@
      "win": 66,
      "maeMedian": 11.43,
      "mae90": 55.24,
-     "edge": -0.06,
+     "edge": -0.03,
      "edgeRange": [
       -1.34,
       0.8
@@ -13794,7 +13816,7 @@
     "-14": 5.0,
     "-13": 4.65,
     "-12": 4.15,
-    "-11": 3.68,
+    "-11": 3.64,
     "-10": 3.55,
     "-9": 2.98,
     "-8": 2.87,
@@ -13823,39 +13845,39 @@
    }
   },
   "Setup: high pressure": {
-   "n": 197,
-   "tokens": 78,
+   "n": 198,
+   "tokens": 79,
    "small": false,
    "median": {
     "pre30": -9.65,
-    "pre7": -4.21,
-    "post7": -2.04,
-    "post14": -4.26,
-    "around": -7.36,
-    "beyondNormal": -2.6,
-    "normal21": -5.2,
+    "pre7": -4.31,
+    "post7": -2.12,
+    "post14": -3.91,
+    "around": -7.41,
+    "beyondNormal": -2.74,
+    "normal21": -5.23,
     "uPre30": -10.14,
-    "uPre14": -4.27,
-    "uPre7": -3.6,
-    "uPre3": -2.69,
-    "uPost3": -1.2,
-    "uPost7": -1.96,
-    "uPost14": -5.76,
-    "uAround": -9.52
+    "uPre14": -4.34,
+    "uPre7": -3.65,
+    "uPre3": -2.7,
+    "uPost3": -1.11,
+    "uPost7": -1.92,
+    "uPost14": -5.72,
+    "uAround": -9.72
    },
    "pctDown": {
     "pre30": 70,
     "pre7": 69,
-    "post7": 56,
+    "post7": 57,
     "post14": 64,
     "around": 75,
     "beyondNormal": 59,
     "normal21": 84,
     "uPre30": 66,
     "uPre14": 60,
-    "uPre7": 64,
-    "uPre3": 64,
-    "uPost3": 57,
+    "uPre7": 65,
+    "uPre3": 65,
+    "uPost3": 58,
     "uPost7": 56,
     "uPost14": 62,
     "uAround": 72
@@ -13863,79 +13885,79 @@
    "range90": {
     "post14": [
      -6.5,
-     -3.08
+     -2.97
     ],
     "around": [
-     -9.28,
+     -9.41,
      -6.18
     ],
     "beyondNormal": [
-     -5.2,
-     -0.65
+     -4.99,
+     -0.61
     ],
     "uPre7": [
-     -5.12,
-     -2.26
+     -5.21,
+     -2.28
     ],
     "uPost7": [
-     -3.23,
-     -0.27
+     -3.18,
+     -0.34
     ],
     "uPost14": [
-     -8.61,
-     -4.07
+     -8.52,
+     -3.82
     ],
     "uAround": [
-     -11.37,
-     -7.51
+     -11.5,
+     -7.52
     ]
    },
    "pathUsd": {
     "-30": 11.29,
-    "-29": 10.92,
-    "-28": 9.58,
-    "-27": 11.11,
-    "-26": 10.39,
-    "-25": 9.9,
-    "-24": 8.13,
-    "-23": 9.11,
-    "-22": 9.71,
-    "-21": 8.94,
-    "-20": 7.94,
-    "-19": 6.91,
-    "-18": 5.28,
-    "-17": 5.99,
-    "-16": 5.33,
-    "-15": 4.17,
-    "-14": 4.45,
-    "-13": 3.51,
-    "-12": 3.48,
-    "-11": 4.43,
-    "-10": 5.0,
-    "-9": 5.14,
-    "-8": 4.28,
-    "-7": 3.73,
-    "-6": 3.48,
+    "-29": 11.0,
+    "-28": 9.64,
+    "-27": 11.22,
+    "-26": 10.5,
+    "-25": 10.44,
+    "-24": 8.77,
+    "-23": 9.48,
+    "-22": 9.73,
+    "-21": 9.04,
+    "-20": 8.06,
+    "-19": 6.99,
+    "-18": 5.31,
+    "-17": 6.0,
+    "-16": 5.34,
+    "-15": 4.31,
+    "-14": 4.53,
+    "-13": 3.52,
+    "-12": 3.7,
+    "-11": 4.48,
+    "-10": 5.1,
+    "-9": 5.48,
+    "-8": 4.31,
+    "-7": 3.79,
+    "-6": 3.56,
     "-5": 2.6,
-    "-4": 3.27,
-    "-3": 2.77,
-    "-2": 2.35,
-    "-1": 1.2,
+    "-4": 3.29,
+    "-3": 2.78,
+    "-2": 2.36,
+    "-1": 1.24,
     "0": 0.0,
-    "1": -0.25,
-    "2": -1.38,
-    "3": -1.2,
-    "4": -1.79,
-    "5": -2.2,
-    "6": -1.33,
-    "7": -1.96,
-    "8": -3.06,
-    "9": -3.91,
-    "10": -4.67,
-    "11": -5.94,
-    "12": -6.21,
+    "1": -0.2,
+    "2": -1.36,
+    "3": -1.11,
+    "4": -1.85,
+    "5": -2.22,
+    "6": -1.46,
+    "7": -1.92,
+    "8": -2.96,
+    "9": -3.68,
+    "10": -4.61,
+    "11": -5.87,
+    "12": -6.08,
     "13": -5.02,
-    "14": -5.76
+    "14": -5.72
    },
    "grid": {
     "-30:0": {
@@ -13980,7 +14002,7 @@
     "-30:14": {
      "n": 195,
      "median": 14.03,
-     "mean": 10.1,
+     "mean": 10.11,
      "win": 69,
      "maeMedian": 12.13,
      "mae90": 74.9,
@@ -13991,315 +14013,315 @@
      ]
     },
     "-14:0": {
-     "n": 196,
-     "median": 4.27,
-     "mean": 2.47,
+     "n": 197,
+     "median": 4.34,
+     "mean": 2.69,
      "win": 60,
-     "maeMedian": 6.8,
+     "maeMedian": 6.77,
      "mae90": 40.32,
-     "edge": -0.94,
+     "edge": -0.93,
      "edgeRange": [
-      -2.14,
-      1.29
+      -2.11,
+      1.53
      ]
     },
     "-14:3": {
-     "n": 196,
-     "median": 6.56,
-     "mean": 2.72,
+     "n": 197,
+     "median": 6.7,
+     "mean": 2.94,
      "win": 64,
-     "maeMedian": 7.38,
+     "maeMedian": 7.34,
      "mae90": 46.24,
-     "edge": 0.27,
+     "edge": 0.31,
      "edgeRange": [
-      -1.9,
-      2.14
+      -2.01,
+      2.24
      ]
     },
     "-14:7": {
-     "n": 196,
-     "median": 7.9,
-     "mean": 1.41,
+     "n": 197,
+     "median": 8.12,
+     "mean": 1.64,
      "win": 62,
-     "maeMedian": 8.25,
+     "maeMedian": 8.09,
      "mae90": 52.75,
-     "edge": 0.49,
+     "edge": 0.53,
      "edgeRange": [
-      -1.43,
-      2.0
+      -1.83,
+      2.09
      ]
     },
     "-14:14": {
-     "n": 196,
-     "median": 7.75,
-     "mean": 6.1,
+     "n": 197,
+     "median": 7.84,
+     "mean": 6.3,
      "win": 66,
-     "maeMedian": 9.23,
+     "maeMedian": 9.2,
      "mae90": 58.65,
-     "edge": 0.58,
+     "edge": 0.63,
      "edgeRange": [
-      -1.32,
+      -1.06,
       1.86
      ]
     },
     "-7:0": {
-     "n": 197,
-     "median": 3.6,
-     "mean": 4.28,
-     "win": 64,
+     "n": 198,
+     "median": 3.65,
+     "mean": 4.47,
+     "win": 65,
      "maeMedian": 2.64,
      "mae90": 18.11,
-     "edge": 1.4,
+     "edge": 1.43,
      "edgeRange": [
       0.21,
-      2.56
+      2.71
      ]
     },
     "-7:3": {
-     "n": 197,
-     "median": 5.95,
-     "mean": 5.15,
+     "n": 198,
+     "median": 5.97,
+     "mean": 5.34,
      "win": 69,
-     "maeMedian": 3.54,
+     "maeMedian": 3.49,
      "mae90": 27.53,
-     "edge": 2.33,
+     "edge": 2.41,
      "edgeRange": [
       0.13,
       3.89
      ]
     },
     "-7:7": {
-     "n": 197,
-     "median": 7.65,
-     "mean": 3.87,
+     "n": 198,
+     "median": 7.66,
+     "mean": 4.07,
      "win": 67,
-     "maeMedian": 4.69,
+     "maeMedian": 4.61,
      "mae90": 31.18,
      "edge": 2.13,
      "edgeRange": [
-      0.12,
-      4.73
+      0.16,
+      4.85
      ]
     },
     "-7:14": {
-     "n": 197,
-     "median": 9.52,
-     "mean": 8.38,
+     "n": 198,
+     "median": 9.72,
+     "mean": 8.54,
      "win": 72,
-     "maeMedian": 5.99,
+     "maeMedian": 5.85,
      "mae90": 41.63,
-     "edge": 1.81,
+     "edge": 2.02,
      "edgeRange": [
-      0.43,
-      3.59
+      0.34,
+      3.58
      ]
     },
     "-3:0": {
-     "n": 197,
-     "median": 2.69,
-     "mean": 1.17,
-     "win": 64,
-     "maeMedian": 0.23,
+     "n": 198,
+     "median": 2.7,
+     "mean": 1.24,
+     "win": 65,
+     "maeMedian": 0.19,
      "mae90": 9.31,
-     "edge": 1.75,
+     "edge": 1.77,
      "edgeRange": [
       0.43,
-      2.21
+      2.29
      ]
     },
     "-3:3": {
-     "n": 197,
-     "median": 3.36,
-     "mean": 2.41,
+     "n": 198,
+     "median": 3.43,
+     "mean": 2.48,
      "win": 67,
-     "maeMedian": 2.27,
+     "maeMedian": 2.19,
      "mae90": 16.17,
-     "edge": 0.7,
+     "edge": 0.79,
      "edgeRange": [
       -0.4,
       1.85
      ]
     },
     "-3:7": {
-     "n": 197,
-     "median": 4.15,
-     "mean": 0.92,
+     "n": 198,
+     "median": 4.22,
+     "mean": 1.0,
      "win": 62,
-     "maeMedian": 4.01,
+     "maeMedian": 3.83,
      "mae90": 31.48,
-     "edge": 0.2,
+     "edge": 0.29,
      "edgeRange": [
-      -1.18,
+      -1.23,
       2.24
      ]
     },
     "-3:14": {
-     "n": 197,
-     "median": 7.44,
-     "mean": 5.7,
+     "n": 198,
+     "median": 7.78,
+     "mean": 5.74,
      "win": 68,
-     "maeMedian": 5.57,
+     "maeMedian": 5.51,
      "mae90": 40.23,
-     "edge": 0.75,
+     "edge": 1.23,
      "edgeRange": [
-      -1.17,
-      1.97
+      -1.29,
+      2.11
      ]
     },
     "-1:0": {
-     "n": 197,
-     "median": 1.18,
-     "mean": 0.5,
+     "n": 198,
+     "median": 1.22,
+     "mean": 0.52,
      "win": 62,
      "maeMedian": 0.0,
      "mae90": 4.99,
-     "edge": 0.63,
+     "edge": 0.64,
      "edgeRange": [
-      0.16,
-      1.14
+      0.23,
+      1.2
      ]
     },
     "-1:3": {
-     "n": 197,
-     "median": 0.95,
-     "mean": 1.04,
+     "n": 198,
+     "median": 0.97,
+     "mean": 1.06,
      "win": 54,
-     "maeMedian": 1.65,
+     "maeMedian": 1.68,
      "mae90": 15.54,
-     "edge": -0.17,
+     "edge": -0.12,
      "edgeRange": [
       -1.66,
-      1.32
+      1.72
      ]
     },
     "-1:7": {
-     "n": 197,
-     "median": 2.13,
-     "mean": -0.6,
-     "win": 56,
-     "maeMedian": 3.8,
+     "n": 198,
+     "median": 2.21,
+     "mean": -0.57,
+     "win": 57,
+     "maeMedian": 3.76,
      "mae90": 30.69,
-     "edge": -0.21,
+     "edge": -0.17,
      "edgeRange": [
-      -2.02,
-      1.96
+      -1.84,
+      1.85
      ]
     },
     "-1:14": {
-     "n": 197,
-     "median": 6.65,
-     "mean": 4.12,
+     "n": 198,
+     "median": 6.58,
+     "mean": 4.09,
      "win": 62,
-     "maeMedian": 6.5,
+     "maeMedian": 6.27,
      "mae90": 41.64,
-     "edge": -0.33,
+     "edge": -0.39,
      "edgeRange": [
-      -1.83,
-      2.2
+      -1.85,
+      2.12
      ]
     },
     "0:3": {
-     "n": 197,
-     "median": 1.2,
+     "n": 198,
+     "median": 1.11,
      "mean": 0.57,
-     "win": 57,
+     "win": 58,
      "maeMedian": 1.38,
      "mae90": 13.75,
-     "edge": 0.43,
+     "edge": 0.41,
      "edgeRange": [
       -0.76,
-      1.29
+      1.35
      ]
     },
     "0:7": {
-     "n": 197,
-     "median": 1.96,
-     "mean": -1.18,
+     "n": 198,
+     "median": 1.92,
+     "mean": -1.17,
      "win": 56,
-     "maeMedian": 4.26,
+     "maeMedian": 4.36,
      "mae90": 31.13,
-     "edge": -0.96,
+     "edge": -0.94,
      "edgeRange": [
       -1.45,
-      0.64
+      0.46
      ]
     },
     "0:14": {
-     "n": 197,
-     "median": 5.76,
-     "mean": 3.56,
+     "n": 198,
+     "median": 5.72,
+     "mean": 3.52,
      "win": 62,
-     "maeMedian": 6.16,
+     "maeMedian": 6.29,
      "mae90": 35.1,
-     "edge": -0.06,
+     "edge": -0.07,
      "edgeRange": [
-      -2.2,
-      3.63
+      -2.33,
+      3.04
      ]
     }
    },
-   "medianLowDayUsd": 3,
+   "medianLowDayUsd": 3.0,
    "lowDayCountsUsd": {
     "30-8 days before": 71,
     "final week before": 10,
     "unlock day": 4,
-    "days 1-7 after": 32,
+    "days 1-7 after": 33,
     "days 8-14 after": 80
    },
-   "medianLowDay": 4,
+   "medianLowDay": 4.0,
    "lowDayCounts": {
     "30-8 days before": 60,
     "final week before": 11,
     "unlock day": 2,
-    "days 1-7 after": 38,
+    "days 1-7 after": 39,
     "days 8-14 after": 86
    },
    "path": {
     "-30": 10.68,
-    "-29": 9.29,
-    "-28": 8.48,
-    "-27": 8.88,
-    "-26": 8.09,
-    "-25": 8.68,
-    "-24": 7.5,
-    "-23": 8.01,
-    "-22": 8.93,
-    "-21": 8.61,
-    "-20": 6.17,
-    "-19": 6.23,
-    "-18": 5.63,
-    "-17": 4.72,
-    "-16": 4.46,
-    "-15": 4.53,
-    "-14": 3.92,
-    "-13": 4.16,
-    "-12": 4.04,
+    "-29": 9.32,
+    "-28": 8.5,
+    "-27": 8.89,
+    "-26": 8.23,
+    "-25": 8.82,
+    "-24": 7.59,
+    "-23": 8.07,
+    "-22": 9.09,
+    "-21": 8.82,
+    "-20": 6.34,
+    "-19": 6.71,
+    "-18": 5.7,
+    "-17": 4.89,
+    "-16": 4.83,
+    "-15": 4.58,
+    "-14": 3.97,
+    "-13": 4.19,
+    "-12": 4.1,
     "-11": 4.09,
-    "-10": 3.78,
-    "-9": 4.14,
-    "-8": 5.0,
-    "-7": 4.4,
-    "-6": 3.85,
-    "-5": 2.73,
-    "-4": 2.9,
-    "-3": 2.54,
-    "-2": 1.83,
-    "-1": 0.73,
+    "-10": 3.81,
+    "-9": 4.18,
+    "-8": 5.04,
+    "-7": 4.52,
+    "-6": 3.88,
+    "-5": 2.79,
+    "-4": 2.96,
+    "-3": 2.55,
+    "-2": 1.9,
+    "-1": 0.77,
     "0": 0.0,
-    "1": -0.7,
-    "2": -1.72,
-    "3": -1.94,
-    "4": -1.68,
-    "5": -1.51,
-    "6": -1.03,
-    "7": -2.04,
-    "8": -2.65,
-    "9": -2.34,
-    "10": -3.21,
-    "11": -4.54,
+    "1": -0.67,
+    "2": -1.71,
+    "3": -1.92,
+    "4": -1.7,
+    "5": -1.64,
+    "6": -1.21,
+    "7": -2.12,
+    "8": -2.66,
+    "9": -2.35,
+    "10": -3.16,
+    "11": -4.39,
     "12": -5.33,
-    "13": -4.47,
-    "14": -4.26
+    "13": -4.42,
+    "14": -3.91
    }
   },
   "Live-page prediction: High": {
@@ -14313,7 +14335,7 @@
     "post14": -8.99,
     "around": -12.52,
     "beyondNormal": -10.78,
-    "normal21": -4.46,
+    "normal21": -4.45,
     "uPre30": -25.1,
     "uPre14": -20.03,
     "uPre7": -9.07,
@@ -14454,7 +14476,7 @@
      "edge": 28.09,
      "edgeRange": [
       16.39,
-      33.51
+      33.5
      ]
     },
     "-30:14": {
@@ -14467,7 +14489,7 @@
      "edge": 31.64,
      "edgeRange": [
       22.92,
-      37.29
+      37.25
      ]
     },
     "-14:0": {
@@ -14518,7 +14540,7 @@
      "mae90": 8.07,
      "edge": 31.46,
      "edgeRange": [
-      20.69,
+      20.67,
       35.63
      ]
     },
@@ -14531,7 +14553,7 @@
      "mae90": 4.22,
      "edge": 3.92,
      "edgeRange": [
-      0.63,
+      0.58,
       9.97
      ]
     },
@@ -14570,7 +14592,7 @@
      "mae90": 4.22,
      "edge": 20.28,
      "edgeRange": [
-      14.29,
+      14.22,
       32.5
      ]
     },
@@ -14583,8 +14605,8 @@
      "mae90": 4.25,
      "edge": 2.01,
      "edgeRange": [
-      0.44,
-      4.42
+      0.46,
+      4.44
      ]
     },
     "-3:3": {
@@ -14607,7 +14629,7 @@
      "win": 100,
      "maeMedian": 0.11,
      "mae90": 4.25,
-     "edge": 10.02,
+     "edge": 10.04,
      "edgeRange": [
       7.66,
       17.88
@@ -14622,7 +14644,7 @@
      "mae90": 4.25,
      "edge": 20.09,
      "edgeRange": [
-      11.9,
+      11.86,
       25.94
      ]
     },
@@ -14636,7 +14658,7 @@
      "edge": 1.54,
      "edgeRange": [
       0.01,
-      3.2
+      3.21
      ]
     },
     "-1:3": {
@@ -14659,7 +14681,7 @@
      "win": 92,
      "maeMedian": 0.0,
      "mae90": 6.85,
-     "edge": 9.02,
+     "edge": 9.01,
      "edgeRange": [
       3.53,
       15.2
@@ -14672,7 +14694,7 @@
      "win": 100,
      "maeMedian": 0.0,
      "mae90": 6.85,
-     "edge": 18.23,
+     "edge": 18.22,
      "edgeRange": [
       12.47,
       22.87
@@ -14685,7 +14707,7 @@
      "win": 100,
      "maeMedian": 0.0,
      "mae90": 0.61,
-     "edge": 3.98,
+     "edge": 4.0,
      "edgeRange": [
       1.88,
       5.52
@@ -14698,9 +14720,9 @@
      "win": 85,
      "maeMedian": 0.0,
      "mae90": 5.96,
-     "edge": 8.71,
+     "edge": 8.66,
      "edgeRange": [
-      5.99,
+      6.0,
       13.96
      ]
     },
@@ -14711,7 +14733,7 @@
      "win": 100,
      "maeMedian": 0.0,
      "mae90": 5.96,
-     "edge": 15.69,
+     "edge": 15.73,
      "edgeRange": [
       9.98,
       22.61
@@ -15961,7 +15983,7 @@
     "post14": -3.91,
     "around": -5.18,
     "beyondNormal": -2.68,
-    "normal21": -0.29,
+    "normal21": 0.01,
     "uPre30": -13.16,
     "uPre14": -3.25,
     "uPre7": -1.66,
@@ -15998,7 +16020,7 @@
      11.57
     ],
     "beyondNormal": [
-     -39.53,
+     -39.63,
      14.06
     ],
     "uPre7": [
@@ -16015,7 +16037,7 @@
     ],
     "uAround": [
      -48.88,
-     2.04
+     0.01
     ]
    },
    "pathUsd": {
@@ -16073,10 +16095,10 @@
      "win": 67,
      "maeMedian": 4.42,
      "mae90": 110.96,
-     "edge": 6.51,
+     "edge": 6.54,
      "edgeRange": [
-      -12.48,
-      32.31
+      -12.95,
+      32.26
      ]
     },
     "-30:3": {
@@ -16086,10 +16108,10 @@
      "win": 67,
      "maeMedian": 4.42,
      "mae90": 133.71,
-     "edge": 7.53,
+     "edge": 7.27,
      "edgeRange": [
-      -0.07,
-      37.42
+      -0.01,
+      37.38
      ]
     },
     "-30:7": {
@@ -16101,20 +16123,20 @@
      "mae90": 254.61,
      "edge": 7.73,
      "edgeRange": [
-      -1.82,
+      -1.59,
       30.84
      ]
     },
     "-30:14": {
      "n": 12,
      "median": 20.06,
-     "mean": 17.12,
+     "mean": 17.29,
      "win": 83,
      "maeMedian": 4.42,
      "mae90": 254.61,
      "edge": 15.21,
      "edgeRange": [
-      5.17,
+      5.62,
       42.56
      ]
     },
@@ -16128,7 +16150,7 @@
      "edge": 5.68,
      "edgeRange": [
       -11.95,
-      21.05
+      21.02
      ]
     },
     "-14:3": {
@@ -16138,10 +16160,10 @@
      "win": 75,
      "maeMedian": 0.21,
      "mae90": 43.25,
-     "edge": 9.42,
+     "edge": 9.45,
      "edgeRange": [
-      -1.65,
-      46.47
+      -1.62,
+      46.22
      ]
     },
     "-14:7": {
@@ -16154,20 +16176,20 @@
      "edge": 8.63,
      "edgeRange": [
       -0.91,
-      25.35
+      25.39
      ]
     },
     "-14:14": {
      "n": 12,
      "median": 21.44,
-     "mean": 27.22,
-     "win": 67,
+     "mean": 27.39,
+     "win": 75,
      "maeMedian": 7.56,
      "mae90": 58.31,
-     "edge": 10.2,
+     "edge": 10.21,
      "edgeRange": [
       0.94,
-      54.74
+      54.64
      ]
     },
     "-7:0": {
@@ -16177,10 +16199,10 @@
      "win": 75,
      "maeMedian": 3.68,
      "mae90": 17.15,
-     "edge": 0.09,
+     "edge": 0.15,
      "edgeRange": [
       -0.75,
-      18.84
+      18.62
      ]
     },
     "-7:3": {
@@ -16192,8 +16214,8 @@
      "mae90": 17.15,
      "edge": 4.13,
      "edgeRange": [
-      -0.34,
-      37.37
+      -0.28,
+      37.01
      ]
     },
     "-7:7": {
@@ -16203,23 +16225,23 @@
      "win": 67,
      "maeMedian": 7.3,
      "mae90": 77.76,
-     "edge": 4.0,
+     "edge": 3.97,
      "edgeRange": [
-      -2.44,
-      20.61
+      -2.43,
+      20.57
      ]
     },
     "-7:14": {
      "n": 12,
      "median": 11.61,
-     "mean": 21.75,
+     "mean": 21.92,
      "win": 67,
      "maeMedian": 7.84,
      "mae90": 77.76,
      "edge": 5.88,
      "edgeRange": [
-      -3.01,
-      49.68
+      -1.89,
+      49.64
      ]
     },
     "-3:0": {
@@ -16242,10 +16264,10 @@
      "win": 75,
      "maeMedian": 1.07,
      "mae90": 34.76,
-     "edge": 2.99,
+     "edge": 3.0,
      "edgeRange": [
       -0.4,
-      19.62
+      19.49
      ]
     },
     "-3:7": {
@@ -16255,17 +16277,17 @@
      "win": 67,
      "maeMedian": 3.05,
      "mae90": 90.49,
-     "edge": 2.05,
+     "edge": 2.08,
      "edgeRange": [
       -2.36,
-      14.3
+      13.94
      ]
     },
     "-3:14": {
      "n": 12,
      "median": 17.01,
-     "mean": 15.79,
-     "win": 67,
+     "mean": 15.95,
+     "win": 75,
      "maeMedian": 3.05,
      "mae90": 96.86,
      "edge": 10.96,
@@ -16309,21 +16331,21 @@
      "mae90": 97.77,
      "edge": 3.2,
      "edgeRange": [
-      -7.08,
+      -7.02,
       11.32
      ]
     },
     "-1:14": {
      "n": 12,
      "median": 12.36,
-     "mean": 14.21,
+     "mean": 14.38,
      "win": 58,
      "maeMedian": 5.04,
      "mae90": 97.77,
      "edge": 8.62,
      "edgeRange": [
-      -2.66,
-      31.66
+      -1.87,
+      31.55
      ]
     },
     "0:3": {
@@ -16336,7 +16358,7 @@
      "edge": 4.03,
      "edgeRange": [
       -1.91,
-      10.31
+      10.3
      ]
     },
     "0:7": {
@@ -16348,14 +16370,14 @@
      "mae90": 80.54,
      "edge": 2.22,
      "edgeRange": [
-      -7.44,
+      -7.32,
       8.02
      ]
     },
     "0:14": {
      "n": 12,
      "median": 9.9,
-     "mean": 13.1,
+     "mean": 13.27,
      "win": 58,
      "maeMedian": 5.13,
      "mae90": 80.54,
@@ -16499,7 +16521,7 @@
     "post7": 18.18,
     "post14": null,
     "around": null,
-    "normal21": 0.96,
+    "normal21": 1.02,
     "beyondNormal": null,
     "uPre30": 0.0,
     "uPre14": -1.99,
@@ -16507,8 +16529,8 @@
     "uPre3": -1.98,
     "uPost3": -0.0,
     "uPost7": 1.97,
-    "uPost14": 2.04,
-    "uAround": 2.04
+    "uPost14": 0.01,
+    "uAround": 0.01
    },
    "path": {
     "-30": -16.37,
@@ -16601,7 +16623,7 @@
     "11": 0.0,
     "12": 2.05,
     "13": -0.02,
-    "14": 2.04
+    "14": 0.01
    },
    "ohlc": {},
    "priceSource": "coingecko",
@@ -16614,7 +16636,7 @@
     "-30:3": {
      "ret": 0.0,
      "mae": 2.08,
-     "edge": -1.71
+     "edge": -1.69
     },
     "-30:7": {
      "ret": -1.97,
@@ -16622,14 +16644,14 @@
      "edge": -3.94
     },
     "-30:14": {
-     "ret": -2.04,
+     "ret": -0.01,
      "mae": 2.08,
-     "edge": -4.1
+     "edge": -2.07
     },
     "-14:0": {
      "ret": 1.99,
      "mae": 0.01,
-     "edge": 1.52
+     "edge": 1.53
     },
     "-14:3": {
      "ret": 1.99,
@@ -16642,9 +16664,9 @@
      "edge": -0.91
     },
     "-14:14": {
-     "ret": -0.01,
+     "ret": 1.98,
      "mae": 0.05,
-     "edge": -1.32
+     "edge": 0.67
     },
     "-7:0": {
      "ret": -0.0,
@@ -16654,17 +16676,17 @@
     "-7:3": {
      "ret": 0.0,
      "mae": 2.08,
-     "edge": -0.34
+     "edge": -0.28
     },
     "-7:7": {
      "ret": -1.97,
      "mae": 2.08,
-     "edge": -2.44
+     "edge": -2.43
     },
     "-7:14": {
-     "ret": -2.04,
+     "ret": -0.01,
      "mae": 2.08,
-     "edge": -3.01
+     "edge": -0.98
     },
     "-3:0": {
      "ret": 1.98,
@@ -16674,17 +16696,17 @@
     "-3:3": {
      "ret": 1.98,
      "mae": 0.06,
-     "edge": 1.87
+     "edge": 1.88
     },
     "-3:7": {
      "ret": 0.05,
      "mae": 0.06,
-     "edge": -0.29
+     "edge": -0.23
     },
     "-3:14": {
-     "ret": -0.02,
+     "ret": 1.97,
      "mae": 0.06,
-     "edge": -0.76
+     "edge": 1.23
     },
     "-1:0": {
      "ret": -0.01,
@@ -16694,17 +16716,17 @@
     "-1:3": {
      "ret": -0.0,
      "mae": 2.08,
-     "edge": -0.08
+     "edge": -0.07
     },
     "-1:7": {
      "ret": -1.98,
      "mae": 2.08,
-     "edge": -2.19
+     "edge": -2.18
     },
     "-1:14": {
-     "ret": -2.05,
+     "ret": -0.02,
      "mae": 2.08,
-     "edge": -2.66
+     "edge": -0.61
     },
     "0:3": {
      "ret": 0.0,
@@ -16717,9 +16739,9 @@
      "edge": -2.14
     },
     "0:14": {
-     "ret": -2.04,
+     "ret": -0.01,
      "mae": 2.07,
-     "edge": -2.51
+     "edge": -0.47
     }
    },
    "lowDay": -24,
@@ -17320,8 +17342,8 @@
     "post7": 0.98,
     "post14": -11.78,
     "around": -20.31,
-    "normal21": -1.85,
-    "beyondNormal": -18.81,
+    "normal21": -1.88,
+    "beyondNormal": -18.78,
     "uPre30": -31.12,
     "uPre14": -21.32,
     "uPre7": -16.96,
@@ -17441,7 +17463,7 @@
     "-30:7": {
      "ret": 40.73,
      "mae": 0.53,
-     "edge": 29.57
+     "edge": 29.31
     },
     "-30:14": {
      "ret": 50.36,
@@ -17476,7 +17498,7 @@
     "-7:3": {
      "ret": 31.65,
      "mae": 0.0,
-     "edge": 26.92
+     "edge": 26.88
     },
     "-7:7": {
      "ret": 28.55,
@@ -17491,7 +17513,7 @@
     "-3:0": {
      "ret": 2.21,
      "mae": 3.02,
-     "edge": 0.44
+     "edge": 0.46
     },
     "-3:3": {
      "ret": 19.52,
@@ -17501,7 +17523,7 @@
     "-3:7": {
      "ret": 15.86,
      "mae": 3.02,
-     "edge": 11.13
+     "edge": 11.09
     },
     "-3:14": {
      "ret": 29.53,
@@ -17516,7 +17538,7 @@
     "-1:3": {
      "ret": 14.43,
      "mae": 3.97,
-     "edge": 12.43
+     "edge": 12.44
     },
     "-1:7": {
      "ret": 10.54,
@@ -17531,7 +17553,7 @@
     "0:3": {
      "ret": 17.7,
      "mae": 0.0,
-     "edge": 15.93
+     "edge": 15.95
     },
     "0:7": {
      "ret": 13.96,
@@ -18619,8 +18641,8 @@
     "post7": 4.39,
     "post14": -1.07,
     "around": -1.55,
-    "normal21": -3.9,
-    "beyondNormal": 2.45,
+    "normal21": -3.88,
+    "beyondNormal": 2.43,
     "uPre30": -14.4,
     "uPre14": -10.82,
     "uPre7": -5.21,
@@ -18730,7 +18752,7 @@
     "-30:0": {
      "ret": 14.4,
      "mae": 1.51,
-     "edge": 6.46
+     "edge": 6.42
     },
     "-30:3": {
      "ret": 18.64,
@@ -18740,17 +18762,17 @@
     "-30:7": {
      "ret": 21.35,
      "mae": 1.51,
-     "edge": 11.4
+     "edge": 11.32
     },
     "-30:14": {
      "ret": 31.34,
      "mae": 1.51,
-     "edge": 19.17
+     "edge": 19.15
     },
     "-14:0": {
      "ret": 10.82,
      "mae": 1.39,
-     "edge": 6.71
+     "edge": 6.75
     },
     "-14:3": {
      "ret": 15.24,
@@ -18765,22 +18787,22 @@
     "-14:14": {
      "ret": 28.47,
      "mae": 1.39,
-     "edge": 20.69
+     "edge": 20.67
     },
     "-7:0": {
      "ret": 5.21,
      "mae": 2.64,
-     "edge": 3.07
+     "edge": 3.08
     },
     "-7:3": {
      "ret": 9.91,
      "mae": 2.64,
-     "edge": 6.84
+     "edge": 6.86
     },
     "-7:7": {
      "ret": 12.91,
      "mae": 2.64,
-     "edge": 8.8
+     "edge": 8.84
     },
     "-7:14": {
      "ret": 23.97,
@@ -18790,17 +18812,17 @@
     "-3:0": {
      "ret": 5.4,
      "mae": 0.0,
-     "edge": 4.42
+     "edge": 4.44
     },
     "-3:3": {
      "ret": 10.09,
      "mae": 0.0,
-     "edge": 8.25
+     "edge": 8.27
     },
     "-3:7": {
      "ret": 13.09,
      "mae": 0.0,
-     "edge": 10.02
+     "edge": 10.04
     },
     "-3:14": {
      "ret": 24.13,
@@ -18810,37 +18832,37 @@
     "-1:0": {
      "ret": 3.59,
      "mae": 0.0,
-     "edge": 3.2
+     "edge": 3.21
     },
     "-1:3": {
      "ret": 8.37,
      "mae": 0.0,
-     "edge": 7.14
+     "edge": 7.16
     },
     "-1:7": {
      "ret": 11.42,
      "mae": 0.0,
-     "edge": 9.05
+     "edge": 9.07
     },
     "-1:14": {
      "ret": 22.68,
      "mae": 0.0,
-     "edge": 18.23
+     "edge": 18.22
     },
     "0:3": {
      "ret": 4.96,
      "mae": 0.0,
-     "edge": 3.98
+     "edge": 4.0
     },
     "0:7": {
      "ret": 8.13,
      "mae": 0.0,
-     "edge": 5.99
+     "edge": 6.0
     },
     "0:14": {
      "ret": 19.8,
      "mae": 0.0,
-     "edge": 15.69
+     "edge": 15.73
     }
    },
    "lowDay": -20,
@@ -20346,8 +20368,8 @@
     "post7": 56.91,
     "post14": -14.45,
     "around": -41.74,
-    "normal21": -3.65,
-    "beyondNormal": -39.53,
+    "normal21": -3.5,
+    "beyondNormal": -39.63,
     "uPre30": -58.59,
     "uPre14": -39.71,
     "uPre7": -33.19,
@@ -20457,82 +20479,82 @@
     "-30:0": {
      "ret": 58.59,
      "mae": 0.0,
-     "edge": 55.2
+     "edge": 55.1
     },
     "-30:3": {
      "ret": 65.73,
      "mae": 0.0,
-     "edge": 62.26
+     "edge": 62.18
     },
     "-30:7": {
      "ret": 44.05,
      "mae": 0.0,
-     "edge": 40.11
+     "edge": 39.88
     },
     "-30:14": {
      "ret": 71.2,
      "mae": 0.0,
-     "edge": 68.56
+     "edge": 68.47
     },
     "-14:0": {
      "ret": 39.71,
      "mae": 0.0,
-     "edge": 36.15
+     "edge": 36.08
     },
     "-14:3": {
      "ret": 50.1,
      "mae": 0.0,
-     "edge": 46.47
+     "edge": 46.22
     },
     "-14:7": {
      "ret": 18.54,
      "mae": 0.0,
-     "edge": 14.68
+     "edge": 14.64
     },
     "-14:14": {
      "ret": 58.07,
      "mae": 0.0,
-     "edge": 54.74
+     "edge": 54.64
     },
     "-7:0": {
      "ret": 33.19,
      "mae": 0.0,
-     "edge": 31.31
+     "edge": 31.3
     },
     "-7:3": {
      "ret": 44.71,
      "mae": 0.0,
-     "edge": 41.87
+     "edge": 41.85
     },
     "-7:7": {
      "ret": 9.74,
      "mae": 0.0,
-     "edge": 6.18
+     "edge": 6.11
     },
     "-7:14": {
      "ret": 53.54,
      "mae": 0.0,
-     "edge": 49.68
+     "edge": 49.64
     },
     "-3:0": {
      "ret": 23.01,
      "mae": 0.0,
-     "edge": 22.05
+     "edge": 22.04
     },
     "-3:3": {
      "ret": 36.28,
      "mae": 0.0,
-     "edge": 34.73
+     "edge": 34.68
     },
     "-3:7": {
      "ret": -4.01,
      "mae": 4.01,
-     "edge": -6.85
+     "edge": -6.87
     },
     "-3:14": {
      "ret": 46.46,
      "mae": 4.01,
-     "edge": 42.83
+     "edge": 42.58
     },
     "-1:0": {
      "ret": 6.6,
@@ -20542,32 +20564,32 @@
     "-1:3": {
      "ret": 22.7,
      "mae": 0.0,
-     "edge": 21.43
+     "edge": 21.42
     },
     "-1:7": {
      "ret": -26.19,
      "mae": 26.19,
-     "edge": -28.41
+     "edge": -28.43
     },
     "-1:14": {
      "ret": 35.04,
      "mae": 26.19,
-     "edge": 31.66
+     "edge": 31.55
     },
     "0:3": {
      "ret": 17.24,
      "mae": 0.0,
-     "edge": 16.28
+     "edge": 16.27
     },
     "0:7": {
      "ret": -35.1,
      "mae": 35.1,
-     "edge": -36.98
+     "edge": -36.99
     },
     "0:14": {
      "ret": 30.45,
      "mae": 35.1,
-     "edge": 26.89
+     "edge": 26.82
     }
    },
    "lowDay": 2,
@@ -20789,62 +20811,62 @@
     "-30:0": {
      "ret": 5.08,
      "mae": 0.0,
-     "edge": 22.63
+     "edge": 22.57
     },
     "-30:3": {
      "ret": 6.04,
      "mae": 0.0,
-     "edge": 25.18
+     "edge": 24.83
     },
     "-30:7": {
      "ret": 12.72,
      "mae": 0.0,
-     "edge": 33.51
+     "edge": 33.5
     },
     "-30:14": {
      "ret": 13.16,
      "mae": 0.0,
-     "edge": 37.29
+     "edge": 37.25
     },
     "-14:0": {
      "ret": 0.3,
      "mae": 2.48,
-     "edge": 3.04
+     "edge": 3.0
     },
     "-14:3": {
      "ret": 1.31,
      "mae": 2.48,
-     "edge": 4.52
+     "edge": 4.48
     },
     "-14:7": {
      "ret": 8.33,
      "mae": 2.48,
-     "edge": 14.13
+     "edge": 13.8
     },
     "-14:14": {
      "ret": 8.79,
      "mae": 2.48,
-     "edge": 24.43
+     "edge": 24.37
     },
     "-7:0": {
      "ret": -0.03,
      "mae": 0.39,
-     "edge": 0.63
+     "edge": 0.58
     },
     "-7:3": {
      "ret": 0.98,
      "mae": 0.39,
-     "edge": 2.82
+     "edge": 2.79
     },
     "-7:7": {
      "ret": 8.03,
      "mae": 0.39,
-     "edge": 10.77
+     "edge": 10.73
     },
     "-7:14": {
      "ret": 8.49,
      "mae": 0.39,
-     "edge": 14.29
+     "edge": 13.96
     },
     "-3:0": {
      "ret": 0.19,
@@ -20854,17 +20876,17 @@
     "-3:3": {
      "ret": 1.2,
      "mae": 0.0,
-     "edge": 1.85
+     "edge": 1.83
     },
     "-3:7": {
      "ret": 8.23,
      "mae": 0.0,
-     "edge": 10.07
+     "edge": 10.04
     },
     "-3:14": {
      "ret": 8.69,
      "mae": 0.0,
-     "edge": 11.9
+     "edge": 11.86
     },
     "-1:0": {
      "ret": -0.01,
@@ -20874,17 +20896,17 @@
     "-1:3": {
      "ret": 1.0,
      "mae": 0.07,
-     "edge": 1.15
+     "edge": 1.14
     },
     "-1:7": {
      "ret": 8.05,
      "mae": 0.07,
-     "edge": 9.02
+     "edge": 9.01
     },
     "-1:14": {
      "ret": 8.51,
      "mae": 0.07,
-     "edge": 10.7
+     "edge": 10.63
     },
     "0:3": {
      "ret": 1.01,
@@ -20894,12 +20916,12 @@
     "0:7": {
      "ret": 8.05,
      "mae": 0.06,
-     "edge": 8.71
+     "edge": 8.66
     },
     "0:14": {
      "ret": 8.52,
      "mae": 0.06,
-     "edge": 11.26
+     "edge": 11.22
     }
    },
    "lowDay": -18,
@@ -32743,8 +32765,8 @@
     "post7": -14.38,
     "post14": -31.14,
     "around": -41.92,
-    "normal21": 11.54,
-    "beyondNormal": -47.93,
+    "normal21": 11.77,
+    "beyondNormal": -48.03,
     "uPre30": 34.19,
     "uPre14": -1.79,
     "uPre7": -18.41,
@@ -32854,22 +32876,22 @@
     "-30:0": {
      "ret": -34.19,
      "mae": 64.46,
-     "edge": -23.62
+     "edge": -24.55
     },
     "-30:3": {
      "ret": -5.48,
      "mae": 64.46,
-     "edge": 6.48
+     "edge": 5.95
     },
     "-30:7": {
      "ret": -13.7,
      "mae": 64.46,
-     "edge": 3.32
+     "edge": 2.93
     },
     "-30:14": {
      "ret": 15.93,
      "mae": 64.46,
-     "edge": 33.61
+     "edge": 33.4
     },
     "-14:0": {
      "ret": 1.79,
@@ -32889,17 +32911,17 @@
     "-14:14": {
      "ret": 38.47,
      "mae": 20.37,
-     "edge": 48.99
+     "edge": 48.89
     },
     "-7:0": {
      "ret": 18.41,
      "mae": 0.0,
-     "edge": 18.84
+     "edge": 18.62
     },
     "-7:3": {
      "ret": 35.87,
      "mae": 0.0,
-     "edge": 37.37
+     "edge": 37.01
     },
     "-7:7": {
      "ret": 30.86,
@@ -32919,12 +32941,12 @@
     "-3:3": {
      "ret": 19.11,
      "mae": 6.31,
-     "edge": 19.62
+     "edge": 19.49
     },
     "-3:7": {
      "ret": 12.8,
      "mae": 6.31,
-     "edge": 14.3
+     "edge": 13.94
     },
     "-3:14": {
      "ret": 35.52,
@@ -32939,7 +32961,7 @@
     "-1:3": {
      "ret": 23.91,
      "mae": 0.0,
-     "edge": 24.93
+     "edge": 24.8
     },
     "-1:7": {
      "ret": 17.97,
@@ -32959,7 +32981,7 @@
     "0:7": {
      "ret": 15.27,
      "mae": 0.0,
-     "edge": 15.7
+     "edge": 15.48
     },
     "0:14": {
      "ret": 37.35,
@@ -40074,8 +40096,8 @@
     "post7": 11.46,
     "post14": 12.54,
     "around": 11.31,
-    "normal21": -1.54,
-    "beyondNormal": 13.05,
+    "normal21": -1.0,
+    "beyondNormal": 12.44,
     "uPre30": -8.31,
     "uPre14": -15.4,
     "uPre7": -1.6,
@@ -40185,82 +40207,82 @@
     "-30:0": {
      "ret": 8.31,
      "mae": 12.79,
-     "edge": 4.26
+     "edge": 4.33
     },
     "-30:3": {
      "ret": 4.26,
      "mae": 12.79,
-     "edge": -0.07
+     "edge": -0.01
     },
     "-30:7": {
      "ret": 2.65,
      "mae": 12.79,
-     "edge": -1.82
+     "edge": -1.59
     },
     "-30:14": {
      "ret": 3.61,
      "mae": 12.79,
-     "edge": -2.6
+     "edge": -2.49
     },
     "-14:0": {
      "ret": 15.4,
      "mae": 0.0,
-     "edge": 13.67
+     "edge": 13.68
     },
     "-14:3": {
      "ret": 11.66,
      "mae": 0.0,
-     "edge": 9.0
+     "edge": 9.05
     },
     "-14:7": {
      "ret": 10.18,
      "mae": 0.0,
-     "edge": 6.93
+     "edge": 7.0
     },
     "-14:14": {
      "ret": 11.07,
      "mae": 0.0,
-     "edge": 7.79
+     "edge": 7.8
     },
     "-7:0": {
      "ret": 1.6,
      "mae": 8.69,
-     "edge": 0.34
+     "edge": 0.46
     },
     "-7:3": {
      "ret": -2.75,
      "mae": 8.69,
-     "edge": -4.14
+     "edge": -4.09
     },
     "-7:7": {
      "ret": -4.48,
      "mae": 8.69,
-     "edge": -6.21
+     "edge": -6.2
     },
     "-7:14": {
      "ret": -3.44,
      "mae": 8.69,
-     "edge": -6.69
+     "edge": -6.62
     },
     "-3:0": {
      "ret": 9.47,
      "mae": 0.0,
-     "edge": 8.82
+     "edge": 8.84
     },
     "-3:3": {
      "ret": 5.46,
      "mae": 0.0,
-     "edge": 4.11
+     "edge": 4.12
     },
     "-3:7": {
      "ret": 3.87,
      "mae": 0.0,
-     "edge": 2.48
+     "edge": 2.53
     },
     "-3:14": {
      "ret": 4.83,
      "mae": 0.0,
-     "edge": 2.17
+     "edge": 2.22
     },
     "-1:0": {
      "ret": 0.19,
@@ -40270,32 +40292,32 @@
     "-1:3": {
      "ret": -4.23,
      "mae": 4.23,
-     "edge": -4.82
+     "edge": -4.8
     },
     "-1:7": {
      "ret": -5.98,
      "mae": 5.98,
-     "edge": -7.08
+     "edge": -7.02
     },
     "-1:14": {
      "ret": -4.93,
      "mae": 8.0,
-     "edge": -7.33
+     "edge": -7.23
     },
     "0:3": {
      "ret": -4.43,
      "mae": 4.43,
-     "edge": -5.08
+     "edge": -5.06
     },
     "0:7": {
      "ret": -6.18,
      "mae": 6.18,
-     "edge": -7.44
+     "edge": -7.32
     },
     "0:14": {
      "ret": -5.13,
      "mae": 8.2,
-     "edge": -6.86
+     "edge": -6.85
     }
    },
    "lowDay": -6,
@@ -56222,8 +56244,8 @@
     "post7": -11.79,
     "post14": -3.96,
     "around": -19.41,
-    "normal21": -23.23,
-    "beyondNormal": 4.98,
+    "normal21": -23.06,
+    "beyondNormal": 4.74,
     "uPre30": -31.22,
     "uPre14": -26.41,
     "uPre7": -17.98,
@@ -56333,22 +56355,22 @@
     "-30:0": {
      "ret": 31.22,
      "mae": 1.94,
-     "edge": 10.8
+     "edge": 10.65
     },
     "-30:3": {
      "ret": 27.39,
      "mae": 1.94,
-     "edge": 4.75
+     "edge": 4.64
     },
     "-30:7": {
      "ret": 40.07,
      "mae": 1.94,
-     "edge": 15.64
+     "edge": 15.42
     },
     "-30:14": {
      "ret": 35.08,
      "mae": 1.94,
-     "edge": 7.29
+     "edge": 7.11
     },
     "-14:0": {
      "ret": 26.41,
@@ -56368,7 +56390,7 @@
     "-14:14": {
      "ret": 30.54,
      "mae": 6.0,
-     "edge": 11.15
+     "edge": 11.04
     },
     "-7:0": {
      "ret": 17.98,
@@ -56393,7 +56415,7 @@
     "-3:0": {
      "ret": 16.8,
      "mae": 0.0,
-     "edge": 14.77
+     "edge": 14.89
     },
     "-3:3": {
      "ret": 12.17,
@@ -56413,7 +56435,7 @@
     "-1:0": {
      "ret": 8.92,
      "mae": 0.0,
-     "edge": 8.1
+     "edge": 8.16
     },
     "-1:3": {
      "ret": 3.84,
@@ -56433,7 +56455,7 @@
     "0:3": {
      "ret": -5.57,
      "mae": 12.08,
-     "edge": -7.6
+     "edge": -7.48
     },
     "0:7": {
      "ret": 12.86,
@@ -104796,6 +104818,448 @@
    "checkNotes": "The 29 Sep 2026 first insider tranche holds. CryptoTicker gives 203,055,556 by pool, and the Chainwire terms (team 20% and investors 4.5%, each with a 1-year cliff and 3-year vesting) reproduce 55.56M and 12.5M. MEXC confirms about 77.14M ecosystem on 29 Aug. Unconfirmed: the earliest tranche. CryptoRank reported 136.66M on 1 Apr, not 75M on 29 Mar, and Apr-Jul exist only as tokenomics.com date rows with derived amounts."
   },
   {
+   "token": "GRVT",
+   "name": "Grvt",
+   "date": "2026-08-29",
+   "amountTokens": 63900000,
+   "usdM": 10.531,
+   "pctCirculating": 55.899,
+   "advDays": 0.125,
+   "type": "cliff",
+   "shape": "lump",
+   "firstInsiderUnlock": false,
+   "recipientsMix": {
+    "team": 0,
+    "investors": 0,
+    "community": 0.5305,
+    "ecosystem": 0.4695,
+    "other": 0
+   },
+   "who": "mixed",
+   "grade": "High",
+   "points": 4.3,
+   "factors": [
+    {
+     "key": "volume",
+     "label": "Size vs. daily trading",
+     "points": 0,
+     "max": 3,
+     "detail": "0.12 days of trading volume",
+     "evidence": "thetie"
+    },
+    {
+     "key": "size",
+     "label": "Size vs. circulating supply",
+     "points": 3,
+     "max": 3,
+     "detail": "55.899% of circulating supply",
+     "evidence": "keyrock"
+    },
+    {
+     "key": "recipients",
+     "label": "Who receives it",
+     "points": 0.3,
+     "max": 2,
+     "detail": "community 53%, ecosystem 47%",
+     "evidence": "keyrock"
+    },
+    {
+     "key": "float",
+     "label": "Early-stage, thin float",
+     "points": 1,
+     "max": 1,
+     "detail": "11.43% of max supply circulating, listed 2026-07",
+     "evidence": "tokenomist"
+    }
+   ],
+   "predicted": null,
+   "moves": {
+    "pre30": null,
+    "pre7": -41.86,
+    "post7": -3.99,
+    "post14": 7.28,
+    "around": -37.63,
+    "normal21": -10.97,
+    "beyondNormal": -29.95,
+    "uPre30": null,
+    "uPre14": -45.63,
+    "uPre7": -42.24,
+    "uPre3": -16.05,
+    "uPost3": -0.79,
+    "uPost7": -1.76,
+    "uPost14": 6.43,
+    "uAround": -38.52
+   },
+   "path": {
+    "-29": 92.5,
+    "-28": 106.17,
+    "-27": 108.8,
+    "-26": 94.5,
+    "-25": 98.67,
+    "-24": 92.9,
+    "-23": 119.5,
+    "-22": 110.36,
+    "-21": 124.98,
+    "-20": 115.67,
+    "-19": 126.79,
+    "-18": 141.97,
+    "-17": 135.72,
+    "-16": 136.6,
+    "-15": 141.13,
+    "-14": 127.09,
+    "-13": 119.31,
+    "-12": 112.8,
+    "-11": 106.48,
+    "-10": 113.75,
+    "-9": 107.55,
+    "-8": 79.67,
+    "-7": 72.01,
+    "-6": 50.73,
+    "-5": 40.21,
+    "-4": 21.51,
+    "-3": 18.05,
+    "-2": 8.96,
+    "-1": 0.83,
+    "0": 0.0,
+    "1": 2.76,
+    "2": 6.0,
+    "3": -1.73,
+    "4": -8.26,
+    "5": -3.07,
+    "6": -5.73,
+    "7": -3.99,
+    "8": -3.38,
+    "9": -3.7,
+    "10": 0.84,
+    "11": 0.84,
+    "12": -3.18,
+    "13": 4.31,
+    "14": 7.28
+   },
+   "pathUsd": {
+    "-29": 60.19,
+    "-28": 66.57,
+    "-27": 68.51,
+    "-26": 58.86,
+    "-25": 62.14,
+    "-24": 58.86,
+    "-23": 82.34,
+    "-22": 73.85,
+    "-21": 87.62,
+    "-20": 79.98,
+    "-19": 89.08,
+    "-18": 98.85,
+    "-17": 92.6,
+    "-16": 92.96,
+    "-15": 96.66,
+    "-14": 83.92,
+    "-13": 77.73,
+    "-12": 71.97,
+    "-11": 71.18,
+    "-10": 77.73,
+    "-9": 84.89,
+    "-8": 68.57,
+    "-7": 73.12,
+    "-6": 49.33,
+    "-5": 40.05,
+    "-4": 23.3,
+    "-3": 19.11,
+    "-2": 10.62,
+    "-1": 3.94,
+    "0": 0.0,
+    "1": 3.28,
+    "2": 5.76,
+    "3": -0.79,
+    "4": -8.74,
+    "5": -3.7,
+    "6": -1.58,
+    "7": -1.76,
+    "8": -0.91,
+    "9": -0.61,
+    "10": 2.49,
+    "11": 1.64,
+    "12": -2.61,
+    "13": 2.61,
+    "14": 6.43
+   },
+   "ohlc": {
+    "-8": [
+     68.568,
+     73.847,
+     64.927,
+     73.119
+    ],
+    "-7": [
+     73.119,
+     78.519,
+     32.646,
+     49.333
+    ],
+    "-6": [
+     49.333,
+     54.612,
+     36.65,
+     40.109
+    ],
+    "-5": [
+     40.049,
+     41.566,
+     18.871,
+     23.24
+    ],
+    "-4": [
+     23.301,
+     26.335,
+     16.93,
+     19.114
+    ],
+    "-3": [
+     19.114,
+     20.024,
+     8.495,
+     10.68
+    ],
+    "-2": [
+     10.619,
+     11.65,
+     2.791,
+     3.944
+    ],
+    "-1": [
+     3.944,
+     4.49,
+     -4.854,
+     -0.061
+    ],
+    "0": [
+     0.0,
+     10.255,
+     -0.364,
+     3.216
+    ],
+    "1": [
+     3.277,
+     12.439,
+     0.91,
+     5.825
+    ],
+    "2": [
+     5.765,
+     8.192,
+     -2.852,
+     -0.728
+    ],
+    "3": [
+     -0.789,
+     -0.425,
+     -11.59,
+     -8.677
+    ],
+    "4": [
+     -8.738,
+     -1.699,
+     -11.65,
+     -3.701
+    ],
+    "5": [
+     -3.701,
+     0.061,
+     -4.794,
+     -1.578
+    ],
+    "6": [
+     -1.578,
+     -0.061,
+     -6.007,
+     -1.76
+    ],
+    "7": [
+     -1.76,
+     0.546,
+     -2.913,
+     -0.91
+    ],
+    "8": [
+     -0.91,
+     0.0,
+     -3.216,
+     -0.607
+    ],
+    "9": [
+     -0.607,
+     7.342,
+     -3.398,
+     2.488
+    ],
+    "10": [
+     2.488,
+     5.158,
+     0.182,
+     1.638
+    ],
+    "11": [
+     1.638,
+     3.701,
+     -9.163,
+     -2.609
+    ],
+    "12": [
+     -2.609,
+     5.765,
+     -6.068,
+     2.549
+    ],
+    "13": [
+     2.609,
+     9.102,
+     0.303,
+     6.432
+    ],
+    "14": [
+     6.432,
+     8.434,
+     2.488,
+     4.49
+    ]
+   },
+   "priceSource": "binance-futures",
+   "shorts": {
+    "-14:0": {
+     "ret": 45.63,
+     "mae": 0.53,
+     "edge": 45.49
+    },
+    "-14:3": {
+     "ret": 46.06,
+     "mae": 0.53,
+     "edge": 45.65
+    },
+    "-14:7": {
+     "ret": 46.59,
+     "mae": 0.53,
+     "edge": 41.33
+    },
+    "-14:14": {
+     "ret": 42.13,
+     "mae": 0.53,
+     "edge": 36.72
+    },
+    "-7:0": {
+     "ret": 42.24,
+     "mae": 0.0,
+     "edge": 40.27
+    },
+    "-7:3": {
+     "ret": 42.69,
+     "mae": 0.0,
+     "edge": 40.69
+    },
+    "-7:7": {
+     "ret": 43.25,
+     "mae": 0.0,
+     "edge": 43.11
+    },
+    "-7:14": {
+     "ret": 38.52,
+     "mae": 0.0,
+     "edge": 33.26
+    },
+    "-3:0": {
+     "ret": 16.05,
+     "mae": 0.0,
+     "edge": 15.26
+    },
+    "-3:3": {
+     "ret": 16.71,
+     "mae": 0.0,
+     "edge": 15.93
+    },
+    "-3:7": {
+     "ret": 17.52,
+     "mae": 0.0,
+     "edge": 15.52
+    },
+    "-3:14": {
+     "ret": 10.65,
+     "mae": 0.0,
+     "edge": 10.24
+    },
+    "-1:0": {
+     "ret": 3.79,
+     "mae": 0.0,
+     "edge": 3.43
+    },
+    "-1:3": {
+     "ret": 4.55,
+     "mae": 1.75,
+     "edge": 5.24
+    },
+    "-1:7": {
+     "ret": 5.49,
+     "mae": 1.75,
+     "edge": 2.41
+    },
+    "-1:14": {
+     "ret": -2.39,
+     "mae": 2.39,
+     "edge": -2.16
+    },
+    "0:3": {
+     "ret": 0.79,
+     "mae": 5.76,
+     "edge": 0.0
+    },
+    "0:7": {
+     "ret": 1.76,
+     "mae": 5.76,
+     "edge": -0.21
+    },
+    "0:14": {
+     "ret": -6.43,
+     "mae": 6.43,
+     "edge": -6.57
+    }
+   },
+   "lowDay": 4,
+   "lowDayUsd": 4,
+   "worstDay": -8,
+   "worstDayMove": -13.44,
+   "sources": [
+    {
+     "label": "DefiLlama Grvt unlocks (reads GRVTVesting vault contracts)",
+     "url": "https://defillama.com/unlocks/grvt",
+     "kind": "aggregator",
+     "confirms": [
+      "date and time 29 Aug 2026 16:00 GMT",
+      "amount 63.9M = 33.9M vested tranches + 30M ecosystem",
+      "6.39% of max supply, 55.9% of float"
+     ]
+    },
+    {
+     "label": "ValueTheMarkets, 4 Aug 2026",
+     "url": "https://www.valuethemarkets.com/cryptocurrency/news/grvt-token-generation-event-and-its-implications-for-investors",
+     "kind": "news",
+     "confirms": [
+      "TGE Jul 30",
+      "airdrop tranche dates Aug 29 and Nov 29",
+      "~114M circulating at TGE"
+     ]
+    },
+    {
+     "label": "Tokenomics.com GRVT unlocks",
+     "url": "https://app.tokenomics.com/tokenomics/grvt/unlocks",
+     "kind": "aggregator",
+     "confirms": [
+      "TGE Jul 30 2026",
+      "past events Aug 30 and Sep 30 2026",
+      "next event Nov 30 2026 34,283,200"
+     ]
+    }
+   ],
+   "check": "partial",
+   "checkNotes": "29 Aug 2026 16:00 UTC holds as a real one-off tranche: DefiLlama (reading the GRVTVesting vault contracts, 'checkpoint schedule') gives 63.9M = 33.9M airdrop tranches + 30M ecosystem, and ValueTheMarkets names Aug 29 as an airdrop release date; news pieces describe airdrop tranches with 30-day claim windows. Caveats: the DefiLlama page still renders its pre-event snapshot, so the 63.9M is a schedule figure, not a confirmed transfer, and tokenomics.com disagrees on size (its 15% of market cap implies roughly 17M, community only, with the ecosystem pool under a 6-month cliff). The late-September event could not be confirmed and should be dropped: only tokenomics.com lists it (30 Sep, 13% of market cap, no token amount, which by my arithmetic is about 17M and looks like its '12 month linear' community model drawn as steps); DefiLlama's page, ValueTheMarkets (Aug 29 and Nov 29 only) and the TGE coverage name no September tranche. Grvt's own schedule page was not found; api.llama.fi, coinlaunch.space and cryptobriefing could not be opened. CoinGecko API id not readable."
+  },
+  {
    "token": "HAEDAL",
    "name": "Haedal Protocol",
    "date": "2026-08-29",
@@ -120492,8 +120956,8 @@
     "post7": -24.0,
     "post14": -33.93,
     "around": -55.97,
-    "normal21": -1.39,
-    "beyondNormal": -55.35,
+    "normal21": -1.81,
+    "beyondNormal": -55.16,
     "uPre30": -61.45,
     "uPre14": -49.84,
     "uPre7": -35.27,
@@ -120603,117 +121067,117 @@
     "-30:0": {
      "ret": 61.45,
      "mae": 1.96,
-     "edge": 58.0
+     "edge": 57.93
     },
     "-30:3": {
      "ret": 72.49,
      "mae": 1.96,
-     "edge": 69.75
+     "edge": 69.34
     },
     "-30:7": {
      "ret": 63.59,
      "mae": 1.96,
-     "edge": 61.04
+     "edge": 60.92
     },
     "-30:14": {
      "ret": 68.55,
      "mae": 1.96,
-     "edge": 62.71
+     "edge": 62.63
     },
     "-14:0": {
      "ret": 49.84,
      "mae": 0.0,
-     "edge": 45.76
+     "edge": 45.58
     },
     "-14:3": {
      "ret": 64.22,
      "mae": 0.0,
-     "edge": 60.66
+     "edge": 60.36
     },
     "-14:7": {
      "ret": 52.63,
      "mae": 0.0,
-     "edge": 49.07
+     "edge": 48.98
     },
     "-14:14": {
      "ret": 59.09,
      "mae": 0.0,
-     "edge": 56.7
+     "edge": 56.61
     },
     "-7:0": {
      "ret": 35.27,
      "mae": 0.0,
-     "edge": 33.3
+     "edge": 33.22
     },
     "-7:3": {
      "ret": 53.82,
      "mae": 0.0,
-     "edge": 51.0
+     "edge": 50.99
     },
     "-7:7": {
      "ret": 38.87,
      "mae": 0.69,
-     "edge": 34.79
+     "edge": 34.61
     },
     "-7:14": {
      "ret": 47.2,
      "mae": 0.69,
-     "edge": 43.64
+     "edge": 43.55
     },
     "-3:0": {
      "ret": 9.72,
      "mae": 0.23,
-     "edge": 8.86
+     "edge": 8.8
     },
     "-3:3": {
      "ret": 35.59,
      "mae": 0.23,
-     "edge": 33.81
+     "edge": 33.79
     },
     "-3:7": {
      "ret": 14.74,
      "mae": 40.43,
-     "edge": 11.92
+     "edge": 11.91
     },
     "-3:14": {
      "ret": 26.36,
      "mae": 40.43,
-     "edge": 22.8
+     "edge": 22.5
     },
     "-1:0": {
      "ret": 9.75,
      "mae": 0.0,
-     "edge": 9.6
+     "edge": 9.57
     },
     "-1:3": {
      "ret": 35.61,
      "mae": 0.0,
-     "edge": 34.61
+     "edge": 34.59
     },
     "-1:7": {
      "ret": 14.76,
      "mae": 40.39,
-     "edge": 12.4
+     "edge": 12.33
     },
     "-1:14": {
      "ret": 26.38,
      "mae": 40.39,
-     "edge": 22.83
+     "edge": 22.75
     },
     "0:3": {
      "ret": 28.66,
      "mae": 0.0,
-     "edge": 27.8
+     "edge": 27.74
     },
     "0:7": {
      "ret": 5.56,
      "mae": 55.55,
-     "edge": 3.59
+     "edge": 3.51
     },
     "0:14": {
      "ret": 18.43,
      "mae": 55.55,
-     "edge": 14.35
+     "edge": 14.17
     }
    },
    "lowDay": 5,
@@ -160373,8 +160837,8 @@
     "post7": -3.07,
     "post14": -3.46,
     "around": -7.31,
-    "normal21": -1.39,
-    "beyondNormal": -6.0,
+    "normal21": -1.81,
+    "beyondNormal": -5.6,
     "uPre30": 49.61,
     "uPre14": 68.43,
     "uPre7": -1.44,
@@ -160484,117 +160948,117 @@
     "-30:0": {
      "ret": -49.61,
      "mae": 94.14,
-     "edge": -53.06
+     "edge": -53.13
     },
     "-30:3": {
      "ret": -42.9,
      "mae": 94.14,
-     "edge": -45.64
+     "edge": -46.05
     },
     "-30:7": {
      "ret": -48.37,
      "mae": 94.14,
-     "edge": -50.92
+     "edge": -51.04
     },
     "-30:14": {
      "ret": -41.96,
      "mae": 94.14,
-     "edge": -47.8
+     "edge": -47.88
     },
     "-14:0": {
      "ret": -68.43,
      "mae": 118.57,
-     "edge": -72.51
+     "edge": -72.69
     },
     "-14:3": {
      "ret": -60.88,
      "mae": 118.57,
-     "edge": -64.44
+     "edge": -64.74
     },
     "-14:7": {
      "ret": -67.04,
      "mae": 118.57,
-     "edge": -70.6
+     "edge": -70.69
     },
     "-14:14": {
      "ret": -59.82,
      "mae": 118.57,
-     "edge": -62.21
+     "edge": -62.3
     },
     "-7:0": {
      "ret": 1.44,
      "mae": 27.9,
-     "edge": -0.53
+     "edge": -0.61
     },
     "-7:3": {
      "ret": 5.86,
      "mae": 27.9,
-     "edge": 3.04
+     "edge": 3.03
     },
     "-7:7": {
      "ret": 2.26,
      "mae": 27.9,
-     "edge": -1.82
+     "edge": -2.0
     },
     "-7:14": {
      "ret": 6.48,
      "mae": 27.9,
-     "edge": 2.92
+     "edge": 2.83
     },
     "-3:0": {
      "ret": -6.0,
      "mae": 6.0,
-     "edge": -6.86
+     "edge": -6.92
     },
     "-3:3": {
      "ret": -1.25,
      "mae": 6.0,
-     "edge": -3.03
+     "edge": -3.05
     },
     "-3:7": {
      "ret": -5.12,
      "mae": 6.0,
-     "edge": -7.94
+     "edge": -7.95
     },
     "-3:14": {
      "ret": -0.58,
      "mae": 6.0,
-     "edge": -4.14
+     "edge": -4.44
     },
     "-1:0": {
      "ret": -7.95,
      "mae": 7.95,
-     "edge": -8.1
+     "edge": -8.13
     },
     "-1:3": {
      "ret": -3.11,
      "mae": 7.95,
-     "edge": -4.11
+     "edge": -4.13
     },
     "-1:7": {
      "ret": -7.06,
      "mae": 7.95,
-     "edge": -9.42
+     "edge": -9.49
     },
     "-1:14": {
      "ret": -2.43,
      "mae": 7.95,
-     "edge": -5.98
+     "edge": -6.06
     },
     "0:3": {
      "ret": 4.48,
      "mae": 0.0,
-     "edge": 3.62
+     "edge": 3.56
     },
     "0:7": {
      "ret": 0.83,
      "mae": 0.0,
-     "edge": -1.14
+     "edge": -1.22
     },
     "0:14": {
      "ret": 5.11,
      "mae": 0.0,
-     "edge": 1.03
+     "edge": 0.85
     }
    },
    "lowDay": -27,
@@ -236587,8 +237051,8 @@
     "post7": 0.78,
     "post14": -1.65,
     "around": -2.22,
-    "normal21": -1.39,
-    "beyondNormal": -0.84,
+    "normal21": -1.81,
+    "beyondNormal": -0.42,
     "uPre30": 9.3,
     "uPre14": 6.4,
     "uPre7": 0.76,
@@ -236698,117 +237162,117 @@
     "-30:0": {
      "ret": -9.3,
      "mae": 10.27,
-     "edge": -12.75
+     "edge": -12.82
     },
     "-30:3": {
      "ret": -8.82,
      "mae": 10.27,
-     "edge": -11.56
+     "edge": -11.97
     },
     "-30:7": {
      "ret": -5.45,
      "mae": 10.27,
-     "edge": -8.0
+     "edge": -8.12
     },
     "-30:14": {
      "ret": 2.39,
      "mae": 10.27,
-     "edge": -3.45
+     "edge": -3.53
     },
     "-14:0": {
      "ret": -6.4,
      "mae": 7.34,
-     "edge": -10.48
+     "edge": -10.66
     },
     "-14:3": {
      "ret": -5.93,
      "mae": 7.34,
-     "edge": -9.49
+     "edge": -9.79
     },
     "-14:7": {
      "ret": -2.65,
      "mae": 7.34,
-     "edge": -6.21
+     "edge": -6.3
     },
     "-14:14": {
      "ret": 4.98,
      "mae": 7.34,
-     "edge": 2.59
+     "edge": 2.5
     },
     "-7:0": {
      "ret": -0.76,
      "mae": 1.24,
-     "edge": -2.73
+     "edge": -2.81
     },
     "-7:3": {
      "ret": -0.32,
      "mae": 1.24,
-     "edge": -3.14
+     "edge": -3.15
     },
     "-7:7": {
      "ret": 2.79,
      "mae": 1.24,
-     "edge": -1.29
+     "edge": -1.47
     },
     "-7:14": {
      "ret": 10.02,
      "mae": 1.24,
-     "edge": 6.46
+     "edge": 6.37
     },
     "-3:0": {
      "ret": 0.47,
      "mae": 0.0,
-     "edge": -0.39
+     "edge": -0.45
     },
     "-3:3": {
      "ret": 0.91,
      "mae": 0.0,
-     "edge": -0.87
+     "edge": -0.89
     },
     "-3:7": {
      "ret": 3.98,
      "mae": 0.0,
-     "edge": 1.16
+     "edge": 1.15
     },
     "-3:14": {
      "ret": 11.12,
      "mae": 0.0,
-     "edge": 7.56
+     "edge": 7.26
     },
     "-1:0": {
      "ret": -1.97,
      "mae": 1.97,
-     "edge": -2.12
+     "edge": -2.15
     },
     "-1:3": {
      "ret": -1.52,
      "mae": 1.97,
-     "edge": -2.52
+     "edge": -2.54
     },
     "-1:7": {
      "ret": 1.63,
      "mae": 1.97,
-     "edge": -0.73
+     "edge": -0.8
     },
     "-1:14": {
      "ret": 8.94,
      "mae": 1.97,
-     "edge": 5.39
+     "edge": 5.31
     },
     "0:3": {
      "ret": 0.44,
      "mae": 0.0,
-     "edge": -0.42
+     "edge": -0.48
     },
     "0:7": {
      "ret": 3.53,
      "mae": 0.0,
-     "edge": 1.56
+     "edge": 1.48
     },
     "0:14": {
      "ret": 10.7,
      "mae": 0.0,
-     "edge": 6.62
+     "edge": 6.44
     }
    },
    "lowDay": 10,
@@ -277727,8 +278191,8 @@
     "post7": -2.61,
     "post14": -0.05,
     "around": 1.85,
-    "normal21": -1.39,
-    "beyondNormal": 3.29,
+    "normal21": -1.81,
+    "beyondNormal": 3.73,
     "uPre30": 1.99,
     "uPre14": 7.26,
     "uPre7": 5.05,
@@ -277838,117 +278302,117 @@
     "-30:0": {
      "ret": -1.99,
      "mae": 3.07,
-     "edge": -5.44
+     "edge": -5.51
     },
     "-30:3": {
      "ret": -3.02,
      "mae": 3.25,
-     "edge": -5.76
+     "edge": -6.17
     },
     "-30:7": {
      "ret": -2.25,
      "mae": 8.18,
-     "edge": -4.8
+     "edge": -4.92
     },
     "-30:14": {
      "ret": -4.96,
      "mae": 12.08,
-     "edge": -10.8
+     "edge": -10.88
     },
     "-14:0": {
      "ret": -7.26,
      "mae": 7.26,
-     "edge": -11.34
+     "edge": -11.52
     },
     "-14:3": {
      "ret": -8.34,
      "mae": 8.59,
-     "edge": -11.9
+     "edge": -12.2
     },
     "-14:7": {
      "ret": -7.53,
      "mae": 13.77,
-     "edge": -11.09
+     "edge": -11.18
     },
     "-14:14": {
      "ret": -10.38,
      "mae": 17.86,
-     "edge": -12.77
+     "edge": -12.86
     },
     "-7:0": {
      "ret": -5.05,
      "mae": 5.05,
-     "edge": -7.02
+     "edge": -7.1
     },
     "-7:3": {
      "ret": -6.1,
      "mae": 6.34,
-     "edge": -8.92
+     "edge": -8.93
     },
     "-7:7": {
      "ret": -5.32,
      "mae": 11.42,
-     "edge": -9.4
+     "edge": -9.58
     },
     "-7:14": {
      "ret": -8.1,
      "mae": 15.43,
-     "edge": -11.66
+     "edge": -11.75
     },
     "-3:0": {
      "ret": -1.57,
      "mae": 1.57,
-     "edge": -2.43
+     "edge": -2.49
     },
     "-3:3": {
      "ret": -2.59,
      "mae": 2.82,
-     "edge": -4.37
+     "edge": -4.39
     },
     "-3:7": {
      "ret": -1.83,
      "mae": 7.73,
-     "edge": -4.65
+     "edge": -4.66
     },
     "-3:14": {
      "ret": -4.52,
      "mae": 11.61,
-     "edge": -8.08
+     "edge": -8.38
     },
     "-1:0": {
      "ret": -0.02,
      "mae": 0.02,
-     "edge": -0.17
+     "edge": -0.2
     },
     "-1:3": {
      "ret": -1.02,
      "mae": 1.25,
-     "edge": -2.02
+     "edge": -2.04
     },
     "-1:7": {
      "ret": -0.27,
      "mae": 6.09,
-     "edge": -2.63
+     "edge": -2.7
     },
     "-1:14": {
      "ret": -2.92,
      "mae": 9.9,
-     "edge": -6.47
+     "edge": -6.55
     },
     "0:3": {
      "ret": -1.0,
      "mae": 1.24,
-     "edge": -1.86
+     "edge": -1.92
     },
     "0:7": {
      "ret": -0.26,
      "mae": 6.07,
-     "edge": -2.23
+     "edge": -2.31
     },
     "0:14": {
      "ret": -2.91,
      "mae": 9.89,
-     "edge": -6.99
+     "edge": -7.17
     }
    },
    "lowDay": 3,
@@ -387257,8 +387721,8 @@
     "post7": 0.45,
     "post14": 0.19,
     "around": -18.49,
-    "normal21": -1.39,
-    "beyondNormal": -17.34,
+    "normal21": -1.81,
+    "beyondNormal": -16.99,
     "uPre30": -11.05,
     "uPre14": -34.55,
     "uPre7": -13.68,
@@ -387368,117 +387832,117 @@
     "-30:0": {
      "ret": 11.05,
      "mae": 160.75,
-     "edge": 7.6
+     "edge": 7.53
     },
     "-30:3": {
      "ret": 12.37,
      "mae": 160.75,
-     "edge": 9.63
+     "edge": 9.22
     },
     "-30:7": {
      "ret": 17.56,
      "mae": 160.75,
-     "edge": 15.01
+     "edge": 14.89
     },
     "-30:14": {
      "ret": 17.91,
      "mae": 160.75,
-     "edge": 12.07
+     "edge": 11.99
     },
     "-14:0": {
      "ret": 34.55,
      "mae": 0.0,
-     "edge": 30.47
+     "edge": 30.29
     },
     "-14:3": {
      "ret": 35.52,
      "mae": 0.0,
-     "edge": 31.96
+     "edge": 31.66
     },
     "-14:7": {
      "ret": 39.34,
      "mae": 0.0,
-     "edge": 35.78
+     "edge": 35.69
     },
     "-14:14": {
      "ret": 39.6,
      "mae": 0.0,
-     "edge": 37.21
+     "edge": 37.12
     },
     "-7:0": {
      "ret": 13.68,
      "mae": 0.0,
-     "edge": 11.71
+     "edge": 11.63
     },
     "-7:3": {
      "ret": 14.96,
      "mae": 0.0,
-     "edge": 12.14
+     "edge": 12.13
     },
     "-7:7": {
      "ret": 19.99,
      "mae": 0.0,
-     "edge": 15.91
+     "edge": 15.73
     },
     "-7:14": {
      "ret": 20.33,
      "mae": 0.0,
-     "edge": 16.77
+     "edge": 16.68
     },
     "-3:0": {
      "ret": -5.76,
      "mae": 5.76,
-     "edge": -6.62
+     "edge": -6.68
     },
     "-3:3": {
      "ret": -4.2,
      "mae": 5.76,
-     "edge": -5.98
+     "edge": -6.0
     },
     "-3:7": {
      "ret": 1.97,
      "mae": 5.76,
-     "edge": -0.85
+     "edge": -0.86
     },
     "-3:14": {
      "ret": 2.39,
      "mae": 5.76,
-     "edge": -1.17
+     "edge": -1.47
     },
     "-1:0": {
      "ret": -2.22,
      "mae": 2.22,
-     "edge": -2.37
+     "edge": -2.4
     },
     "-1:3": {
      "ret": -0.71,
      "mae": 2.22,
-     "edge": -1.71
+     "edge": -1.73
     },
     "-1:7": {
      "ret": 5.25,
      "mae": 2.22,
-     "edge": 2.89
+     "edge": 2.82
     },
     "-1:14": {
      "ret": 5.66,
      "mae": 2.22,
-     "edge": 2.11
+     "edge": 2.03
     },
     "0:3": {
      "ret": 1.48,
      "mae": 0.0,
-     "edge": 0.62
+     "edge": 0.56
     },
     "0:7": {
      "ret": 7.32,
      "mae": 0.0,
-     "edge": 5.35
+     "edge": 5.27
     },
     "0:14": {
      "ret": 7.71,
      "mae": 0.0,
-     "edge": 3.63
+     "edge": 3.45
     }
    },
    "lowDay": -1,
@@ -426323,8 +426787,8 @@
     "post7": -12.67,
     "post14": -12.8,
     "around": -14.04,
-    "normal21": -23.23,
-    "beyondNormal": 11.97,
+    "normal21": -23.06,
+    "beyondNormal": 11.72,
     "uPre30": null,
     "uPre14": null,
     "uPre7": 0.08,
@@ -426335,7 +426799,6 @@
     "uAround": -17.6
    },
    "path": {
-    "-11": 11.27,
     "-10": 5.62,
     "-9": 5.47,
     "-8": -0.02,
@@ -426363,7 +426826,6 @@
     "14": -12.8
    },
    "pathUsd": {
-    "-11": 9.12,
     "-10": 3.49,
     "-9": 2.83,
     "-8": -6.92,
@@ -426416,7 +426878,7 @@
     "-3:0": {
      "ret": -0.72,
      "mae": 0.72,
-     "edge": -2.75
+     "edge": -2.63
     },
     "-3:3": {
      "ret": 8.91,
@@ -426436,7 +426898,7 @@
     "-1:0": {
      "ret": -3.81,
      "mae": 3.81,
-     "edge": -4.63
+     "edge": -4.57
     },
     "-1:3": {
      "ret": 6.11,
@@ -426456,7 +426918,7 @@
     "0:3": {
      "ret": 9.56,
      "mae": 0.0,
-     "edge": 7.53
+     "edge": 7.65
     },
     "0:7": {
      "ret": 17.21,
@@ -448101,6 +448563,11 @@
  ],
  "skipped": [
   {
+   "token": "ARB",
+   "date": "2026-11-15",
+   "why": "no price around the date"
+  },
+  {
    "token": "CAPX",
    "date": "2025-12-05",
    "why": "no price around the date"
@@ -448143,6 +448610,16 @@
   {
    "token": "RTX",
    "why": "no CoinGecko id"
+  },
+  {
+   "token": "SEI",
+   "date": "2026-11-15",
+   "why": "no price around the date"
+  },
+  {
+   "token": "STRK",
+   "date": "2026-11-15",
+   "why": "no price around the date"
   }
  ]
 }
