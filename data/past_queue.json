@@ -651,40 +651,64 @@
    "why": "No dated unlock in window: Tokenomist says the unlock schedule ended in 2024 and Orca is fully unlocked; Orca docs give 3-year vesting with 1-year cliff for team/advisors and a Sept 2021 private sale with 1-year cliff + 2-year linear (ends ~Sept 2024). Not checked: treasury/contributor-grant (5M approved Q1 2023) discretionary distributions and liquidity rewards, which have no published schedule. "
   },
   "VIRTUAL": {
-   "status": "pending"
+   "status": "no_events",
+   "checkedAt": "2026-11-29T03:06:32Z",
+   "why": "No confirmed dated unlock in the window. Tokenomist (unlock-events page) and DropsTab both show no scheduled unlocks: 60% public + 5% liquidity were released at TGE (28 Dec 2023) and the 35% Ecosystem Treasury sits in a DAO-controlled multisig, spent at discretion with a stated cap of 'not more than 10% emission per year for the next 3 years'. Tokenomics.com alone MODELS that cap as a monthly Foun"
   },
   "AVA": {
-   "status": "pending"
+   "status": "no_events",
+   "checkedAt": "2026-11-29T03:06:32Z",
+   "why": "No dated unlock could be confirmed. AVA Foundation's token page says new AVA supply is issued QUARTERLY until 2033 (each quarter's mint split Ecosystem Incentives 50% / Community Pool 20% / Foundation Reserve 20% / Ecosystem Growth 10%), with max 100,000,000, total 75,456,937 and circulating 70,202,702, but it gives neither the mint dates nor the per-quarter amount. So discrete quarterly issuance "
   },
   "LUMIA": {
-   "status": "pending"
+   "status": "no_events",
+   "checkedAt": "2026-11-29T03:06:32Z",
+   "why": "No dated unlock could be confirmed. IQ.wiki (citing Lumia docs): 238,888,888 total = 92,631,255 swapped from ORN + 146,257,633 new, of which node rewards 73,439,930 vest over 20 years and ecosystem/community 72,817,703 vest over 10 years, team 0%; no start date or release frequency is given, so it cannot be said whether this is a continuous stream or monthly steps (if monthly, roughly 0.3M + 0.6M "
   },
   "AIXBT": {
-   "status": "pending"
+   "status": "no_events",
+   "checkedAt": "2026-11-29T03:06:32Z",
+   "why": "No unlock schedule exists per the one source opened: launched Nov 2024 through the Virtuals bonding curve with no team/insider allocation, no private sale and no vesting; total and circulating both ~998.91M of a 1B cap; the Uniswap LP is locked for 10 years. Only one source (MEXC's tokenomics page, used read-only) was opened; no Tokenomist/DropsTab/CryptoRank page for AIXBT came back in search. co"
   },
   "CGPT": {
-   "status": "pending"
+   "status": "no_events",
+   "checkedAt": "2026-11-29T03:06:32Z",
+   "why": "Left out after re-check: no source shows a real block on the 10th of the month. ChainGPT docs confirm pool sizes and terms but not a monthly cadence; CoinGlass shows the same vesting as a daily release; only DropsTab draws the 10th. Treated as probably continuous, not discrete events. Amounts hold: ChainGPT docs confirm Team 9%/36m, Reserve 9.85%/36m, DAO 9%/54m (all 6m cliff) and Farm 5% (25% at "
   },
   "COOKIE": {
-   "status": "pending"
+   "status": "no_events",
+   "checkedAt": "2026-11-29T03:06:32Z",
+   "why": "Left out after re-check: only tokenomics.com draws monthly steps on the 13th; CoinGlass says released daily, DropsTab shows daily accrual, Tokenomist lists no cliff unlock. Project PDF gives cliffs and durations but no release frequency. Treated as probably continuous. The five pools and their terms hold (Cookie3 tokenomics PDF: Team 12m cliff + 24m, Advisory 9m + 27m, Treasury 12m + 36m, Ecosyste"
   },
   "PROM": {
-   "status": "pending"
+   "status": "no_events",
+   "checkedAt": "2026-11-29T03:06:32Z",
+   "why": "No dated unlock in the window. DropsTab's tracked schedules all finished years ago (Public Sale 17 Jul 2019, Private Round 17 Jan 2020, Reserve 17 Feb 2022, Team & Advisors 17 Apr 2023), with 0 PROM locked among tracked pools and no upcoming events. Caveat: DropsTab marks 11.15M PROM (55.75%: Community & Minting 45%, Liquidity 5.75%, Ecosystem 5%) as untracked with no vesting data, while showing c"
   },
   "ARC": {
-   "status": "pending"
+   "status": "no_events",
+   "checkedAt": "2026-11-29T03:06:32Z",
+   "why": "Left out after re-check: the one in-window event (2025-12-11, final team tranche) rests on tokenomics.com alone with no token amount shown; amount was derived and no source says whether the team vest pays monthly blocks or streams. The terms hold from two sources the researcher did not cite (Crypto.com University and Alea Research): 4.5% for the team, held in escrow, vested over one year. Nothing "
   },
   "VVV": {
-   "status": "pending"
+   "status": "no_events",
+   "checkedAt": "2026-11-29T03:06:32Z",
+   "why": "No discrete unlock in the window. tokenomics.com draws the team stream as monthly steps of 312,500 VVV on the 27th (Dec 27 2025 to Oct 27 2026 would fall in the window, each ~0.5% of market cap); DefiLlama shows these are Sablier streams, so they are not dated events. Venice.ai Company (25%), Incentive Fund (10%) and Liquidity (5%) have no disclosed schedule. No Venice primary doc was opened. Coin"
   },
   "TST": {
-   "status": "pending"
+   "status": "no_events",
+   "checkedAt": "2026-11-29T03:06:32Z",
+   "why": "No unlock schedule exists in any source opened: BNB Chain meme token launched on four.meme (contract 0x86bb94ddd16efc8bc58e6b056e8df71d9e666429), total supply equals circulating supply (CoinGecko 936.78M; MEXC 942.23M), no allocation or vesting listed by CoinGecko or MEXC. Listing month not found in a source opened this run, so left null. CoinGecko API ID is test-3 (the page address is /coins/test"
   },
   "HEI": {
-   "status": "pending"
+   "status": "no_events",
+   "checkedAt": "2026-11-29T03:06:32Z",
+   "why": "Left out after re-check (contradicted): ecosystem fund is on a 20-month pallet-based linear vesting schedule (Heima council motion 48), i.e. a continuous release; the monthly steps on the 13th are a tracker drawing (tokenomics.com only). The monthly-on-the-13th pattern is a tracker drawing, not how the tokens release. The project's own governance record (Heima council motion 48, 'Rebranding with T"
   },
   "MAVIA": {
-   "status": "pending"
+   "status": "no_events",
+   "checkedAt": "2026-11-29T03:06:32Z",
+   "why": "Quarterly unlocks on the 6th of Feb/May/Aug/Nov 2026 are confirmed as discrete (tokenomics.com, Tokenomist, Mavia April 2024 post), but the per-tranche amount is not: trackers give 9,688,300 vs 10.50M vs 11.89M and no primary source settles it, so no event could be recorded. Re-research when a primary table is found. The quarterly rhythm on the 6th holds: tokenomics.com lists 6 Feb, 6 May, 6 Aug a"
   },
   "AIOT": {
    "status": "pending"
@@ -1027,6 +1051,21 @@
    "status": "no_events",
    "checkedAt": "2026-11-22T03:03:02Z",
    "why": "Re-check contradicted, left out: Monthly steps on the 28th are app.tokenomics.com's drawing of 'linear vesting' only: a second tracker, Tokenomist, states 'Pharos has no upcoming cliff unlock scheduled' (so it does not model a 2026-11-28 step) and uses different buckets (Ecosystem & Community 20%, Liquidity Incentives 10%, Node Delegation 4%, Airdrop 1%), and every news source opened says only 'li"
+  },
+  "GRVT": {
+   "status": "added",
+   "checkedAt": "2026-11-29T03:06:32Z",
+   "events": 1
+  },
+  "RE": {
+   "status": "no_events",
+   "checkedAt": "2026-11-29T03:06:32Z",
+   "why": "No confirmed discrete unlock in the window. tokenomics.com instead draws the ecosystem vest as monthly steps of 7,500,000 RE on the 18th (in window: 2026-07-18, 08-18, 09-18, 10-18; each 4.6%-5.4% of market cap), but its numbers assume 140M at TGE while the official post says 159.6M, and the official post does not say the release is monthly. If the desk wants them as events, treat as stream steps "
+  },
+  "WPAY": {
+   "status": "no_events",
+   "checkedAt": "2026-11-29T03:06:32Z",
+   "why": "No discrete unlock in the window. tokenomics.com draws the daily vesting as monthly steps on the 8th (2025-12-08 to 2026-11-08 would be in the window; ~169.9M WPAY, 1.7% of supply, 3.9%-5.1% of market cap each), but the project's table says daily linear, so they are not dated events. The team's 12-month cliff ended around 2025-10-07/08, before the window; no source opened says whether a block was "
   }
  },
  "note": "Binance USDT-perpetual tokens to check for dated unlocks. status: pending (not researched yet), added (in the track record), no_events (researched: no dated unlock in the window)."

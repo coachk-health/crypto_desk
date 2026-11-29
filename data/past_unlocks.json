@@ -3985,6 +3985,68 @@
    }
   },
   {
+   "token": "ARIA",
+   "name": "Aria.AI",
+   "coingeckoId": "aria-ai",
+   "events": [
+    {
+     "date": "2026-11-21",
+     "timeUTC": null,
+     "amountTokens": 36670000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": null,
+     "sources": [
+      {
+       "label": "CoinGlass ARIA vesting (read 21 Nov 2026 ~04:00 UTC): next unlock 2026-11-21, 36.67M ARIA (3.67% of total), ~$8.51M, Investors and Community & Airdrop; countdown 'in 1 days'; 440.00M circulating; 450.62M unlocked",
+       "url": "https://www.coinglass.com/currencies/ARIA/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinMarketCap AI ARIA updates (dated 19 Nov 2026, citing TokenPost): unlock scheduled 21 Nov 2026, ~8.15M ARIA (~20% of mcap per page); recipients not named",
+       "url": "https://coinmarketcap.com/cmc-ai/aria-ai/latest-updates/",
+       "kind": "news",
+       "confirms": [
+        "date"
+       ]
+      },
+      {
+       "label": "Games.gg AriaAI tokenomics (18 Aug 2025): TGE 21 Aug (Gate.io); investors 8.5%, nothing at TGE, 12m cliff then quarterly over next 12 months; team 15%, 12m lock then 36m linear; community 51% (8.8% at TGE, rest over 36m); ecosystem 9.7% over 36m; $5M raise, no price",
+       "url": "https://games.gg/hi/news/ariaai-updates-aria-tokenomics/",
+       "kind": "news",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "DropsTab ARIA vesting (read 21 Nov 2026): next unlock shown as 21.05M ARIA (2 rounds) with a zeroed countdown and no date; investors 85M 0% unlocked; team 150M 0% unlocked; market data on page stale ($0.087). Conflicts with CoinGlass",
+       "url": "https://dropstab.com/coins/aria/vesting",
+       "kind": "aggregator",
+       "confirms": []
+      },
+      {
+       "label": "CoinMarketCap Aria.AI page (read 21 Nov 2026): $0.2610, $114.86M mcap, $18.2M 24h vol, 439.99M circulating, 1B max; unlock section shows placeholders",
+       "url": "https://coinmarketcap.com/currencies/aria-ai",
+       "kind": "aggregator",
+       "confirms": []
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 3,
+      "confidence": 50,
+      "scoredAt": "2026-11-22T08:05:21Z"
+     }
+    }
+   ],
+   "harvested": true
+  },
+  {
    "token": "ASTER",
    "name": "Aster",
    "coingeckoId": null,
@@ -18008,6 +18070,73 @@
    }
   },
   {
+   "token": "GRVT",
+   "name": "Grvt",
+   "coingeckoId": "grvt",
+   "maxSupply": 1000000000,
+   "maxSupplyBasis": "max",
+   "listed": "2026-07",
+   "events": [
+    {
+     "date": "2026-08-29",
+     "timeUTC": "16:00",
+     "amountTokens": 63900000,
+     "amountHow": "stated by DefiLlama (read from the vesting vault contracts): 33.9M GRVT airdrop 'vested tranches' + 30M GRVT ecosystem. Date also given as Aug 29 by ValueTheMarkets; Tokenomics.com lists it as Aug 30 (likely a timezone shift) and shows it as past.",
+     "type": "cliff",
+     "shape": "lump",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.5305,
+      "ecosystem": 0.4695,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "DefiLlama Grvt unlocks (reads GRVTVesting vault contracts)",
+       "url": "https://defillama.com/unlocks/grvt",
+       "kind": "aggregator",
+       "confirms": [
+        "date and time 29 Aug 2026 16:00 GMT",
+        "amount 63.9M = 33.9M vested tranches + 30M ecosystem",
+        "6.39% of max supply, 55.9% of float"
+       ]
+      },
+      {
+       "label": "ValueTheMarkets, 4 Aug 2026",
+       "url": "https://www.valuethemarkets.com/cryptocurrency/news/grvt-token-generation-event-and-its-implications-for-investors",
+       "kind": "news",
+       "confirms": [
+        "TGE Jul 30",
+        "airdrop tranche dates Aug 29 and Nov 29",
+        "~114M circulating at TGE"
+       ]
+      },
+      {
+       "label": "Tokenomics.com GRVT unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/grvt/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "TGE Jul 30 2026",
+        "past events Aug 30 and Sep 30 2026",
+        "next event Nov 30 2026 34,283,200"
+       ]
+      }
+     ],
+     "gaps": "DefiLlama figure was read before the event (as upcoming); Tokenomics.com labels the whole event 'Community' and does not show its amount. First post-TGE unlock; about 56% of the float at the time. Not an insider unlock (team and investors have a 12-month cliff)."
+    }
+   ],
+   "continuous": null,
+   "gaps": "TGE was 30 Jul 2026 (about 114.3M GRVT to the community; not listed as an unlock event). Only two post-TGE events fall in the window and the second is weakly sourced. No October event appears in Tokenomics.com's list; the next one (Nov 29/30 2026, 34,283,200 GRVT, community) is after the window. Sources disagree on structure: Tokenomics.com gives Community & Airdrop 28% (26.5% at TGE then 12 months), Ecosystem 33.1% (12.1% at TGE, 6m cliff, 42m), Investors 19.9% and Team 19% (12m cliff + 36m); DefiLlama gives Airdrop 28%, Liquidity 4%, Insiders 38.9%, Ecosystem 29.1%. The Grvt litepaper (help.grvt.io) and the Tokenomics.com audit page could not be opened, so vesting terms have no primary confirmation. Insider cliff ends around Jul 2027. coingeckoId NOT verified against CoinGecko's API (api.coingecko.com was unreachable from this run; the CoinGecko coin pages opened did not show the API ID): 'grvt' is the slug used by DefiLlama and Tokenomics.com.",
+   "verify": {
+    "status": "partial",
+    "notes": "29 Aug 2026 16:00 UTC holds as a real one-off tranche: DefiLlama (reading the GRVTVesting vault contracts, 'checkpoint schedule') gives 63.9M = 33.9M airdrop tranches + 30M ecosystem, and ValueTheMarkets names Aug 29 as an airdrop release date; news pieces describe airdrop tranches with 30-day claim windows. Caveats: the DefiLlama page still renders its pre-event snapshot, so the 63.9M is a schedule figure, not a confirmed transfer, and tokenomics.com disagrees on size (its 15% of market cap implies roughly 17M, community only, with the ecosystem pool under a 6-month cliff). The late-September event could not be confirmed and should be dropped: only tokenomics.com lists it (30 Sep, 13% of market cap, no token amount, which by my arithmetic is about 17M and looks like its '12 month linear' community model drawn as steps); DefiLlama's page, ValueTheMarkets (Aug 29 and Nov 29 only) and the TGE coverage name no September tranche. Grvt's own schedule page was not found; api.llama.fi, coinlaunch.space and cryptobriefing could not be opened. CoinGecko API id not readable.",
+    "checkedAt": "2026-11-29T03:06:32Z"
+   },
+   "addedAt": "2026-11-29T03:06:32Z"
+  },
+  {
    "token": "GUN",
    "name": "GUNZ",
    "coingeckoId": "gunz",
@@ -23163,6 +23292,71 @@
     "notes": "Routine tranche dates come from tracker schedules and were not independently re-checked."
    },
    "addedAt": "2026-11-17T06:29:11Z"
+  },
+  {
+   "token": "IRYS",
+   "name": "Irys",
+   "coingeckoId": "irys",
+   "events": [
+    {
+     "date": "2026-11-25",
+     "timeUTC": null,
+     "amountTokens": 1180087200,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.398,
+      "investors": 0.536,
+      "community": 0.048,
+      "ecosystem": 0.018,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com IRYS unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/irys/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist IRYS unlock events",
+       "url": "https://tokenomist.ai/irys/unlock-events",
+       "kind": "aggregator",
+       "confirms": [
+        "date"
+       ]
+      },
+      {
+       "label": "Irys blog: tokenomics",
+       "url": "https://irys.xyz/blog/irys-tokenomics",
+       "kind": "primary",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinMarketCap AI latest updates (citing TokenPost)",
+       "url": "https://coinmarketcap.com/cmc-ai/irys/latest-updates",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Very high",
+      "points": 6.37,
+      "confidence": 30,
+      "scoredAt": "2026-11-26T08:17:19Z"
+     }
+    }
+   ],
+   "harvested": true
   },
   {
    "token": "JCT",
@@ -34862,6 +35056,66 @@
     }
    ],
    "gaps": "CoinGecko id NOT found: searches returned only coingecko.com/en/stocks/rtx (the RTX stock) and no RateX coin page. CoinMarketCap 'ratex' (RateX / RTX, max 100M) is the price source to use. Listing 2025-12: Tokenomics.com gives TGE 2025-12-19."
+  },
+  {
+   "token": "RYO",
+   "name": "RYO Coin",
+   "coingeckoId": "ryo-coin",
+   "events": [
+    {
+     "date": "2026-11-24",
+     "timeUTC": null,
+     "amountTokens": 45125000,
+     "amountHow": "from the live page's researched row",
+     "type": "linear-monthly",
+     "recipientsMix": {
+      "team": 0.336,
+      "investors": 0.185,
+      "community": 0.273,
+      "ecosystem": 0.207,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com RYO unlocks (with BlackTokenomics): 24 Nov 2026, 45,125,000 RYO (~$128.9M); Insiders 33.6% / Community 27.3% / Foundation 20.7% / Private Investors 18.5%; previous 24 Oct 2026; TGE 23 May 2024",
+       "url": "https://app.tokenomics.com/tokenomics/ryo-coin/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com RYO overview: allocation and vesting table (Team 15% 13m cliff + 48m; Investors 10% 13m cliff + 24m; Early Contributors 6% 7m + 24m; Advisors 6% 7m + 30m; etc.); 2B total supply; same feed as the unlocks page",
+       "url": "https://app.tokenomics.com/tokenomics/ryo-coin",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinGecko RYO: ~$2.90, 24h vol $109K, mcap $0 (no circulating supply), FDV $5.81B; no unlock data",
+       "url": "https://www.coingecko.com/en/coins/ryo-coin",
+       "kind": "aggregator",
+       "confirms": []
+      },
+      {
+       "label": "CoinDesk RYO (23 Nov 2026 23:01 EST): $2.87, mcap $822.03M, 24h vol $72.19K, circ 286.83M",
+       "url": "https://www.coindesk.com/price/ryo",
+       "kind": "news",
+       "confirms": []
+      }
+     ],
+     "predicted": {
+      "grade": "Very high",
+      "points": 7.53,
+      "confidence": 33,
+      "scoredAt": "2026-11-25T08:10:37Z"
+     }
+    }
+   ],
+   "harvested": true
   },
   {
    "token": "SAHARA",
@@ -49245,193 +49499,6 @@
     "notes": "The monthly rhythm on the 20th is confirmed: PANews 25.71M on 20 Dec 2025 at 11:00 UTC, and BeInCrypto/Coinotag 25.71M on 20 Sep 2026 with the 13.42/10.63/1.67 split, which fills the missing Sep amount. LayerZero's own blog says the Sep 2025 buyback cut the Strategic Partner monthly unlock from 15M to 12.7M, so 25.71M is a tracker figure that may be about 2.4M too high. The blog also says the repurchased FTX tokens were returned to Strategic Partners, so that 1.67M belongs in investors, not other.",
     "checkedAt": "2026-10-26T11:51:16Z"
    }
-  },
-  {
-   "token": "ARIA",
-   "name": "Aria.AI",
-   "coingeckoId": "aria-ai",
-   "events": [
-    {
-     "date": "2026-11-21",
-     "timeUTC": null,
-     "amountTokens": 36670000,
-     "amountHow": "from the live page's researched row",
-     "type": "cliff",
-     "recipientsMix": null,
-     "sources": [
-      {
-       "label": "CoinGlass ARIA vesting (read 21 Nov 2026 ~04:00 UTC): next unlock 2026-11-21, 36.67M ARIA (3.67% of total), ~$8.51M, Investors and Community & Airdrop; countdown 'in 1 days'; 440.00M circulating; 450.62M unlocked",
-       "url": "https://www.coinglass.com/currencies/ARIA/vesting",
-       "kind": "aggregator",
-       "confirms": [
-        "date",
-        "amount",
-        "recipients"
-       ]
-      },
-      {
-       "label": "CoinMarketCap AI ARIA updates (dated 19 Nov 2026, citing TokenPost): unlock scheduled 21 Nov 2026, ~8.15M ARIA (~20% of mcap per page); recipients not named",
-       "url": "https://coinmarketcap.com/cmc-ai/aria-ai/latest-updates/",
-       "kind": "news",
-       "confirms": [
-        "date"
-       ]
-      },
-      {
-       "label": "Games.gg AriaAI tokenomics (18 Aug 2025): TGE 21 Aug (Gate.io); investors 8.5%, nothing at TGE, 12m cliff then quarterly over next 12 months; team 15%, 12m lock then 36m linear; community 51% (8.8% at TGE, rest over 36m); ecosystem 9.7% over 36m; $5M raise, no price",
-       "url": "https://games.gg/hi/news/ariaai-updates-aria-tokenomics/",
-       "kind": "news",
-       "confirms": [
-        "recipients"
-       ]
-      },
-      {
-       "label": "DropsTab ARIA vesting (read 21 Nov 2026): next unlock shown as 21.05M ARIA (2 rounds) with a zeroed countdown and no date; investors 85M 0% unlocked; team 150M 0% unlocked; market data on page stale ($0.087). Conflicts with CoinGlass",
-       "url": "https://dropstab.com/coins/aria/vesting",
-       "kind": "aggregator",
-       "confirms": []
-      },
-      {
-       "label": "CoinMarketCap Aria.AI page (read 21 Nov 2026): $0.2610, $114.86M mcap, $18.2M 24h vol, 439.99M circulating, 1B max; unlock section shows placeholders",
-       "url": "https://coinmarketcap.com/currencies/aria-ai",
-       "kind": "aggregator",
-       "confirms": []
-      }
-     ],
-     "predicted": {
-      "grade": "High",
-      "points": 3,
-      "confidence": 50,
-      "scoredAt": "2026-11-22T08:05:21Z"
-     }
-    }
-   ],
-   "harvested": true
-  },
-  {
-   "token": "RYO",
-   "name": "RYO Coin",
-   "coingeckoId": "ryo-coin",
-   "events": [
-    {
-     "date": "2026-11-24",
-     "timeUTC": null,
-     "amountTokens": 45125000,
-     "amountHow": "from the live page's researched row",
-     "type": "linear-monthly",
-     "recipientsMix": {
-      "team": 0.336,
-      "investors": 0.185,
-      "community": 0.273,
-      "ecosystem": 0.207,
-      "other": 0
-     },
-     "sources": [
-      {
-       "label": "tokenomics.com RYO unlocks (with BlackTokenomics): 24 Nov 2026, 45,125,000 RYO (~$128.9M); Insiders 33.6% / Community 27.3% / Foundation 20.7% / Private Investors 18.5%; previous 24 Oct 2026; TGE 23 May 2024",
-       "url": "https://app.tokenomics.com/tokenomics/ryo-coin/unlocks",
-       "kind": "aggregator",
-       "confirms": [
-        "date",
-        "amount",
-        "recipients"
-       ]
-      },
-      {
-       "label": "tokenomics.com RYO overview: allocation and vesting table (Team 15% 13m cliff + 48m; Investors 10% 13m cliff + 24m; Early Contributors 6% 7m + 24m; Advisors 6% 7m + 30m; etc.); 2B total supply; same feed as the unlocks page",
-       "url": "https://app.tokenomics.com/tokenomics/ryo-coin",
-       "kind": "aggregator",
-       "confirms": [
-        "recipients"
-       ]
-      },
-      {
-       "label": "CoinGecko RYO: ~$2.90, 24h vol $109K, mcap $0 (no circulating supply), FDV $5.81B; no unlock data",
-       "url": "https://www.coingecko.com/en/coins/ryo-coin",
-       "kind": "aggregator",
-       "confirms": []
-      },
-      {
-       "label": "CoinDesk RYO (23 Nov 2026 23:01 EST): $2.87, mcap $822.03M, 24h vol $72.19K, circ 286.83M",
-       "url": "https://www.coindesk.com/price/ryo",
-       "kind": "news",
-       "confirms": []
-      }
-     ],
-     "predicted": {
-      "grade": "Very high",
-      "points": 7.53,
-      "confidence": 33,
-      "scoredAt": "2026-11-25T08:10:37Z"
-     }
-    }
-   ],
-   "harvested": true
-  },
-  {
-   "token": "IRYS",
-   "name": "Irys",
-   "coingeckoId": "irys",
-   "events": [
-    {
-     "date": "2026-11-25",
-     "timeUTC": null,
-     "amountTokens": 1180087200,
-     "amountHow": "from the live page's researched row",
-     "type": "cliff",
-     "recipientsMix": {
-      "team": 0.398,
-      "investors": 0.536,
-      "community": 0.048,
-      "ecosystem": 0.018,
-      "other": 0
-     },
-     "sources": [
-      {
-       "label": "tokenomics.com IRYS unlocks",
-       "url": "https://app.tokenomics.com/tokenomics/irys/unlocks",
-       "kind": "aggregator",
-       "confirms": [
-        "date",
-        "amount",
-        "recipients"
-       ]
-      },
-      {
-       "label": "Tokenomist IRYS unlock events",
-       "url": "https://tokenomist.ai/irys/unlock-events",
-       "kind": "aggregator",
-       "confirms": [
-        "date"
-       ]
-      },
-      {
-       "label": "Irys blog: tokenomics",
-       "url": "https://irys.xyz/blog/irys-tokenomics",
-       "kind": "primary",
-       "confirms": [
-        "recipients"
-       ]
-      },
-      {
-       "label": "CoinMarketCap AI latest updates (citing TokenPost)",
-       "url": "https://coinmarketcap.com/cmc-ai/irys/latest-updates",
-       "kind": "news",
-       "confirms": [
-        "date",
-        "amount"
-       ]
-      }
-     ],
-     "predicted": {
-      "grade": "Very high",
-      "points": 6.37,
-      "confidence": 30,
-      "scoredAt": "2026-11-26T08:17:19Z"
-     }
-    }
-   ],
-   "harvested": true
   }
  ],
  "dropped": [

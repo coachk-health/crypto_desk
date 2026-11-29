@@ -3,6 +3,28 @@
   "entries": [
     {
       "date": "2026-11-29",
+      "title": "Weekly past-unlock research: 15 tokens checked, 1 added",
+      "did": [
+        "Researched 15 tokens for the past-unlock track record (12 from the queue: VIRTUAL, AVA, LUMIA, AIXBT, CGPT, COOKIE, PROM, ARC, VVV, TST, HEI, MAVIA; 3 from upcoming: GRVT, RE, WPAY), window 2025-11-29 to 2026-11-14, then an independent re-check of the six tokens that came back with events."
+      ],
+      "found": [
+        "GRVT: one confirmed lump on 29 Aug 2026 16:00 UTC, 63.9M GRVT (33.9M airdrop + 30M ecosystem, DefiLlama's read of the vesting contracts); not an insider unlock. Tokenomics.com implies a much smaller size (about 17M), so the amount is marked partial.",
+        "CGPT, COOKIE, HEI and ARC: the monthly steps come from tracker drawings only; other sources show daily or pallet-based linear release. MAVIA: quarterly dates are real but trackers disagree on tranche size (9.69M / 10.5M / 11.89M).",
+        "VIRTUAL, AVA, LUMIA, AIXBT, PROM, VVV, TST, RE, WPAY: no dated discrete unlock in the window (continuous, fully unlocked, or no schedule published).",
+        "No event this week was a first insider unlock or above 10% of max supply. CoinGecko API ids could not be read this run (API blocked); GRVT's id matches the one already in unlocks.json."
+      ],
+      "decided": [
+        "Added only GRVT (1 event). Left CGPT, COOKIE, HEI, ARC and MAVIA out rather than guess; reasons are stored in past_queue.json.",
+        "Removed GRVT's 30 Sep 2026 event: single source, no amount, not confirmed."
+      ],
+      "files": [
+        "data/past_unlocks.json",
+        "data/past_queue.json",
+        "data/journal.json"
+      ]
+    },
+    {
+      "date": "2026-11-29",
       "title": "06:52 desk update: news refresh",
       "did": [
         "Refreshed market block, stories, briefs and calendar; two independent verification rounds (123 claims checked, 5 removed, 1 misquote corrected). Unlock loop skipped (checked 04:18 UTC 28 Nov, under 24h); scores re-run."
