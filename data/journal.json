@@ -2,6 +2,18 @@
   "about": "Running record of what we have done on the desk: every change, test and decision, newest first. Entries are only ever added, never edited or removed. Add one entry per working session (see CLAUDE.md).",
   "entries": [
     {
+      "date": "2026-11-30",
+      "title": "02:52 desk update: news refresh",
+      "did": "Refreshed market, stories, briefs and calendar; independent verifier checked 114 claims, then re-checked every changed field (61 claims) in round 2. Unlock re-check skipped (last check under 24h old); scores recomputed.",
+      "found": "No major new story in the last few hours; the same three leads hold (WLFI fallout, bitcoin near $60,000 in extreme fear, MSCI dropping Strategy on 30 Nov). Spot bitcoin fund outflows for November differ by tracker ($5.78B crypto.news/Farside vs about $5.5B Decrypt). Fear & Greed 11. Finviz consensus figures could not be opened, so calendar consensus now cites Helious, MarketPulse and Newsquawk.",
+      "decided": "Removed 9 unsupported claims (Sunday WLFI price claims, the 'usual Monday purchase' pattern, unnamed House witnesses) and corrected 5 contradicted ones; dropped the CZ/Netflix and OPEC+ briefs (not re-verified) and the past Spanish election row; did not add an ICNT unlock to the calendar because it is not in the desk's unlock data.",
+      "files": [
+        "data/news.json",
+        "data/unlocks.json",
+        "data/journal.json"
+      ]
+    },
+    {
       "date": "2026-11-29",
       "title": "22:52 desk update: news refresh",
       "did": "Refreshed market, stories, briefs and calendar; independent verifier re-opened 62 claims over 2 rounds. Unlock re-check skipped (last check under 24h old); scores recomputed.",
