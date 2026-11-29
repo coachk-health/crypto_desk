@@ -3,6 +3,31 @@
   "entries": [
     {
       "date": "2026-11-29",
+      "title": "Desk update 11:30 Bangkok: news refresh and daily unlock re-check (28 rows re-checked, 8 added, 1 removed)",
+      "did": [
+        "Refreshed public news: WLFI/Binance review still unresolved and Justin Sun's delisting call lead; 93 claims checked independently over 2 rounds, 4 removed, 3 corrected.",
+        "Daily unlock loop: researched and independently re-checked 28 unlocks in the next 30 days (5 can't-short rows skipped: WPAY, ADI, RAIN, YZY, KNTQ).",
+        "Added 8 new unlocks with a confirmed USDT perp outside MEXC: BR, ID, SOON, SOSO, IRYS, SAHARA, PROS, SIGN (all re-checked; shortable.json will mark them on GitHub)."
+      ],
+      "found": [
+        "STABLE 8 Dec removed: re-check found the remaining supply locked until 8 Dec 2027, leaving no December 2026 tranche.",
+        "FF 29 Nov: 75M ecosystem slice landed 28 Nov, so about 128M FF remains for 29 Nov (trackers still disagree); grade Very high -> High, confidence 62 -> 30.",
+        "HYPE 6 Dec: only about 60,000 HYPE reported for the team payout (PANews), not Tokenomist's 9.92M schedule. TON 6 Dec: day disputed (6th/7th/12th/22nd).",
+        "M (MemeCore): Tokenomist says 12 Dec but past tranches came on the 2nd, so it may land about 1-2 Dec.",
+        "Grade changes: KMNO, STO High -> Very high; MMT, HYPE, TON, PUMP -> High; EIGEN, MOVE -> Moderate; FF, PIEVERSE Very high -> High.",
+        "Price pages (CoinMarketCap, CoinGecko, alternative.me) could not be opened this run, so the market snapshot was carried over and labelled as such."
+      ],
+      "decided": [
+        "Kept rows with disputed sizes at null amount (HYPE now filled from PANews, LINEA and IRYS null) rather than pick one tracker."
+      ],
+      "files": [
+        "data/news.json",
+        "data/unlocks.json",
+        "data/journal.json"
+      ]
+    },
+    {
+      "date": "2026-11-29",
       "title": "Weekly past-unlock research: 15 tokens checked, 1 added",
       "did": [
         "Researched 15 tokens for the past-unlock track record (12 from the queue: VIRTUAL, AVA, LUMIA, AIXBT, CGPT, COOKIE, PROM, ARC, VVV, TST, HEI, MAVIA; 3 from upcoming: GRVT, RE, WPAY), window 2025-11-29 to 2026-11-14, then an independent re-check of the six tokens that came back with events."
