@@ -3,6 +3,18 @@
   "entries": [
     {
       "date": "2026-11-29",
+      "title": "22:52 desk update: news refresh",
+      "did": "Refreshed market, stories, briefs and calendar; independent verifier re-opened 62 claims over 2 rounds. Unlock re-check skipped (last check under 24h old); scores recomputed.",
+      "found": "WLFI set a new all-time low on 29 Nov per CoinMarketCap and Justin Sun called on exchanges and regulators to act; bitcoin briefly touched $60,000. OPEC+ agreed in principle to keep quotas unchanged through Q1 2027. Updated consensus figures (Chicago PMI 54.6, JOLTS 7.46M, ISM services 54.5).",
+      "decided": "Removed 4 unconfirmed items (incl. the FT/Tether brief whose page could not be opened); dropped the weekly options-expiry row, as its figures could not be re-read this run.",
+      "files": [
+        "data/news.json",
+        "data/unlocks.json",
+        "data/journal.json"
+      ]
+    },
+    {
+      "date": "2026-11-29",
       "title": "18:52 desk update: news refresh",
       "did": "Refreshed news.json: WLFI follow-up (USD1 depeg, Dolomite loan) leads, bitcoin below $59,000 in extreme fear, Strategy MSCI exit Monday. 5 new briefs (POTS Money exploit, Crypto.com withdrawal dispute, FT Tether stake report, CZ on Netflix series, Liquid hackers). Calendar corrected and extended. Independent check of 72 claims over 2 rounds. Unlock loop skipped (checked 04:30 UTC); rescored.",
       "found": "Binance still has no WLFI review result. OPEC+ agreed in principle to hold quotas through Q1 2027 (formal approval pending Sunday). ISM services consensus is 54.6 (Rio Times), not 54.5. Huang's 3 Dec Senate Banking hearing is about his reinstatement as CEO, not export controls. Liquid hacker transfer size disputed (598.5 BTC vs 10 BTC).",
