@@ -1,20 +1,15 @@
 {
- "made": "2026-11-28 21:08 UTC",
+ "made": "2026-11-29 03:55 UTC",
  "day": "2026-11-29",
  "rules": "v5, frozen 25 Nov 2026: only unlocks we can short. Short 25%+ unlocks, or first insider unlocks with open interest down 10%+; skip anything up 30%+ going in. Short the day -7 open, stop 12%, target 35%, out day +14. Short on Binance; if Binance has no perp, on OKX, Bitget, Gate, Hyperliquid or KuCoin (never MEXC), only where the price confirms it's the same token.",
  "shortable": {
-  "checkedAt": "2026-11-28 21:08 UTC",
+  "checkedAt": "2026-11-29 03:55 UTC",
   "counts": {
-   "yes": 67,
-   "no": 8,
+   "yes": 66,
+   "no": 7,
    "unknown": 0
   },
   "no": [
-   {
-    "token": "YZY",
-    "date": "2026-11-14",
-    "notes": []
-   },
    {
     "token": "MBG",
     "date": "2026-11-22",
@@ -34,8 +29,8 @@
     "token": "ADI",
     "date": "2026-12-09",
     "notes": [
-     "Bitget: different asset: price 344.5 vs ~7.15 (CoinGecko's price)",
-     "Gate: different asset: price 345.1 vs ~7.15 (CoinGecko's price)",
+     "Bitget: different asset: price 345.8 vs ~7.15 (CoinGecko's price)",
+     "Gate: different asset: price 347.6 vs ~7.15 (CoinGecko's price)",
      "Bybit: different asset: price 345.1 vs ~7.15 (CoinGecko's price)"
     ]
    },
@@ -399,8 +394,8 @@
    "pumpPct": null,
    "oiChangePct": null,
    "call": "SKIP",
-   "why": "can't short it: no Binance perp, and Bitget / Gate / Bybit's ADI is a different asset (price doesn't match); no other allowed exchange lists the real token (all 7 checked 2026-11-28 21:08 UTC)",
-   "action": "Skip: can't short it: no Binance perp, and Bitget / Gate / Bybit's ADI is a different asset (price doesn't match); no other allowed exchange lists the real token (all 7 checked 2026-11-28 21:08 UTC).",
+   "why": "can't short it: no Binance perp, and Bitget / Gate / Bybit's ADI is a different asset (price doesn't match); no other allowed exchange lists the real token (all 7 checked 2026-11-29 03:55 UTC)",
+   "action": "Skip: can't short it: no Binance perp, and Bitget / Gate / Bybit's ADI is a different asset (price doesn't match); no other allowed exchange lists the real token (all 7 checked 2026-11-29 03:55 UTC).",
    "entry": null,
    "stop": null,
    "target": null,
@@ -411,8 +406,8 @@
    "where": [],
    "alsoListed": [],
    "venueNotes": [
-    "Bitget: different asset: price 344.5 vs ~7.15 (CoinGecko's price)",
-    "Gate: different asset: price 345.1 vs ~7.15 (CoinGecko's price)",
+    "Bitget: different asset: price 345.8 vs ~7.15 (CoinGecko's price)",
+    "Gate: different asset: price 347.6 vs ~7.15 (CoinGecko's price)",
     "Bybit: different asset: price 345.1 vs ~7.15 (CoinGecko's price)"
    ],
    "daysToEntry": 3
@@ -431,8 +426,8 @@
    "pumpPct": null,
    "oiChangePct": null,
    "call": "SKIP",
-   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-11-28 21:08 UTC; MEXC is never used)",
-   "action": "Skip: can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-11-28 21:08 UTC; MEXC is never used).",
+   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-11-29 03:55 UTC; MEXC is never used)",
+   "action": "Skip: can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-11-29 03:55 UTC; MEXC is never used).",
    "entry": null,
    "stop": null,
    "target": null,
