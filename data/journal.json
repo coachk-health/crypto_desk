@@ -3,6 +3,18 @@
   "entries": [
     {
       "date": "2026-11-30",
+      "title": "22:52 desk update: news refresh",
+      "did": "Refreshed stories, briefs, calendar and market snapshot; independent verifiers checked 70 news claims over 2 rounds. Unlock loop skipped (unlocks checked 04:19 UTC today); unlocks re-scored for freshness.",
+      "found": "Strategy 8-K (30 Nov): bought 1,195 BTC at avg $59,842, now holds 852,500 BTC at avg $75,424, hours before its MSCI exit at today's close. Dolomite USD1 pool: $105M deposited, under $10 withdrawable Sunday; World Liberty owed $31.2M (StockAnalysis, TokenPost). Chicago PMI 57.4 vs ~55 consensus. CoinMarketCap coin pages served cached prices (same as the 12:13 UTC edition), so Binance.US prices used.",
+      "decided": "Removed 8 unconfirmed claims: CMC price comparisons, stablecoin-shrink and Binance-Bhutan briefs (sources would not open), a 'no result published' line on Trump Media, and the SAFU 500M USDC addition (only announced). Dropped Malaysia ETF brief/row (CoinDesk says it already launched; date conflict) and CrowdStrike (previous run found it reported 23 Nov). Added Anthropic cryptography, SAFU, Bitmine, Franklin EZPZ/HYPE and Nasdaq 23-hour briefs.",
+      "files": [
+        "data/news.json",
+        "data/unlocks.json",
+        "data/journal.json"
+      ]
+    },
+    {
+      "date": "2026-11-30",
       "title": "18:52 desk update: news refresh",
       "did": "Refreshed stories, briefs, calendar and market snapshot; independent verifiers checked 113 news claims over 2 rounds. Unlock loop skipped (unlocks checked 04:19 UTC today); unlocks re-scored for freshness.",
       "found": "CoinDesk: bitcoin on course for its steepest monthly decline since June 2022; Friday spot-ETF outflow $389M, November record $5.78B. WLFI ATL $0.0129 on Binance (Unchained); World Liberty cut its Dolomite loan's liquidation price to ~$0.00631 (The Block). CrowdStrike already reported on 23 Nov, so it was dropped from this week's calendar. CoinGecko's SOL page and Coinbase's BTC/ETH pages served stale cached prices; CMC coin pages and Binance used instead.",
