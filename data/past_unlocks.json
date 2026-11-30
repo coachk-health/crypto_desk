@@ -9067,6 +9067,65 @@
       "confidence": 62,
       "scoredAt": "2026-10-30T04:29:52Z"
      }
+    },
+    {
+     "date": "2026-11-29",
+     "timeUTC": null,
+     "amountTokens": 44590000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.889,
+      "investors": 0.111,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "OurCryptoTalk (30 Oct 2026): 29 Oct tranche 44.59M (team 32.87M, advisors 6.79M, seed 4.93M); next ~44.59M around 29 Nov and 29 Dec 2026",
+       "url": "https://ourcryptotalk.com/news/why-collector-crypt-cards-is-down-16-14-today",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      },
+      {
+       "label": "CMC AI CARDS updates (read 29 Nov 2026): next unlock 29 Nov 2026, ~44.6M CARDS, monthly through 29 Jul 2027, citing Bitrue",
+       "url": "https://coinmarketcap.com/cmc-ai/collector-crypt/latest-updates",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      },
+      {
+       "label": "Datawallet tokenomics: team, advisors and seed released monthly on the 29th until 29 Jul 2027; pre-seed fully unlocked by 29 Aug 2026; launched 29 Aug 2025",
+       "url": "https://www.datawallet.com/de/crypto/what-is-collector-crypt-cards",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Bitrue blog CARDS unlock: next 29 Nov 2026; official monthly team 32.87M, advisors 6.79M, seed 4.93M (~44.59M); final 29 Jul 2027; CoinGecko estimate 59.26M incl. 14.58M community",
+       "url": "https://www.bitrue.com/blog/cards-token-unlock",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Very high",
+      "points": 7.89,
+      "confidence": 62,
+      "scoredAt": "2026-11-30T08:16:04Z"
+     }
     }
    ],
    "harvested": true
@@ -15434,6 +15493,83 @@
       "points": 4.28,
       "confidence": 70,
       "scoredAt": "2026-10-30T04:29:52Z"
+     }
+    },
+    {
+     "date": "2026-11-29",
+     "timeUTC": null,
+     "amountTokens": 128055556,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.434,
+      "investors": 0.098,
+      "community": 0,
+      "ecosystem": 0.469,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomist Falcon Finance (read 29 Nov 2026): next unlock 29 Nov 2026, 208.86M FF to Ecosystem, Foundation, Team, Investors",
+       "url": "https://tokenomist.ai/falcon-finance-ff",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DropsTab FF vesting (read 29 Nov 2026): 'Unlock tomorrow' 197.53M FF; Ecosystem 72.94M, Foundation 58.38M, Core Team 54.06M, Investors 12.16M",
+       "url": "https://dropstab.com/coins/falcon-stable/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinStats news: team/investor one-year cliff ended 29 Sep 2026; monthly tranche 203,055,556 FF (Ecosystem 75M, Team 55.56M, Investors 12.5M, Foundation 60M), 1/36 monthly instalments",
+       "url": "https://coinstats.app/news/210f0bdabe08d5ce96f7fe5f2e29617e4e6a090dfa2a82fd2e4453ace66d09f3_FF-Unlock-on-September-29-What-the-End-of-the-LockUp-at-Falcon-Finance-Means",
+       "kind": "news",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist weekly digest Oct 26-Nov 1 2026: 29 Oct 2026 FF unlock $20.68M; team/investor cliff passed, monthly through Aug 2029",
+       "url": "https://tokenomist.ai/research/weekly-unlock-digest-oct-26-nov-1-2026-ffs-20-7m-unlock-lands-in-fed-week",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "CMC AI FF updates: ~209M FF on 29 Nov 2026 citing PANews/Token Unlocks (same Tokenomist feed; counted with Tokenomist)",
+       "url": "https://coinmarketcap.com/cmc-ai/falcon-finance-ff/latest-updates",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      },
+      {
+       "label": "CryptoTicker (DE): 75M Ecosystem on 28 Nov 2026, remaining 128,055,556 FF on 29 Nov (DefiLlama plan)",
+       "url": "https://cryptoticker.io/de/falcon-ff-unlock-sperrfrist/",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 3.73,
+      "confidence": 30,
+      "scoredAt": "2026-11-30T08:16:04Z"
      }
     }
    ],
