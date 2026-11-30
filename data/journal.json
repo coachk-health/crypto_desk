@@ -2,6 +2,18 @@
   "about": "Running record of what we have done on the desk: every change, test and decision, newest first. Entries are only ever added, never edited or removed. Add one entry per working session (see CLAUDE.md).",
   "entries": [
     {
+      "date": "2026-12-01",
+      "title": "02:52 desk update: news refresh",
+      "did": "Refreshed stories, briefs, calendar and market snapshot; an independent verifier checked 98 news claims over 2 rounds. Unlock loop skipped (unlocks checked 04:19 UTC 30 Nov); unlocks re-scored for freshness.",
+      "found": "BTC $58,042 (-3.83% 24h, Binance 19:46 UTC), about 23% down in November (CoinDesk). Polymarket ~96% for a 25bp Fed hike on 9 Dec, Kalshi 95%. World Liberty offset ~112M USD1 of Dolomite debt; WLFI more than halved over the weekend. alternative.me Fear & Greed 19, CMC 9. Fed 9 Dec decision is 02:00 Thu 10 Dec Bangkok (a researcher said 03:00; ET+12 gives 02:00).",
+      "decided": "Removed 13 unconfirmed claims: Strategy 8-K figures (SEC page would not open; re-cited to CoinDesk without the $75,424 average), WLFI $0.013 record low and USD1 $0.94 (not on cited page), 'no result announced' on Trump Media, 'frozen pool' wording on SKY, 'after the close' on Marvell. Dropped Malaysia ETF brief again (launch date conflict noted last run) and the unconfirmed $2.78B options-expiry total. Added Galaxy/SKY, single-stock perps court hearing, KuCoin XMR delisting and dollar/yields briefs plus Michigan sentiment and court-hearing calendar rows.",
+      "files": [
+        "data/news.json",
+        "data/unlocks.json",
+        "data/journal.json"
+      ]
+    },
+    {
       "date": "2026-11-30",
       "title": "22:52 desk update: news refresh",
       "did": "Refreshed stories, briefs, calendar and market snapshot; independent verifiers checked 70 news claims over 2 rounds. Unlock loop skipped (unlocks checked 04:19 UTC today); unlocks re-scored for freshness.",
