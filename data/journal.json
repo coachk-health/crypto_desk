@@ -3,6 +3,18 @@
   "entries": [
     {
       "date": "2026-12-01",
+      "title": "18:52 desk update: news refresh",
+      "did": "Refreshed news, market snapshot and calendar. Unlock loop skipped (unlocks checked at 04:20 UTC, under 24h); score.py re-run for freshness.",
+      "found": "Lead story: bitcoin bounced above $61,000 after its worst month since 2022 while US spot bitcoin funds had a ninth straight day of outflows ($423.5M Monday, CoinDesk); FedWatch 94.6% for a quarter-point hike (Decrypt). WLFI down about 70% in four days as project wallets sold ~$8.4M of ETH and SOL. New: Anthropic post-quantum encryption research briefly knocked bitcoin below $60K (Investing.com); conflict of interest disclosed on the page. Market snapshot from Binance price pages (ETH and SOL pages several hours old); CoinGecko and CoinMarketCap coin pages could not be opened this run.",
+      "decided": "103 news claims checked in 1 round, 5 removed: a SHA-256 point the CNBC Africa page did not support and the Strategy 1,195 BTC brief (SEC filing could not be re-opened). Russia moved to a brief; Trump Media's $450M bitcoin-backed loan added. Dropped Bowman testimony (only CoinDesk named her) and Trading Economics' UMich figure (page did not open).",
+      "files": [
+        "data/news.json",
+        "data/unlocks.json",
+        "data/journal.json"
+      ]
+    },
+    {
+      "date": "2026-12-01",
       "title": "14:52 desk update: news refresh",
       "did": "Refreshed news, market snapshot and calendar. Unlock loop skipped (unlocks checked at 04:20 UTC, under 24h); score.py re-run for freshness.",
       "found": "Lead story: bitcoin back near $60,500 after an overnight dip to about $57,800; spot bitcoin funds had $423M of net outflows on Monday 30 Nov and about $6.2B in November, their worst month on record (crypto.news). Justin Sun accused World Liberty of investor fraud (CEOWORLD). Russia barred buyers from 'unfriendly' countries as its exchanges opened crypto trading. Strategy bought 1,195 BTC (SEC 8-K). ETH and SOL snapshot from CoinMarketCap; 24h changes not confirmed.",
