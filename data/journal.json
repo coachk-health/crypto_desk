@@ -3,6 +3,18 @@
   "entries": [
     {
       "date": "2026-12-01",
+      "title": "14:52 desk update: news refresh",
+      "did": "Refreshed news, market snapshot and calendar. Unlock loop skipped (unlocks checked at 04:20 UTC, under 24h); score.py re-run for freshness.",
+      "found": "Lead story: bitcoin back near $60,500 after an overnight dip to about $57,800; spot bitcoin funds had $423M of net outflows on Monday 30 Nov and about $6.2B in November, their worst month on record (crypto.news). Justin Sun accused World Liberty of investor fraud (CEOWORLD). Russia barred buyers from 'unfriendly' countries as its exchanges opened crypto trading. Strategy bought 1,195 BTC (SEC 8-K). ETH and SOL snapshot from CoinMarketCap; 24h changes not confirmed.",
+      "decided": "67 news claims checked over 3 rounds, 15 removed: seven carried-over briefs and three Blockhead/The Block points whose pages could not be re-opened, a streak claim, and the Deribit expiry row (time and ether part unconfirmed). Added Broadcom earnings call (9 Dec) and the Fed quiet-period note; UMich consensus now shows Investing.com 53.1 vs Trading Economics 52.5. USD1 low given as 96c (CBS) and 94c (CEOWORLD).",
+      "files": [
+        "data/news.json",
+        "data/unlocks.json",
+        "data/journal.json"
+      ]
+    },
+    {
+      "date": "2026-12-01",
       "title": "10:52 desk update: news refresh + unlock verification loop",
       "did": "Refreshed news, market and calendar. Ran the unlock loop: 20 rows researched in 4 batches plus a search for new shortable unlocks, then an independent re-check of 21 rows in 3 batches. Skipped 5 can't-short rows (WPAY, ADI, RAIN, YZY, KNTQ). Added MAGMA (16 Dec), KMNO (30 Dec) and IN (7 Dec) with perps confirmed; dropped GoldFinger (GF) for weak perp evidence and a ticker collision. EIGEN removed from upcoming (unlocked 00:00 UTC). PROS left as it was (could not be re-confirmed).",
       "found": "MemeCore (M) unlock moved from 12 Dec to 2 Dec (CoinDesk week-ahead and Tokentoria; Tokenomist alone still says 12 Dec). TON/GRAM Believers Fund release kept on 6 Dec (30-day release rule); TokenWorth says 24 Dec. IN amount contradicted (27.13M on tokenomics.com vs 5.86M on Tokenomist). SIGN: no page shows a 28 Dec tranche; next unlock may be 15 Jan 2027. Lead story: bitcoin opens December just under $60,000 with a Fed hike on 9 Dec seen as effectively certain (Reuters). Ether/SOL snapshot could not be confirmed (CoinGecko homepage numbers disagreed with Reuters), so left empty.",
