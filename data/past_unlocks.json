@@ -18261,6 +18261,44 @@
       }
      ],
      "gaps": "DefiLlama figure was read before the event (as upcoming); Tokenomics.com labels the whole event 'Community' and does not show its amount. First post-TGE unlock; about 56% of the float at the time. Not an insider unlock (team and investors have a 12-month cliff)."
+    },
+    {
+     "date": "2026-11-30",
+     "timeUTC": null,
+     "amountTokens": 34283200,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 1.0,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com GRVT unlocks (read 30 Nov 2026 ~04:00 UTC): next unlock 30 Nov 2026, 34,283,200 GRVT, Community 100%; past unlocks 30 Jul (TGE), 30 Aug, 30 Sep 2026; circulating 114,312,328, max 1B",
+       "url": "https://app.tokenomics.com/tokenomics/grvt/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinMarketCap GRVT page (read 30 Nov 2026): price, mcap, supply; unlock widget did not load",
+       "url": "https://coinmarketcap.com/currencies/grvt/",
+       "kind": "aggregator",
+       "confirms": []
+      }
+     ],
+     "predicted": {
+      "grade": "Very high",
+      "points": 5.0,
+      "confidence": 33,
+      "scoredAt": "2026-12-01T16:08:50Z"
+     }
     }
    ],
    "continuous": null,
@@ -18319,6 +18357,72 @@
      ],
      "gaps": "The digest says 'March 30-31', so the day is uncertain. Repost: $6.87M, 26.58% of total supply. Recipients: Private Investors (majority), Community, Reserve, Founder/Team, with no split.",
      "fixNote": "End of the 12-month cliffs for Private A/B, Strategic and Advisors. The split is derived from tokenomics.com terms and adds up to the stated 437.72M."
+    },
+    {
+     "date": "2026-11-30",
+     "timeUTC": null,
+     "amountTokens": 258354770,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.108,
+      "investors": 0.662,
+      "community": 0,
+      "ecosystem": 0.23,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomist GUNZ upcoming (read 30 Nov 2026): 30 Nov 2026, 271.06M GUN to Private B, Private A, Treasury, Advisors, GUNZ Foundation",
+       "url": "https://tokenomist.ai/gunz/unlock-events?event-type=upcoming",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinGlass GUN vesting (read 30 Nov 2026): 30 Nov 2026, 278.68M GUN, Private B and Private A main categories; next 31 Dec",
+       "url": "https://www.coinglass.com/currencies/GUN/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "date"
+       ]
+      },
+      {
+       "label": "DropsTab GUNZ vesting (Indonesian page, read 30 Nov 2026): 'unlock in 0 days' 258.36M; Private B 105.27M, Private A 65.79M, Treasury 35.14M, Advisors 27.84M, Foundation 24.32M; Founders & Team 0% unlocked, next in 487 days",
+       "url": "https://dropstab.com/id/coins/gunz-token/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com GUNZ unlocks (read 30 Nov 2026): 258,354,770 GUN; Private Investors 66.2%, Foundation 23.0%, Insiders 10.8%; dated 28 Nov ('today'); monthly on the 28th since May 2026",
+       "url": "https://app.tokenomics.com/tokenomics/gunz/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Blockworks: whitepaper gives Strategic and Private A/B investors 0% at launch, 12-month cliff, 18-month vesting",
+       "url": "https://blockworks.com/news/gunzilla-token-letter-speculation-off-grid",
+       "kind": "news",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 3.76,
+      "confidence": 62,
+      "scoredAt": "2026-12-01T16:08:50Z"
+     }
     }
    ],
    "gaps": "CoinGecko (gunz) confirms Gunz / GUN, max 10B. Tokenomics.com TGE 2025-03-31, so the 'Mar 30-31' unlock is the first anniversary; the exact day is still uncertain.",
@@ -25670,6 +25774,57 @@
       "points": 2.5,
       "confidence": 62,
       "scoredAt": "2026-10-31T04:26:41Z"
+     }
+    },
+    {
+     "date": "2026-11-30",
+     "timeUTC": null,
+     "amountTokens": 226050000,
+     "amountHow": "from the live page's researched row",
+     "type": "linear-monthly",
+     "recipientsMix": {
+      "team": 0.364,
+      "investors": 0.636,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinGlass KMNO vesting (read 30 Nov 2026): Nov 1-30 2026 period 226.05M, released daily ~7.54M/day, Key Stakeholders & Advisors + Core Contributors; next unlock dated 2026-11-30",
+       "url": "https://www.coinglass.com/currencies/KMNO/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com Kamino unlocks (read 30 Nov 2026): 30 Nov 2026, 229.2M KMNO, Insiders 100%; monthly on the 30th since at least Jun 2026",
+       "url": "https://app.tokenomics.com/tokenomics/kamino/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DropsTab KMNO vesting (read 30 Nov 2026): 'unlock tomorrow' 7.52M (Core Contributors 2.74M, Key Stakeholders & Advisors 4.79M); both on 24-month linear vest, 79.21% unlocked",
+       "url": "https://dropstab.com/coins/kamino-finance/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Very high",
+      "points": 4.86,
+      "confidence": 62,
+      "scoredAt": "2026-12-01T16:08:50Z"
      }
     }
    ],
