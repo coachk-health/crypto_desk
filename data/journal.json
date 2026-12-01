@@ -2,6 +2,18 @@
   "about": "Running record of what we have done on the desk: every change, test and decision, newest first. Entries are only ever added, never edited or removed. Add one entry per working session (see CLAUDE.md).",
   "entries": [
     {
+      "date": "2026-12-02",
+      "title": "02:52 desk update: news refresh",
+      "did": "Refreshed news.json: market snapshot from Binance price pages and Alternative.me Fear & Greed (12, Extreme Fear), 3 stories, 6 briefs, 11-row calendar. Unlock verification loop skipped (unlocks checked 15.5h earlier, not the 10:52 run); score.py re-run.",
+      "found": "Bitcoin bounced to about $61,000 after its worst month since 2022 while spot BTC funds had a 9th and ETH funds a 10th straight day of outflows; crypto stocks rallied and Hut 8 signed a $7.2B AI lease; WLFI rebounded after World Liberty cleared its Dolomite loan. No outcome found for the 1 Dec stock-perps hearing; Tuesday ETF flows not yet published.",
+      "decided": "Independent check: 80 claims, 7 removed over 2 rounds (incl. an unsourced MSCI forced-selling figure and the stock-perps brief whose source did not support it).",
+      "files": [
+        "data/news.json",
+        "data/unlocks.json",
+        "data/journal.json"
+      ]
+    },
+    {
       "date": "2026-12-01",
       "title": "22:52 desk update: news refresh",
       "did": "Refreshed news, market snapshot and calendar. Unlock loop skipped (unlocks checked at 04:20 UTC, under 24h); score.py re-run for freshness.",
