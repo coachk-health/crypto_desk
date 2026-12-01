@@ -3,6 +3,18 @@
   "entries": [
     {
       "date": "2026-12-01",
+      "title": "10:52 desk update: news refresh + unlock verification loop",
+      "did": "Refreshed news, market and calendar. Ran the unlock loop: 20 rows researched in 4 batches plus a search for new shortable unlocks, then an independent re-check of 21 rows in 3 batches. Skipped 5 can't-short rows (WPAY, ADI, RAIN, YZY, KNTQ). Added MAGMA (16 Dec), KMNO (30 Dec) and IN (7 Dec) with perps confirmed; dropped GoldFinger (GF) for weak perp evidence and a ticker collision. EIGEN removed from upcoming (unlocked 00:00 UTC). PROS left as it was (could not be re-confirmed).",
+      "found": "MemeCore (M) unlock moved from 12 Dec to 2 Dec (CoinDesk week-ahead and Tokentoria; Tokenomist alone still says 12 Dec). TON/GRAM Believers Fund release kept on 6 Dec (30-day release rule); TokenWorth says 24 Dec. IN amount contradicted (27.13M on tokenomics.com vs 5.86M on Tokenomist). SIGN: no page shows a 28 Dec tranche; next unlock may be 15 Jan 2027. Lead story: bitcoin opens December just under $60,000 with a Fed hike on 9 Dec seen as effectively certain (Reuters). Ether/SOL snapshot could not be confirmed (CoinGecko homepage numbers disagreed with Reuters), so left empty.",
+      "decided": "87 news claims checked over 2 rounds, 13 removed (incl. a USD1 94c claim corrected to CBS's 96c, and a $1.6B MSCI estimate the Fool did not give). Grade changes: 2Z, Q, MMT and TON High to Moderate; STO Very high to High; SIGN Moderate to High.",
+      "files": [
+        "data/news.json",
+        "data/unlocks.json",
+        "data/journal.json"
+      ]
+    },
+    {
+      "date": "2026-12-01",
       "title": "06:52 desk update: news refresh",
       "did": "Refreshed news, market and calendar. Unlock loop skipped (unlocks checked under 24h ago); re-scored unlocks for freshness.",
       "found": "Bitcoin ended November down about 25% (CoinDesk live blog; another CoinDesk piece says about 23%). Trump Media repaid all $883.5M of its notes, partly with a bitcoin-backed loan. WLFI hit a record low near $0.013. Calendar consensus updated: JOLTS ~7.46M, jobless claims 193k, UMich 52.6-53.1.",
