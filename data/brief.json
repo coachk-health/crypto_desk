@@ -1,12 +1,12 @@
 {
- "made": "2026-11-30 10:02 UTC",
- "day": "2026-11-30",
+ "made": "2026-12-01 04:02 UTC",
+ "day": "2026-12-01",
  "rules": "v5, frozen 25 Nov 2026: only unlocks we can short. Short 25%+ unlocks, or first insider unlocks with open interest down 10%+; skip anything up 30%+ going in. Short the day -7 open, stop 12%, target 35%, out day +14. Short on Binance; if Binance has no perp, on OKX, Bitget, Gate, Hyperliquid or KuCoin (never MEXC), only where the price confirms it's the same token.",
  "shortable": {
-  "checkedAt": "2026-11-30 10:02 UTC",
+  "checkedAt": "2026-12-01 04:02 UTC",
   "counts": {
-   "yes": 72,
-   "no": 7,
+   "yes": 70,
+   "no": 8,
    "unknown": 0
   },
   "no": [
@@ -21,6 +21,11 @@
     "notes": []
    },
    {
+    "token": "TON",
+    "date": "2026-12-06",
+    "notes": []
+   },
+   {
     "token": "WPAY",
     "date": "2026-12-08",
     "notes": []
@@ -29,9 +34,9 @@
     "token": "ADI",
     "date": "2026-12-09",
     "notes": [
-     "Bitget: different asset: price 347.4 vs ~7.18 (CoinGecko's price)",
-     "Gate: different asset: price 349.8 vs ~7.18 (CoinGecko's price)",
-     "Bybit: different asset: price 352.9 vs ~7.18 (CoinGecko's price)"
+     "Bitget: different asset: price 351.5 vs ~7.08 (CoinGecko's price)",
+     "Gate: different asset: price 355.9 vs ~7.08 (CoinGecko's price)",
+     "Bybit: different asset: price 352.1 vs ~7.08 (CoinGecko's price)"
     ]
    },
    {
@@ -122,7 +127,7 @@
    ],
    "alsoListed": [],
    "venueNotes": [],
-   "daysToEntry": 2
+   "daysToEntry": 1
   },
   {
    "id": "CYS|2026-12-11",
@@ -156,7 +161,7 @@
    ],
    "alsoListed": [],
    "venueNotes": [],
-   "daysToEntry": 4
+   "daysToEntry": 3
   },
   {
    "id": "US|2026-12-11",
@@ -190,43 +195,7 @@
    ],
    "alsoListed": [],
    "venueNotes": [],
-   "daysToEntry": 4
-  },
-  {
-   "id": "LIT|2026-12-27",
-   "section": "coming",
-   "token": "LIT",
-   "name": "Lighter",
-   "setup": "First insider unlock",
-   "unlockDate": "2026-12-27",
-   "entryDate": "2026-12-20",
-   "coverDate": "2027-01-10",
-   "sizePct": 5.6,
-   "firstInsider": true,
-   "pumpPct": 3.3,
-   "oiChangePct": null,
-   "call": "WATCH",
-   "why": "open interest not available yet",
-   "action": "Decided at the 20 Dec open. Needs: price not up 30%+ since 30 days before the unlock; open interest down 10%+ in the week before entry. Now: open interest not available yet.",
-   "entry": null,
-   "stop": null,
-   "target": null,
-   "chart": "https://www.tradingview.com/chart/?symbol=BINANCE:LITUSDT.P",
-   "chartLabel": "Chart on TradingView",
-   "lateCall": false,
-   "venue": "Binance",
-   "where": [
-    "Binance",
-    "OKX",
-    "Bitget",
-    "Gate",
-    "Hyperliquid",
-    "KuCoin",
-    "Bybit"
-   ],
-   "alsoListed": [],
-   "venueNotes": [],
-   "daysToEntry": 20
+   "daysToEntry": 3
   },
   {
    "id": "KITE|2026-11-03",
@@ -379,6 +348,41 @@
    "resultR": 2.74
   },
   {
+   "id": "LIT|2026-12-27",
+   "section": "skipped",
+   "token": "LIT",
+   "name": "Lighter",
+   "setup": "First insider unlock",
+   "unlockDate": "2026-12-27",
+   "entryDate": "2026-12-20",
+   "coverDate": "2027-01-10",
+   "sizePct": 5.6,
+   "firstInsider": true,
+   "pumpPct": null,
+   "oiChangePct": null,
+   "call": "SKIP",
+   "why": "only Bybit has a perp, and the server can't get Bybit's candles to run the rules (Bybit refuses GitHub's servers), so no call; check it by hand if you want it",
+   "action": "Skip: only Bybit has a perp, and the server can't get Bybit's candles to run the rules (Bybit refuses GitHub's servers), so no call; check it by hand if you want it.",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "chart": "https://www.tradingview.com/chart/?symbol=BINANCE:LITUSDT.P",
+   "chartLabel": "Chart on TradingView",
+   "lateCall": false,
+   "venue": null,
+   "where": [
+    "OKX",
+    "Bitget",
+    "Gate",
+    "Hyperliquid",
+    "KuCoin",
+    "Bybit"
+   ],
+   "alsoListed": [],
+   "venueNotes": [],
+   "daysToEntry": 19
+  },
+  {
    "id": "ADI|2026-12-09",
    "section": "cantshort",
    "token": "ADI",
@@ -392,8 +396,8 @@
    "pumpPct": null,
    "oiChangePct": null,
    "call": "SKIP",
-   "why": "can't short it: no Binance perp, and Bitget / Gate / Bybit's ADI is a different asset (price doesn't match); no other allowed exchange lists the real token (all 7 checked 2026-11-30 10:02 UTC)",
-   "action": "Skip: can't short it: no Binance perp, and Bitget / Gate / Bybit's ADI is a different asset (price doesn't match); no other allowed exchange lists the real token (all 7 checked 2026-11-30 10:02 UTC).",
+   "why": "can't short it: no Binance perp, and Bitget / Gate / Bybit's ADI is a different asset (price doesn't match); no other allowed exchange lists the real token (all 7 checked 2026-12-01 04:02 UTC)",
+   "action": "Skip: can't short it: no Binance perp, and Bitget / Gate / Bybit's ADI is a different asset (price doesn't match); no other allowed exchange lists the real token (all 7 checked 2026-12-01 04:02 UTC).",
    "entry": null,
    "stop": null,
    "target": null,
@@ -404,11 +408,11 @@
    "where": [],
    "alsoListed": [],
    "venueNotes": [
-    "Bitget: different asset: price 347.4 vs ~7.18 (CoinGecko's price)",
-    "Gate: different asset: price 349.8 vs ~7.18 (CoinGecko's price)",
-    "Bybit: different asset: price 352.9 vs ~7.18 (CoinGecko's price)"
+    "Bitget: different asset: price 351.5 vs ~7.08 (CoinGecko's price)",
+    "Gate: different asset: price 355.9 vs ~7.08 (CoinGecko's price)",
+    "Bybit: different asset: price 352.1 vs ~7.08 (CoinGecko's price)"
    ],
-   "daysToEntry": 2
+   "daysToEntry": 1
   },
   {
    "id": "KNTQ|2026-12-27",
@@ -424,8 +428,8 @@
    "pumpPct": null,
    "oiChangePct": null,
    "call": "SKIP",
-   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-11-30 10:03 UTC; MEXC is never used)",
-   "action": "Skip: can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-11-30 10:03 UTC; MEXC is never used).",
+   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-01 04:02 UTC; MEXC is never used)",
+   "action": "Skip: can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-01 04:02 UTC; MEXC is never used).",
    "entry": null,
    "stop": null,
    "target": null,
@@ -436,7 +440,7 @@
    "where": [],
    "alsoListed": [],
    "venueNotes": [],
-   "daysToEntry": 20
+   "daysToEntry": 19
   }
  ],
  "record": [

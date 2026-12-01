@@ -843,8 +843,33 @@
     "first"
    ],
    "setup": "B",
-   "history": [],
-   "status": "watching"
+   "history": [
+    {
+     "at": "2026-12-01T04:00:35+00:00",
+     "event": "check day: skipped (unlock data not confirmed (confidence 52))"
+    }
+   ],
+   "decision": {
+    "confidence": 52,
+    "pctCirculating": 11.75,
+    "investorsShare": 0.1442,
+    "firstInsiderUnlock": true,
+    "usdM": 83.15,
+    "amount": "11.44M ADI (tokenomics.com 11,437,060; DropsTab ~11.38M)",
+    "frozenAt": "2026-12-01T04:00:35+00:00"
+   },
+   "plan": {
+    "stop": 12,
+    "target": 35,
+    "cover": 14,
+    "zone": 1.0,
+    "rr": 2.92,
+    "riskPct": 12.66,
+    "pumpPct": 30.0,
+    "fromSignals": "2026-11-30T11:26:27Z"
+   },
+   "status": "skipped",
+   "skipReason": "unlock data not confirmed (confidence 52)"
   },
   {
    "id": "WET-2026-12-09",
@@ -859,8 +884,32 @@
     "big"
    ],
    "setup": "B",
-   "history": [],
-   "status": "watching"
+   "history": [
+    {
+     "at": "2026-12-01T04:00:35+00:00",
+     "event": "check day: called"
+    }
+   ],
+   "decision": {
+    "confidence": 62,
+    "pctCirculating": 83.7,
+    "investorsShare": 0.0,
+    "firstInsiderUnlock": false,
+    "usdM": 7.17,
+    "amount": "192.5M WET (RootData) vs 256.67M (Tokenomist)",
+    "frozenAt": "2026-12-01T04:00:35+00:00"
+   },
+   "plan": {
+    "stop": 12,
+    "target": 35,
+    "cover": 14,
+    "zone": 1.0,
+    "rr": 2.92,
+    "riskPct": 12.66,
+    "pumpPct": 30.0,
+    "fromSignals": "2026-11-30T11:26:27Z"
+   },
+   "status": "called"
   },
   {
    "id": "JCT-2026-12-10",
@@ -1025,7 +1074,7 @@
    "status": "watching"
   }
  ],
- "updatedAt": "2026-11-30T10:00:26Z",
+ "updatedAt": "2026-12-01T04:00:35Z",
  "summary": {
   "closed": 4,
   "won": 2,
@@ -1033,8 +1082,8 @@
   "rTotal": 2.32,
   "totalUsd": 232,
   "open": 0,
-  "skipped": 3,
-  "watching": 12,
+  "skipped": 4,
+  "watching": 10,
   "byTag": {
    "strong": {
     "closed": 2,
