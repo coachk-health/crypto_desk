@@ -305,14 +305,16 @@
      "-7": 0.1555,
      "-3": 0.1248
     },
-    "exits": {},
-    "lastClose": 0.0956,
-    "asOf": "2026-11-29",
+    "exits": {
+     "1": 0.1037
+    },
+    "lastClose": 0.1078,
+    "asOf": "2026-12-01",
     "shadowPartial": {
-     "status": "open",
+     "status": "closed",
      "pct": 36.4,
-     "why": "60% taken at target, 40% trailing",
-     "day": 0
+     "why": "target + trailing stop",
+     "day": 1
     }
    }
   },
@@ -351,10 +353,10 @@
    "calledAt": "2026-11-26T09:44:05Z",
    "lateCall": true,
    "result": {
-    "status": "open",
-    "lastClose": 0.0956,
-    "openPct": 34.5,
-    "asOf": "2026-11-29"
+    "status": "closed",
+    "R": 2.74,
+    "exit": "target",
+    "exitDay": -1
    },
    "practice": {
     "entries": {
@@ -362,16 +364,57 @@
      "-7": 0.1459,
      "-3": 0.1278
     },
-    "exits": {},
-    "lastClose": 0.0956,
-    "asOf": "2026-11-29",
+    "exits": {
+     "1": 0.1078
+    },
+    "lastClose": 0.1078,
+    "asOf": "2026-12-01",
     "shadowPartial": {
-     "status": "open",
+     "status": "closed",
      "pct": 34.8,
-     "why": "60% taken at target, 40% trailing",
-     "day": -1
+     "why": "target + trailing stop",
+     "day": 0
     }
    }
+  },
+  {
+   "token": "ADI",
+   "name": "ADI (ADI Chain)",
+   "unlockDate": "2026-12-09",
+   "entryDate": "2026-12-02",
+   "coverDate": "2026-12-23",
+   "pctCirculating": 11.75,
+   "firstInsider": true,
+   "setup": "First insider unlock",
+   "recipients": "End of the 12-month cliff (TGE 9 Dec 2025) for private investors, team and partnerships (first monthly instalment of 72-month linear vesting each), plus the ongoing monthly Community Fund and Treasury Reserve releases.",
+   "confidence": "confirmed",
+   "source": "https://app.tokenomics.com/tokenomics/adi-chain/unlocks",
+   "where": [],
+   "alsoListed": [],
+   "venueNotes": [
+    "Bitget: different asset: price 368.8 vs ~7.04 (CoinGecko's price)",
+    "Gate: different asset: price 370 vs ~7.04 (CoinGecko's price)",
+    "Bybit: different asset: price 364.1 vs ~7.04 (CoinGecko's price)"
+   ],
+   "venueCheck": {
+    "at": "2026-12-02 11:55 UTC",
+    "reached": [
+     "Binance (data files)",
+     "OKX",
+     "Bitget",
+     "Gate",
+     "Hyperliquid",
+     "KuCoin",
+     "Bybit (via CoinGecko)"
+    ],
+    "unreachable": []
+   },
+   "call": "SKIP",
+   "why": "can't short it: no Binance perp, and Bitget / Gate / Bybit's ADI is a different asset (price doesn't match); no other allowed exchange lists the real token (all 7 checked 2026-12-02 11:55 UTC)",
+   "rules": "v5",
+   "calledAt": "2026-12-02T11:55:54Z",
+   "lateCall": false,
+   "practice": null
   }
  ]
 }

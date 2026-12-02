@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T04:02:21Z",
+ "generatedAt": "2026-12-02T11:55:59Z",
  "rules": {
   "version": "v5",
   "frozenOn": "2026-11-25",
@@ -111,10 +111,11 @@
     },
     "exits": {
      "1": 0.01104,
-     "3": 0.01018
+     "3": 0.01018,
+     "7": 0.00861
     },
-    "lastClose": 0.00922,
-    "asOf": "2026-11-29",
+    "lastClose": 0.00861,
+    "asOf": "2026-12-01",
     "shadowPartial": {
      "status": "closed",
      "pct": 34.4,
@@ -153,8 +154,8 @@
      "1": 0.01588,
      "3": 0.01451
     },
-    "lastClose": 0.0141,
-    "asOf": "2026-11-29",
+    "lastClose": 0.01437,
+    "asOf": "2026-12-01",
     "shadowPartial": {
      "status": "closed",
      "pct": -12.6,
@@ -207,8 +208,8 @@
      "1": 0.006914,
      "3": 0.006277
     },
-    "lastClose": 0.006277,
-    "asOf": "2026-11-29",
+    "lastClose": 0.006537,
+    "asOf": "2026-12-01",
     "shadowPartial": {
      "status": "closed",
      "pct": -12.6,
@@ -255,52 +256,17 @@
      "-7": 0.1459,
      "-3": 0.1278
     },
-    "exits": {},
-    "lastClose": 0.0956,
-    "asOf": "2026-11-29",
-    "shadowPartial": {
-     "status": "open",
-     "pct": 34.8,
-     "why": "60% taken at target, 40% trailing",
-     "day": -1
-    }
-   }
-  },
-  {
-   "token": "WET",
-   "name": "HumidiFi",
-   "unlockDate": "2026-12-09",
-   "entryDate": "2026-12-02",
-   "coverDate": "2026-12-23",
-   "pctCirculating": 83.7,
-   "firstInsider": false,
-   "setup": "Big unlock",
-   "recipients": "Foundation, HumidiFi Labs (developer) and Ecosystem pool in the ratio of their post-TGE remainders (Foundation 32%, Labs 25%, Ecosystem 20% of supply, per KuCoin terms). No VC investors.",
-   "confidence": "confirmed",
-   "source": "https://www.rootdata.com/projects/detail/humidifi?k=MjA3NDY%3D",
-   "where": [
-    "Binance",
-    "OKX",
-    "Bitget",
-    "Gate",
-    "KuCoin",
-    "Bybit"
-   ],
-   "alsoListed": [],
-   "venueNotes": [],
-   "venue": "binance",
-   "symbol": "WETUSDT",
-   "pump": -27.6,
-   "pumpTo": "2026-11-29",
-   "call": "WATCH",
-   "why": "passes so far",
-   "practice": {
-    "entries": {
-     "-14": 0.03669
+    "exits": {
+     "1": 0.1078
     },
-    "exits": {},
-    "lastClose": 0.03573,
-    "asOf": "2026-11-29"
+    "lastClose": 0.1078,
+    "asOf": "2026-12-01",
+    "shadowPartial": {
+     "status": "closed",
+     "pct": 34.8,
+     "why": "target + trailing stop",
+     "day": 0
+    }
    }
   },
   {
@@ -312,7 +278,7 @@
    "pctCirculating": 18.49,
    "firstInsider": true,
    "setup": "First insider unlock",
-   "recipients": "End of the 12-month cliffs from the 11 Dec 2025 TGE: first monthly slice for seed/pre-A investors (66.2%), core contributors (11.3%) and foundation treasury (11.2%), plus the routine ecosystem-incentive slice (11.3%).",
+   "recipients": "End of the 12-month cliffs from the 11 Dec 2025 TGE: first monthly slice for seed/pre-A investors (19.68M), core contributors (3.36M) and the foundation treasury (3.33M), plus the routine ecosystem-incentive slice (3.35M).",
    "confidence": "confirmed",
    "source": "https://app.tokenomics.com/tokenomics/cysic/unlocks",
    "where": [
@@ -326,12 +292,12 @@
    "venueNotes": [],
    "venue": "binance",
    "symbol": "CYSUSDT",
-   "pump": -42.9,
-   "pumpTo": "2026-11-29",
-   "oiChange": null,
-   "oiTo": null,
+   "pump": -43.1,
+   "pumpTo": "2026-12-01",
+   "oiChange": -29.3,
+   "oiTo": "2026-12-01",
    "call": "WATCH",
-   "why": "open interest not available yet",
+   "why": "passes so far",
    "practice": null
   },
   {
@@ -340,10 +306,10 @@
    "unlockDate": "2026-12-11",
    "entryDate": "2026-12-04",
    "coverDate": "2026-12-25",
-   "pctCirculating": 46.2,
+   "pctCirculating": 45.6,
    "firstInsider": true,
    "setup": "Big unlock",
-   "recipients": "End of the 12-month cliff for investors (Polychain-led backers) and core contributors, plus routine community and foundation tranches.",
+   "recipients": "End of the 12-month cliff for investors (Polychain-led backers) and core contributors, released as a lump on 11 Dec, plus small community/ecosystem and foundation tranches.",
    "confidence": "confirmed",
    "source": "https://app.tokenomics.com/tokenomics/talus-network/unlocks",
    "where": [
@@ -357,78 +323,41 @@
    "venueNotes": [],
    "venue": "binance",
    "symbol": "USUSDT",
-   "pump": -27.1,
-   "pumpTo": "2026-11-29",
+   "pump": -24.0,
+   "pumpTo": "2026-12-01",
    "call": "WATCH",
    "why": "passes so far",
    "practice": null
   },
   {
-   "token": "ADI",
-   "name": "ADI (ADI Chain)",
-   "unlockDate": "2026-12-09",
-   "entryDate": "2026-12-02",
-   "coverDate": "2026-12-23",
-   "pctCirculating": 11.75,
+   "token": "MAGMA",
+   "name": "Magma Finance",
+   "unlockDate": "2026-12-16",
+   "entryDate": "2026-12-09",
+   "coverDate": "2026-12-30",
+   "pctCirculating": 7.54,
    "firstInsider": true,
    "setup": "First insider unlock",
-   "recipients": "End of the 12-month cliff (TGE 9 Dec 2025) for private investors, team and partnerships (first monthly instalment of 72-month linear vesting each), plus the ongoing monthly Community Fund and Treasury Reserve releases.",
+   "recipients": "Monthly ecosystem-reserve tranche (~10.6M) plus the first monthly tranches for contributors (~6.25M) and investors (~6.25M) as their 12-month cliff from the 16 Dec 2025 TGE ends. The insider part starts a 24-month stream rather than a lump.",
    "confidence": "confirmed",
-   "source": "https://app.tokenomics.com/tokenomics/adi-chain/unlocks",
-   "where": [],
-   "alsoListed": [],
-   "venueNotes": [
-    "Bitget: different asset: price 351.5 vs ~7.08 (CoinGecko's price)",
-    "Gate: different asset: price 355.9 vs ~7.08 (CoinGecko's price)",
-    "Bybit: different asset: price 352.1 vs ~7.08 (CoinGecko's price)"
+   "source": "https://app.tokenomics.com/tokenomics/magma-finance/unlocks",
+   "where": [
+    "Binance",
+    "Bitget",
+    "Gate",
+    "KuCoin",
+    "Bybit"
    ],
-   "venueCheck": {
-    "at": "2026-12-01 04:02 UTC",
-    "reached": [
-     "Binance (data files)",
-     "OKX",
-     "Bitget",
-     "Gate",
-     "Hyperliquid",
-     "KuCoin",
-     "Bybit (via CoinGecko)"
-    ],
-    "unreachable": []
-   },
-   "call": "SKIP",
-   "why": "can't short it: no Binance perp, and Bitget / Gate / Bybit's ADI is a different asset (price doesn't match); no other allowed exchange lists the real token (all 7 checked 2026-12-01 04:02 UTC)",
-   "practice": null
-  },
-  {
-   "token": "KNTQ",
-   "name": "Kinetiq",
-   "unlockDate": "2026-12-27",
-   "entryDate": "2026-12-20",
-   "coverDate": "2027-01-10",
-   "pctCirculating": null,
-   "firstInsider": true,
-   "setup": "First insider unlock",
-   "recipients": "Core contributors (23.5% of supply) and investors (7.5%), first monthly tranche after the one-year cliff.",
-   "confidence": "confirmed",
-   "source": "https://tokenomist.ai/kinetiq/unlock-events",
-   "where": [],
    "alsoListed": [],
    "venueNotes": [],
-   "venueCheck": {
-    "at": "2026-12-01 04:02 UTC",
-    "reached": [
-     "Binance (data files)",
-     "OKX",
-     "Bitget",
-     "Gate",
-     "Hyperliquid",
-     "KuCoin",
-     "Bybit (via CoinGecko)"
-    ],
-    "unreachable": []
-   },
-   "call": "SKIP",
-   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-01 04:02 UTC; MEXC is never used)",
+   "venue": "binance",
+   "symbol": "MAGMAUSDT",
+   "pump": -3.2,
+   "pumpTo": "2026-12-01",
+   "oiChange": null,
+   "oiTo": null,
+   "call": "WATCH",
+   "why": "open interest not available yet",
    "practice": null
   },
   {
@@ -453,8 +382,38 @@
    ],
    "alsoListed": [],
    "venueNotes": [],
+   "venue": "okx",
+   "tradeLink": "https://www.okx.com/trade-swap/lit-usdt-swap",
+   "symbol": "LIT-USDT-SWAP",
+   "pump": 16.4,
+   "pumpTo": "2026-12-01",
+   "oiChange": null,
+   "oiTo": null,
+   "call": "WATCH",
+   "why": "open interest not available yet",
+   "practice": null
+  },
+  {
+   "token": "ADI",
+   "name": "ADI (ADI Chain)",
+   "unlockDate": "2026-12-09",
+   "entryDate": "2026-12-02",
+   "coverDate": "2026-12-23",
+   "pctCirculating": 11.75,
+   "firstInsider": true,
+   "setup": "First insider unlock",
+   "recipients": "End of the 12-month cliff (TGE 9 Dec 2025) for private investors, team and partnerships (first monthly instalment of 72-month linear vesting each), plus the ongoing monthly Community Fund and Treasury Reserve releases.",
+   "confidence": "confirmed",
+   "source": "https://app.tokenomics.com/tokenomics/adi-chain/unlocks",
+   "where": [],
+   "alsoListed": [],
+   "venueNotes": [
+    "Bitget: different asset: price 368.8 vs ~7.04 (CoinGecko's price)",
+    "Gate: different asset: price 370 vs ~7.04 (CoinGecko's price)",
+    "Bybit: different asset: price 364.1 vs ~7.04 (CoinGecko's price)"
+   ],
    "venueCheck": {
-    "at": "2026-12-01 04:02 UTC",
+    "at": "2026-12-02 11:55 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -467,7 +426,39 @@
     "unreachable": []
    },
    "call": "SKIP",
-   "why": "only Bybit has a perp, and the server can't get Bybit's candles to run the rules (Bybit refuses GitHub's servers), so no call; check it by hand if you want it",
+   "why": "can't short it: no Binance perp, and Bitget / Gate / Bybit's ADI is a different asset (price doesn't match); no other allowed exchange lists the real token (all 7 checked 2026-12-02 11:55 UTC)",
+   "practice": null
+  },
+  {
+   "token": "KNTQ",
+   "name": "Kinetiq",
+   "unlockDate": "2026-12-27",
+   "entryDate": "2026-12-20",
+   "coverDate": "2027-01-10",
+   "pctCirculating": null,
+   "firstInsider": true,
+   "setup": "First insider unlock",
+   "recipients": "Core contributors (23.5% of supply) and investors (7.5%), first monthly tranche after the one-year cliff.",
+   "confidence": "confirmed",
+   "source": "https://tokenomist.ai/kinetiq/unlock-events",
+   "where": [],
+   "alsoListed": [],
+   "venueNotes": [],
+   "venueCheck": {
+    "at": "2026-12-02 11:55 UTC",
+    "reached": [
+     "Binance (data files)",
+     "OKX",
+     "Bitget",
+     "Gate",
+     "Hyperliquid",
+     "KuCoin",
+     "Bybit (via CoinGecko)"
+    ],
+    "unreachable": []
+   },
+   "call": "SKIP",
+   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-02 11:55 UTC; MEXC is never used)",
    "practice": null
   }
  ],
@@ -783,14 +774,16 @@
      "-7": 0.1555,
      "-3": 0.1248
     },
-    "exits": {},
-    "lastClose": 0.0956,
-    "asOf": "2026-11-29",
+    "exits": {
+     "1": 0.1037
+    },
+    "lastClose": 0.1078,
+    "asOf": "2026-12-01",
     "shadowPartial": {
-     "status": "open",
+     "status": "closed",
      "pct": 36.4,
-     "why": "60% taken at target, 40% trailing",
-     "day": 0
+     "why": "target + trailing stop",
+     "day": 1
     }
    }
   },
@@ -829,10 +822,10 @@
    "calledAt": "2026-11-26T09:44:05Z",
    "lateCall": true,
    "result": {
-    "status": "open",
-    "lastClose": 0.0956,
-    "openPct": 34.5,
-    "asOf": "2026-11-29"
+    "status": "closed",
+    "R": 2.74,
+    "exit": "target",
+    "exitDay": -1
    },
    "practice": {
     "entries": {
@@ -840,16 +833,57 @@
      "-7": 0.1459,
      "-3": 0.1278
     },
-    "exits": {},
-    "lastClose": 0.0956,
-    "asOf": "2026-11-29",
+    "exits": {
+     "1": 0.1078
+    },
+    "lastClose": 0.1078,
+    "asOf": "2026-12-01",
     "shadowPartial": {
-     "status": "open",
+     "status": "closed",
      "pct": 34.8,
-     "why": "60% taken at target, 40% trailing",
-     "day": -1
+     "why": "target + trailing stop",
+     "day": 0
     }
    }
+  },
+  {
+   "token": "ADI",
+   "name": "ADI (ADI Chain)",
+   "unlockDate": "2026-12-09",
+   "entryDate": "2026-12-02",
+   "coverDate": "2026-12-23",
+   "pctCirculating": 11.75,
+   "firstInsider": true,
+   "setup": "First insider unlock",
+   "recipients": "End of the 12-month cliff (TGE 9 Dec 2025) for private investors, team and partnerships (first monthly instalment of 72-month linear vesting each), plus the ongoing monthly Community Fund and Treasury Reserve releases.",
+   "confidence": "confirmed",
+   "source": "https://app.tokenomics.com/tokenomics/adi-chain/unlocks",
+   "where": [],
+   "alsoListed": [],
+   "venueNotes": [
+    "Bitget: different asset: price 368.8 vs ~7.04 (CoinGecko's price)",
+    "Gate: different asset: price 370 vs ~7.04 (CoinGecko's price)",
+    "Bybit: different asset: price 364.1 vs ~7.04 (CoinGecko's price)"
+   ],
+   "venueCheck": {
+    "at": "2026-12-02 11:55 UTC",
+    "reached": [
+     "Binance (data files)",
+     "OKX",
+     "Bitget",
+     "Gate",
+     "Hyperliquid",
+     "KuCoin",
+     "Bybit (via CoinGecko)"
+    ],
+    "unreachable": []
+   },
+   "call": "SKIP",
+   "why": "can't short it: no Binance perp, and Bitget / Gate / Bybit's ADI is a different asset (price doesn't match); no other allowed exchange lists the real token (all 7 checked 2026-12-02 11:55 UTC)",
+   "rules": "v5",
+   "calledAt": "2026-12-02T11:55:54Z",
+   "lateCall": false,
+   "practice": null
   }
  ]
 }

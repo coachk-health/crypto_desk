@@ -830,6 +830,47 @@
    "skipReason": "not logged before its entry day, so not counted"
   },
   {
+   "id": "EVAA-2026-12-03",
+   "token": "EVAA",
+   "name": "EVAA Protocol",
+   "coingeckoId": null,
+   "unlockDate": "2026-12-03",
+   "checkDate": "2026-11-25",
+   "entryDate": "2026-11-26",
+   "coverDate": "2026-12-17",
+   "rules": [
+    "big"
+   ],
+   "setup": "B",
+   "history": [
+    {
+     "at": "2026-12-02T11:54:12+00:00",
+     "event": "check day: missed (not logged before its entry day, so not counted)"
+    }
+   ],
+   "decision": {
+    "confidence": 58,
+    "pctCirculating": 10.6,
+    "investorsShare": null,
+    "firstInsiderUnlock": false,
+    "usdM": 27.6,
+    "amount": "~1.89M EVAA",
+    "frozenAt": "2026-12-02T11:54:12+00:00"
+   },
+   "plan": {
+    "stop": 12,
+    "target": 35,
+    "cover": 14,
+    "zone": 1.0,
+    "rr": 2.92,
+    "riskPct": 12.66,
+    "pumpPct": 30.0,
+    "fromSignals": "2026-12-01T19:00:24Z"
+   },
+   "status": "missed",
+   "skipReason": "not logged before its entry day, so not counted"
+  },
+  {
    "id": "ADI-2026-12-09",
    "token": "ADI",
    "name": "ADI (ADI Chain)",
@@ -888,6 +929,10 @@
     {
      "at": "2026-12-01T04:00:35+00:00",
      "event": "check day: called"
+    },
+    {
+     "at": "2026-12-02T11:54:12+00:00",
+     "event": "entry: short at 0.0361363 (coingecko)"
     }
    ],
    "decision": {
@@ -909,7 +954,23 @@
     "pumpPct": 30.0,
     "fromSignals": "2026-11-30T11:26:27Z"
    },
-   "status": "called"
+   "status": "open",
+   "ref": 0.0361363,
+   "refSource": "coingecko",
+   "pump": -24.5,
+   "weekMove": -1.3,
+   "tags": [
+    "size50",
+    "weekFlatUp",
+    "core"
+   ],
+   "levels": {
+    "zoneLow": 0.0361363,
+    "zoneHigh": 0.0364977,
+    "stop": 0.0404727,
+    "target": 0.0234886
+   },
+   "worstAgainst": 0.0
   },
   {
    "id": "JCT-2026-12-10",
@@ -924,8 +985,33 @@
     "big"
    ],
    "setup": "B",
-   "history": [],
-   "status": "watching"
+   "history": [
+    {
+     "at": "2026-12-02T11:54:12+00:00",
+     "event": "check day: skipped (unlock data not confirmed (confidence 49))"
+    }
+   ],
+   "decision": {
+    "confidence": 49,
+    "pctCirculating": 10.58,
+    "investorsShare": 0.224,
+    "firstInsiderUnlock": false,
+    "usdM": 1.75,
+    "amount": "1.18B JCT (480.06M + 360.00M + 263.17M + 73.40M)",
+    "frozenAt": "2026-12-02T11:54:12+00:00"
+   },
+   "plan": {
+    "stop": 12,
+    "target": 35,
+    "cover": 14,
+    "zone": 1.0,
+    "rr": 2.92,
+    "riskPct": 12.66,
+    "pumpPct": 30.0,
+    "fromSignals": "2026-12-01T19:00:24Z"
+   },
+   "status": "skipped",
+   "skipReason": "unlock data not confirmed (confidence 49)"
   },
   {
    "id": "CYS-2026-12-11",
@@ -972,6 +1058,22 @@
    "coverDate": "2026-12-28",
    "rules": [
     "big"
+   ],
+   "setup": "B",
+   "history": [],
+   "status": "watching"
+  },
+  {
+   "id": "MAGMA-2026-12-16",
+   "token": "MAGMA",
+   "name": "Magma Finance",
+   "coingeckoId": "magma-finance",
+   "unlockDate": "2026-12-16",
+   "checkDate": "2026-12-08",
+   "entryDate": "2026-12-09",
+   "coverDate": "2026-12-30",
+   "rules": [
+    "first"
    ],
    "setup": "B",
    "history": [],
@@ -1074,15 +1176,15 @@
    "status": "watching"
   }
  ],
- "updatedAt": "2026-12-01T04:00:35Z",
+ "updatedAt": "2026-12-02T11:54:12Z",
  "summary": {
   "closed": 4,
   "won": 2,
   "riskUsd": 100,
   "rTotal": 2.32,
   "totalUsd": 232,
-  "open": 0,
-  "skipped": 4,
+  "open": 1,
+  "skipped": 5,
   "watching": 10,
   "byTag": {
    "strong": {

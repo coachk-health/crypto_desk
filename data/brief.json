@@ -1,97 +1,17 @@
 {
- "made": "2026-12-01 12:09 UTC",
- "day": "2026-12-01",
+ "made": "2026-12-02 11:56 UTC",
+ "day": "2026-12-02",
  "rules": "v5, frozen 25 Nov 2026: only unlocks we can short. Short 25%+ unlocks, or first insider unlocks with open interest down 10%+; skip anything up 30%+ going in. Short the day -7 open, stop 12%, target 35%, out day +14. Short on Binance; if Binance has no perp, on OKX, Bitget, Gate, Hyperliquid or KuCoin (never MEXC), only where the price confirms it's the same token.",
  "shortable": {
-  "checkedAt": "2026-12-01 12:09 UTC",
+  "checkedAt": "2026-12-02 11:55 UTC",
   "counts": {
-   "yes": 72,
-   "no": 8,
-   "unknown": 0
+   "yes": 68,
+   "no": 0,
+   "unknown": 13
   },
-  "no": [
-   {
-    "token": "MBG",
-    "date": "2026-11-22",
-    "notes": []
-   },
-   {
-    "token": "RYO",
-    "date": "2026-11-24",
-    "notes": []
-   },
-   {
-    "token": "TON",
-    "date": "2026-12-06",
-    "notes": []
-   },
-   {
-    "token": "WPAY",
-    "date": "2026-12-08",
-    "notes": []
-   },
-   {
-    "token": "ADI",
-    "date": "2026-12-09",
-    "notes": [
-     "Bitget: different asset: price 351.5 vs ~7.07 (CoinGecko's price)",
-     "Gate: different asset: price 355.9 vs ~7.07 (CoinGecko's price)",
-     "Bybit: different asset: price 356.8 vs ~7.07 (CoinGecko's price)"
-    ]
-   },
-   {
-    "token": "RAIN",
-    "date": "2026-12-10",
-    "notes": []
-   },
-   {
-    "token": "YZY",
-    "date": "2026-12-14",
-    "notes": []
-   },
-   {
-    "token": "KNTQ",
-    "date": "2026-12-27",
-    "notes": []
-   }
-  ]
+  "no": []
  },
  "setups": [
-  {
-   "id": "WET|2026-12-09",
-   "section": "coming",
-   "token": "WET",
-   "name": "HumidiFi",
-   "setup": "Big unlock",
-   "unlockDate": "2026-12-09",
-   "entryDate": "2026-12-02",
-   "coverDate": "2026-12-23",
-   "sizePct": 83.7,
-   "firstInsider": false,
-   "pumpPct": -25.6,
-   "oiChangePct": null,
-   "call": "WATCH",
-   "why": "passes so far",
-   "action": "Decided at the 2 Dec open. Needs: price not up 30%+ since 30 days before the unlock. Now: passes so far.",
-   "entry": null,
-   "stop": null,
-   "target": null,
-   "chart": "https://www.tradingview.com/chart/?symbol=BINANCE:WETUSDT.P",
-   "chartLabel": "Chart on TradingView",
-   "lateCall": false,
-   "venue": "Binance",
-   "where": [
-    "Binance",
-    "OKX",
-    "Bitget",
-    "Gate",
-    "KuCoin",
-    "Bybit"
-   ],
-   "alsoListed": [],
-   "venueNotes": [],
-   "daysToEntry": 1
-  },
   {
    "id": "CYS|2026-12-11",
    "section": "coming",
@@ -103,11 +23,11 @@
    "coverDate": "2026-12-25",
    "sizePct": 18.5,
    "firstInsider": true,
-   "pumpPct": -41.8,
-   "oiChangePct": null,
+   "pumpPct": -43.1,
+   "oiChangePct": -29.3,
    "call": "WATCH",
-   "why": "open interest not available yet",
-   "action": "Decided at the 4 Dec open. Needs: price not up 30%+ since 30 days before the unlock; open interest down 10%+ in the week before entry. Now: open interest not available yet.",
+   "why": "passes so far",
+   "action": "Decided at the 4 Dec open. Needs: price not up 30%+ since 30 days before the unlock; open interest down 10%+ in the week before entry. Now: passes so far.",
    "entry": null,
    "stop": null,
    "target": null,
@@ -124,7 +44,7 @@
    ],
    "alsoListed": [],
    "venueNotes": [],
-   "daysToEntry": 3
+   "daysToEntry": 2
   },
   {
    "id": "US|2026-12-11",
@@ -135,9 +55,9 @@
    "unlockDate": "2026-12-11",
    "entryDate": "2026-12-04",
    "coverDate": "2026-12-25",
-   "sizePct": 46.2,
+   "sizePct": 45.6,
    "firstInsider": true,
-   "pumpPct": -25.7,
+   "pumpPct": -24.0,
    "oiChangePct": null,
    "call": "WATCH",
    "why": "passes so far",
@@ -158,7 +78,7 @@
    ],
    "alsoListed": [],
    "venueNotes": [],
-   "daysToEntry": 3
+   "daysToEntry": 2
   },
   {
    "id": "MAGMA|2026-12-16",
@@ -169,21 +89,22 @@
    "unlockDate": "2026-12-16",
    "entryDate": "2026-12-09",
    "coverDate": "2026-12-30",
-   "sizePct": 12.2,
+   "sizePct": 7.5,
    "firstInsider": true,
-   "pumpPct": -0.3,
+   "pumpPct": -3.2,
    "oiChangePct": null,
    "call": "WATCH",
-   "why": "no open-interest history on Bitget",
-   "action": "Decided at the 9 Dec open. Needs: price not up 30%+ since 30 days before the unlock; open interest down 10%+ in the week before entry. Now: no open-interest history on Bitget.",
+   "why": "open interest not available yet",
+   "action": "Decided at the 9 Dec open. Needs: price not up 30%+ since 30 days before the unlock; open interest down 10%+ in the week before entry. Now: open interest not available yet.",
    "entry": null,
    "stop": null,
    "target": null,
-   "chart": "https://www.tradingview.com/chart/?symbol=BITGET:MAGMAUSDT.P",
+   "chart": "https://www.tradingview.com/chart/?symbol=BINANCE:MAGMAUSDT.P",
    "chartLabel": "Chart on TradingView",
    "lateCall": false,
-   "venue": "Bitget",
+   "venue": "Binance",
    "where": [
+    "Binance",
     "Bitget",
     "Gate",
     "KuCoin",
@@ -191,7 +112,42 @@
    ],
    "alsoListed": [],
    "venueNotes": [],
-   "daysToEntry": 8
+   "daysToEntry": 7
+  },
+  {
+   "id": "LIT|2026-12-27",
+   "section": "coming",
+   "token": "LIT",
+   "name": "Lighter",
+   "setup": "First insider unlock",
+   "unlockDate": "2026-12-27",
+   "entryDate": "2026-12-20",
+   "coverDate": "2027-01-10",
+   "sizePct": 5.6,
+   "firstInsider": true,
+   "pumpPct": 16.4,
+   "oiChangePct": null,
+   "call": "WATCH",
+   "why": "open interest not available yet",
+   "action": "Decided at the 20 Dec open. Needs: price not up 30%+ since 30 days before the unlock; open interest down 10%+ in the week before entry. Now: open interest not available yet.",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "chart": "https://www.tradingview.com/chart/?symbol=OKX:LITUSDT.P",
+   "chartLabel": "Chart on TradingView",
+   "lateCall": false,
+   "venue": "OKX",
+   "where": [
+    "OKX",
+    "Bitget",
+    "Gate",
+    "Hyperliquid",
+    "KuCoin",
+    "Bybit"
+   ],
+   "alsoListed": [],
+   "venueNotes": [],
+   "daysToEntry": 18
   },
   {
    "id": "KITE|2026-11-03",
@@ -379,73 +335,6 @@
    "resultR": 2.74
   },
   {
-   "id": "LIT|2026-12-27",
-   "section": "skipped",
-   "token": "LIT",
-   "name": "Lighter",
-   "setup": "First insider unlock",
-   "unlockDate": "2026-12-27",
-   "entryDate": "2026-12-20",
-   "coverDate": "2027-01-10",
-   "sizePct": 5.6,
-   "firstInsider": true,
-   "pumpPct": null,
-   "oiChangePct": null,
-   "call": "SKIP",
-   "why": "only Bybit has a perp, and the server can't get Bybit's candles to run the rules (Bybit refuses GitHub's servers), so no call; check it by hand if you want it",
-   "action": "Skip: only Bybit has a perp, and the server can't get Bybit's candles to run the rules (Bybit refuses GitHub's servers), so no call; check it by hand if you want it.",
-   "entry": null,
-   "stop": null,
-   "target": null,
-   "chart": "https://www.tradingview.com/chart/?symbol=BINANCE:LITUSDT.P",
-   "chartLabel": "Chart on TradingView",
-   "lateCall": false,
-   "venue": null,
-   "where": [
-    "OKX",
-    "Bitget",
-    "Gate",
-    "Hyperliquid",
-    "KuCoin",
-    "Bybit"
-   ],
-   "alsoListed": [],
-   "venueNotes": [],
-   "daysToEntry": 19
-  },
-  {
-   "id": "ADI|2026-12-09",
-   "section": "cantshort",
-   "token": "ADI",
-   "name": "ADI (ADI Chain)",
-   "setup": "First insider unlock",
-   "unlockDate": "2026-12-09",
-   "entryDate": "2026-12-02",
-   "coverDate": "2026-12-23",
-   "sizePct": 11.8,
-   "firstInsider": true,
-   "pumpPct": null,
-   "oiChangePct": null,
-   "call": "SKIP",
-   "why": "can't short it: no Binance perp, and Bitget / Gate / Bybit's ADI is a different asset (price doesn't match); no other allowed exchange lists the real token (all 7 checked 2026-12-01 12:09 UTC)",
-   "action": "Skip: can't short it: no Binance perp, and Bitget / Gate / Bybit's ADI is a different asset (price doesn't match); no other allowed exchange lists the real token (all 7 checked 2026-12-01 12:09 UTC).",
-   "entry": null,
-   "stop": null,
-   "target": null,
-   "chart": "https://www.tradingview.com/chart/?symbol=BINANCE:ADIUSDT.P",
-   "chartLabel": "Chart on TradingView",
-   "lateCall": false,
-   "venue": null,
-   "where": [],
-   "alsoListed": [],
-   "venueNotes": [
-    "Bitget: different asset: price 351.5 vs ~7.07 (CoinGecko's price)",
-    "Gate: different asset: price 355.9 vs ~7.07 (CoinGecko's price)",
-    "Bybit: different asset: price 356.8 vs ~7.07 (CoinGecko's price)"
-   ],
-   "daysToEntry": 1
-  },
-  {
    "id": "KNTQ|2026-12-27",
    "section": "cantshort",
    "token": "KNTQ",
@@ -459,8 +348,8 @@
    "pumpPct": null,
    "oiChangePct": null,
    "call": "SKIP",
-   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-01 12:09 UTC; MEXC is never used)",
-   "action": "Skip: can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-01 12:09 UTC; MEXC is never used).",
+   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-02 11:56 UTC; MEXC is never used)",
+   "action": "Skip: can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-02 11:56 UTC; MEXC is never used).",
    "entry": null,
    "stop": null,
    "target": null,
@@ -471,7 +360,7 @@
    "where": [],
    "alsoListed": [],
    "venueNotes": [],
-   "daysToEntry": 19
+   "daysToEntry": 18
   }
  ],
  "record": [
@@ -494,6 +383,26 @@
  ],
  "calls": [
   {
+   "token": "ADI",
+   "name": "ADI (ADI Chain)",
+   "setup": "First insider unlock",
+   "unlockDate": "2026-12-09",
+   "entryDate": "2026-12-02",
+   "coverDate": "2026-12-23",
+   "pctCirculating": 11.75,
+   "firstInsider": true,
+   "pump": null,
+   "oiChange": null,
+   "call": "SKIP",
+   "why": "can't short it: no Binance perp, and Bitget / Gate / Bybit's ADI is a different asset (price doesn't match); no other allowed exchange lists the real token (all 7 checked 2026-12-02 11:55 UTC)",
+   "lateCall": false,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "calledAt": "2026-12-02T11:55:54Z",
+   "result": null
+  },
+  {
    "token": "GRVT",
    "name": "Grvt",
    "setup": "Big unlock",
@@ -512,10 +421,10 @@
    "target": 0.094835,
    "calledAt": "2026-11-26T09:44:05Z",
    "result": {
-    "status": "open",
-    "lastClose": 0.0956,
-    "openPct": 34.5,
-    "asOf": "2026-11-29"
+    "status": "closed",
+    "R": 2.74,
+    "exit": "target",
+    "exitDay": -1
    }
   },
   {

@@ -1,22 +1,6 @@
 {
- "generatedAt": "2026-12-01T04:02:33Z",
+ "generatedAt": "2026-12-02T11:56:21Z",
  "pumpChecks": {
-  "MON": {
-   "id": "monad",
-   "rise": -30.7,
-   "to": "2026-11-17",
-   "week": -9.6,
-   "ref": 0.01501,
-   "source": "binance-futures"
-  },
-  "RYO": {
-   "id": "ryo-coin",
-   "rise": -16.5,
-   "to": "2026-11-17",
-   "week": -16.6,
-   "ref": 2.95883,
-   "source": "coingecko"
-  },
   "IRYS": {
    "id": "irys",
    "rise": -61.0,
@@ -31,14 +15,6 @@
    "to": "2026-11-18",
    "week": -56.7,
    "ref": 0.01523,
-   "source": "binance-futures"
-  },
-  "HUMA": {
-   "id": "huma-finance",
-   "rise": -62.8,
-   "to": "2026-11-19",
-   "week": 5.5,
-   "ref": 0.008463,
    "source": "binance-futures"
   },
   "CARDS": {
@@ -57,238 +33,15 @@
    "ref": 0.1459,
    "source": "binance-futures"
   },
-  "ADI": {
-   "id": "adi-token",
-   "rise": -11.9,
-   "to": "2026-12-01",
-   "week": -2.4,
-   "ref": 7.07655,
-   "source": "coingecko"
-  },
-  "WET": {
-   "id": "humidifi",
-   "rise": -27.2,
-   "to": "2026-12-01",
-   "week": -2.6,
-   "ref": 0.0371754,
-   "source": "coingecko"
-  },
-  "JCT": {
-   "id": "janction",
-   "rise": -49.3,
-   "to": "2026-12-01",
-   "week": -8.8,
-   "ref": 0.00143765,
-   "source": "coingecko"
-  },
-  "CYS": {
-   "id": "cysic",
-   "rise": -47.4,
-   "to": "2026-12-01",
-   "week": -22.3,
-   "ref": 0.0464619,
-   "source": "coingecko"
-  },
   "PIEVERSE": {
    "id": "pieverse",
-   "rise": 129.7,
-   "to": "2026-12-01",
-   "week": -9.5,
-   "ref": 3.23609,
-   "source": "coingecko"
-  },
-  "ERA": {
-   "id": "caldera",
-   "rise": -14.2,
-   "to": "2026-12-01",
-   "week": -16.8,
-   "ref": 0.0622031,
+   "rise": 111.9,
+   "to": "2026-12-02",
+   "week": -0.8,
+   "ref": 3.05414,
    "source": "coingecko"
   }
  },
- "context": {
-  "ADI": {
-   "asOf": "2026-12-01",
-   "resistance": [],
-   "support": [],
-   "high": null,
-   "low": null,
-   "ref": 7.07532,
-   "source": "coingecko",
-   "last": {
-    "pre30": -5.1,
-    "pre14": -0.3,
-    "pre7": 0.0,
-    "post7": -8.1,
-    "post14": -8.5,
-    "pumpedInto": false,
-    "after": "flat",
-    "date": "2026-11-09",
-    "basis": "researched",
-    "source": "coingecko",
-    "what": "Community Fund + Treasury Reserves (2 recipients)",
-    "kind": "monthly"
-   }
-  },
-  "WET": {
-   "asOf": "2026-12-01",
-   "resistance": [
-    {
-     "price": 0.04256,
-     "pct": 19.1,
-     "date": "2026-11-18"
-    },
-    {
-     "price": 0.06474,
-     "pct": 81.2,
-     "date": "2026-09-13"
-    }
-   ],
-   "support": [],
-   "high": 0.0806,
-   "low": 0.03389,
-   "ref": 0.03573,
-   "source": "binance-futures WETUSDT",
-   "last": {
-    "pre30": -42.2,
-    "pre14": -28.6,
-    "pre7": -19.8,
-    "post7": 7.0,
-    "post14": 7.1,
-    "pumpedInto": false,
-    "after": "flat",
-    "date": "2026-06-09",
-    "basis": "researched",
-    "source": "binance-futures WETUSDT",
-    "what": "3 allocations (Foundation, Labs, Ecosystem)",
-    "kind": "6-month tranche"
-   }
-  },
-  "JCT": {
-   "asOf": "2026-12-01",
-   "resistance": [
-    {
-     "price": 0.001944,
-     "pct": 21.3,
-     "date": "2026-09-30"
-    },
-    {
-     "price": 0.002013,
-     "pct": 25.6,
-     "date": "2026-09-23"
-    }
-   ],
-   "support": [
-    {
-     "price": 0.00149,
-     "pct": -7.0,
-     "date": "2026-09-29"
-    },
-    {
-     "price": 0.001459,
-     "pct": -9.0,
-     "date": "2026-09-16"
-    }
-   ],
-   "high": 0.021344,
-   "low": 0.001218,
-   "ref": 0.001603,
-   "source": "binance-futures JCTUSDT",
-   "last": {
-    "pre30": 483.8,
-    "pre14": 48.9,
-    "pre7": 123.5,
-    "post7": -79.1,
-    "post14": -85.3,
-    "pumpedInto": true,
-    "after": "dumped",
-    "date": "2026-11-10",
-    "basis": "researched",
-    "source": "binance-futures JCTUSDT",
-    "what": "ecosystem/community, foundation, private investors, advisors",
-    "kind": "cliff (one year after 10 Nov 2025 TGE; first insider release)"
-   }
-  },
-  "CYS": {
-   "asOf": "2026-12-01",
-   "resistance": [
-    {
-     "price": 0.06272,
-     "pct": 33.2,
-     "date": "2026-11-24"
-    },
-    {
-     "price": 0.1264,
-     "pct": 168.5,
-     "date": "2026-10-24"
-    }
-   ],
-   "support": [
-    {
-     "price": 0.03957,
-     "pct": -15.9,
-     "date": "2026-11-23"
-    }
-   ],
-   "high": 1.84,
-   "low": 0.03957,
-   "ref": 0.04707,
-   "source": "binance-futures CYSUSDT",
-   "last": {
-    "pre30": -45.8,
-    "pre14": -33.0,
-    "pre7": -20.9,
-    "post7": -24.2,
-    "post14": -39.2,
-    "pumpedInto": false,
-    "after": "dumped",
-    "date": "2026-11-11",
-    "basis": "researched",
-    "source": "binance-futures CYSUSDT",
-    "what": "1 recipient (ecosystem incentives)",
-    "kind": "monthly"
-   }
-  },
-  "PIEVERSE": {
-   "asOf": "2026-12-01",
-   "resistance": [
-    {
-     "price": 5.3679,
-     "pct": 40.2,
-     "date": "2026-11-22"
-    }
-   ],
-   "support": [
-    {
-     "price": 1.5638,
-     "pct": -59.2,
-     "date": "2026-11-13"
-    },
-    {
-     "price": 1.2509,
-     "pct": -67.3,
-     "date": "2026-10-08"
-    }
-   ],
-   "high": 5.3679,
-   "low": 0.723,
-   "ref": 3.8297,
-   "source": "binance-futures PIEVERSEUSDT",
-   "last": {
-    "pre30": 38.5,
-    "pre14": 63.6,
-    "pre7": 17.5,
-    "post7": 84.1,
-    "post14": 136.3,
-    "pumpedInto": true,
-    "after": "pumped",
-    "date": "2026-11-14",
-    "basis": "researched",
-    "source": "binance-futures PIEVERSEUSDT",
-    "what": "first release after the 12-month lock: team & advisers, investors, foundation, community/ecosystem pools",
-    "kind": "cliff"
-   }
-  }
- },
- "pumpCheckedAt": "2026-12-01T04:02:33Z"
+ "context": {},
+ "pumpCheckedAt": "2026-12-02T11:56:21Z"
 }
