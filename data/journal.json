@@ -3,6 +3,18 @@
  "entries": [
   {
    "date": "2026-12-02",
+   "title": "14:52 desk update: news refresh",
+   "did": "Refreshed public news and calendar. Lead: bitcoin stuck near $60,000 as final SoSoValue data shows a $314.4M outflow from US bitcoin funds on 1 Dec (10th straight day). New story: US OCC to look into World Liberty's USD1 stablecoin after its depeg. Binance hack story updated (six-week return deadline kept). Calendar adds Nasdaq 23-hour trading (Sun 6 Dec) and Nov CPI (Thu 10 Dec). Unlock loop skipped (checked at 04:17 UTC today); scores re-run.",
+   "found": "The 10:52 edition's 'early $63M inflow' on 1 Dec was wrong: final data shows a $314.4M net outflow; corrected. News check: 79 claims, 2 rounds, 1 removed and 3 reworded to match sources.",
+   "decided": "Dropped the Trump Media loan and RLUSD briefs (sources could not be re-opened this run); moved the AI-encryption scare to a brief.",
+   "files": [
+    "data/news.json",
+    "data/unlocks.json",
+    "data/journal.json"
+   ]
+  },
+  {
+   "date": "2026-12-02",
    "title": "10:52 desk update: news refresh and unlock re-check",
    "did": "Refreshed public news: lead is bitcoin back under $60,000 with 10-year yields above 5% and an early $63M inflow to US bitcoin funds on 1 Dec; Binance hack court notices plus a brief withdrawal pause; the Anthropic lattice-cryptography scare fading. Briefs: Strategy 1,195 BTC, Hut 8 lease, Fidelity Hyperliquid trust, Trump Media loan, RLUSD passing USD1, WLFI loan repaid. Ran the unlock loop: 28 rows researched and independently re-checked (5 TON/WPAY/ADI/RAIN/YZY/KNTQ-type can't-short rows skipped), plus a search for new shortable unlocks.",
    "found": "News: 67 claims checked over 3 rounds, 13 removed or reworded (Buffett brief: source could not be opened; Bowman brief: AI-generated source and wrong title; $2.86B recovery figure and 'worst since June 2022' not in cited pages). Price pages were stale, so market prices were not refreshed. Unlocks: new rows EVAA (3 Dec), GF (6 Dec), NEWT (24 Dec); PROVE 5 Dec dropped (trackers disagree on monthly vs six-monthly); SUI candidate matched the existing 1 Dec row. M date disputed (2 vs 12 Dec); SIGN 28 Dec amount disputed (161.1M vs 50M on 15 Dec) so amount cleared. Grade changes: Q and MMT Moderate to High, VANA to High, WET Very high to Not enough data (amount 192.5M vs 256.67M), SIGN High to Not enough data.",
