@@ -2,6 +2,18 @@
  "about": "Running record of what we have done on the desk: every change, test and decision, newest first. Entries are only ever added, never edited or removed. Add one entry per working session (see CLAUDE.md).",
  "entries": [
   {
+   "date": "2026-12-03",
+   "title": "02:52 desk update: news refresh",
+   "did": "Refreshed public news, market snapshot (CoinMarketCap, read 19:58 UTC) and calendar. Lead kept: bitcoin under $60,000 with US spot bitcoin funds on ten straight days of outflows, 10-year yield 5.05% and futures pricing a 9 Dec Fed hike. Binance recovery story updated with CoinDesk's $28M USD1 admin transfer. New third story: Senate committees advance SEC and CFTC nominees (24-0, 23-0). New briefs: ApeCoin bridge exploit, fake USD1 on CTC Chain, whale buying, bitcoin reserve bill. Calendar: past events dropped, Fed statement 2:00pm ET confirmed, Deribit-only options figure. Unlock loop skipped (checked 04:17 UTC 2 Dec); scores re-run.",
+   "found": "News check: 111 claims over 3 rounds, 11 removed. The USD1/OCC/FDIC stablecoin story was dropped because The Block and Decrypt pages could not be re-opened; FBI brief dropped for the same reason; an unsourced Barclays/Commerzbank payroll forecast removed. Corrected: bitcoin price line (CoinDesk 8:09am entry, not 3pm), Yi He paraphrase not a quote, nomination-lapse wording. Previous briefs on Buffett, Kalshi and Binance's firing delay could only be found on an aggregator this run and were not carried over.",
+   "decided": "No cross-venue Friday options figure was available, so the calendar shows Deribit only.",
+   "files": [
+    "data/news.json",
+    "data/unlocks.json",
+    "data/journal.json"
+   ]
+  },
+  {
    "date": "2026-12-02",
    "title": "22:52 desk update: news refresh",
    "did": "Refreshed public news, market snapshot and calendar. Lead: bitcoin holding under $60,000 after ADP came in at +76K (near forecasts) with US spot bitcoin funds on a tenth straight day of outflows. New story: Binance confirmed it has begun recovering frozen hack funds via BitGo (amount not disclosed). USD1/regulator story kept with reworded Dolomite debt line. New briefs: FBI fake-VC warning, Tom Lee Bitmine buy, Warren Buffett's death, Binance executive firing delay. Calendar: ADP actual added, Broadcom confirmed for 9 Dec, Polymarket Fed-hike odds 94.3%. Unlock loop skipped (checked 04:17 UTC today); scores re-run.",
