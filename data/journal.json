@@ -3,6 +3,18 @@
   "entries": [
     {
       "date": "2026-12-02",
+      "title": "06:52 desk update: news refresh",
+      "did": "Refreshed public news: lead now bitcoin near $60,000 as 10-year yields top 5% and bitcoin fund outflows reach nine days; crypto stocks rally (Hut 8, Strategy 8-K, MSCI exit); Binance on-chain court notices to 23,000+ hack wallets. New briefs: Warren Buffett's death, SEC nominees 24-0, Fireblocks trust bank bid. Calendar extended to Wed 9 Dec with factory orders, productivity/trade and Fed pricing from Newsquawk. Unlock loop skipped (checked under 24h ago); score.py re-run.",
+      "found": "69 claims checked over 2 rounds, 4 removed (ether-fund figure and CFTC roundtable brief: sources could not be opened; ether options and the 08:00 UTC Deribit time for 4 Dec: not stated by sources). Price and Fear & Greed sources could not be opened, so the market snapshot was left at its 20:00 UTC 1 Dec reading and labelled as not refreshed.",
+      "decided": "Kept stale market snapshot clearly labelled rather than use unconfirmed prices.",
+      "files": [
+        "data/news.json",
+        "data/unlocks.json",
+        "data/journal.json"
+      ]
+    },
+    {
+      "date": "2026-12-02",
       "title": "02:52 desk update: news refresh",
       "did": "Refreshed news.json: market snapshot from Binance price pages and Alternative.me Fear & Greed (12, Extreme Fear), 3 stories, 6 briefs, 11-row calendar. Unlock verification loop skipped (unlocks checked 15.5h earlier, not the 10:52 run); score.py re-run.",
       "found": "Bitcoin bounced to about $61,000 after its worst month since 2022 while spot BTC funds had a 9th and ETH funds a 10th straight day of outflows; crypto stocks rallied and Hut 8 signed a $7.2B AI lease; WLFI rebounded after World Liberty cleared its Dolomite loan. No outcome found for the 1 Dec stock-perps hearing; Tuesday ETF flows not yet published.",
