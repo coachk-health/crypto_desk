@@ -3,6 +3,18 @@
  "entries": [
   {
    "date": "2026-12-02",
+   "title": "18:52 desk update: news refresh",
+   "did": "Refreshed public news, market snapshot and calendar. Lead: bitcoin slipped back under $60,000 as US spot bitcoin funds saw a tenth straight day of outflows (about $4.2B over the streak, per CoinDesk/SoSoValue). USD1 story widened to the FDIC and Fed stablecoin testimony; Binance hack story updated with CoinDesk's 23,444-address count and the separate 14-day handover deadline. New briefs: Trump Media bitcoin-backed loan, Kalshi NY age limit, AMC letter on tokenized stocks, quantum-safety proposal. Calendar consensus updated from Goldman/Fifth Third calendars (claims 190K, ISM services 54.6, UMich 53.0, payrolls +90K); added Adobe earnings. Unlock loop skipped (checked 04:17 UTC today); scores re-run.",
+   "found": "The previous edition said Binance was seeking 21,543 BTC; sources show that is the combined balance of targeted addresses, so it was dropped. News check: 95 claims, 2 rounds, 1 removed (Fed projections line), 3 reworded to match sources (CoinDesk-traced wallets, Bowman paraphrase, USD1 loan wording).",
+   "decided": "Dropped the Hut 8 and AI-encryption-scare briefs (Hut 8 source could not be re-opened; encryption item replaced by the quantum follow-up). 24h price changes disagree across sources, so the snapshot names them.",
+   "files": [
+    "data/news.json",
+    "data/unlocks.json",
+    "data/journal.json"
+   ]
+  },
+  {
+   "date": "2026-12-02",
    "title": "14:52 desk update: news refresh",
    "did": "Refreshed public news and calendar. Lead: bitcoin stuck near $60,000 as final SoSoValue data shows a $314.4M outflow from US bitcoin funds on 1 Dec (10th straight day). New story: US OCC to look into World Liberty's USD1 stablecoin after its depeg. Binance hack story updated (six-week return deadline kept). Calendar adds Nasdaq 23-hour trading (Sun 6 Dec) and Nov CPI (Thu 10 Dec). Unlock loop skipped (checked at 04:17 UTC today); scores re-run.",
    "found": "The 10:52 edition's 'early $63M inflow' on 1 Dec was wrong: final data shows a $314.4M net outflow; corrected. News check: 79 claims, 2 rounds, 1 removed and 3 reworded to match sources.",
