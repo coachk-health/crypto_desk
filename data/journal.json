@@ -3,6 +3,18 @@
  "entries": [
   {
    "date": "2026-12-02",
+   "title": "22:52 desk update: news refresh",
+   "did": "Refreshed public news, market snapshot and calendar. Lead: bitcoin holding under $60,000 after ADP came in at +76K (near forecasts) with US spot bitcoin funds on a tenth straight day of outflows. New story: Binance confirmed it has begun recovering frozen hack funds via BitGo (amount not disclosed). USD1/regulator story kept with reworded Dolomite debt line. New briefs: FBI fake-VC warning, Tom Lee Bitmine buy, Warren Buffett's death, Binance executive firing delay. Calendar: ADP actual added, Broadcom confirmed for 9 Dec, Polymarket Fed-hike odds 94.3%. Unlock loop skipped (checked 04:17 UTC today); scores re-run.",
+   "found": "Live price pages (CoinGecko, CoinMarketCap, Kraken, CoinCodex) could not be opened or served stale caches this run, so the market snapshot uses bitcoin.com's 14:30 UTC update and says so. News check: 78 claims, 2 rounds, 3 removed (Strategy 1,195 BTC brief and MSCI brief: sources could not be re-opened; unsourced 2:00pm Fed decision time), 4 reworded (USD1 debt line, Nasdaq session title, ADP and UMich consensus attribution).",
+   "decided": "Dropped a CoinShares 2027 price-range brief (a forecast, against house rules). Market snapshot marked as published figures, not live.",
+   "files": [
+    "data/news.json",
+    "data/unlocks.json",
+    "data/journal.json"
+   ]
+  },
+  {
+   "date": "2026-12-02",
    "title": "18:52 desk update: news refresh",
    "did": "Refreshed public news, market snapshot and calendar. Lead: bitcoin slipped back under $60,000 as US spot bitcoin funds saw a tenth straight day of outflows (about $4.2B over the streak, per CoinDesk/SoSoValue). USD1 story widened to the FDIC and Fed stablecoin testimony; Binance hack story updated with CoinDesk's 23,444-address count and the separate 14-day handover deadline. New briefs: Trump Media bitcoin-backed loan, Kalshi NY age limit, AMC letter on tokenized stocks, quantum-safety proposal. Calendar consensus updated from Goldman/Fifth Third calendars (claims 190K, ISM services 54.6, UMich 53.0, payrolls +90K); added Adobe earnings. Unlock loop skipped (checked 04:17 UTC today); scores re-run.",
    "found": "The previous edition said Binance was seeking 21,543 BTC; sources show that is the combined balance of targeted addresses, so it was dropped. News check: 95 claims, 2 rounds, 1 removed (Fed projections line), 3 reworded to match sources (CoinDesk-traced wallets, Bowman paraphrase, USD1 loan wording).",
