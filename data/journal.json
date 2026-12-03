@@ -3,6 +3,18 @@
   "entries": [
     {
       "date": "2026-12-03",
+      "title": "22:52 desk update: news refresh (bitcoin two-year low near $50,800)",
+      "did": "Refreshed public news and calendar. Lead: bitcoin's 24h low was $50,826.97 (TipRanks, 13:59 UTC), then about $52,816 on Binance at 15:12 UTC; over $2.2B liquidated (CoinGlass via Cryptowisser); realized price touched for the first time since March 2023 (Glassnode via The Block). Story 2: crypto stocks fell at the US open (Strategy -17%, Coinbase -12.26%, Circle -11.77%) while Cloudflare and cyber stocks rose. Story 3: officials still have not named what is affected; 14 old addresses (1,449 BTC) moved, none to a known exchange. Briefs: quantum-token rally, He Yi, market cap under $2T, FedWatch half-point odds, SEC nominees, Bowman on stablecoin rules; dropped Binance recovery, court orders, ApeChain, South Korea, Superplanet and USD1 briefs (not rechecked this run). Calendar: added actuals for jobless claims (181,000, lowest since May 1969) and ISM services (55.8); options row now Deribit-only figures from CastleLabs. Unlock loop skipped (checked 04:23 UTC 3 Dec); scores re-run.",
+      "found": "News check: 82 claims over 2 rounds, 7 removed or reworded (realized-price definition, 9:49am timing on stock moves, Unsworth quote, ISM consensus, AlertaChart options figures, Fed quiet-period note, FedWatch attribution of 8%). Market snapshot pages (CoinMarketCap, CoinGecko, alternative.me) could not be opened this run, so only bitcoin's TipRanks figure is in the snapshot and Fear & Greed is marked not read.",
+      "decided": "Kept the crash as lead with updated lows and liquidations; left ETH/SOL snapshot empty rather than reuse stale numbers (the page shows live prices).",
+      "files": [
+        "data/news.json",
+        "data/unlocks.json",
+        "data/journal.json"
+      ]
+    },
+    {
+      "date": "2026-12-03",
       "title": "18:52 desk update: news refresh (bitcoin below $53,000)",
       "did": "Refreshed public news, market snapshot and calendar. New lead: bitcoin fell more than 10% to below $53,000 (low $52,020, under Glassnode's $52,884 realized price) after the NSA/CISA/White House call to speed up post-quantum encryption; over $1.4B of leveraged bets liquidated, about 90% longs (CoinDesk live blog). New story 2: experts say bitcoin's encryption is not broken, while four 2010-era wallets moved 50 BTC each. New story 3: crypto stocks sank (Strategy -15%, Coinbase -12.9%) while quantum and cyber stocks rose; Trump Media loan folded in. Binance hack and USD1 moved to briefs; added ETF inflow, court orders by tiny payments, quantum-token rally and South Korea reporting briefs; dropped CryptoQuant, FDIC, AMC, FBI and B2C2 briefs. The 04:35 breaking item is now covered by the lead and was dropped. Calendar: options expiry refreshed (max pain $60,000 per AlertaChart), Nasdaq 23/5 start time added (9pm ET Sun), Fed blackout noted, UMich row dropped (time not sourced). Unlock loop skipped (checked 04:23 UTC 3 Dec); scores re-run.",
       "found": "News check: 123 claims over 2 rounds, 3 removed (unsourced 'no CPI consensus yet', reasoning misattributed to Rob Hamilton, premarket timing on crypto-stock falls). Prices from the CoinMarketCap home page about 12:05 UTC; CoinGecko pages again served stale prices and were not used. Fear & Greed 12 (alternative.me); CoinMarketCap's own index 7.",
