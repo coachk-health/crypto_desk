@@ -40168,6 +40168,58 @@
       "confidence": 30,
       "scoredAt": "2026-11-02T08:14:10Z"
      }
+    },
+    {
+     "date": "2026-12-01",
+     "timeUTC": null,
+     "amountTokens": 14018060,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.546,
+      "investors": 0,
+      "community": 0.027,
+      "ecosystem": 0.28,
+      "other": 0.147
+     },
+     "sources": [
+      {
+       "label": "DropsTab SUI vesting (read 1 Dec 2026): 'Unlock Tomorrow' 14.03M SUI: Early Contributors 7.66M, Community Reserves 3.92M, Mysten Labs Treasury 2.06M, Stake Subsidies 378,060; Early Contributors 64.91% unlocked, final ~May 2030",
+       "url": "https://dropstab.com/coins/sui/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DefiLlama Sui Foundation unlocks (prices as of 21 Nov 2026): 30 Nov 13:00 UTC 2.07M Mysten Labs Treasury cliff; 1 Dec 7.22M Early Contributors",
+       "url": "https://defillama.com/unlocks/sui-foundation",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinMarketCap SUI page (read 1 Dec 2026): price, mcap, 24h volume, supply",
+       "url": "https://coinmarketcap.com/currencies/sui/",
+       "kind": "aggregator",
+       "confirms": []
+      },
+      {
+       "label": "CoinStats (24 Oct 2026): trackers disagree on early-Nov SUI dates/amounts (Tokenomist 13,147,499 Early Contributors 1 Nov; tokenomics.com 22.6M 3 Nov; DefiLlama 2.07M Mysten 31 Oct)",
+       "url": "https://coinstats.app/news/84e248b68df6ee7ce18e6606376eb5e2987df49243bbb4c556ab166295ddea80_207-to-226-million-SUI-three-unlock-trackers-name-three-dates-in-early-November/",
+       "kind": "news",
+       "confirms": []
+      }
+     ],
+     "predicted": {
+      "grade": "Moderate",
+      "points": 1.05,
+      "confidence": 37,
+      "scoredAt": "2026-12-02T20:09:15Z"
+     }
     }
    ],
    "gaps": "coingeckoId was not confirmed from a CoinGecko URL in this session; the likely id is 'sui' (unverified). Dec 2025 and Feb 2026 token counts are unconfirmed. March, June and July 2026 bucket splits were not found. Monthly totals here follow Tokenomist (via PANews/BeInCrypto) and exclude stake subsidies. Max supply comes from Tokenomist and sui.io. 'listed' comes from Tokenomist's listing feed (10 May 2023) and Sui mainnet on 3 May 2023.",
@@ -47398,6 +47450,68 @@
       }
      ],
      "gaps": "Excludes validator block rewards (continuous). tokenomics.com reports a larger monthly total (54.3M for Dec 2026, Community 33%) because it also counts emissions I could not reconcile; the docs-derived 44.26M is used. 'Purchasers and Advisors' is one pool in the docs and is counted wholly as investors (advisor share not separable). Day-of-month: docs give months only; tokenomics.com and Tokenomist use the 1st, DefiLlama's cached page showed 'Jul 2, 2026 4:00 PM GMT'. Time of day not published."
+    },
+    {
+     "date": "2026-12-01",
+     "timeUTC": null,
+     "amountTokens": 54309896,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.242,
+      "investors": 0.172,
+      "community": 0.334,
+      "ecosystem": 0.253,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com ZetaChain unlocks (read 1 Dec 2026): 1 Dec 2026, 54,309,896 ZETA; Community 33.4%, Foundation 25.3%, Insiders 24.2%, Private Investors 17.2%; last unlock 1 Nov; TGE 1 Feb 2024; final vesting 1 Feb 2028",
+       "url": "https://app.tokenomics.com/tokenomics/zetachain/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DropsTab ZetaChain vesting (read 1 Dec 2026): page has rolled to the next (~1 Jan 2027) tranche, 47.80M (Core Contributors 15.40M, Protocol Treasury 12.49M, Purchasers & Advisors 10.95M, Ecosystem 5.25M, User Growth 2.63M, Liquidity 1.09M); Core and Purchasers 96.74% unlocked, 31 days left",
+       "url": "https://dropstab.com/coins/zetachain/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "DefiLlama ZetaChain unlocks: only shows a stale 2 Jul 2026 16:00 UTC tranche (Core 13.13M, Treasury 12.83M, Purchasers & Advisors 9.33M, Ecosystem 5.25M, User Growth 2.63M, Liquidity 1.09M)",
+       "url": "https://defillama.com/unlocks/zetachain",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "RootData news (5 Nov 2026): Solana migration 9 Dec; investor and core contributor tokens fully unlocked by 1 Jan 2027; foundation will not sell newly unlocked ZETA it holds in 2027",
+       "url": "https://www.rootdata.com/news/816343",
+       "kind": "news",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinMarketCap ZETA page (read 1 Dec 2026): price, mcap, volume, supply",
+       "url": "https://coinmarketcap.com/currencies/zetachain",
+       "kind": "aggregator",
+       "confirms": []
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 2.86,
+      "confidence": 37,
+      "scoredAt": "2026-12-02T20:09:15Z"
+     }
     }
    ],
    "continuous": {
