@@ -3,6 +3,18 @@
  "entries": [
   {
    "date": "2026-12-03",
+   "title": "10:52 desk update: news refresh and unlock verification loop",
+   "did": "Refreshed news (CoinMarketCap prices read about 03:53 UTC; Fear & Greed 12 on alternative.me, 11 on CoinMarketCap's index). Lead kept: bitcoin under $60,000 in a 12-session range, ten-day ETF outflow streak ($4.18B) near CoinDesk's $4.4B June record, Fed hike priced about 95% (Polymarket) / 94% (Kalshi). Binance story updated with Teng's apology and the half-full SAFU fund. New third story: NSA post-quantum guidance. Kalshi lawsuit moved to a brief; new brief on Superplanet's Nasdaq debut; dropped the Binance-executive and 'whales buying' briefs (the latter not supported by new data). Ran the daily unlock loop: 32 rows researched in 6 batches plus a new-unlock search, then 35 rows re-checked by 4 independent agents.",
+   "found": "News check: 91 claims over 2 rounds, 6 removed (Crypto Economy's $4.37B record figure: page blocked; 'US arm' wording; GameStop 'holds bitcoin'; Fed 'new projections', target range and blackout notes: not on cited pages), Fear & Greed corrected 13 to 12. Unlock re-check: 8 confirmed, 25 partial, 2 contradicted (BR amount includes team tokens per two trackers; SIGN 28 Dec insider tranche moved to 15 Jan 2027 per RootData and CMC). 7 can't-short rows skipped (GF, TON, WPAY, ADI, RAIN, YZY, KNTQ). New perp-backed rows added: SENT 22 Dec, BLESS 23 Dec, BTW 2 Jan 2027 (~101.6M BTW). Rejected STABLE 8 Dec (insider release moved to Dec 2027), L1X and RYO (no perps), ASTER, MORPHO, TRUMP, AVAX (no discrete cliff). Tracker date conflicts flagged for HYPE (6 vs 29 Dec) and TON (6 vs 26 Dec). Grade changes: EVAA Low to Unverified, LA Good to Low, BR Good to Unverified, SOSO Good to Low, CRO Unverified to Low, AKE Low to Good.",
+   "decided": "Removed the SIGN 28 Dec row as a rescheduled (relocked) tranche, per the phantom-unlock rule. Web search budget ran out before the re-check agents could search independently, so re-checks rest on each row's cited pages.",
+   "files": [
+    "data/news.json",
+    "data/unlocks.json",
+    "data/journal.json"
+   ]
+  },
+  {
+   "date": "2026-12-03",
    "title": "06:52 desk update: news refresh",
    "did": "Refreshed public news, market snapshot (Blockchain.com price pages, read about 00:15 UTC; CoinMarketCap and Alternative.me could not be opened this run) and calendar. Lead kept: bitcoin under $60,000, ten-day ETF outflow streak ($4.18B, near the $4.37B record), 10-year yield 5.05%, Fed hike odds now shown from both CME FedWatch (89%, via TMGM) and Polymarket (about 94%). Binance story updated with the 23,444-address court-order service and the OCC's plan to look into USD1. New third story: California sues Kalshi. SEC/CFTC nominees moved to a brief; new briefs on Bowman's stablecoin-rule warning, Alpaca's FINRA approval and Binance's executive-firing delay. Unlock loop skipped (checked 04:17 UTC 2 Dec); scores re-run.",
    "found": "News check: 63 claims over 2 rounds, 3 removed (Trump Media brief: page could not be opened; average hourly earnings consensus and UMich 53.1 consensus: not in any opened source). Jobless-claims consensus now 188K (Investing.com) vs 193K (CoinDesk); ISM services 54.5 in both. The 2 Dec ETF flow figure was not yet published in any source that could be opened, so the streak is stated as ten days as of 1 Dec. Fear & Greed shown as CoinDesk's cited 11, with its date, since the index page was blocked.",
