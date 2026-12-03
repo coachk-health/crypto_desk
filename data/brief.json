@@ -1,9 +1,9 @@
 {
- "made": "2026-12-03 16:00 UTC",
- "day": "2026-12-03",
+ "made": "2026-12-03 22:18 UTC",
+ "day": "2026-12-04",
  "rules": "v5, frozen 25 Nov 2026: only unlocks we can short. Short 25%+ unlocks, or first insider unlocks with open interest down 10%+; skip anything up 30%+ going in. Short the day -7 open, stop 12%, target 35%, out day +14. Short on Binance; if Binance has no perp, on OKX, Bitget, Gate, Hyperliquid or KuCoin (never MEXC), only where the price confirms it's the same token.",
  "shortable": {
-  "checkedAt": "2026-12-03 16:00 UTC",
+  "checkedAt": "2026-12-03 22:18 UTC",
   "counts": {
    "yes": 74,
    "no": 9,
@@ -39,9 +39,9 @@
     "token": "ADI",
     "date": "2026-12-09",
     "notes": [
-     "Bitget: different asset: price 351.4 vs ~7 (CoinGecko's price)",
-     "Gate: different asset: price 350.3 vs ~7 (CoinGecko's price)",
-     "Bybit: different asset: price 355.5 vs ~7 (CoinGecko's price)"
+     "Bitget: different asset: price 351.4 vs ~7.02 (CoinGecko's price)",
+     "Gate: different asset: price 350.3 vs ~7.02 (CoinGecko's price)",
+     "Bybit: different asset: price 365.4 vs ~7.02 (CoinGecko's price)"
     ]
    },
    {
@@ -63,42 +63,8 @@
  },
  "setups": [
   {
-   "id": "CYS|2026-12-11",
-   "section": "coming",
-   "token": "CYS",
-   "name": "Cysic",
-   "setup": "First insider unlock",
-   "unlockDate": "2026-12-11",
-   "entryDate": "2026-12-04",
-   "coverDate": "2026-12-25",
-   "sizePct": 18.5,
-   "firstInsider": true,
-   "pumpPct": -42.1,
-   "oiChangePct": 1.2,
-   "call": "WATCH",
-   "why": "open interest +1% (needs to fall 10%+)",
-   "action": "Decided at the 4 Dec open. Needs: price not up 30%+ since 30 days before the unlock; open interest down 10%+ in the week before entry. Now: open interest +1% (needs to fall 10%+).",
-   "entry": null,
-   "stop": null,
-   "target": null,
-   "chart": "https://www.tradingview.com/chart/?symbol=BINANCE:CYSUSDT.P",
-   "chartLabel": "Chart on TradingView",
-   "lateCall": false,
-   "venue": "Binance",
-   "where": [
-    "Binance",
-    "Bitget",
-    "Gate",
-    "KuCoin",
-    "Bybit"
-   ],
-   "alsoListed": [],
-   "venueNotes": [],
-   "daysToEntry": 1
-  },
-  {
    "id": "US|2026-12-11",
-   "section": "coming",
+   "section": "today",
    "token": "US",
    "name": "Talus",
    "setup": "Big unlock",
@@ -109,9 +75,9 @@
    "firstInsider": true,
    "pumpPct": -26.0,
    "oiChangePct": null,
-   "call": "WATCH",
-   "why": "passes so far",
-   "action": "Decided at the 4 Dec open. Needs: price not up 30%+ since 30 days before the unlock. Now: passes so far.",
+   "call": "TAKE",
+   "why": "passes every rule",
+   "action": "Short at the 00:00 UTC open (07:00 Bangkok) today. Stop 12% above the entry, target 35% below, out by 25 Dec.",
    "entry": null,
    "stop": null,
    "target": null,
@@ -128,7 +94,7 @@
    ],
    "alsoListed": [],
    "venueNotes": [],
-   "daysToEntry": 1
+   "daysToEntry": 0
   },
   {
    "id": "MAGMA|2026-12-16",
@@ -162,7 +128,7 @@
    ],
    "alsoListed": [],
    "venueNotes": [],
-   "daysToEntry": 6
+   "daysToEntry": 5
   },
   {
    "id": "LIT|2026-12-27",
@@ -197,7 +163,7 @@
    ],
    "alsoListed": [],
    "venueNotes": [],
-   "daysToEntry": 17
+   "daysToEntry": 16
   },
   {
    "id": "KITE|2026-11-03",
@@ -385,6 +351,40 @@
    "resultR": 2.74
   },
   {
+   "id": "CYS|2026-12-11",
+   "section": "skipped",
+   "token": "CYS",
+   "name": "Cysic",
+   "setup": "First insider unlock",
+   "unlockDate": "2026-12-11",
+   "entryDate": "2026-12-04",
+   "coverDate": "2026-12-25",
+   "sizePct": 18.5,
+   "firstInsider": true,
+   "pumpPct": -42.1,
+   "oiChangePct": 1.2,
+   "call": "SKIP",
+   "why": "open interest +1% (needs to fall 10%+)",
+   "action": "Skip: open interest +1% (needs to fall 10%+).",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "chart": "https://www.tradingview.com/chart/?symbol=BINANCE:CYSUSDT.P",
+   "chartLabel": "Chart on TradingView",
+   "lateCall": false,
+   "venue": "Binance",
+   "where": [
+    "Binance",
+    "Bitget",
+    "Gate",
+    "KuCoin",
+    "Bybit"
+   ],
+   "alsoListed": [],
+   "venueNotes": [],
+   "daysToEntry": 0
+  },
+  {
    "id": "KNTQ|2026-12-27",
    "section": "cantshort",
    "token": "KNTQ",
@@ -398,8 +398,8 @@
    "pumpPct": null,
    "oiChangePct": null,
    "call": "SKIP",
-   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-03 16:00 UTC; MEXC is never used)",
-   "action": "Skip: can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-03 16:00 UTC; MEXC is never used).",
+   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-03 22:18 UTC; MEXC is never used)",
+   "action": "Skip: can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-03 22:18 UTC; MEXC is never used).",
    "entry": null,
    "stop": null,
    "target": null,
@@ -410,7 +410,7 @@
    "where": [],
    "alsoListed": [],
    "venueNotes": [],
-   "daysToEntry": 17
+   "daysToEntry": 16
   }
  ],
  "record": [
