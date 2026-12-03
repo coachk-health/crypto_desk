@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T11:55:59Z",
+ "generatedAt": "2026-12-03T16:00:26Z",
  "rules": {
   "version": "v5",
   "frozenOn": "2026-11-25",
@@ -114,8 +114,8 @@
      "3": 0.01018,
      "7": 0.00861
     },
-    "lastClose": 0.00861,
-    "asOf": "2026-12-01",
+    "lastClose": 0.00904,
+    "asOf": "2026-12-02",
     "shadowPartial": {
      "status": "closed",
      "pct": 34.4,
@@ -152,10 +152,11 @@
     },
     "exits": {
      "1": 0.01588,
-     "3": 0.01451
+     "3": 0.01451,
+     "7": 0.01422
     },
-    "lastClose": 0.01437,
-    "asOf": "2026-12-01",
+    "lastClose": 0.01422,
+    "asOf": "2026-12-02",
     "shadowPartial": {
      "status": "closed",
      "pct": -12.6,
@@ -208,8 +209,8 @@
      "1": 0.006914,
      "3": 0.006277
     },
-    "lastClose": 0.006537,
-    "asOf": "2026-12-01",
+    "lastClose": 0.006312,
+    "asOf": "2026-12-02",
     "shadowPartial": {
      "status": "closed",
      "pct": -12.6,
@@ -259,8 +260,8 @@
     "exits": {
      "1": 0.1078
     },
-    "lastClose": 0.1078,
-    "asOf": "2026-12-01",
+    "lastClose": 0.1079,
+    "asOf": "2026-12-02",
     "shadowPartial": {
      "status": "closed",
      "pct": 34.8,
@@ -278,7 +279,7 @@
    "pctCirculating": 18.49,
    "firstInsider": true,
    "setup": "First insider unlock",
-   "recipients": "End of the 12-month cliffs from the 11 Dec 2025 TGE: first monthly slice for seed/pre-A investors (19.68M), core contributors (3.36M) and the foundation treasury (3.33M), plus the routine ecosystem-incentive slice (3.35M).",
+   "recipients": "End of the 12-month cliffs from the 11 Dec 2025 TGE: first monthly slice for seed/pre-Series A investors (~19.7M), core contributors (~3.4M) and the foundation treasury (~3.3M), plus the routine ecosystem-incentive slice (~3.4M).",
    "confidence": "confirmed",
    "source": "https://app.tokenomics.com/tokenomics/cysic/unlocks",
    "where": [
@@ -292,12 +293,12 @@
    "venueNotes": [],
    "venue": "binance",
    "symbol": "CYSUSDT",
-   "pump": -43.1,
-   "pumpTo": "2026-12-01",
-   "oiChange": -29.3,
-   "oiTo": "2026-12-01",
+   "pump": -42.1,
+   "pumpTo": "2026-12-02",
+   "oiChange": 1.2,
+   "oiTo": "2026-12-02",
    "call": "WATCH",
-   "why": "passes so far",
+   "why": "open interest +1% (needs to fall 10%+)",
    "practice": null
   },
   {
@@ -323,8 +324,8 @@
    "venueNotes": [],
    "venue": "binance",
    "symbol": "USUSDT",
-   "pump": -24.0,
-   "pumpTo": "2026-12-01",
+   "pump": -26.0,
+   "pumpTo": "2026-12-02",
    "call": "WATCH",
    "why": "passes so far",
    "practice": null
@@ -352,13 +353,20 @@
    "venueNotes": [],
    "venue": "binance",
    "symbol": "MAGMAUSDT",
-   "pump": -3.2,
-   "pumpTo": "2026-12-01",
+   "pump": -4.1,
+   "pumpTo": "2026-12-02",
    "oiChange": null,
    "oiTo": null,
    "call": "WATCH",
    "why": "open interest not available yet",
-   "practice": null
+   "practice": {
+    "entries": {
+     "-14": 0.2524
+    },
+    "exits": {},
+    "lastClose": 0.25402,
+    "asOf": "2026-12-02"
+   }
   },
   {
    "token": "LIT",
@@ -371,7 +379,7 @@
    "setup": "First insider unlock",
    "recipients": "Team (260M, 26%) and investors (240M, 24%), linear over three years after a one-year lock; no lump.",
    "confidence": "confirmed",
-   "source": "https://www.tokenomist.ai/research/lighter-lit-tokenomics-robinhood-hype-a-real-burn-and-the-december-2026-cliff-2",
+   "source": "https://threadreaderapp.com/thread/2005862682608472263.html",
    "where": [
     "OKX",
     "Bitget",
@@ -385,8 +393,8 @@
    "venue": "okx",
    "tradeLink": "https://www.okx.com/trade-swap/lit-usdt-swap",
    "symbol": "LIT-USDT-SWAP",
-   "pump": 16.4,
-   "pumpTo": "2026-12-01",
+   "pump": 16.0,
+   "pumpTo": "2026-12-02",
    "oiChange": null,
    "oiTo": null,
    "call": "WATCH",
@@ -408,12 +416,12 @@
    "where": [],
    "alsoListed": [],
    "venueNotes": [
-    "Bitget: different asset: price 368.8 vs ~7.04 (CoinGecko's price)",
-    "Gate: different asset: price 370 vs ~7.04 (CoinGecko's price)",
-    "Bybit: different asset: price 364.1 vs ~7.04 (CoinGecko's price)"
+    "Bitget: different asset: price 351.4 vs ~7 (CoinGecko's price)",
+    "Gate: different asset: price 350.3 vs ~7 (CoinGecko's price)",
+    "Bybit: different asset: price 355.5 vs ~7 (CoinGecko's price)"
    ],
    "venueCheck": {
-    "at": "2026-12-02 11:55 UTC",
+    "at": "2026-12-03 16:00 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -427,6 +435,7 @@
    },
    "call": "SKIP",
    "why": "can't short it: no Binance perp, and Bitget / Gate / Bybit's ADI is a different asset (price doesn't match); no other allowed exchange lists the real token (all 7 checked 2026-12-02 11:55 UTC)",
+   "lateCall": false,
    "practice": null
   },
   {
@@ -445,7 +454,7 @@
    "alsoListed": [],
    "venueNotes": [],
    "venueCheck": {
-    "at": "2026-12-02 11:55 UTC",
+    "at": "2026-12-03 16:00 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -458,7 +467,7 @@
     "unreachable": []
    },
    "call": "SKIP",
-   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-02 11:55 UTC; MEXC is never used)",
+   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-03 16:00 UTC; MEXC is never used)",
    "practice": null
   }
  ],

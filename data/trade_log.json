@@ -970,7 +970,13 @@
     "stop": 0.0404727,
     "target": 0.0234886
    },
-   "worstAgainst": 0.0
+   "worstAgainst": 2.17,
+   "mark": {
+    "date": "2026-12-02",
+    "price": 0.03615991,
+    "pnl": -0.2,
+    "r": -0.02
+   }
   },
   {
    "id": "JCT-2026-12-10",
@@ -1027,8 +1033,33 @@
     "first"
    ],
    "setup": "A",
-   "history": [],
-   "status": "watching"
+   "history": [
+    {
+     "at": "2026-12-03T15:58:24+00:00",
+     "event": "check day: skipped (unlock data not confirmed (confidence 46))"
+    }
+   ],
+   "decision": {
+    "confidence": 46,
+    "pctCirculating": 18.49,
+    "investorsShare": 0.662,
+    "firstInsiderUnlock": true,
+    "usdM": 1.39,
+    "amount": "29.73M CYS",
+    "frozenAt": "2026-12-03T15:58:24+00:00"
+   },
+   "plan": {
+    "stop": 12,
+    "target": 35,
+    "cover": 14,
+    "zone": 1.0,
+    "rr": 2.92,
+    "riskPct": 12.66,
+    "pumpPct": 30.0,
+    "fromSignals": "2026-12-03T00:08:05Z"
+   },
+   "status": "skipped",
+   "skipReason": "unlock data not confirmed (confidence 46)"
   },
   {
    "id": "US-2026-12-11",
@@ -1044,8 +1075,32 @@
     "first"
    ],
    "setup": "A",
-   "history": [],
-   "status": "watching"
+   "history": [
+    {
+     "at": "2026-12-03T15:58:24+00:00",
+     "event": "check day: called"
+    }
+   ],
+   "decision": {
+    "confidence": 62,
+    "pctCirculating": 45.6,
+    "investorsShare": 0.515,
+    "firstInsiderUnlock": true,
+    "usdM": 3.94,
+    "amount": "1.33B US",
+    "frozenAt": "2026-12-03T15:58:24+00:00"
+   },
+   "plan": {
+    "stop": 12,
+    "target": 35,
+    "cover": 14,
+    "zone": 1.0,
+    "rr": 2.92,
+    "riskPct": 12.66,
+    "pumpPct": 30.0,
+    "fromSignals": "2026-12-03T00:08:05Z"
+   },
+   "status": "called"
   },
   {
    "id": "PIEVERSE-2026-12-14",
@@ -1088,6 +1143,22 @@
    "checkDate": "2026-12-09",
    "entryDate": "2026-12-10",
    "coverDate": "2026-12-31",
+   "rules": [
+    "big"
+   ],
+   "setup": "B",
+   "history": [],
+   "status": "watching"
+  },
+  {
+   "id": "BLESS-2026-12-23",
+   "token": "BLESS",
+   "name": "Bless Network",
+   "coingeckoId": null,
+   "unlockDate": "2026-12-23",
+   "checkDate": "2026-12-15",
+   "entryDate": "2026-12-16",
+   "coverDate": "2027-01-06",
    "rules": [
     "big"
    ],
@@ -1176,7 +1247,7 @@
    "status": "watching"
   }
  ],
- "updatedAt": "2026-12-02T11:54:12Z",
+ "updatedAt": "2026-12-03T15:58:24Z",
  "summary": {
   "closed": 4,
   "won": 2,
@@ -1184,8 +1255,8 @@
   "rTotal": 2.32,
   "totalUsd": 232,
   "open": 1,
-  "skipped": 5,
-  "watching": 10,
+  "skipped": 6,
+  "watching": 9,
   "byTag": {
    "strong": {
     "closed": 2,

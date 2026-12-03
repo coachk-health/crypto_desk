@@ -1,11 +1,11 @@
 {
- "made": "2026-12-02 18:29 UTC",
+ "made": "2026-12-03 16:00 UTC",
  "day": "2026-12-03",
  "rules": "v5, frozen 25 Nov 2026: only unlocks we can short. Short 25%+ unlocks, or first insider unlocks with open interest down 10%+; skip anything up 30%+ going in. Short the day -7 open, stop 12%, target 35%, out day +14. Short on Binance; if Binance has no perp, on OKX, Bitget, Gate, Hyperliquid or KuCoin (never MEXC), only where the price confirms it's the same token.",
  "shortable": {
-  "checkedAt": "2026-12-02 18:29 UTC",
+  "checkedAt": "2026-12-03 16:00 UTC",
   "counts": {
-   "yes": 72,
+   "yes": 74,
    "no": 9,
    "unknown": 0
   },
@@ -39,9 +39,9 @@
     "token": "ADI",
     "date": "2026-12-09",
     "notes": [
-     "Bitget: different asset: price 368.8 vs ~7 (CoinGecko's price)",
-     "Gate: different asset: price 370 vs ~7 (CoinGecko's price)",
-     "Bybit: different asset: price 360 vs ~7 (CoinGecko's price)"
+     "Bitget: different asset: price 351.4 vs ~7 (CoinGecko's price)",
+     "Gate: different asset: price 350.3 vs ~7 (CoinGecko's price)",
+     "Bybit: different asset: price 355.5 vs ~7 (CoinGecko's price)"
     ]
    },
    {
@@ -73,11 +73,11 @@
    "coverDate": "2026-12-25",
    "sizePct": 18.5,
    "firstInsider": true,
-   "pumpPct": -43.1,
-   "oiChangePct": -29.3,
+   "pumpPct": -42.1,
+   "oiChangePct": 1.2,
    "call": "WATCH",
-   "why": "passes so far",
-   "action": "Decided at the 4 Dec open. Needs: price not up 30%+ since 30 days before the unlock; open interest down 10%+ in the week before entry. Now: passes so far.",
+   "why": "open interest +1% (needs to fall 10%+)",
+   "action": "Decided at the 4 Dec open. Needs: price not up 30%+ since 30 days before the unlock; open interest down 10%+ in the week before entry. Now: open interest +1% (needs to fall 10%+).",
    "entry": null,
    "stop": null,
    "target": null,
@@ -107,7 +107,7 @@
    "coverDate": "2026-12-25",
    "sizePct": 45.6,
    "firstInsider": true,
-   "pumpPct": -24.0,
+   "pumpPct": -26.0,
    "oiChangePct": null,
    "call": "WATCH",
    "why": "passes so far",
@@ -141,7 +141,7 @@
    "coverDate": "2026-12-30",
    "sizePct": 7.5,
    "firstInsider": true,
-   "pumpPct": -3.2,
+   "pumpPct": -4.1,
    "oiChangePct": null,
    "call": "WATCH",
    "why": "open interest not available yet",
@@ -175,7 +175,7 @@
    "coverDate": "2027-01-10",
    "sizePct": 5.6,
    "firstInsider": true,
-   "pumpPct": 16.4,
+   "pumpPct": 16.0,
    "oiChangePct": null,
    "call": "WATCH",
    "why": "open interest not available yet",
@@ -398,8 +398,8 @@
    "pumpPct": null,
    "oiChangePct": null,
    "call": "SKIP",
-   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-02 18:29 UTC; MEXC is never used)",
-   "action": "Skip: can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-02 18:29 UTC; MEXC is never used).",
+   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-03 16:00 UTC; MEXC is never used)",
+   "action": "Skip: can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-03 16:00 UTC; MEXC is never used).",
    "entry": null,
    "stop": null,
    "target": null,
