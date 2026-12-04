@@ -122,6 +122,63 @@
       "confidence": 42,
       "scoredAt": "2026-11-03T08:14:09Z"
      }
+    },
+    {
+     "date": "2026-12-02",
+     "timeUTC": null,
+     "amountTokens": 135410000,
+     "amountHow": "from the live page's researched row",
+     "type": "linear-monthly",
+     "recipientsMix": {
+      "team": 0.369,
+      "investors": 0.277,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0.354
+     },
+     "sources": [
+      {
+       "label": "DropsTab 2Z vesting (read 2 Dec 2026): next unlock 135.41M 2Z labelled 'tomorrow' (no calendar date, countdown at zero); Jump 47.91M, Malbec 29.17M, Institutions 25.00M, Team 20.83M, Contributors 8.33M, Builders 4.17M; 36-month linear after cliff",
+       "url": "https://dropstab.com/coins/double-zero-crypto-coin/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinGabbar (17 Nov 2026): next scheduled release 2 Dec 2026, ~135.4M 2Z, per trackers; ~31.14M weekly linear",
+       "url": "https://www.coingabbar.com/en/what-is-doublezero-2z",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      },
+      {
+       "label": "CryptoTicker (2 Sep 2026) citing DefiLlama: 1.655B cliff on 2 Oct 2026 00:00 UTC by recipient, then ~31.14M/week linear across six buckets",
+       "url": "https://cryptoticker.io/en/doublezero-2z-unlock-dilution/",
+       "kind": "news",
+       "confirms": [
+        "recipients",
+        "amount"
+       ]
+      },
+      {
+       "label": "Blockworks token transparency filing: allocations and holders; Standard Lockup = 4 years from 2 Oct 2025 with 1-year cliff; sale rounds",
+       "url": "https://blockworks.com/token-transparency/filing/doublezero",
+       "kind": "primary",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Moderate",
+      "points": 1.44,
+      "confidence": 54,
+      "scoredAt": "2026-12-04T00:04:19Z"
+     }
     }
    ],
    "gaps": "coingeckoId 'doublezero' comes from Zerion's CoinGecko link; the CoinGecko page itself was not opened (not reachable). Max 10B (DefiLlama, Zerion). Listing: 2Z/USDT went live 2025-10-02 13:00 UTC (Bybit press release).",
@@ -8305,6 +8362,78 @@
       "confidence": 62,
       "scoredAt": "2026-11-03T08:14:09Z"
      }
+    },
+    {
+     "date": "2026-12-02",
+     "timeUTC": "08:00",
+     "amountTokens": 101622256,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.592,
+      "ecosystem": 0.408,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomist Bitway (updated 2 Dec 2026 03:56 UTC): next unlock 2 Dec 2026, 101.63M BTW to Community and Ecosystem, 3.26% of released supply; price $2.32; ~3.11B unlocked",
+       "url": "https://tokenomist.ai/bitway",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "edgeX news (3 Nov 2026): 2 Nov 08:00 UTC release of 101,622,256 BTW from four vesting contracts; next release 2 Dec; ~101.6M monthly to Feb 2027, ~225.2M from Mar 2027",
+       "url": "https://pro.edgex.exchange/en-US/news/article/bitway-unlocks-101-62m-btw-110m",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount",
+        "time"
+       ]
+      },
+      {
+       "label": "CMC AI Bitway updates (1 Dec 2026 10:51 UTC): ~101.6M BTW at 08:00 UTC 2 Dec",
+       "url": "https://coinmarketcap.com/cmc-ai/bitway-btw/latest-updates/",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "time"
+       ]
+      },
+      {
+       "label": "CoinGabbar: allocation and vesting (Community 26.67%, 7.5% TGE + 41-month monthly; Ecosystem 20%, 15% TGE + 41-month monthly; Team 20% and Backers 16.33% 12-month cliff); TGE 2 Mar 2026; funding rounds",
+       "url": "https://www.coingabbar.com/en/what-is-bitway-btw-token-tokenomics-unlock-schedule",
+       "kind": "news",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "Bybit BTW price page (Dec 2 2026, data shows $2.30, mcap $2.29B, 24h vol $53.58M, circ 997.65M)",
+       "url": "https://www.bybit.com/en/price/bitway/",
+       "kind": "aggregator",
+       "confirms": []
+      },
+      {
+       "label": "Cointelegraph BTW price index ($2.30, mcap $2.29B, 24h vol $56.45M, circ 997.65M)",
+       "url": "https://cointelegraph.com/price-indexes/bitway",
+       "kind": "aggregator",
+       "confirms": []
+      }
+     ],
+     "predicted": {
+      "grade": "Very high",
+      "points": 5.39,
+      "confidence": 67,
+      "scoredAt": "2026-12-04T00:04:19Z"
+     }
     }
    ],
    "harvested": true
@@ -14281,6 +14410,60 @@
       "points": -0.5,
       "confidence": 37,
       "scoredAt": "2026-11-03T08:14:09Z"
+     }
+    },
+    {
+     "date": "2026-12-02",
+     "timeUTC": null,
+     "amountTokens": 40625000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 1.0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomist research note: post-restructuring, Foundation 40.625M ENA on the 2nd of each month to Apr 2028; core contributors 93.75M on the 5th to Mar 2028; investor vesting ended with 5 Oct 2026 release; 14 seller wallets bought out OTC",
+       "url": "https://tokenomist.ai/research/ethena-bought-out-its-sellers-and-deleted-the-investor-unlock-calendar-the-buyback-replacing-it-arms-at-7-5b-usde",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "KuCoin news (2 Feb 2026): ~40.63M ENA unlock around 2 Feb 2026, showing the 40.63M tranche falls on the 2nd (historical cadence, not December)",
+       "url": "https://www.kucoin.com/news/articles/ethena-ena-unlocks-40-63-million-tokens-a-new-test-for-market-supply-and-demand-balance",
+       "kind": "news",
+       "confirms": [
+        "amount"
+       ]
+      },
+      {
+       "label": "KuCoin blog (31 Aug 2026): investor unlocks accelerated to 5 Oct 2026; team keeps original vesting",
+       "url": "https://www.kucoin.com/blog/ethena-ena-tokenomics-buyback-vc-unlocks",
+       "kind": "news",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "Bybit ENA price page (Dec 2 2026, CoinGecko data): $0.1052, mcap $1.42B, 24h vol $218.42M, circ 13.50B, max 15B",
+       "url": "https://www.bybit.com/en-GB/price/ethena/",
+       "kind": "aggregator",
+       "confirms": []
+      }
+     ],
+     "predicted": {
+      "grade": "Low",
+      "points": -0.5,
+      "confidence": 49,
+      "scoredAt": "2026-12-04T00:04:19Z"
      }
     }
    ],
@@ -21611,6 +21794,56 @@
       "confidence": 67,
       "scoredAt": "2026-11-04T04:19:03Z"
      }
+    },
+    {
+     "date": "2026-12-03",
+     "timeUTC": null,
+     "amountTokens": 19477500,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.335,
+      "investors": 0.329,
+      "community": 0.165,
+      "ecosystem": 0.171,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com ICNT unlocks (read 3 Dec 2026): 3 Dec 2026, 19,662,156 ICNT; Private Investors 38.5%, Insiders 37.7%, Community 23.8%; prior unlock 3 Nov 2026; TGE 3 Jul 2025",
+       "url": "https://app.tokenomics.com/tokenomics/impossible-cloud-network/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinGecko ICNT page, 'Upcoming ICNT Unlock' widget (Tokenomist data; read 3 Dec 2026): Node Sale 3.22M, Partner Fund 1.07M, Team 6.53M, DevCo 0.79M, EcoDev Fund 1.46M, Investors 6.41M (= ~19.48M); mcap $70.145M, 24h vol $7.61M, circ 253.006M, max 700M",
+       "url": "https://www.coingecko.com/en/coins/impossible-cloud-network-token",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DropsTab ICNT vesting (read 3 Dec 2026): next unlock 'tomorrow' (page likely not refreshed), 15.26M ICNT: Investors 6.02M, Team 1 5.32M, Ecosystem Dev 1.46M, Partners 1.07M, DevCo 0.79M, Team 2 0.61M; 119M not tracked",
+       "url": "https://dropstab.com/uk/coins/impossible-cloud-network/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 4.08,
+      "confidence": 49,
+      "scoredAt": "2026-12-04T00:04:19Z"
+     }
     }
    ],
    "harvested": true
@@ -26419,6 +26652,70 @@
       "points": 5.32,
       "confidence": 54,
       "scoredAt": "2026-11-02T08:14:10Z"
+     }
+    },
+    {
+     "date": "2026-12-02",
+     "timeUTC": null,
+     "amountTokens": 56111112,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.136,
+      "investors": 0.223,
+      "community": 0.433,
+      "ecosystem": 0.208,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "KuCoin flash (29 Aug 2026): 2 Sep 02:46 UTC per DefiLlama, 56,111,112 M, Community 24,305,556 / Investors 12,500,000 / Foundation 11,666,667 / Team 7,638,889; release time drifts ~10.5h earlier each month (block-based)",
+       "url": "https://www.kucoin.com/news/flash/memecore-unlocks-56m-m-tokens-on-september-2-2026",
+       "kind": "news",
+       "confirms": [
+        "amount",
+        "recipients",
+        "time"
+       ]
+      },
+      {
+       "label": "Bitrue (1 Oct 2026): 2 Oct 2026 13:15 UTC, ~56.11M M, same four-way split",
+       "url": "https://www.bitrue.com/blog/memecore-token-unlock",
+       "kind": "news",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist MemeCore unlock events (updated 2 Dec 2026 03:57 UTC): next unlock 12 Dec 2026, 56.11M M to Community, Investors, Foundation, Core Contributors; schedule v1 published 17 Nov 2026",
+       "url": "https://tokenomist.ai/memecore/unlock-events",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinMarketCap MemeCore (read 2 Dec 2026): $0.7301, mcap $1.68B, 24h vol $2.51M, circ 2,304,189,288, max 10B",
+       "url": "https://coinmarketcap.com/currencies/memecore/m/usd/",
+       "kind": "aggregator",
+       "confirms": []
+      },
+      {
+       "label": "CoinDesk crypto week-ahead (30 Nov 2026, prior pass; blocked this pass): 'Dec. 2: Memecore to unlock 2.44% of circulating supply worth $41.95M'",
+       "url": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
+       "kind": "news",
+       "confirms": [
+        "date"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Very high",
+      "points": 5.82,
+      "confidence": 30,
+      "scoredAt": "2026-12-04T00:04:19Z"
      }
     }
    ],
@@ -33942,6 +34239,55 @@
       "confidence": 50,
       "scoredAt": "2026-11-03T08:14:09Z"
      }
+    },
+    {
+     "date": "2026-12-02",
+     "timeUTC": null,
+     "amountTokens": 225666389,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.185,
+      "investors": 0.203,
+      "community": 0.369,
+      "ecosystem": 0.243,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Quack AI unlocks (read 2 Dec 2026): 2 Dec 2026, 225,666,389 Q; Community group 52.6%, Private Investors 20.3%, Insiders 18.5%, Foundation 8.6%; last unlock 2 Nov 2026; vesting table (Marketing 5-month linear)",
+       "url": "https://app.tokenomics.com/tokenomics/quack-ai/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DropsTab Q vesting (read 2 Dec 2026): next unlock 241.28M Q (no date; countdown zero, rows say 31 days); Community 81.08M, Investors & Advisors 44.00M, Ecosystem 40.54M, Core Team 40.00M, Treasury 19.43M, Marketing 16.22M; price/mcap/volume",
+       "url": "https://dropstab.com/pl/coins/quack-ai/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Bitrue (1 Sep 2026): vesting terms per bucket (team/investors 12-month cliff + 24-month linear; marketing 5 months); first insider cliff 2 Sep 2026 00:00 UTC+8 per RootData",
+       "url": "https://www.bitrue.com/blog/quack-ai-token-unlock-september-2026",
+       "kind": "news",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 3.82,
+      "confidence": 49,
+      "scoredAt": "2026-12-04T00:04:19Z"
+     }
     }
    ],
    "harvested": true
@@ -39083,6 +39429,60 @@
       }
      ],
      "gaps": "Day is +/-1: DefiLlama dates each step on the 2nd at 07:11 UTC; tokenomics.com, Bitrue and TokenPost use the 3rd."
+    },
+    {
+     "date": "2026-12-03",
+     "timeUTC": null,
+     "amountTokens": 21350000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.2,
+      "investors": 0.43,
+      "community": 0.143,
+      "ecosystem": 0.227,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinGlass STO vesting (read 3 Dec 2026): next unlock 2026-12-03, 21.35M STO, Investors and Team; price $0.02189; circ 225.33M of 1B",
+       "url": "https://www.coinglass.com/currencies/STO/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com StakeStone unlocks (read 3 Dec 2026): 3 Dec 2026, 20,822,083 STO; Private Investors 43.0%, Foundation 22.7%, Insiders 20.0%, Community 14.3%; prior unlock 3 Nov 2026; TGE 2 Apr 2025",
+       "url": "https://app.tokenomics.com/tokenomics/stakestone/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinDesk STO price (2 Dec 2026 11:01 PM EST): $0.02209, 24h vol $1.24M, total 1B (its $22.09M mcap uses total supply)",
+       "url": "https://www.coindesk.com/fil/price/stakestone",
+       "kind": "news",
+       "confirms": []
+      },
+      {
+       "label": "CMC AI StakeStone updates: 2 Nov roundup listed a 3 Nov 2026 VC release as 'low pressure'; no selling or flow evidence",
+       "url": "https://coinmarketcap.com/cmc-ai/stakestone/latest-updates/",
+       "kind": "news",
+       "confirms": []
+      }
+     ],
+     "predicted": {
+      "grade": "Very high",
+      "points": 4.86,
+      "confidence": 62,
+      "scoredAt": "2026-12-04T00:04:19Z"
+     }
     }
    ],
    "continuous": null,
@@ -49954,6 +50354,64 @@
       "points": 3.7,
       "confidence": 37,
       "scoredAt": "2026-11-29T00:07:18Z"
+     }
+    }
+   ],
+   "harvested": true
+  },
+  {
+   "token": "EVAA",
+   "name": "EVAA Protocol",
+   "coingeckoId": "evaa-protocol",
+   "events": [
+    {
+     "date": "2026-12-03",
+     "timeUTC": null,
+     "amountTokens": 1890000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": null,
+     "sources": [
+      {
+       "label": "Tokenomist EVAA page (prior pass 2 Dec 2026; could not be opened this pass): 3 Dec 2026, ~1.89M EVAA; recipients Founders and Team, Seed, Pre-seed, Airdrop/LP rewards, DAO Treasury, Future Rounds, Advisors",
+       "url": "https://tokenomist.ai/evaa-protocol",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "EVAA docs tokenomics (read 3 Dec 2026): allocation shares Founders and Team 16.5%, DAO Treasury 20.08%, Pre-seed 6.11%, Seed 11.11%, Future Rounds 10%, Airdrop/LP rewards 22%, MM liquidity 10%, DEX liquidity 1.2%, Advisors 2%, KOLs 1%; unlock schedule is an image not readable",
+       "url": "https://evaa.gitbook.io/intro/details-of-protocol/token-and-tokenomics/tokenomics.md",
+       "kind": "primary",
+       "confirms": []
+      },
+      {
+       "label": "CoinMarketCap EVAA (read 3 Dec 2026): $16.54, mcap $295.38M, 24h vol $218.43M, circ 17.85M, max 50M; unlock section empty",
+       "url": "https://coinmarketcap.com/currencies/evaa-protocol/",
+       "kind": "aggregator",
+       "confirms": []
+      },
+      {
+       "label": "CoinDesk EVAA price (2 Dec 2026 10:59 PM EST): $11.26, mcap $214.38M, 24h vol $107.55M",
+       "url": "https://www.coindesk.com/fil/price/evaa-protocol",
+       "kind": "news",
+       "confirms": []
+      },
+      {
+       "label": "CoinEdition (30 Nov 2026): ~535K EVAA scheduled 27 Nov 2026 (Phemex citing CMC data), treasury and LP incentives among categories",
+       "url": "https://coinedition.com/id/prediksi-harga-evaa-protocol-2026-2030-tvl-unlock/",
+       "kind": "news",
+       "confirms": []
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 3,
+      "confidence": 33,
+      "scoredAt": "2026-12-04T00:04:19Z"
      }
     }
    ],
