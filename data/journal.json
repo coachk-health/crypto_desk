@@ -3,6 +3,18 @@
   "entries": [
     {
       "date": "2026-12-04",
+      "title": "18:52 desk update: bitcoin touches ~$50,000 before US jobs report",
+      "did": "Refreshed public news and calendar. Lead: bitcoin briefly hit about $50,000 in the European morning (lowest since Aug 2024), with 3 Dec ETF outflows and weekly totals. Story 2 reframed to the encryption scare's newest turns: Bitcoin Core devs' end-January proposal pledge, US agencies' 'no immediate threat' line, Drake's unverified claim, Coinbase 'Code Red', Chrome P-256 distrust. Story 3: Metaplanet sale guideline (both share-move figures shown) and Strategy's cost basis. New briefs: old miner coins moved, ApeChain exploit, OpenAI-driven tech selloff, MAS retail warning, Coinbase delistings, Hyperliquid PQ plan. Calendar: refreshed Fed odds, BoC split, added Costco. Unlock loop skipped (checked 8h earlier); re-scored unlocks.",
+      "found": "News check: 60 claims checked over 2 rounds, 11 removed (two The Block briefs that could not be opened, UMich release time, Broadcom call time, jobless claims, dot-plot wording, BoC hike date, a 'largest holder' label, a disputed 'BTC fell 10.4% Thursday' figure, a process note). Price pages served stale data (CoinGecko showed BTC ~$27k), so all coin prices left to the live widget.",
+      "decided": "Leave BTC, ETH and SOL prices to the live widget when price pages look stale.",
+      "files": [
+        "data/news.json",
+        "data/unlocks.json",
+        "data/journal.json"
+      ]
+    },
+    {
+      "date": "2026-12-04",
       "title": "14:52 desk update: news refresh (bitcoin ETF outflows, Metaplanet may sell)",
       "did": "Refreshed public news and calendar. Lead: bitcoin near a two-year low after a $715.6M one-day outflow from US spot bitcoin ETFs on 3 Dec (largest since 27 May). Story 2: encryption warning, press now ties it to theoretical research on post-quantum algorithms, not RSA. Story 3: Metaplanet guideline to sell up to ~15% of its bitcoin. Added RBA, RBNZ and jobless-claims timing to the calendar; dropped today's Deribit expiry row. Unlock loop skipped (checked 4h earlier); re-scored unlocks.",
       "found": "News check: 93 claims checked over 2 rounds, 4 removed (BTC price and 24h change: CoinMarketCap BTC page disagreed with every news source; unsourced jobless-claims prior; a Decrypt brief that could not be opened), 2 wording fixes.",
