@@ -2,6 +2,18 @@
   "about": "Running record of what we have done on the desk: every change, test and decision, newest first. Entries are only ever added, never edited or removed. Add one entry per working session (see CLAUDE.md).",
   "entries": [
     {
+      "date": "2026-12-05",
+      "title": "02:52 desk update: bitcoin breaks below $50,000",
+      "did": "Refreshed public news and calendar. Lead: bitcoin fell under $50,000 for the first time since 2024, low $48,900 (The Block), >$1B liquidations, after payrolls -6,000; Fed quarter-point rise 94.6% (FinScans). Story 2 now the NSA post-quantum warning (replaces Saylor/BIP-360 framing). Story 3: Metaplanet -12.5%, Strategy -9% and below its $75,424 cost. New briefs: Glassnode $4B capitulation, ether below $1,550, fake Coinbase support scam charge, Coinbase 'Code Red', Thailand Bitget block from 5 Dec, CFTC retail-protection proposal. Calendar: unlock row extended to PUMP on Sat 12 Dec; Fed odds, CPI note (y/y may not be published, jobless claims prior 181,000), Deribit expiry 08:00 UTC, funding-deadline update. Unlock loop skipped (checked ~16h earlier); re-scored unlocks.",
+      "found": "News check: 58 claims over 2 rounds, 9 removed (24/7 Wall St, Trading & Investment News, crypto.news, Bitcoin Sistemi and WJLA pages would not open; a 1:05pm ET time, an 'after the close' note and CoinDesk's $8B loss figure were not on the cited pages; NYSE Arca not on the Nasdaq page). Jobs figures re-sourced to The Block and FinScans. CoinGecko pages served stale caches; CMC Fear & Greed showed 5 and 8 on two pages, Alternative.me 6.",
+      "decided": "Kept coin prices out of the file (live prices on page). Gave both CMC Fear & Greed readings rather than pick one.",
+      "files": [
+        "data/news.json",
+        "data/unlocks.json",
+        "data/journal.json"
+      ]
+    },
+    {
       "date": "2026-12-04",
       "title": "22:52 desk update: weak jobs report, brief bitcoin bounce fades",
       "did": "Refreshed public news and calendar. Lead: US payrolls -6,000 (vs +90,000 expected), bitcoin's short bounce faded back to just above $51,000 as the Nasdaq fell 2% and Nvidia 7%; Fed quarter-point rise still ~93% priced. Story 2: Saylor backs BIP-360, Binance says nothing is broken and warns of 'quantum-safe wallet' scams. Story 3: Metaplanet sale policy, Strategy cost basis, JPMorgan short-covering view, Nakamoto loan paydown. New briefs: record $8B realized losses, UMich sentiment 55.7, Nvidia filing delay, ETH ETF outflows. Calendar: added US government funding deadline 11 Dec and 11 Dec bitcoin options expiry; BoC now a clear hike call; CPI consensus 3.7%/2.9% added beside Continuum's 3.9%/3.0%. Jobs-report breaking item folded into the lead story. Unlock loop skipped (checked 12h earlier); re-scored unlocks.",
