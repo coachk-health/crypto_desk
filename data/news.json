@@ -1,239 +1,243 @@
 {
- "date": "2026-12-04",
- "updated": "2026-12-04T04:19:30Z",
- "headline": "Bitcoin slipped back to around $52,000 in Asian trading on Friday, near its lowest level since February 2024, as worries about AI-found weaknesses in encryption kept crypto under pressure ahead of today's US jobs report.",
- "market": {
-  "asOf": "Price snapshots could not be independently re-checked this run, so they are left out; use the live prices on this page. Fear & Greed read from CoinMarketCap at about 04:05 UTC Fri 4 Dec (11:05 Bangkok); Alternative.me's index could not be read this run.",
-  "btc": {
-   "price": null,
-   "chg24h": null
+  "date": "2026-12-04",
+  "updated": "2026-12-04T08:13:34Z",
+  "headline": "Bitcoin is holding near a two-year low around $51,000 to $52,000 on Friday after US bitcoin funds saw their biggest one-day outflow since May, with the US jobs report due tonight Bangkok time.",
+  "market": {
+    "asOf": "ETH and SOL read from CoinMarketCap coin pages at about 08:00 UTC Fri 4 Dec (15:00 Bangkok). Bitcoin's price is left out because sources disagreed this run; use the live prices on this page.",
+    "btc": {
+      "price": null,
+      "chg24h": null
+    },
+    "eth": {
+      "price": 1551.77,
+      "chg24h": -6.76
+    },
+    "sol": {
+      "price": 66.94,
+      "chg24h": -8.33
+    },
+    "fearGreed": "8 out of 100 on CoinMarketCap's Fear & Greed Index and 13 ('Extreme Fear') on Alternative.me's, read about 08:00 UTC Fri 4 Dec."
   },
-  "eth": {
-   "price": null,
-   "chg24h": null
-  },
-  "sol": {
-   "price": null,
-   "chg24h": null
-  },
-  "fearGreed": "8 out of 100 on CoinMarketCap's Crypto Fear & Greed Index (its lowest range, extreme fear), read about 04:05 UTC Fri 4 Dec."
- },
- "stories": [
-  {
-   "title": "Bitcoin sits near a two-year low as Thursday's bounce fades",
-   "mood": "bearish",
-   "summary": "Bitcoin fell again in Asian trading on Friday, back to around $52,000, after a late-Thursday rebound on a pledge from Bitcoin Core developers to prepare quantum-resistant signatures. The total value of all crypto dropped below $2 trillion.",
-   "points": [
-    "Bitcoin was down more than 2.6% at $52,149.10 at 9:24 a.m. Bangkok time on Friday, its lowest level since February 2024, per Kaohoon International.",
-    "Total crypto market value fell below $2 trillion for the first time since September 2024, after about $200 billion left the market in 24 hours, per CoinGecko data cited by Kaohoon International.",
-    "Late Thursday, a group of Bitcoin Core developers said: 'We are making the availability of post-quantum signatures in Bitcoin our top priority,' with draft proposals due by the end of January 2027, per CoinDesk.",
-    "Bitcoin rose about $2,000 to around $53,450 after that announcement, per CoinDesk, but the gain did not hold into Friday.",
-    "The US November jobs report is due today at 8:30am ET (20:30 Bangkok)."
-   ],
-   "sources": [
+  "stories": [
     {
-     "label": "Kaohoon International",
-     "url": "https://www.kaohooninternational.com/markets/596068"
+      "title": "Bitcoin stays near a two-year low as US bitcoin funds see their biggest outflow since May",
+      "mood": "bearish",
+      "summary": "Bitcoin is still trading around $52,000 or a little below on Friday after touching about $50,855 on Thursday. US spot bitcoin funds (ETFs) lost $715.6 million on Thursday, and spot ether funds had their 13th straight day of outflows.",
+      "points": [
+        "Bitcoin dropped to $50,855 on Thursday after opening the session at $58,934.83, per crypto.news.",
+        "US spot bitcoin ETFs had $715.61 million in net outflows on 3 December, per SoSoValue data cited by TokenPost; BlackRock's IBIT lost $420.39 million and Fidelity's FBTC $203.55 million.",
+        "That was the largest one-day outflow since 27 May, per The Block as cited by GlobalEye24.",
+        "US spot ether ETFs lost $155.25 million on Thursday, their 13th trading day of net outflows in a row, per TokenPost.",
+        "Total crypto market value fell below $2 trillion for the first time since September 2024, per CoinGecko data cited by Kaohoon International."
+      ],
+      "sources": [
+        {
+          "label": "crypto.news: bitcoin drops toward $50,000",
+          "url": "https://crypto.news/bitcoin-price-50000-selloff-december-3"
+        },
+        {
+          "label": "TokenPost: bitcoin ETF flows 3 Dec",
+          "url": "https://www.tokenpost.com/news/investing/68168"
+        },
+        {
+          "label": "GlobalEye24 (The Block): largest outflow since 27 May",
+          "url": "https://globaleye24.com/news/spot-bitcoin-etfs-post-715-6m-outflows-the-largest-since-27-may-4237"
+        },
+        {
+          "label": "TokenPost: ether ETF flows 3 Dec",
+          "url": "https://www.tokenpost.com/news/investing/68169"
+        },
+        {
+          "label": "Kaohoon International",
+          "url": "https://www.kaohooninternational.com/markets/596068"
+        }
+      ]
     },
     {
-     "label": "CoinDesk: Bitcoin Core developers promise quantum-fix proposals",
-     "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027"
+      "title": "Encryption warning: reports point to theoretical research, not broken bitcoin keys",
+      "mood": "volatile",
+      "summary": "On 2 December the NSA, with CISA and the White House cyber office, said AI companies had disclosed discoveries that affect some encryption in use today, without naming which kinds. Press reports since then tie the scare to theoretical research on newer 'post-quantum' algorithms, not RSA, but no official statement has named the affected systems.",
+      "points": [
+        "The NSA told operators of national security systems to 'immediately accelerate' the move to post-quantum cryptography, per StockTitan.",
+        "Tom's Hardware reports that an Anthropic paper from 30 November 'didn't concern RSA at all' and described theoretical attacks on two post-quantum standards (ML-KEM and ML-DSA).",
+        "The Financial Times reported the breakthroughs 'did not compromise RSA-2048 encryption, according to two sources', per CoinDesk's live blog.",
+        "Coinbase's Yehuda Lindell said: 'Cryptography and blockchain assets are not at risk today', per CoinDesk.",
+        "Bitcoin developer Jeremy Rubin proposed four new script building blocks for quantum-resistant signatures, adding to a plan by nine Bitcoin developers for draft proposals by the end of January 2027, per Tech Times."
+      ],
+      "sources": [
+        {
+          "label": "StockTitan: NSA post-quantum warning",
+          "url": "https://www.stocktitan.net/articles/nsa-post-quantum-cryptography-warning-ai-bitcoin-2026"
+        },
+        {
+          "label": "Tom's Hardware: paper leaves RSA intact",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/anthropic-paper-leaves-rsa-encryption-intact-as-global-cybersecurity-panic-intensifies-november-30-study-addresses-theoretical-attacks-on-post-quantum-algorithms"
+        },
+        {
+          "label": "CoinDesk live blog, 3 Dec",
+          "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto"
+        },
+        {
+          "label": "Tech Times: Rubin proposes four opcodes",
+          "url": "https://www.techtimes.com/articles/332241/20261204/bitcoin-quantum-resistant-upgrade-jeremy-rubin-proposes-four-opcodes-not-one-signature-scheme.htm"
+        }
+      ]
     },
     {
-     "label": "KuCoin daily market report, 4 Dec",
-     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-4-2026"
-    },
-    {
-     "label": "BLS release schedule, Dec 2026",
-     "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+      "title": "Bitcoin-holding companies under strain: Metaplanet may sell up to 15% of its coins",
+      "mood": "bearish",
+      "summary": "Japan's Metaplanet set a guideline that would let it sell up to about 15% of its bitcoin and dropped its 100,000 BTC year-end target; it says no sale has been decided. In the US on Thursday, Strategy and Coinbase shares fell sharply.",
+      "points": [
+        "Metaplanet's guideline covers 'approximately 15% of the Bitcoin held by the Company group', roughly 6,600 BTC, per The Block.",
+        "Metaplanet shares fell 12.5% to ¥140 in Tokyo, per The Block.",
+        "Possible uses of the money include share buybacks when the company trades below the value of its bitcoin, per The Block.",
+        "On Thursday Strategy fell 15.5% and Coinbase 9.9%, while Cloudflare rose 13.2% and Palo Alto 14.2%, per AZFamily."
+      ],
+      "sources": [
+        {
+          "label": "The Block: Metaplanet to sell up to 15% of bitcoin",
+          "url": "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130"
+        },
+        {
+          "label": "AZFamily",
+          "url": "https://www.azfamily.com/2026/12/04/bitcoin-tumbles-2-year-low-following-significant-threat-discovered-by-ai-companies/"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "title": "Encryption warning: still no word on which systems are affected",
-   "mood": "volatile",
-   "summary": "On 2 December the NSA, with CISA and the White House cyber office, said AI companies had disclosed discoveries that affect some encryption in use today, without naming which kinds. Press reports say widely used RSA-2048 was not broken, and officials in the US and UK say there is no immediate threat.",
-   "points": [
-    "A joint NSA, CISA and ONCD statement said American AI companies 'have disclosed discoveries that impact the security of some cryptography currently in use', per Breaking Defense.",
-    "The Financial Times reported that the discoveries 'did not break RSA-2048', per Decrypt. Bitcoin's signatures use a different kind of cryptography from RSA.",
-    "The UK's National Cyber Security Centre said the findings involve other algorithms currently in use but pose no immediate threat, per Decrypt.",
-    "Coinbase CEO Brian Armstrong declared an internal 'Code Red' to speed up post-quantum protections, per Fortune."
-   ],
-   "sources": [
+  ],
+  "briefs": [
     {
-     "label": "Breaking Defense: NSA urges shift to post-quantum encryption",
-     "url": "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/"
+      "title": "JPMorgan: short covering could help",
+      "summary": "JPMorgan said short covering and early signs of easing ETF outflows could help bitcoin and gold recover in the near term, per The Block (the bank's view, not ours).",
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-jpmorgan-bitcoin-short-covering-crypto-leaders-address-post-quantum-fears-more-news-449758"
     },
     {
-     "label": "Decrypt: OpenAI, Anthropic haven't broken encryption",
-     "url": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption"
+      "title": "Trump Media borrows against its bitcoin",
+      "summary": "Trump Media borrowed $450 million against its bitcoin, $250 million from Coinbase and $200 million from Blockchain.com, per The Block.",
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-jpmorgan-bitcoin-short-covering-crypto-leaders-address-post-quantum-fears-more-news-449758"
     },
     {
-     "label": "Fortune: Coinbase and AI encryption",
-     "url": "https://fortune.com/2026/12/03/bitcoin-anthropic-coinbase-ai-encryption/"
+      "title": "Crypto leaders push back on quantum fears",
+      "summary": "CZ said 'There is no need to panic - there is a need for action'; Michael Saylor posted that 'no practical AI or quantum attack on Bitcoin's cryptography has been publicly demonstrated', per The Block.",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700"
+    },
+    {
+      "title": "Solana and Ethereum speed up post-quantum plans",
+      "summary": "Solana is aiming for late Q1 2027, and Ethereum Foundation researcher Justin Drake said 'we are in cryptographic war mode', per The Block.",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707"
+    },
+    {
+      "title": "Quantum-themed tokens rise against the trend",
+      "summary": "QRL rose nearly 50% and Zcash over 23%, per KuCoin's daily market report.",
+      "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-4-2026"
+    },
+    {
+      "title": "CFTC prediction-market rules target hidden promoters",
+      "summary": "The CFTC's proposed prediction-market rules target casino-style trading and influencers who hide their ties to a platform; comments are due in 60 days, per The Block.",
+      "url": "https://www.theblock.co/news/regulation/2026-12-03-cftc-targets-influencer-marketing-gambling-like-trading-proposed-prediction-market-rules-449724"
+    },
+    {
+      "title": "SEC chair: tokenized-securities rules coming",
+      "summary": "SEC Chair Paul Atkins pointed to notice-and-comment rulemaking on tokenized securities 'in the coming months', per The Block.",
+      "url": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709"
     }
-   ]
-  },
-  {
-   "title": "Crypto stocks' Thursday rout and $2.6 billion in forced selling",
-   "mood": "bearish",
-   "summary": "Crypto-linked shares fell sharply on Thursday, then edged up in overnight trading. Forced closing of borrowed bets topped $2.6 billion over 24 hours, mostly from traders betting on higher prices.",
-   "points": [
-    "Strategy fell 15.49%, Coinbase 9.92% and Circle 9.49% on Thursday, per TokenPost.",
-    "In overnight trading, Strategy was up more than 1.56% and Coinbase nearly 1%, per Stocktwits via Yahoo Finance.",
-    "Liquidations reached $2.64 billion over 24 hours across 309,494 traders, per CoinGlass data cited by Cryptonews.",
-    "JPMorgan said momentum traders have 'already entered a phase of short covering', per The Block."
-   ],
-   "sources": [
+  ],
+  "calendar": [
     {
-     "label": "TokenPost",
-     "url": "https://www.tokenpost.com/news/investing/67951"
+      "et": "Fri 4 Dec · 8:30am",
+      "bkk": "Fri 4 · 20:30",
+      "event": "US jobs report (Nov)",
+      "impact": "volatile",
+      "key": true,
+      "note": "Payrolls consensus about +80,000 (Axios) to +90,000 (economists cited by The Star); prior +165,000. Unemployment expected 4.1% (prior 4.1%)."
     },
     {
-     "label": "Yahoo Finance / Stocktwits",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-selloff-sparks-quantum-fears-013935125.html"
+      "et": "Fri 4 Dec · 10:00am",
+      "bkk": "Fri 4 · 22:00",
+      "event": "University of Michigan consumer sentiment (Dec, preliminary)",
+      "impact": "neutral",
+      "key": false,
+      "note": "Prior 51.5 (November final). No consensus found."
     },
     {
-     "label": "Cryptonews",
-     "url": "https://cryptonews.net/news/bitcoin/33846576/"
+      "et": "Fri 4 Dec – Fri 11 Dec",
+      "bkk": "Fri 4 Dec – Fri 11 Dec",
+      "event": "Token unlocks: MMT, LA, ENA, GF, HYPE, TON, IN, WPAY, ADI, WET, MOVE, JCT, LINEA, RAIN, VELVET, CYS, US",
+      "impact": "bearish",
+      "key": false,
+      "note": "MMT and LA on Friday 4 Dec; ENA on Saturday 5 Dec; GF, HYPE and TON on Sunday 6 Dec; IN on Monday 7 Dec; WPAY on Tuesday 8 Dec; ADI, WET and MOVE on Wednesday 9 Dec; JCT, LINEA, RAIN and VELVET on Thursday 10 Dec; CYS and US on Friday 11 Dec. See the unlock table on this page for sizes and confidence. (Dates from this desk's unlock data.)"
     },
     {
-     "label": "The Block: JPMorgan on short covering",
-     "url": "https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739"
+      "et": "Sun 6 Dec · 9:00pm",
+      "bkk": "Mon 7 · 09:00",
+      "event": "Nasdaq and NYSE Arca plan to start 23-hour weekday stock trading",
+      "impact": "neutral",
+      "key": false,
+      "note": "Nasdaq still describes the start as expected, 'pending SIP readiness as well as any applicable SEC rule changes'. No delay notice found."
+    },
+    {
+      "et": "Mon 7 Dec · 10:30pm",
+      "bkk": "Tue 8 · 10:30",
+      "event": "Reserve Bank of Australia decision",
+      "impact": "neutral",
+      "key": false,
+      "note": "Cash rate 4.85% after a rise in November. CommBank expects no change."
+    },
+    {
+      "et": "Tue 8 Dec · 8:00pm",
+      "bkk": "Wed 9 · 08:00",
+      "event": "Reserve Bank of New Zealand decision",
+      "impact": "neutral",
+      "key": false,
+      "note": "Forecast 3.00%, up from 2.75% (forexfundamentals.com)."
+    },
+    {
+      "et": "Wed 9 Dec · 9:45am",
+      "bkk": "Wed 9 · 21:45",
+      "event": "Bank of Canada decision",
+      "impact": "neutral",
+      "key": false,
+      "note": "Rate is 2.50% after a quarter-point rise on 28 Oct."
+    },
+    {
+      "et": "Wed 9 Dec · 2:00pm",
+      "bkk": "Thu 10 · 02:00",
+      "event": "Fed decision (press conference 2:30pm ET)",
+      "impact": "volatile",
+      "key": true,
+      "note": "Current range 3.75-4.00%. Kalshi showed 95% for a quarter-point rise; Robinhood's prediction market 94 cents. Fed officials are in their quiet period until the meeting."
+    },
+    {
+      "et": "Wed 9 Dec · after close",
+      "bkk": "Thu 10 · early morning",
+      "event": "Broadcom and Adobe earnings",
+      "impact": "neutral",
+      "key": false,
+      "note": "Both report after the US close on 9 Dec; Broadcom's call is at 5:00pm ET (05:00 Bangkok)."
+    },
+    {
+      "et": "Thu 10 Dec · 3:30am",
+      "bkk": "Thu 10 · 15:30",
+      "event": "Swiss National Bank decision",
+      "impact": "neutral",
+      "key": false,
+      "note": "Policy rate is 0.00%."
+    },
+    {
+      "et": "Thu 10 Dec · 8:30am",
+      "bkk": "Thu 10 · 20:30",
+      "event": "US consumer prices (CPI, Nov) and weekly jobless claims",
+      "impact": "volatile",
+      "key": true,
+      "note": "No published CPI consensus found. Continuum Economics forecasts 3.9% a year for the headline rate and 3.0% for core; the last yearly reading was 3.7% for September."
     }
-   ]
+  ],
+  "breaking": [],
+  "verification": {
+    "checkedAt": "2026-12-04T08:13:34Z",
+    "claimsChecked": 93,
+    "claimsRemoved": 4,
+    "rounds": 2,
+    "method": "Independent source check: every claim re-opened at its cited URL"
   }
- ],
- "briefs": [
-  {
-   "title": "Crypto leaders push back on quantum fears",
-   "summary": "CZ said 'There is no need to panic - there is a need for action'; Michael Saylor posted that 'no practical AI or quantum attack on Bitcoin's cryptography has been publicly demonstrated', per The Block.",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700"
-  },
-  {
-   "title": "Solana and Ethereum speed up post-quantum plans",
-   "summary": "Solana is aiming for late Q1 2027, and Ethereum Foundation researcher Justin Drake said 'we are in cryptographic war mode', per The Block.",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707"
-  },
-  {
-   "title": "Quantum-themed tokens rise against the trend",
-   "summary": "QRL rose nearly 50% and Zcash over 23%, per KuCoin's daily market report.",
-   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-4-2026"
-  },
-  {
-   "title": "Bitcoin mined in 2009 and 2010 moves after almost 17 years",
-   "summary": "Sixteen early mining wallets moved 800 BTC that had sat untouched for almost 17 years, per Decrypt.",
-   "url": "https://decrypt.co/384507/satoshi-era-bitcoin-stirs-oldest-ever-dormant-coins-move"
-  },
-  {
-   "title": "Twenty One Capital buys the dip",
-   "summary": "Twenty One bought 93.59 BTC at an average of $53,426, taking its holdings to 43,935 BTC, per CoinDesk's live blog.",
-   "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto"
-  },
-  {
-   "title": "CFTC prediction-market rules target hidden promoters",
-   "summary": "The CFTC's proposed prediction-market rules target casino-style trading and influencers who hide their ties to a platform; comments are due in 60 days, per The Block.",
-   "url": "https://www.theblock.co/news/regulation/2026-12-03-cftc-targets-influencer-marketing-gambling-like-trading-proposed-prediction-market-rules-449724"
-  },
-  {
-   "title": "OCC to look into USD1 stablecoin slip",
-   "summary": "World Liberty's USD1 fell to around $0.94 on some platforms over the weekend, and the OCC plans to look into it, per The Block.",
-   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-03-cryptoquant-50000-bitcoin-occ-world-liberty-usd1-more-crypto-news-449566"
-  },
-  {
-   "title": "SEC chair: tokenized-securities rules coming",
-   "summary": "SEC Chair Paul Atkins pointed to notice-and-comment rulemaking on tokenized securities 'in the coming months', per The Block.",
-   "url": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709"
-  }
- ],
- "calendar": [
-  {
-   "et": "Fri 4 Dec",
-   "bkk": "Fri 4",
-   "event": "Weekly bitcoin and ether options expiry on Deribit",
-   "impact": "volatile",
-   "key": false,
-   "note": "Puts (bets on falling prices) outnumbered calls by more than 2 to 1 across expiries through 11 Dec, per CoinDesk (1 Dec). No total size was confirmed this run."
-  },
-  {
-   "et": "Fri 4 Dec · 8:30am",
-   "bkk": "Fri 4 · 20:30",
-   "event": "US jobs report (Nov)",
-   "impact": "volatile",
-   "key": true,
-   "note": "Payrolls consensus about +80,000 (Axios) to +90,000 (economists cited by The Star); prior +165,000. Unemployment expected 4.1% (prior 4.1%). ADP's private count for November was +76,000."
-  },
-  {
-   "et": "Fri 4 Dec · 10:00am",
-   "bkk": "Fri 4 · 22:00",
-   "event": "University of Michigan consumer sentiment (Dec, preliminary)",
-   "impact": "neutral",
-   "key": false,
-   "note": "Prior 51.5 (November final)."
-  },
-  {
-   "et": "Fri 4 Dec – Fri 11 Dec",
-   "bkk": "Fri 4 Dec – Fri 11 Dec",
-   "event": "Token unlocks: MMT, LA, ENA, GF, HYPE, TON, IN, WPAY, ADI, WET, MOVE, JCT, LINEA, RAIN, VELVET, CYS, US",
-   "impact": "bearish",
-   "key": false,
-   "note": "MMT and LA on Friday 4 Dec; ENA on Saturday 5 Dec; GF, HYPE and TON on Sunday 6 Dec; IN on Monday 7 Dec; WPAY on Tuesday 8 Dec; ADI, WET and MOVE on Wednesday 9 Dec; JCT, LINEA, RAIN and VELVET on Thursday 10 Dec; CYS and US on Friday 11 Dec. See the unlock table on this page for sizes and confidence. (Dates from this desk's unlock data.)"
-  },
-  {
-   "et": "Sun 6 Dec · 9:00pm",
-   "bkk": "Mon 7 · 09:00",
-   "event": "Nasdaq and NYSE Arca plan to start 23-hour weekday stock trading",
-   "impact": "neutral",
-   "key": false,
-   "note": "Nasdaq still describes the start as expected, 'pending SIP readiness as well as any applicable SEC rule changes'. No delay notice found."
-  },
-  {
-   "et": "Wed 9 Dec · 9:45am",
-   "bkk": "Wed 9 · 21:45",
-   "event": "Bank of Canada decision",
-   "impact": "neutral",
-   "key": false,
-   "note": "Rate is 2.50% after a quarter-point rise on 28 Oct."
-  },
-  {
-   "et": "Wed 9 Dec · 2:00pm",
-   "bkk": "Thu 10 · 02:00",
-   "event": "Fed decision (press conference 2:30pm ET)",
-   "impact": "volatile",
-   "key": true,
-   "note": "Current range 3.75-4.00%. Kalshi showed 95% for a quarter-point rise; Polymarket 94.6%. Fed officials are in their quiet period until the meeting."
-  },
-  {
-   "et": "Wed 9 Dec · after close",
-   "bkk": "Thu 10 · early morning",
-   "event": "Broadcom and Adobe earnings",
-   "impact": "neutral",
-   "key": false,
-   "note": "Both report after the US close on 9 Dec; Broadcom's call is at 5:00pm ET."
-  },
-  {
-   "et": "Thu 10 Dec · 3:30am",
-   "bkk": "Thu 10 · 15:30",
-   "event": "Swiss National Bank decision",
-   "impact": "neutral",
-   "key": false,
-   "note": "Policy rate is 0.00%."
-  },
-  {
-   "et": "Thu 10 Dec · 8:30am",
-   "bkk": "Thu 10 · 20:30",
-   "event": "US consumer prices (CPI, Nov)",
-   "impact": "volatile",
-   "key": true,
-   "note": "No published consensus found. Continuum Economics forecasts 3.9% a year for the headline rate and 3.0% for core. It is the first yearly reading since September (3.7%)."
-  }
- ],
- "breaking": [],
- "verification": {
-  "checkedAt": "2026-12-04T04:19:30Z",
-  "claimsChecked": 98,
-  "claimsRemoved": 6,
-  "rounds": 2,
-  "method": "Independent source check: every claim re-opened at its cited URL"
- }
 }
