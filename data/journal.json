@@ -3,6 +3,18 @@
   "entries": [
     {
       "date": "2026-12-04",
+      "title": "06:52 desk update: news refresh (Bitcoin Core sets quantum-fix timeline; bitcoin back above $53,000)",
+      "did": "Refreshed public news and calendar. Lead: Bitcoin Core developers made post-quantum signatures their 'top priority' with draft proposals by end of January 2027; bitcoin rose about $2,000 to $54,400 after the 4:24pm ET post and was $53,450 when CoinDesk's article was written. Story 2: FT (via Decrypt) reports RSA-2048 not broken; UK NCSC says the discovery is valid but no immediate threat; still no US clarification. Story 3: crypto stocks closed sharply lower (Strategy -15.49% at $70.96, IBIT -12.01%); Strategy at a record ~0.88x its bitcoin holdings (JPMorgan via The Block); liquidations $2.39B (CoinMarketCap) vs $2.64B (Crypto Briefing), both citing CoinGlass. New briefs: CZ/Saylor pushback, other chains' post-quantum roadmaps, Zcash +18%, CFTC promoter rule, OCC on USD1, Mark Cuban. Calendar: options expiry updated ($3.12B OI, max pain $59,750), Polymarket Fed odds added, PPI 15 Dec added, UMich row dropped (time unconfirmed). Unlock loop skipped (checked 04:23 UTC 3 Dec, under 24h); scores re-run.",
+      "found": "News check: 70 claims in 2 rounds, 6 removed (lowest-since-Aug-2024 line, Corallo attribution of the quote, Binance attribution of $50,855, 'closed near lows', '3 Dec ETF figures not out', UMich time) and 1 misattributed quote reworded. ETH/SOL price pages disagreed by thousands of dollars, so left empty; Fear & Greed given from both indexes (Alternative.me 13, CMC 8). 3 Dec ETF flows not yet published.",
+      "decided": "Led with the developers' timeline as the newest market-moving fact; kept the encryption-warning explainer and the stocks/liquidations story with closing numbers.",
+      "files": [
+        "data/news.json",
+        "data/unlocks.json",
+        "data/journal.json"
+      ]
+    },
+    {
+      "date": "2026-12-04",
       "title": "02:52 desk update: news refresh (bitcoin's bounce fades near $51,000)",
       "did": "Refreshed public news and calendar. Lead: bitcoin bounced to $53,800 (10:25am ET) then fell back to about $51,350 at 2:30pm ET, down 14% in 24h (CoinDesk live blog); day's low about $50,800 (CoinDesk) / $50,855 (crypto.news); liquidations $2B+ (CoinGlass via The Block) vs $1.4B+ (CoinDesk). Story 2 now explains the NSA/CISA/ONCD joint statement of 2 Dec (via The Record and CoinDesk). Story 3: crypto stocks stay down; Coinbase 'Code Red' on post-quantum security; Twenty One bought 93.59 BTC. New briefs: CFTC prediction-market proposal, SEC tokenized-securities rulemaking, quantum-resistant tokens, Solana post-quantum date, Trump Media, federal PQC deadlines, Lutnick subpoena. Calendar: options-expiry figures replaced with alertachart (max pain $60,000, $2.94B OI); added UMich sentiment; CPI note corrected (October has no yearly rate); unlock row moved to 4-11 Dec. Unlock loop skipped (checked 04:23 UTC 3 Dec); scores re-run.",
       "found": "News check: 40 claims in 1 round, 4 removed (Binance attribution of the $50,855 low, 'market roughly flat', Bowman stablecoin brief whose page could not be opened, Fed quiet-period note). ETH/SOL price pages disagreed by hours and hundreds of dollars, so they are left empty; Fear & Greed 11/100 from CoinMarketCap. Farside 3 Dec ETF flows not yet published.",
