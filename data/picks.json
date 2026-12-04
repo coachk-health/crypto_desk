@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T16:00:26Z",
+ "generatedAt": "2026-12-04T13:36:23Z",
  "rules": {
   "version": "v5",
   "frozenOn": "2026-11-25",
@@ -114,8 +114,8 @@
      "3": 0.01018,
      "7": 0.00861
     },
-    "lastClose": 0.00904,
-    "asOf": "2026-12-02",
+    "lastClose": 0.00858,
+    "asOf": "2026-12-03",
     "shadowPartial": {
      "status": "closed",
      "pct": 34.4,
@@ -155,8 +155,8 @@
      "3": 0.01451,
      "7": 0.01422
     },
-    "lastClose": 0.01422,
-    "asOf": "2026-12-02",
+    "lastClose": 0.01322,
+    "asOf": "2026-12-03",
     "shadowPartial": {
      "status": "closed",
      "pct": -12.6,
@@ -207,10 +207,11 @@
     },
     "exits": {
      "1": 0.006914,
-     "3": 0.006277
+     "3": 0.006277,
+     "7": 0.005912
     },
-    "lastClose": 0.006312,
-    "asOf": "2026-12-02",
+    "lastClose": 0.005912,
+    "asOf": "2026-12-03",
     "shadowPartial": {
      "status": "closed",
      "pct": -12.6,
@@ -258,10 +259,11 @@
      "-3": 0.1278
     },
     "exits": {
-     "1": 0.1078
+     "1": 0.1078,
+     "3": 0.1045
     },
-    "lastClose": 0.1079,
-    "asOf": "2026-12-02",
+    "lastClose": 0.1045,
+    "asOf": "2026-12-03",
     "shadowPartial": {
      "status": "closed",
      "pct": 34.8,
@@ -271,19 +273,20 @@
    }
   },
   {
-   "token": "CYS",
-   "name": "Cysic",
-   "unlockDate": "2026-12-11",
-   "entryDate": "2026-12-04",
-   "coverDate": "2026-12-25",
-   "pctCirculating": 18.49,
-   "firstInsider": true,
-   "setup": "First insider unlock",
-   "recipients": "End of the 12-month cliffs from the 11 Dec 2025 TGE: first monthly slice for seed/pre-Series A investors (~19.7M), core contributors (~3.4M) and the foundation treasury (~3.3M), plus the routine ecosystem-incentive slice (~3.4M).",
+   "token": "WET",
+   "name": "HumidiFi",
+   "unlockDate": "2026-12-09",
+   "entryDate": "2026-12-02",
+   "coverDate": "2026-12-23",
+   "pctCirculating": 83.7,
+   "firstInsider": false,
+   "setup": "Big unlock",
+   "recipients": "HumidiFi Foundation (~41.6%), HumidiFi Labs (developer/insiders, ~32.5%) and the Ecosystem pool (~26%). No VC investors; ICO buyers were fully unlocked at TGE.",
    "confidence": "confirmed",
-   "source": "https://app.tokenomics.com/tokenomics/cysic/unlocks",
+   "source": "https://app.tokenomics.com/tokenomics/humidifi/unlocks",
    "where": [
     "Binance",
+    "OKX",
     "Bitget",
     "Gate",
     "KuCoin",
@@ -292,14 +295,29 @@
    "alsoListed": [],
    "venueNotes": [],
    "venue": "binance",
-   "symbol": "CYSUSDT",
-   "pump": -42.1,
+   "symbol": "WETUSDT",
+   "pump": -23.9,
    "pumpTo": "2026-12-02",
-   "oiChange": 1.2,
-   "oiTo": "2026-12-02",
-   "call": "WATCH",
-   "why": "open interest +1% (needs to fall 10%+)",
-   "practice": null
+   "call": "TAKE",
+   "why": "passes every rule",
+   "entry": 0.0365,
+   "stop": 0.04088,
+   "target": 0.023725,
+   "practice": {
+    "entries": {
+     "-14": 0.03669,
+     "-7": 0.0365
+    },
+    "exits": {},
+    "lastClose": 0.03579,
+    "asOf": "2026-12-03",
+    "shadowPartial": {
+     "status": "open",
+     "pct": 1.9,
+     "why": "no target yet",
+     "day": -6
+    }
+   }
   },
   {
    "token": "US",
@@ -307,10 +325,10 @@
    "unlockDate": "2026-12-11",
    "entryDate": "2026-12-04",
    "coverDate": "2026-12-25",
-   "pctCirculating": 45.6,
+   "pctCirculating": 46.11,
    "firstInsider": true,
    "setup": "Big unlock",
-   "recipients": "End of the 12-month cliff for investors (Polychain-led backers) and core contributors, released as a lump on 11 Dec, plus small community/ecosystem and foundation tranches.",
+   "recipients": "End of the 12-month cliff for investors and core contributors, released as a catch-up lump on 11 Dec, plus small community/ecosystem and foundation tranches.",
    "confidence": "confirmed",
    "source": "https://app.tokenomics.com/tokenomics/talus-network/unlocks",
    "where": [
@@ -324,10 +342,10 @@
    "venueNotes": [],
    "venue": "binance",
    "symbol": "USUSDT",
-   "pump": -26.0,
-   "pumpTo": "2026-12-02",
-   "call": "WATCH",
-   "why": "passes so far",
+   "pump": -25.9,
+   "pumpTo": "2026-12-03",
+   "call": "TAKE",
+   "why": "passes every rule",
    "practice": null
   },
   {
@@ -353,8 +371,8 @@
    "venueNotes": [],
    "venue": "binance",
    "symbol": "MAGMAUSDT",
-   "pump": -4.1,
-   "pumpTo": "2026-12-02",
+   "pump": -3.5,
+   "pumpTo": "2026-12-03",
    "oiChange": null,
    "oiTo": null,
    "call": "WATCH",
@@ -364,8 +382,8 @@
      "-14": 0.2524
     },
     "exits": {},
-    "lastClose": 0.25402,
-    "asOf": "2026-12-02"
+    "lastClose": 0.2344,
+    "asOf": "2026-12-03"
    }
   },
   {
@@ -377,9 +395,9 @@
    "pctCirculating": 5.56,
    "firstInsider": true,
    "setup": "First insider unlock",
-   "recipients": "Team (260M, 26%) and investors (240M, 24%), linear over three years after a one-year lock; no lump.",
+   "recipients": "Team (260M) and investors (240M), linear over three years after the one-year lock.",
    "confidence": "confirmed",
-   "source": "https://threadreaderapp.com/thread/2005862682608472263.html",
+   "source": "https://www.theblock.co/post/383940/lighter-native-token-lit",
    "where": [
     "OKX",
     "Bitget",
@@ -393,8 +411,8 @@
    "venue": "okx",
    "tradeLink": "https://www.okx.com/trade-swap/lit-usdt-swap",
    "symbol": "LIT-USDT-SWAP",
-   "pump": 16.0,
-   "pumpTo": "2026-12-02",
+   "pump": 9.2,
+   "pumpTo": "2026-12-03",
    "oiChange": null,
    "oiTo": null,
    "call": "WATCH",
@@ -416,12 +434,12 @@
    "where": [],
    "alsoListed": [],
    "venueNotes": [
-    "Bitget: different asset: price 351.4 vs ~7 (CoinGecko's price)",
-    "Gate: different asset: price 350.3 vs ~7 (CoinGecko's price)",
-    "Bybit: different asset: price 355.5 vs ~7 (CoinGecko's price)"
+    "Bitget: different asset: price 363.7 vs ~7.01 (CoinGecko's price)",
+    "Gate: different asset: price 366.2 vs ~7.01 (CoinGecko's price)",
+    "Bybit: different asset: price 352.5 vs ~7.01 (CoinGecko's price)"
    ],
    "venueCheck": {
-    "at": "2026-12-03 16:00 UTC",
+    "at": "2026-12-04 13:36 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -436,6 +454,37 @@
    "call": "SKIP",
    "why": "can't short it: no Binance perp, and Bitget / Gate / Bybit's ADI is a different asset (price doesn't match); no other allowed exchange lists the real token (all 7 checked 2026-12-02 11:55 UTC)",
    "lateCall": false,
+   "practice": null
+  },
+  {
+   "token": "CYS",
+   "name": "Cysic",
+   "unlockDate": "2026-12-11",
+   "entryDate": "2026-12-04",
+   "coverDate": "2026-12-25",
+   "pctCirculating": 18.49,
+   "firstInsider": true,
+   "setup": "First insider unlock",
+   "recipients": "End of the 12-month cliffs from the 11 Dec 2025 TGE: first monthly slice for seed/Series A investors (~19.7M), core contributors (~3.4M) and the foundation treasury (~3.3M), plus the routine ecosystem/community incentive slice (~3.4M).",
+   "confidence": "confirmed",
+   "source": "https://app.tokenomics.com/tokenomics/cysic/unlocks",
+   "where": [
+    "Binance",
+    "Bitget",
+    "Gate",
+    "KuCoin",
+    "Bybit"
+   ],
+   "alsoListed": [],
+   "venueNotes": [],
+   "venue": "binance",
+   "symbol": "CYSUSDT",
+   "pump": -43.5,
+   "pumpTo": "2026-12-03",
+   "oiChange": 0.5,
+   "oiTo": "2026-12-03",
+   "call": "SKIP",
+   "why": "open interest +0% (needs to fall 10%+)",
    "practice": null
   },
   {
@@ -454,7 +503,7 @@
    "alsoListed": [],
    "venueNotes": [],
    "venueCheck": {
-    "at": "2026-12-03 16:00 UTC",
+    "at": "2026-12-04 13:36 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -467,12 +516,12 @@
     "unreachable": []
    },
    "call": "SKIP",
-   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-03 16:00 UTC; MEXC is never used)",
+   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-04 13:36 UTC; MEXC is never used)",
    "practice": null
   }
  ],
  "live": {
-  "taken": 1,
+  "taken": 2,
   "closed": 1,
   "won": 0,
   "totalR": -1.0,
@@ -892,6 +941,131 @@
    "rules": "v5",
    "calledAt": "2026-12-02T11:55:54Z",
    "lateCall": false,
+   "practice": null
+  },
+  {
+   "token": "WET",
+   "name": "HumidiFi",
+   "unlockDate": "2026-12-09",
+   "entryDate": "2026-12-02",
+   "coverDate": "2026-12-23",
+   "pctCirculating": 83.7,
+   "firstInsider": false,
+   "setup": "Big unlock",
+   "recipients": "HumidiFi Foundation (~41.6%), HumidiFi Labs (developer/insiders, ~32.5%) and the Ecosystem pool (~26%). No VC investors; ICO buyers were fully unlocked at TGE.",
+   "confidence": "confirmed",
+   "source": "https://app.tokenomics.com/tokenomics/humidifi/unlocks",
+   "where": [
+    "Binance",
+    "OKX",
+    "Bitget",
+    "Gate",
+    "KuCoin",
+    "Bybit"
+   ],
+   "alsoListed": [],
+   "venueNotes": [],
+   "venue": "binance",
+   "symbol": "WETUSDT",
+   "pump": -23.9,
+   "pumpTo": "2026-12-02",
+   "call": "TAKE",
+   "why": "passes every rule",
+   "entry": 0.0365,
+   "stop": 0.04088,
+   "target": 0.023725,
+   "rules": "v5",
+   "calledAt": "2026-12-04T13:36:18Z",
+   "lateCall": true,
+   "result": {
+    "status": "open",
+    "lastClose": 0.03579,
+    "openPct": 1.9,
+    "asOf": "2026-12-03"
+   },
+   "practice": {
+    "entries": {
+     "-14": 0.03669,
+     "-7": 0.0365
+    },
+    "exits": {},
+    "lastClose": 0.03579,
+    "asOf": "2026-12-03",
+    "shadowPartial": {
+     "status": "open",
+     "pct": 1.9,
+     "why": "no target yet",
+     "day": -6
+    }
+   }
+  },
+  {
+   "token": "CYS",
+   "name": "Cysic",
+   "unlockDate": "2026-12-11",
+   "entryDate": "2026-12-04",
+   "coverDate": "2026-12-25",
+   "pctCirculating": 18.49,
+   "firstInsider": true,
+   "setup": "First insider unlock",
+   "recipients": "End of the 12-month cliffs from the 11 Dec 2025 TGE: first monthly slice for seed/Series A investors (~19.7M), core contributors (~3.4M) and the foundation treasury (~3.3M), plus the routine ecosystem/community incentive slice (~3.4M).",
+   "confidence": "confirmed",
+   "source": "https://app.tokenomics.com/tokenomics/cysic/unlocks",
+   "where": [
+    "Binance",
+    "Bitget",
+    "Gate",
+    "KuCoin",
+    "Bybit"
+   ],
+   "alsoListed": [],
+   "venueNotes": [],
+   "venue": "binance",
+   "symbol": "CYSUSDT",
+   "pump": -43.5,
+   "pumpTo": "2026-12-03",
+   "oiChange": 0.5,
+   "oiTo": "2026-12-03",
+   "call": "SKIP",
+   "why": "open interest +0% (needs to fall 10%+)",
+   "rules": "v5",
+   "calledAt": "2026-12-04T13:36:20Z",
+   "lateCall": false,
+   "practice": null
+  },
+  {
+   "token": "US",
+   "name": "Talus",
+   "unlockDate": "2026-12-11",
+   "entryDate": "2026-12-04",
+   "coverDate": "2026-12-25",
+   "pctCirculating": 46.11,
+   "firstInsider": true,
+   "setup": "Big unlock",
+   "recipients": "End of the 12-month cliff for investors and core contributors, released as a catch-up lump on 11 Dec, plus small community/ecosystem and foundation tranches.",
+   "confidence": "confirmed",
+   "source": "https://app.tokenomics.com/tokenomics/talus-network/unlocks",
+   "where": [
+    "Binance",
+    "Bitget",
+    "Gate",
+    "KuCoin",
+    "Bybit"
+   ],
+   "alsoListed": [],
+   "venueNotes": [],
+   "venue": "binance",
+   "symbol": "USUSDT",
+   "pump": -25.9,
+   "pumpTo": "2026-12-03",
+   "call": "TAKE",
+   "why": "passes every rule",
+   "rules": "v5",
+   "calledAt": "2026-12-04T13:36:21Z",
+   "lateCall": false,
+   "result": {
+    "status": "open"
+   },
    "practice": null
   }
  ]

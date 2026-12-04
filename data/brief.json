@@ -1,9 +1,9 @@
 {
- "made": "2026-12-04 11:40 UTC",
+ "made": "2026-12-04 13:36 UTC",
  "day": "2026-12-04",
  "rules": "v5, frozen 25 Nov 2026: only unlocks we can short. Short 25%+ unlocks, or first insider unlocks with open interest down 10%+; skip anything up 30%+ going in. Short the day -7 open, stop 12%, target 35%, out day +14. Short on Binance; if Binance has no perp, on OKX, Bitget, Gate, Hyperliquid or KuCoin (never MEXC), only where the price confirms it's the same token.",
  "shortable": {
-  "checkedAt": "2026-12-04 11:40 UTC",
+  "checkedAt": "2026-12-04 13:36 UTC",
   "counts": {
    "yes": 74,
    "no": 9,
@@ -41,7 +41,7 @@
     "notes": [
      "Bitget: different asset: price 363.7 vs ~7.01 (CoinGecko's price)",
      "Gate: different asset: price 366.2 vs ~7.01 (CoinGecko's price)",
-     "Bybit: different asset: price 353.6 vs ~7.01 (CoinGecko's price)"
+     "Bybit: different asset: price 352.5 vs ~7.01 (CoinGecko's price)"
     ]
    },
    {
@@ -63,8 +63,45 @@
  },
  "setups": [
   {
+   "id": "WET|2026-12-09",
+   "section": "open",
+   "token": "WET",
+   "name": "HumidiFi",
+   "setup": "Big unlock",
+   "unlockDate": "2026-12-09",
+   "entryDate": "2026-12-02",
+   "coverDate": "2026-12-23",
+   "sizePct": 83.7,
+   "firstInsider": false,
+   "pumpPct": -23.9,
+   "oiChangePct": null,
+   "call": "TAKE",
+   "why": "passes every rule",
+   "action": "Open short. Out by 23 Dec unless the stop or target hits first. Called late, not counted.",
+   "entry": 0.0365,
+   "stop": 0.04088,
+   "target": 0.023725,
+   "chart": "https://www.tradingview.com/chart/?symbol=BINANCE:WETUSDT.P",
+   "chartLabel": "Chart on TradingView",
+   "lateCall": true,
+   "venue": "Binance",
+   "where": [
+    "Binance",
+    "OKX",
+    "Bitget",
+    "Gate",
+    "KuCoin",
+    "Bybit"
+   ],
+   "alsoListed": [],
+   "venueNotes": [],
+   "lastClose": 0.03579,
+   "shortPct": 1.9,
+   "asOf": "2026-12-03"
+  },
+  {
    "id": "US|2026-12-11",
-   "section": "today",
+   "section": "open",
    "token": "US",
    "name": "Talus",
    "setup": "Big unlock",
@@ -73,11 +110,11 @@
    "coverDate": "2026-12-25",
    "sizePct": 46.1,
    "firstInsider": true,
-   "pumpPct": -26.0,
+   "pumpPct": -25.9,
    "oiChangePct": null,
    "call": "TAKE",
    "why": "passes every rule",
-   "action": "Short at the 00:00 UTC open (07:00 Bangkok) today. Stop 12% above the entry, target 35% below, out by 25 Dec.",
+   "action": "Open short. Out by 25 Dec unless the stop or target hits first.",
    "entry": null,
    "stop": null,
    "target": null,
@@ -94,7 +131,9 @@
    ],
    "alsoListed": [],
    "venueNotes": [],
-   "daysToEntry": 0
+   "lastClose": null,
+   "shortPct": null,
+   "asOf": null
   },
   {
    "id": "MAGMA|2026-12-16",
@@ -321,40 +360,6 @@
    "resultR": 2.74
   },
   {
-   "id": "CYS|2026-12-11",
-   "section": "skipped",
-   "token": "CYS",
-   "name": "Cysic",
-   "setup": "First insider unlock",
-   "unlockDate": "2026-12-11",
-   "entryDate": "2026-12-04",
-   "coverDate": "2026-12-25",
-   "sizePct": 18.5,
-   "firstInsider": true,
-   "pumpPct": -43.5,
-   "oiChangePct": 0.5,
-   "call": "SKIP",
-   "why": "open interest +0% (needs to fall 10%+)",
-   "action": "Skip: open interest +0% (needs to fall 10%+).",
-   "entry": null,
-   "stop": null,
-   "target": null,
-   "chart": "https://www.tradingview.com/chart/?symbol=BINANCE:CYSUSDT.P",
-   "chartLabel": "Chart on TradingView",
-   "lateCall": false,
-   "venue": "Binance",
-   "where": [
-    "Binance",
-    "Bitget",
-    "Gate",
-    "KuCoin",
-    "Bybit"
-   ],
-   "alsoListed": [],
-   "venueNotes": [],
-   "daysToEntry": 0
-  },
-  {
    "id": "KNTQ|2026-12-27",
    "section": "cantshort",
    "token": "KNTQ",
@@ -368,8 +373,8 @@
    "pumpPct": null,
    "oiChangePct": null,
    "call": "SKIP",
-   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-04 11:40 UTC; MEXC is never used)",
-   "action": "Skip: can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-04 11:40 UTC; MEXC is never used).",
+   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-04 13:36 UTC; MEXC is never used)",
+   "action": "Skip: can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-04 13:36 UTC; MEXC is never used).",
    "entry": null,
    "stop": null,
    "target": null,
@@ -403,6 +408,48 @@
  ],
  "calls": [
   {
+   "token": "CYS",
+   "name": "Cysic",
+   "setup": "First insider unlock",
+   "unlockDate": "2026-12-11",
+   "entryDate": "2026-12-04",
+   "coverDate": "2026-12-25",
+   "pctCirculating": 18.49,
+   "firstInsider": true,
+   "pump": -43.5,
+   "oiChange": 0.5,
+   "call": "SKIP",
+   "why": "open interest +0% (needs to fall 10%+)",
+   "lateCall": false,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "calledAt": "2026-12-04T13:36:20Z",
+   "result": null
+  },
+  {
+   "token": "US",
+   "name": "Talus",
+   "setup": "Big unlock",
+   "unlockDate": "2026-12-11",
+   "entryDate": "2026-12-04",
+   "coverDate": "2026-12-25",
+   "pctCirculating": 46.11,
+   "firstInsider": true,
+   "pump": -25.9,
+   "oiChange": null,
+   "call": "TAKE",
+   "why": "passes every rule",
+   "lateCall": false,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "calledAt": "2026-12-04T13:36:21Z",
+   "result": {
+    "status": "open"
+   }
+  },
+  {
    "token": "ADI",
    "name": "ADI (ADI Chain)",
    "setup": "First insider unlock",
@@ -421,6 +468,31 @@
    "target": null,
    "calledAt": "2026-12-02T11:55:54Z",
    "result": null
+  },
+  {
+   "token": "WET",
+   "name": "HumidiFi",
+   "setup": "Big unlock",
+   "unlockDate": "2026-12-09",
+   "entryDate": "2026-12-02",
+   "coverDate": "2026-12-23",
+   "pctCirculating": 83.7,
+   "firstInsider": false,
+   "pump": -23.9,
+   "oiChange": null,
+   "call": "TAKE",
+   "why": "passes every rule",
+   "lateCall": true,
+   "entry": 0.0365,
+   "stop": 0.04088,
+   "target": 0.023725,
+   "calledAt": "2026-12-04T13:36:18Z",
+   "result": {
+    "status": "open",
+    "lastClose": 0.03579,
+    "openPct": 1.9,
+    "asOf": "2026-12-03"
+   }
   },
   {
    "token": "GRVT",
