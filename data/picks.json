@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T09:20:26Z",
+ "generatedAt": "2026-12-05T21:23:20Z",
  "rules": {
   "version": "v5",
   "frozenOn": "2026-11-25",
@@ -114,8 +114,8 @@
      "3": 0.01018,
      "7": 0.00861
     },
-    "lastClose": 0.00858,
-    "asOf": "2026-12-03",
+    "lastClose": 0.00762,
+    "asOf": "2026-12-04",
     "shadowPartial": {
      "status": "closed",
      "pct": 34.4,
@@ -155,8 +155,8 @@
      "3": 0.01451,
      "7": 0.01422
     },
-    "lastClose": 0.01322,
-    "asOf": "2026-12-03",
+    "lastClose": 0.01041,
+    "asOf": "2026-12-04",
     "shadowPartial": {
      "status": "closed",
      "pct": -12.6,
@@ -210,8 +210,8 @@
      "3": 0.006277,
      "7": 0.005912
     },
-    "lastClose": 0.005912,
-    "asOf": "2026-12-03",
+    "lastClose": 0.004827,
+    "asOf": "2026-12-04",
     "shadowPartial": {
      "status": "closed",
      "pct": -12.6,
@@ -262,8 +262,8 @@
      "1": 0.1078,
      "3": 0.1045
     },
-    "lastClose": 0.1045,
-    "asOf": "2026-12-03",
+    "lastClose": 0.0925,
+    "asOf": "2026-12-04",
     "shadowPartial": {
      "status": "closed",
      "pct": 34.8,
@@ -310,13 +310,13 @@
      "-7": 0.0365
     },
     "exits": {},
-    "lastClose": 0.03579,
-    "asOf": "2026-12-03",
+    "lastClose": 0.03016,
+    "asOf": "2026-12-04",
     "shadowPartial": {
      "status": "open",
-     "pct": 1.9,
+     "pct": 17.4,
      "why": "no target yet",
-     "day": -6
+     "day": -5
     }
    }
   },
@@ -347,6 +347,9 @@
    "pumpTo": "2026-12-03",
    "call": "TAKE",
    "why": "passes every rule",
+   "entry": 0.003186,
+   "stop": 0.00356832,
+   "target": 0.0020709,
    "lateCall": false,
    "practice": null
   },
@@ -373,8 +376,8 @@
    "venueNotes": [],
    "venue": "binance",
    "symbol": "MAGMAUSDT",
-   "pump": -3.5,
-   "pumpTo": "2026-12-03",
+   "pump": -10.9,
+   "pumpTo": "2026-12-04",
    "oiChange": null,
    "oiTo": null,
    "call": "WATCH",
@@ -384,8 +387,8 @@
      "-14": 0.2524
     },
     "exits": {},
-    "lastClose": 0.2344,
-    "asOf": "2026-12-03"
+    "lastClose": 0.2155,
+    "asOf": "2026-12-04"
    }
   },
   {
@@ -436,12 +439,12 @@
    "where": [],
    "alsoListed": [],
    "venueNotes": [
-    "Bitget: different asset: price 347.4 vs ~6.96 (CoinGecko's price)",
-    "Gate: different asset: price 348.4 vs ~6.96 (CoinGecko's price)",
-    "Bybit: different asset: price 348.1 vs ~6.96 (CoinGecko's price)"
+    "Bitget: different asset: price 347.4 vs ~7.03 (CoinGecko's price)",
+    "Gate: different asset: price 348.4 vs ~7.03 (CoinGecko's price)",
+    "Bybit: different asset: price 346.8 vs ~7.03 (CoinGecko's price)"
    ],
    "venueCheck": {
-    "at": "2026-12-05 09:20 UTC",
+    "at": "2026-12-05 21:23 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -506,7 +509,7 @@
    "alsoListed": [],
    "venueNotes": [],
    "venueCheck": {
-    "at": "2026-12-05 09:20 UTC",
+    "at": "2026-12-05 21:23 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -519,16 +522,16 @@
     "unreachable": []
    },
    "call": "SKIP",
-   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-05 09:20 UTC; MEXC is never used)",
+   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-05 21:23 UTC; MEXC is never used)",
    "practice": null
   }
  ],
  "live": {
   "taken": 2,
-  "closed": 1,
-  "won": 0,
-  "totalR": -1.0,
-  "avgR": -1.0
+  "closed": 2,
+  "won": 1,
+  "totalR": 1.75,
+  "avgR": 0.88
  },
  "log": [
   {
@@ -982,9 +985,9 @@
    "lateCall": true,
    "result": {
     "status": "open",
-    "lastClose": 0.03579,
-    "openPct": 1.9,
-    "asOf": "2026-12-03"
+    "lastClose": 0.03016,
+    "openPct": 17.4,
+    "asOf": "2026-12-04"
    },
    "practice": {
     "entries": {
@@ -992,13 +995,13 @@
      "-7": 0.0365
     },
     "exits": {},
-    "lastClose": 0.03579,
-    "asOf": "2026-12-03",
+    "lastClose": 0.03016,
+    "asOf": "2026-12-04",
     "shadowPartial": {
      "status": "open",
-     "pct": 1.9,
+     "pct": 17.4,
      "why": "no target yet",
-     "day": -6
+     "day": -5
     }
    }
   },
@@ -1067,9 +1070,15 @@
    "calledAt": "2026-12-04T13:36:21Z",
    "lateCall": false,
    "result": {
-    "status": "open"
+    "status": "closed",
+    "R": 2.75,
+    "exit": "target",
+    "exitDay": -7
    },
-   "practice": null
+   "practice": null,
+   "entry": 0.003186,
+   "stop": 0.00356832,
+   "target": 0.0020709
   }
  ]
 }
