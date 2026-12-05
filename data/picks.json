@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T13:36:23Z",
+ "generatedAt": "2026-12-05T09:20:26Z",
  "rules": {
   "version": "v5",
   "frozenOn": "2026-11-25",
@@ -281,7 +281,7 @@
    "pctCirculating": 83.7,
    "firstInsider": false,
    "setup": "Big unlock",
-   "recipients": "HumidiFi Foundation (~41.6%), HumidiFi Labs (developer/insiders, ~32.5%) and the Ecosystem pool (~26%). No VC investors; ICO buyers were fully unlocked at TGE.",
+   "recipients": "HumidiFi Foundation (~41.6%), HumidiFi Labs (insiders, ~32.5%) and the Ecosystem pool (~26%). No VC investors; ICO buyers were fully unlocked at TGE.",
    "confidence": "confirmed",
    "source": "https://app.tokenomics.com/tokenomics/humidifi/unlocks",
    "where": [
@@ -303,6 +303,7 @@
    "entry": 0.0365,
    "stop": 0.04088,
    "target": 0.023725,
+   "lateCall": true,
    "practice": {
     "entries": {
      "-14": 0.03669,
@@ -328,7 +329,7 @@
    "pctCirculating": 46.11,
    "firstInsider": true,
    "setup": "Big unlock",
-   "recipients": "End of the 12-month cliff for investors and core contributors, released as a catch-up lump on 11 Dec, plus small community/ecosystem and foundation tranches.",
+   "recipients": "End of the 12-month cliff for investors (682.65M) and core contributors (550M), released as a catch-up lump on 11 Dec, plus small community/ecosystem and foundation tranches.",
    "confidence": "confirmed",
    "source": "https://app.tokenomics.com/tokenomics/talus-network/unlocks",
    "where": [
@@ -346,6 +347,7 @@
    "pumpTo": "2026-12-03",
    "call": "TAKE",
    "why": "passes every rule",
+   "lateCall": false,
    "practice": null
   },
   {
@@ -397,7 +399,7 @@
    "setup": "First insider unlock",
    "recipients": "Team (260M) and investors (240M), linear over three years after the one-year lock.",
    "confidence": "confirmed",
-   "source": "https://www.theblock.co/post/383940/lighter-native-token-lit",
+   "source": "https://www.tokenomist.ai/research/lighter-lit-tokenomics-robinhood-hype-a-real-burn-and-the-december-2026-cliff-2",
    "where": [
     "OKX",
     "Bitget",
@@ -411,8 +413,8 @@
    "venue": "okx",
    "tradeLink": "https://www.okx.com/trade-swap/lit-usdt-swap",
    "symbol": "LIT-USDT-SWAP",
-   "pump": 9.2,
-   "pumpTo": "2026-12-03",
+   "pump": -0.1,
+   "pumpTo": "2026-12-04",
    "oiChange": null,
    "oiTo": null,
    "call": "WATCH",
@@ -434,12 +436,12 @@
    "where": [],
    "alsoListed": [],
    "venueNotes": [
-    "Bitget: different asset: price 363.7 vs ~7.01 (CoinGecko's price)",
-    "Gate: different asset: price 366.2 vs ~7.01 (CoinGecko's price)",
-    "Bybit: different asset: price 352.5 vs ~7.01 (CoinGecko's price)"
+    "Bitget: different asset: price 347.4 vs ~6.96 (CoinGecko's price)",
+    "Gate: different asset: price 348.4 vs ~6.96 (CoinGecko's price)",
+    "Bybit: different asset: price 348.1 vs ~6.96 (CoinGecko's price)"
    ],
    "venueCheck": {
-    "at": "2026-12-04 13:36 UTC",
+    "at": "2026-12-05 09:20 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -465,7 +467,7 @@
    "pctCirculating": 18.49,
    "firstInsider": true,
    "setup": "First insider unlock",
-   "recipients": "End of the 12-month cliffs from the 11 Dec 2025 TGE: first monthly slice for seed/Series A investors (~19.7M), core contributors (~3.4M) and the foundation treasury (~3.3M), plus the routine ecosystem/community incentive slice (~3.4M).",
+   "recipients": "End of the 12-month cliffs from the 11 Dec 2025 TGE: first monthly slice for investors (~19.7M), core contributors (~3.4M) and the foundation treasury (~3.3M), plus the routine community/ecosystem slice (~3.4M).",
    "confidence": "confirmed",
    "source": "https://app.tokenomics.com/tokenomics/cysic/unlocks",
    "where": [
@@ -485,6 +487,7 @@
    "oiTo": "2026-12-03",
    "call": "SKIP",
    "why": "open interest +0% (needs to fall 10%+)",
+   "lateCall": false,
    "practice": null
   },
   {
@@ -503,7 +506,7 @@
    "alsoListed": [],
    "venueNotes": [],
    "venueCheck": {
-    "at": "2026-12-04 13:36 UTC",
+    "at": "2026-12-05 09:20 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -516,7 +519,7 @@
     "unreachable": []
    },
    "call": "SKIP",
-   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-04 13:36 UTC; MEXC is never used)",
+   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-05 09:20 UTC; MEXC is never used)",
    "practice": null
   }
  ],
