@@ -26248,6 +26248,63 @@
       "confidence": 50,
       "scoredAt": "2026-11-05T08:16:06Z"
      }
+    },
+    {
+     "date": "2026-12-04",
+     "timeUTC": null,
+     "amountTokens": 24502433,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.432,
+      "investors": 0.315,
+      "community": 0.253,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com LA unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/lagrange/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DropsTab LA vesting",
+       "url": "https://dropstab.com/coins/lagrange-labs/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "TokenRadar LA tokenomics (modeled)",
+       "url": "https://tokenradar.ai/tokens/lagrange/tokenomics",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Bitso: What is LA (1-year lock then 2-year linear for contributors and investors)",
+       "url": "https://support.bitso.com/hc/en-us/articles/43310422676244-What-is-LA",
+       "kind": "news",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 4.43,
+      "confidence": 50,
+      "scoredAt": "2026-12-05T08:10:06Z"
+     }
     }
    ],
    "harvested": true
@@ -50412,6 +50469,68 @@
       "points": 3,
       "confidence": 33,
       "scoredAt": "2026-12-04T00:04:19Z"
+     }
+    }
+   ],
+   "harvested": true
+  },
+  {
+   "token": "MMT",
+   "name": "Momentum",
+   "coingeckoId": "momentum-2",
+   "events": [
+    {
+     "date": "2026-12-04",
+     "timeUTC": null,
+     "amountTokens": 12298993,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0.42,
+      "community": 0.58,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com MMT unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/momentum/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Bitrue MMT unlock schedule (allocation/vesting table)",
+       "url": "https://www.bitrue.com/blog/momentum-mmt-token-unlock-schedule",
+       "kind": "news",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinGecko Momentum page (early supporters 24.78% with 1-year cliff; team 18% 4-year cliff)",
+       "url": "https://www.coingecko.com/coins/momentum-2",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist Momentum (next event now 4 Jan 2027, 4.93M to Ecosystem)",
+       "url": "https://tokenomist.ai/momentum-3/updates",
+       "kind": "aggregator",
+       "confirms": []
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 4.25,
+      "confidence": 37,
+      "scoredAt": "2026-12-05T08:10:06Z"
      }
     }
    ],
