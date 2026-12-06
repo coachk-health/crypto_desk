@@ -1,80 +1,89 @@
 {
   "date": "2026-12-06",
-  "updated": "2026-12-06T04:17:41Z",
-  "headline": "Bitcoin steadied near $44,000 early Sunday (Asia time) after its steepest weekly drop since 2022, with a likely US rate rise on Wednesday next in view.",
+  "updated": "2026-12-06T08:13:15Z",
+  "headline": "Bitcoin held near $44,000 on Sunday and is on course for one of its worst weeks since 2014, with the weekly close at midnight UTC tonight and a US rate rise expected on Wednesday.",
   "market": {
-    "asOf": "Coin prices from Binance's price pages, last updated about 03:02 UTC (BTC), 02:27 UTC (ETH) and 03:55 UTC (SOL) on Sun 6 Dec. Fear & Greed from alternative.me's page as saved at 19:44 UTC on 5 Dec. Use the live prices on this page for newer figures.",
+    "asOf": "BTC from FinanceFeeds citing CoinGecko at 06:43 UTC on Sun 6 Dec. ETH and SOL from Binance's price pages, last updated 06:19 UTC (ETH) and 03:55 UTC (SOL) on Sun 6 Dec. Fear & Greed from alternative.me's page as saved at 19:44 UTC on 5 Dec. Use the live prices on this page for newer figures.",
     "btc": {
-      "price": 43601.48,
-      "chg24h": -1.2
+      "price": 43728,
+      "chg24h": -1.9
     },
     "eth": {
-      "price": 1360.51,
-      "chg24h": -1.91
+      "price": 1387.8,
+      "chg24h": -1.25
     },
     "sol": {
       "price": 59.08,
       "chg24h": 4.69
     },
-    "fearGreed": "Extreme Fear: alternative.me's Crypto Fear & Greed Index reads 9, up from 6 the day before."
+    "fearGreed": "Extreme Fear: alternative.me's Crypto Fear & Greed Index read 9 on 5 Dec, up from 6 the day before. Today's reading was not confirmed."
   },
   "stories": [
     {
-      "title": "Bitcoin steadies near $44,000 after its steepest week since 2022",
+      "title": "Bitcoin heads for one of its worst weeks since 2014",
       "mood": "volatile",
-      "summary": "Bitcoin was quoted at $44,007 at about 03:13 UTC on Sunday, up 4.12% intraday, per TokenPost. That follows a week Yahoo Finance calls bitcoin's steepest seven-day drop since at least June 2022.",
+      "summary": "Bitcoin traded at $43,728 at 06:43 UTC on Sunday, down about 26.6% over seven days, per FinanceFeeds citing CoinGecko. Cryptoticker says only three weeks since 2014 were weaker, if the week closes below $44,766 at midnight UTC tonight.",
       "points": [
-        "On Saturday bitcoin rebounded from about $41,400 to about $44,600 after the OpenAI and Anthropic statement, per CoinDesk.",
-        "More than $4.48 billion of borrowed-money bets were forcibly closed (liquidated) in 24 hours, $3.66 billion of them bets on prices rising, per CoinDesk citing CoinGlass.",
-        "Crypto lending protocols liquidated more than $630 million in one day, the largest one-day total on record, per BitcoinWorld citing Solid Intel and Blockworks via PANews.",
-        "Ether, solana, dogecoin and cardano each fell about 28-32% over the week, per Yahoo Finance."
+        "The week opened at $59,927 at midnight UTC on Monday; the weekly low was $40,782, per Cryptoticker.",
+        "This week is already weaker than the week of the FTX collapse in November 2022, which ended down 22.0%; the weaker weeks since 2014 include the March 2020 Covid crash, down 33.5%, per Cryptoticker.",
+        "Selling has calmed: liquidations (borrowed-money bets forcibly closed) across Binance, Bybit and OKX totaled $696.8 million, per TokenPost on Sunday, after $4.34 billion in the 24 hours to Saturday morning US time, per Bitcoin.com citing CoinGlass.",
+        "Bitcoin's daily close of $45,316 on 4 December was below its 'realized price' of $52,250, roughly the average price holders paid, for the first time since January 2023, per Cryptonews.",
+        "Holders sold at a loss of about $5 billion on 4 December after $4 billion the day before, a two-day record in Glassnode's data, per NewsBTC."
       ],
       "sources": [
         {
-          "label": "TokenPost: bitcoin back above $44,000",
-          "url": "https://www.tokenpost.com/news/investing/69602"
+          "label": "Cryptoticker: weakest week since March 2020",
+          "url": "https://cryptoticker.io/en/bitcoin-weakest-week-since-march-2020-44000-ftx/"
         },
         {
-          "label": "CoinDesk: rebound and liquidations",
-          "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
+          "label": "FinanceFeeds: bitcoin at $43,728",
+          "url": "https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/"
         },
         {
-          "label": "BitcoinWorld: record lending liquidations",
-          "url": "https://bitcoinworld.co.in/crypto-lending-liquidations-record-630m/"
+          "label": "TokenPost: last 24 hours",
+          "url": "https://www.tokenpost.com/news/investing/69632"
         },
         {
-          "label": "Yahoo Finance: worst week since 2022",
-          "url": "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html"
+          "label": "Bitcoin.com: Saturday liquidations",
+          "url": "https://news.bitcoin.com/market-updates/bitcoin-price-nears-40k-as-crypto-liquidations-swell-to-4-34-billion/"
+        },
+        {
+          "label": "Cryptonews: below realized price",
+          "url": "https://cryptonews.net/news/bitcoin/33856939"
+        },
+        {
+          "label": "NewsBTC: record realized losses",
+          "url": "https://newsbtc.com/bitcoin-news/bitcoin-realized-losses-5-billion"
         }
       ]
     },
     {
-      "title": "Encryption scare: big holders move coins, exchanges fund fixes, a rumor is denied",
+      "title": "Quantum scare turns to the practical question: moving the coins",
       "mood": "volatile",
-      "summary": "Anthropic and OpenAI said the encryption weaknesses their AI found are not an immediate threat to the public, and US agencies said the same. Crypto firms are moving coins to safer addresses and have pledged money for post-quantum research, and OpenAI staff denied a rumor that OpenAI had proved P = BQP.",
+      "summary": "After Anthropic and OpenAI said the encryption weaknesses their AI found are not an immediate threat, exchanges are moving coins to safer addresses and developers are counting the cost of moving all of Bitcoin. Exchange customers are told they do not need to do anything.",
       "points": [
-        "The NSA, CISA and the Office of the National Cyber Director said the advances 'do not present an immediate and widespread threat', per The Block.",
-        "River says its cold wallet migration is complete: 32,231.62 BTC moved to nine new addresses, and it will no longer keep cold coins at addresses whose public keys are already visible, per Bitcoin.com.",
-        "Binance announced a Post-Quantum Support Program of no less than $10 million and plans to move cold-wallet funds in batches to addresses whose public keys have never appeared on-chain.",
-        "OKX's Star Xu said OKX is prepared to commit $10 million or more and called for an industry fund, per The Block.",
-        "After Martin Shkreli posted that OpenAI had proved P = BQP, OpenAI's Dan Roberts wrote 'Can confirm we do not have this result', per Yahoo Finance."
+        "Binance is moving its cold-wallet bitcoin in stages over the next several days to new addresses, and says no action is required from users, per U.Today; its Post-Quantum Support Program has an initial commitment of at least $10 million.",
+        "Developer Calle estimates that moving every coin would take 104-164 days of blocks and cost 150-240 BTC in fees, but 90-96% of all bitcoin value could move in 5 days, per Bitcoin.com.",
+        "Galaxy counted 159.6 million unspent outputs (separate coin 'pieces') that would each need moving, per Bitcoin.com.",
+        "Standard Chartered cut its year-end bitcoin forecast to $60,000 from $100,000, saying the risks threaten old-fashioned wallets, not the blockchain itself, per The Block.",
+        "US agencies including the NSA and CISA said the advances 'do not present an immediate and widespread threat', per The Block."
       ],
       "sources": [
         {
+          "label": "U.Today: Binance cold wallet move",
+          "url": "https://u.today/binance-announces-major-bitcoin-cold-wallet-migration"
+        },
+        {
+          "label": "Bitcoin.com: migration cost debate",
+          "url": "https://news.bitcoin.com/featured/a-storm-is-coming-as-bitcoiners-debate-quantum-migration-costs/"
+        },
+        {
+          "label": "The Block: Standard Chartered",
+          "url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663"
+        },
+        {
           "label": "The Block: agencies, OKX and Binance",
           "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
-        },
-        {
-          "label": "Binance: Post-Quantum Support Program",
-          "url": "https://www.binance.com/en/square/post/395537984563408"
-        },
-        {
-          "label": "Bitcoin.com: River completes its move",
-          "url": "https://news.bitcoin.com/featured/river-moves-1-4-billion-in-bitcoin-as-whale-transfers-flood-trackers/"
-        },
-        {
-          "label": "Yahoo Finance: rumor denied",
-          "url": "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html"
         },
         {
           "label": "Anthropic: joint statement",
@@ -83,46 +92,70 @@
       ]
     },
     {
-      "title": "Companies holding bitcoin under strain: Strategy, Metaplanet, Trump Media",
+      "title": "Fed week: a rate rise is expected on Wednesday",
       "mood": "bearish",
-      "summary": "Firms that bought bitcoin near the top or borrowed against it are feeling the drop. Strategy's coins are worth less than it paid, Metaplanet changed its rules to allow selling some bitcoin, and Trump Media met a margin call.",
+      "summary": "The US Federal Reserve decides on interest rates on Wednesday 9 December, and markets expect a quarter-point rise from the current 3.75-4.00% range. November consumer prices follow on Thursday.",
       "points": [
-        "Strategy holds 852,500 BTC at an average cost of $75,424, which left it about $23 billion underwater at $48,456 late Friday, per Yahoo Finance.",
-        "Metaplanet changed its policy to allow selling about 15% of its holdings, about 6,600 BTC, though no sale has been decided, and scrapped its 100,000 BTC year-end target, per The Block.",
-        "Trump Media sent $25 million to cover a margin call on a $200 million Blockchain.com loan, per The Block citing Reuters; a margin call is a lender asking for more cash or collateral when the coins backing a loan lose value.",
-        "Trump Media also has a $250 million loan from Coinbase, and its shares closed at $3.94, down 9%, per The Block."
+        "CME Group put the probability of a quarter-point rise at 94.6% and a half-point rise at 5.4% on 4 December.",
+        "Reuters polling cited by Newsquawk: all 93 economists surveyed expect a quarter-point rise.",
+        "The decision is at 2:00pm ET (Thu 02:00 Bangkok), with the press conference at 2:30pm ET, per the Federal Reserve's calendar.",
+        "Forecasts for November consumer prices, due Thursday, are 3.7% a year headline and 2.9% core, per Trading Economics.",
+        "Assets that pay no yield, like bitcoin, have tended to do poorly when rates are higher, per The Motley Fool."
       ],
       "sources": [
         {
-          "label": "Yahoo Finance: Strategy's position",
-          "url": "https://finance.yahoo.com/markets/crypto/articles/michael-saylor-brushes-off-bitcoin-000000669.html"
+          "label": "CME Group: 94.6% hike probability",
+          "url": "https://www.cmegroup.com/videos/2026/12/04/a-94-6-hike-probability-sets-the-stage-for-the-fed-and-cpi-12-.html"
         },
         {
-          "label": "The Block Daily: Metaplanet",
-          "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718"
+          "label": "Newsquawk: week in focus",
+          "url": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
         },
         {
-          "label": "The Block: Trump Media margin call",
-          "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761"
+          "label": "Federal Reserve: December calendar",
+          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm?view=calendar"
+        },
+        {
+          "label": "Trading Economics: CPI preview",
+          "url": "https://tradingeconomics.com/articles/12042026175734.htm"
+        },
+        {
+          "label": "Motley Fool: what a hike means for bitcoin",
+          "url": "https://www.fool.com/investing/2026/12/04/the-fed-could-hike-interest-rates-yet-again-in-december-heres-what-that-means-for-bitcoin/"
         }
       ]
     }
   ],
   "briefs": [
     {
-      "title": "Bitcoin funds lose $1.80 billion in a week",
-      "summary": "US spot bitcoin ETFs had net outflows of $1.80 billion for the week, $1.54 billion of it from BlackRock's IBIT; ether ETFs lost $364.7 million, per Farside data cited by crypto.news.",
-      "url": "https://crypto.news/bitcoin-etf-outflows-december-4-2026/"
+      "title": "Companies holding bitcoin under strain",
+      "summary": "Strategy holds 852,500 BTC and Twenty One Capital passed Metaplanet as the second-largest public bitcoin holder with 44,035 BTC, per The Block.",
+      "url": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750"
     },
     {
-      "title": "CoinMarketCap's fear gauge hits a record low",
-      "summary": "CoinMarketCap's own Fear & Greed index read 2 out of 100 on Saturday, its lowest ever, per Bitcoin.com. It is a different index from the alternative.me one shown above.",
-      "url": "https://news.bitcoin.com/crypto-news/bitcoin-price-cvdd-record-fear-greed-index-2-rsi"
+      "title": "Bitcoin funds keep losing money",
+      "summary": "US spot bitcoin ETFs lost about $715.6 million on Thursday and $535.7 million on Friday, per FinanceFeeds citing Farside data.",
+      "url": "https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/"
     },
     {
-      "title": "Bitcoin developers promise quantum proposals by late January",
-      "summary": "Nine Bitcoin developers aim to draft quantum-resistant improvement proposals by the end of January 2027, per The Block.",
-      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718"
+      "title": "Ether below $1,400, solana the only big gainer",
+      "summary": "Ether fell 1.41% to $1,390 and solana rose 2.04% to $58.63, per TokenPost on Sunday; total crypto market value fell 2.36% to $1.67 trillion.",
+      "url": "https://www.tokenpost.com/news/investing/69632"
+    },
+    {
+      "title": "Zcash jumps on a quantum-safe plan",
+      "summary": "Zcash was up 13% in 24 hours and 20% over the week on plans for a quantum-resistant upgrade its developers hope to deploy within weeks, per Fortune (4 Dec).",
+      "url": "https://fortune.com/2026/12/04/bitcoin-zcash-surges-quantum-resistant-upgrade/"
+    },
+    {
+      "title": "Democrats push to block World Liberty Financial's bank charter",
+      "summary": "Four House Democrats asked the OCC to pause or deny the Trump-linked firm's charter; they say Trump and his sons own 38% of it, per The Block.",
+      "url": "https://theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714"
+    },
+    {
+      "title": "Kraken wins conditional US trust bank approval",
+      "summary": "Kraken's parent Payward won conditional approval from the OCC for a national trust bank; it cannot open until it meets the remaining conditions, per The Block.",
+      "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777"
     },
     {
       "title": "Some of the first bitcoin ever mined is moving",
@@ -130,19 +163,9 @@
       "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
     },
     {
-      "title": "CFTC finalises a rule on sensitive prediction markets",
-      "summary": "Under a final rule, the CFTC can review contracts on terrorism, assassination, war, gaming or unlawful activity; a 90-day review must start within 10 days of a contract being listed, per Cointelegraph.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today"
-    },
-    {
-      "title": "Tampered hardware wallets found",
-      "summary": "Trezor found implants similar to the ones Ledger disclosed in October in three Safe 5 devices, whose owners reported no losses, per Cointelegraph.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today"
-    },
-    {
-      "title": "Kraken wins conditional US trust bank approval",
-      "summary": "Kraken's parent Payward won conditional approval from the OCC for a national trust bank; it cannot open until it meets the remaining conditions, per The Block.",
-      "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777"
+      "title": "Bitcoin developers promise quantum proposals by late January",
+      "summary": "Nine Bitcoin developers aim to draft quantum-resistant improvement proposals by the end of January 2027, per The Block.",
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718"
     }
   ],
   "calendar": [
@@ -160,7 +183,15 @@
       "event": "Nasdaq and NYSE Arca start 23-hour weekday stock trading",
       "impact": "neutral",
       "key": false,
-      "note": "The overnight session runs 9pm to 4am ET, per 24/7 Wall St. Nasdaq's own page still says the start is subject to SEC approval."
+      "note": "The overnight session runs 9pm to 4am ET, per 24/7 Wall St. Nasdaq's own page says the start is pending SIP readiness and any SEC rule changes."
+    },
+    {
+      "et": "Mon 7 Dec",
+      "bkk": "Mon 7 Dec",
+      "event": "SEC crypto custody proposal: public comments close",
+      "impact": "neutral",
+      "key": false,
+      "note": "Comments taken until 7 December (Altcoinbuzz)."
     },
     {
       "et": "Mon 7 Dec · 10:30pm",
@@ -168,15 +199,15 @@
       "event": "Reserve Bank of Australia decision",
       "impact": "neutral",
       "key": false,
-      "note": "Rate is 4.85%; markets price about 97% odds of a hold (The New Daily)."
+      "note": "Rate is 4.85%; a hold is 99.6% priced (Newsquawk). Time per Thrive in Markets."
     },
     {
-      "et": "Tue 8 Dec · 8:00pm",
-      "bkk": "Wed 9 · 08:00",
+      "et": "Wed 9 Dec (NZ time)",
+      "bkk": "Wed 9 Dec",
       "event": "Reserve Bank of New Zealand decision",
       "impact": "neutral",
       "key": false,
-      "note": "Rate is 2.75%; ASB and Westpac expect a rise to 3.00% (mpamag)."
+      "note": "Rate is 2.75%; a rise to 3.00% is 88% priced (Newsquawk)."
     },
     {
       "et": "Wed 9 Dec",
@@ -184,7 +215,7 @@
       "event": "Bank of Canada decision",
       "impact": "neutral",
       "key": false,
-      "note": "Rate is 2.50%; TD Securities expects a rise to 2.75% (FXStreet), while BMO's Porter favours a hold (Wealth Professional)."
+      "note": "Rate is 2.50%; a rise to 2.75% is 92% priced (Newsquawk)."
     },
     {
       "et": "Wed 9 Dec · 2:00pm",
@@ -192,15 +223,15 @@
       "event": "Fed decision, with new projections",
       "impact": "volatile",
       "key": true,
-      "note": "Current range 3.75-4.00%; a quarter-point rise to 4.00-4.25% is expected. CME FedWatch showed 92.6% for a quarter point and 7.4% for a half point after Friday's jobs report (BigGo). The chair's press conference follows at 2:30pm ET."
+      "note": "Current range 3.75-4.00%; CME Group put a quarter-point rise to 4.00-4.25% at 94.6% and a half point at 5.4% on 4 December. The press conference follows at 2:30pm ET (Federal Reserve calendar)."
     },
     {
-      "et": "Wed 9 Dec · after close",
-      "bkk": "Thu 10 · early morning",
+      "et": "Wed 9 Dec",
+      "bkk": "Wed 9 - Thu 10 Dec",
       "event": "Broadcom and Adobe earnings",
       "impact": "neutral",
       "key": false,
-      "note": "Broadcom's call is at 5:00pm ET (Broadcom); Adobe reports after the close (Finviz)."
+      "note": "Both listed for Wednesday in Newsquawk's weekly economic release calendar."
     },
     {
       "et": "Thu 10 Dec · 8:30am",
@@ -208,7 +239,7 @@
       "event": "US consumer prices (CPI, Nov)",
       "impact": "volatile",
       "key": true,
-      "note": "Forecasts differ: 3.7% a year headline and 2.9% core (Economic Weekly); 3.9% and 3.0% (Continuum Economics). BLS published no official yearly figure for October; September was 3.7% headline. Weekly jobless claims at the same time: 194,000 expected vs 181,000 prior."
+      "note": "Forecast 0.0% a month and 3.7% a year headline, 0.2% and 2.9% core; prior 0.4% and 3.7% headline (Trading Economics). Weekly jobless claims at the same time; prior 181,000, no forecast published yet (FinanceCalendar). CPI time per Altcoinbuzz."
     },
     {
       "et": "Fri 11 Dec · 9:40am",
@@ -224,7 +255,7 @@
       "event": "US government funding deadline",
       "impact": "volatile",
       "key": true,
-      "note": "Federal funding runs out at the end of 11 December, so a shutdown is possible. On 3 December Kalshi put shutdown odds just under 21% and Polymarket at 20% (Newsweek)."
+      "note": "Federal funding runs out at the end of 11 December, so a shutdown is possible. Kalshi's shutdown odds were 15.7% on 2 December, a new low (Kalshi)."
     },
     {
       "et": "Wed 27 Jan 2027",
@@ -237,10 +268,10 @@
   ],
   "breaking": [],
   "verification": {
-    "checkedAt": "2026-12-06T04:17:41Z",
-    "claimsChecked": 121,
-    "claimsRemoved": 11,
-    "rounds": 3,
+    "checkedAt": "2026-12-06T08:13:15Z",
+    "claimsChecked": 107,
+    "claimsRemoved": 10,
+    "rounds": 2,
     "method": "Independent source check: every claim re-opened at its cited URL"
   }
 }
