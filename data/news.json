@@ -1,137 +1,148 @@
 {
   "date": "2026-12-06",
-  "updated": "2026-12-06T00:07:48Z",
-  "headline": "Bitcoin steadied near $43,000 on Saturday evening (US time) after its lowest level since January 2024, as more tech firms laid out plans to replace today's encryption.",
+  "updated": "2026-12-06T04:17:41Z",
+  "headline": "Bitcoin steadied near $44,000 early Sunday (Asia time) after its steepest weekly drop since 2022, with a likely US rate rise on Wednesday next in view.",
   "market": {
-    "asOf": "Coin prices from Binance's price pages, last updated about 23:40 UTC on Sat 5 Dec (BTC, ETH) and 22:25 UTC (SOL). Fear & Greed from alternative.me's page as saved at 19:44 UTC on 5 Dec. Use the live prices on this page for newer figures.",
+    "asOf": "Coin prices from Binance's price pages, last updated about 03:02 UTC (BTC), 02:27 UTC (ETH) and 03:55 UTC (SOL) on Sun 6 Dec. Fear & Greed from alternative.me's page as saved at 19:44 UTC on 5 Dec. Use the live prices on this page for newer figures.",
     "btc": {
-      "price": 42746.01,
-      "chg24h": -6.26
+      "price": 43601.48,
+      "chg24h": -1.2
     },
     "eth": {
-      "price": 1318.66,
-      "chg24h": -7.93
+      "price": 1360.51,
+      "chg24h": -1.91
     },
     "sol": {
-      "price": 56.91,
-      "chg24h": -5.98
+      "price": 59.08,
+      "chg24h": 4.69
     },
     "fearGreed": "Extreme Fear: alternative.me's Crypto Fear & Greed Index reads 9, up from 6 the day before."
   },
   "stories": [
     {
-      "title": "Bitcoin holds near $43,000 after its lowest level since January 2024",
-      "mood": "bearish",
-      "summary": "Bitcoin fell to about $40,833 on Binance at 13:09 UTC on Saturday, bounced to nearly $45,000 a few hours later, and was around $43,300 by 21:08 UTC, down 10.8% over 24 hours, per Cryptonews. That is 65.7% below its $126,200 all-time high.",
+      "title": "Bitcoin steadies near $44,000 after its steepest week since 2022",
+      "mood": "volatile",
+      "summary": "Bitcoin was quoted at $44,007 at about 03:13 UTC on Sunday, up 4.12% intraday, per TokenPost. That follows a week Yahoo Finance calls bitcoin's steepest seven-day drop since at least June 2022.",
       "points": [
-        "Coinbase's spot price hit a low of $40,810.66 at about 13:05 UTC and rebounded to $44,936.97 by about 17:45 UTC, per a market wrap using Finnhub data.",
+        "On Saturday bitcoin rebounded from about $41,400 to about $44,600 after the OpenAI and Anthropic statement, per CoinDesk.",
         "More than $4.48 billion of borrowed-money bets were forcibly closed (liquidated) in 24 hours, $3.66 billion of them bets on prices rising, per CoinDesk citing CoinGlass.",
-        "Bitcoin's 14-day RSI, a momentum gauge, fell to 12.6, the lowest since November 2018, per Cryptonews.",
-        "Ether hit a low of $1,243.20, per the same Finnhub-based wrap.",
-        "Glassnode recorded a record $5 billion of realized losses on Friday, after $4 billion on Thursday, per Cryptonews."
+        "Crypto lending protocols liquidated more than $630 million in one day, the largest one-day total on record, per BitcoinWorld citing Solid Intel and Blockworks via PANews.",
+        "Ether, solana, dogecoin and cardano each fell about 28-32% over the week, per Yahoo Finance."
       ],
       "sources": [
         {
-          "label": "Cryptonews via Yahoo Finance: low, rebound and RSI",
-          "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-40-833-lowest-213530317.html"
+          "label": "TokenPost: bitcoin back above $44,000",
+          "url": "https://www.tokenpost.com/news/investing/69602"
         },
         {
-          "label": "Market wrap (Finnhub data): Coinbase and ether levels",
-          "url": "https://thelibraryestate.com/cryptocurrency-markets-north-american-session-report-bitcoin-bounces-toward-45000-after-anthropic-and-openai-say-cryptography-flaws-are-no-immediate-threat-then-eases-back-dec-5-2026/"
-        },
-        {
-          "label": "CoinDesk: liquidations",
+          "label": "CoinDesk: rebound and liquidations",
           "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
+        },
+        {
+          "label": "BitcoinWorld: record lending liquidations",
+          "url": "https://bitcoinworld.co.in/crypto-lending-liquidations-record-630m/"
+        },
+        {
+          "label": "Yahoo Finance: worst week since 2022",
+          "url": "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html"
         }
       ]
     },
     {
-      "title": "Encryption scare: more firms set out plans; it is still unclear if bitcoin is affected",
+      "title": "Encryption scare: big holders move coins, exchanges fund fixes, a rumor is denied",
       "mood": "volatile",
-      "summary": "Anthropic and OpenAI said on Saturday that the encryption weaknesses their AI found are not an immediate threat. Their statement names no algorithms and does not mention bitcoin, which leaves open whether bitcoin's signatures are affected. Since then, more companies and crypto firms have set out their plans.",
+      "summary": "Anthropic and OpenAI said the encryption weaknesses their AI found are not an immediate threat to the public, and US agencies said the same. Crypto firms are moving coins to safer addresses and have pledged money for post-quantum research, and OpenAI staff denied a rumor that OpenAI had proved P = BQP.",
       "points": [
-        "The two labs say the weaknesses are in the underlying mathematics, have always existed, and do not affect NIST's post-quantum standards. They now plan to move to post-quantum encryption in the first half of 2027.",
-        "Eight companies, including Amazon, Apple, Google and Microsoft, urged organizations to move to new encryption as soon as possible, per Fortune.",
-        "The NSA, CISA and the Office of the National Cyber Director said there is no 'immediate and widespread threat', per The Block.",
-        "River is moving about 32,231 BTC to new custody. OKX's CEO proposed an industry post-quantum fund and said OKX is ready to put in $10 million or more, per The Block.",
-        "Binance says customers need not do anything; it is moving its cold-wallet funds and putting at least $10 million into a research fund, per The Block."
+        "The NSA, CISA and the Office of the National Cyber Director said the advances 'do not present an immediate and widespread threat', per The Block.",
+        "River says its cold wallet migration is complete: 32,231.62 BTC moved to nine new addresses, and it will no longer keep cold coins at addresses whose public keys are already visible, per Bitcoin.com.",
+        "Binance announced a Post-Quantum Support Program of no less than $10 million and plans to move cold-wallet funds in batches to addresses whose public keys have never appeared on-chain.",
+        "OKX's Star Xu said OKX is prepared to commit $10 million or more and called for an industry fund, per The Block.",
+        "After Martin Shkreli posted that OpenAI had proved P = BQP, OpenAI's Dan Roberts wrote 'Can confirm we do not have this result', per Yahoo Finance."
       ],
       "sources": [
+        {
+          "label": "The Block: agencies, OKX and Binance",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
+        },
+        {
+          "label": "Binance: Post-Quantum Support Program",
+          "url": "https://www.binance.com/en/square/post/395537984563408"
+        },
+        {
+          "label": "Bitcoin.com: River completes its move",
+          "url": "https://news.bitcoin.com/featured/river-moves-1-4-billion-in-bitcoin-as-whale-transfers-flood-trackers/"
+        },
+        {
+          "label": "Yahoo Finance: rumor denied",
+          "url": "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html"
+        },
         {
           "label": "Anthropic: joint statement",
           "url": "https://www.anthropic.com/news/joint-statement-cryptography"
-        },
-        {
-          "label": "Fortune: eight-company statement",
-          "url": "https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research"
-        },
-        {
-          "label": "The Block: River, OKX, Binance and US agencies",
-          "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
         }
       ]
     },
     {
-      "title": "Trump Media's bitcoin-backed loans under pressure, still no company statement",
+      "title": "Companies holding bitcoin under strain: Strategy, Metaplanet, Trump Media",
       "mood": "bearish",
-      "summary": "Reuters, citing a source, reported that Trump Media paid $25 million to meet a margin call from Blockchain.com, per The Block. A margin call is a lender asking for more cash or collateral when the coins backing a loan lose value.",
+      "summary": "Firms that bought bitcoin near the top or borrowed against it are feeling the drop. Strategy's coins are worth less than it paid, Metaplanet changed its rules to allow selling some bitcoin, and Trump Media met a margin call.",
       "points": [
-        "Trump Media borrowed $450 million against bitcoin: $200 million from Blockchain.com and $250 million from Coinbase, per The Block.",
-        "The Blockchain.com loan started at a 74% loan-to-value ratio and 8.15% interest, per The Block.",
-        "Trump Media has not confirmed the payment through any official filing or statement, per Yahoo Finance.",
-        "On-chain data show the loan wallet received another 907 BTC, bringing it to 5,567 BTC, per Coin-Turk; neither company has commented."
+        "Strategy holds 852,500 BTC at an average cost of $75,424, which left it about $23 billion underwater at $48,456 late Friday, per Yahoo Finance.",
+        "Metaplanet changed its policy to allow selling about 15% of its holdings, about 6,600 BTC, though no sale has been decided, and scrapped its 100,000 BTC year-end target, per The Block.",
+        "Trump Media sent $25 million to cover a margin call on a $200 million Blockchain.com loan, per The Block citing Reuters; a margin call is a lender asking for more cash or collateral when the coins backing a loan lose value.",
+        "Trump Media also has a $250 million loan from Coinbase, and its shares closed at $3.94, down 9%, per The Block."
       ],
       "sources": [
         {
-          "label": "The Block: $25 million margin call",
+          "label": "Yahoo Finance: Strategy's position",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/michael-saylor-brushes-off-bitcoin-000000669.html"
+        },
+        {
+          "label": "The Block Daily: Metaplanet",
+          "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718"
+        },
+        {
+          "label": "The Block: Trump Media margin call",
           "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761"
-        },
-        {
-          "label": "Yahoo Finance: no confirmation yet",
-          "url": "https://finance.yahoo.com/markets/crypto/articles/low-could-bitcoin-trump-media-151744947.html"
-        },
-        {
-          "label": "Coin-Turk: extra collateral on-chain",
-          "url": "https://en.coin-turk.com/trump-media-adds-907-btc-to-collateral-after-25-million-margin-call-loan-faces-scrutiny/"
         }
       ]
     }
   ],
   "briefs": [
     {
-      "title": "Tether is now worth more than all ether",
-      "summary": "Tether's market value of about $172.5 billion passed ether's roughly $157.0 billion after ether fell 19.1% in 24 hours, per 24/7 Wall St citing CoinGecko.",
-      "url": "https://247wallst.com/investing/cryptocurrency/2026/12/05/this-stablecoin-is-now-worth-more-than-ethereum-following-the-crypto-crash/?.tsrc=rss"
+      "title": "Bitcoin funds lose $1.80 billion in a week",
+      "summary": "US spot bitcoin ETFs had net outflows of $1.80 billion for the week, $1.54 billion of it from BlackRock's IBIT; ether ETFs lost $364.7 million, per Farside data cited by crypto.news.",
+      "url": "https://crypto.news/bitcoin-etf-outflows-december-4-2026/"
     },
     {
-      "title": "Bitcoin funds lose $5.24 billion in under three weeks",
-      "summary": "US spot bitcoin ETFs lost $535.7 million on Friday and $715.6 million on Thursday; net outflows from 17 November to 4 December were $5.24 billion, per Farside data cited by Cryptonews.",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-40-833-lowest-213530317.html"
-    },
-    {
-      "title": "Some of the first bitcoin ever mined is moving",
-      "summary": "9,450 BTC (about $414 million) from 189 block rewards mined in 2009-2010 has moved for the first time, per The Block.",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781"
+      "title": "CoinMarketCap's fear gauge hits a record low",
+      "summary": "CoinMarketCap's own Fear & Greed index read 2 out of 100 on Saturday, its lowest ever, per Bitcoin.com. It is a different index from the alternative.me one shown above.",
+      "url": "https://news.bitcoin.com/crypto-news/bitcoin-price-cvdd-record-fear-greed-index-2-rsi"
     },
     {
       "title": "Bitcoin developers promise quantum proposals by late January",
-      "summary": "Nine Bitcoin Core developers aim to publish quantum-resistant proposals by late January 2027 and say they know of no concrete attacks, per Decrypt.",
-      "url": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january"
+      "summary": "Nine Bitcoin developers aim to draft quantum-resistant improvement proposals by the end of January 2027, per The Block.",
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718"
     },
     {
-      "title": "Hyperliquid sets out a post-quantum plan",
-      "summary": "Hyperliquid calls post-quantum security a top priority, with a formal proposal planned for the first quarter of 2027; users need not act, per Bitcoin.com.",
-      "url": "https://news.bitcoin.com/security/hyperliquid-unveils-post-quantum-plan-security-fears-shake-crypto-market/"
+      "title": "Some of the first bitcoin ever mined is moving",
+      "summary": "9,450 BTC from 2009-2010 mining rewards has moved for the first time this week, per The Block.",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
+    },
+    {
+      "title": "CFTC finalises a rule on sensitive prediction markets",
+      "summary": "Under a final rule, the CFTC can review contracts on terrorism, assassination, war, gaming or unlawful activity; a 90-day review must start within 10 days of a contract being listed, per Cointelegraph.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today"
+    },
+    {
+      "title": "Tampered hardware wallets found",
+      "summary": "Trezor found implants similar to the ones Ledger disclosed in October in three Safe 5 devices, whose owners reported no losses, per Cointelegraph.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today"
     },
     {
       "title": "Kraken wins conditional US trust bank approval",
       "summary": "Kraken's parent Payward won conditional approval from the OCC for a national trust bank; it cannot open until it meets the remaining conditions, per The Block.",
       "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777"
-    },
-    {
-      "title": "Iran freezes withdrawals at eight crypto exchanges",
-      "summary": "Iran's central bank froze online withdrawals at eight unnamed crypto exchanges from 5 to 8 December, citing 'arbitrary pricing', per PrimeXBT News.",
-      "url": "https://primexbt.com/news/irans-central-bank-freezes-online-withdrawals-at-eight-crypto-exchanges/"
     }
   ],
   "calendar": [
@@ -149,7 +160,7 @@
       "event": "Nasdaq and NYSE Arca start 23-hour weekday stock trading",
       "impact": "neutral",
       "key": false,
-      "note": "The overnight session runs 9pm to 4am ET, per 24/7 Wall St. Nasdaq's own page still calls the start expected and subject to SEC approval."
+      "note": "The overnight session runs 9pm to 4am ET, per 24/7 Wall St. Nasdaq's own page still says the start is subject to SEC approval."
     },
     {
       "et": "Mon 7 Dec · 10:30pm",
@@ -157,7 +168,7 @@
       "event": "Reserve Bank of Australia decision",
       "impact": "neutral",
       "key": false,
-      "note": "Rate is 4.85%; 35 of 37 experts in Finder's survey expect a hold."
+      "note": "Rate is 4.85%; markets price about 97% odds of a hold (The New Daily)."
     },
     {
       "et": "Tue 8 Dec · 8:00pm",
@@ -165,15 +176,15 @@
       "event": "Reserve Bank of New Zealand decision",
       "impact": "neutral",
       "key": false,
-      "note": "Rate is 2.75%; bank economists expect a rise to 3.00% (interest.co.nz)."
+      "note": "Rate is 2.75%; ASB and Westpac expect a rise to 3.00% (mpamag)."
     },
     {
-      "et": "Wed 9 Dec · 9:45am",
-      "bkk": "Wed 9 · 21:45",
+      "et": "Wed 9 Dec",
+      "bkk": "Wed 9 Dec",
       "event": "Bank of Canada decision",
       "impact": "neutral",
       "key": false,
-      "note": "Rate is 2.50%; CIBC and RBC expect a quarter-point rise (money.ca), while BMO economists favour a hold (Wealth Professional)."
+      "note": "Rate is 2.50%; TD Securities expects a rise to 2.75% (FXStreet), while BMO's Porter favours a hold (Wealth Professional)."
     },
     {
       "et": "Wed 9 Dec · 2:00pm",
@@ -181,7 +192,7 @@
       "event": "Fed decision, with new projections",
       "impact": "volatile",
       "key": true,
-      "note": "Current range 3.75-4.00%; a quarter-point rise to 4.00-4.25% is expected. Markets price it at 92-97% depending on source (Regards of Wall Street; FatTail 97.0% on 4 Dec). Chair Kevin Warsh holds a press conference after the statement."
+      "note": "Current range 3.75-4.00%; a quarter-point rise to 4.00-4.25% is expected. CME FedWatch showed 92.6% for a quarter point and 7.4% for a half point after Friday's jobs report (BigGo). The chair's press conference follows at 2:30pm ET."
     },
     {
       "et": "Wed 9 Dec · after close",
@@ -189,7 +200,7 @@
       "event": "Broadcom and Adobe earnings",
       "impact": "neutral",
       "key": false,
-      "note": "Both report after the US close (Regards of Wall Street)."
+      "note": "Broadcom's call is at 5:00pm ET (Broadcom); Adobe reports after the close (Finviz)."
     },
     {
       "et": "Thu 10 Dec · 8:30am",
@@ -197,7 +208,7 @@
       "event": "US consumer prices (CPI, Nov)",
       "impact": "volatile",
       "key": true,
-      "note": "Forecasts differ: 3.7% a year headline and 2.9% core (Economic Weekly); 3.9% and 3.0% (Continuum Economics). No official yearly figure for October exists; September was 3.7% headline. Weekly jobless claims at the same time: 194,000 expected vs 181,000 prior."
+      "note": "Forecasts differ: 3.7% a year headline and 2.9% core (Economic Weekly); 3.9% and 3.0% (Continuum Economics). BLS published no official yearly figure for October; September was 3.7% headline. Weekly jobless claims at the same time: 194,000 expected vs 181,000 prior."
     },
     {
       "et": "Fri 11 Dec · 9:40am",
@@ -205,7 +216,7 @@
       "event": "Fed speakers: Goolsbee, Waller, Cook",
       "impact": "volatile",
       "key": false,
-      "note": "Goolsbee at 9:40am ET (Chicago Fed); Waller at 2:00pm and Cook at 2:15pm ET (Forth)."
+      "note": "Goolsbee at 9:40am ET (Chicago Fed); Waller at 2:00pm and Cook at 2:15pm ET (Federal Reserve calendar)."
     },
     {
       "et": "Fri 11 Dec",
@@ -213,7 +224,7 @@
       "event": "US government funding deadline",
       "impact": "volatile",
       "key": true,
-      "note": "Federal funding expires on 11 December, so a shutdown is possible. News Lantern calls another stopgap the most likely path; Senate Majority Leader Thune has said preventing a shutdown is a priority."
+      "note": "Federal funding runs out at the end of 11 December, so a shutdown is possible. On 3 December Kalshi put shutdown odds just under 21% and Polymarket at 20% (Newsweek)."
     },
     {
       "et": "Wed 27 Jan 2027",
@@ -221,15 +232,15 @@
       "event": "Next Fed decision after December",
       "impact": "volatile",
       "key": false,
-      "note": "Meeting 26-27 January 2027, decision on the 27th; marked tentative on the Federal Reserve's calendar."
+      "note": "Meeting 26-27 January 2027, per the Fed's revised tentative 2027 schedule released 12 November."
     }
   ],
   "breaking": [],
   "verification": {
-    "checkedAt": "2026-12-06T00:07:48Z",
-    "claimsChecked": 71,
-    "claimsRemoved": 6,
-    "rounds": 2,
+    "checkedAt": "2026-12-06T04:17:41Z",
+    "claimsChecked": 121,
+    "claimsRemoved": 11,
+    "rounds": 3,
     "method": "Independent source check: every claim re-opened at its cited URL"
   }
 }

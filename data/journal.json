@@ -3,6 +3,18 @@
   "entries": [
     {
       "date": "2026-12-06",
+      "title": "10:52 desk update: bitcoin steadies near $44,000 after its worst week since 2022; 19 unlocks re-checked",
+      "did": "Refreshed public news, market snapshot and calendar. Lead: BTC $44,007 ~03:13 UTC (TokenPost), Saturday rebound ~$41,400 to ~$44,600 (CoinDesk), $4.48B liquidations, record $630M one-day lending liquidations (BitcoinWorld via PANews). Story 2: encryption follow-ups (River move complete, Binance $10M program, OKX $10M+, OpenAI denies P=BQP rumor). Story 3 (new): bitcoin-holding companies under strain (Strategy cost basis, Metaplanet may sell up to 15%, Trump Media margin call). Calendar updated with jobs-report Fed odds (CME 92.6%), shutdown odds, Fed revised 2027 schedule. Unlock loop ran (10:52 run): 19 rows researched in 4 batches and re-checked by 2 new agents; 7 skipped as can't-short (GF, TON, WPAY, ADI, RAIN, YZY, KNTQ).",
+      "found": "News verifier: 121 claims over 3 rounds, 11 removed (Cryptonews $40,833 low and Tether-vs-ether brief could not be opened; CFTC 60-day effective date; BoC and Jan FOMC clock times; 'Chair Warsh' unnamed in sources), 2 corrected (BitcoinWorld 'unverified' wording; story-2 ordering). Unlocks: 4 confirmed, 15 partial, none contradicted. Grade changes: JCT Very high->High, LINEA Low->Moderate, VELVET Moderate->High, NEWT High->Moderate, KMNO Not enough data->Moderate. Disputes: IN amount (27.13M/24.22M/5.86M), WET (192.5M vs 256.67M), BR (70.83M vs seed-only ~5.21M), PUMP exact day 11-14 Dec, KMNO lump vs daily stream; H tranche value halved after a 36% price fall. HYPE 6 Dec payout (~60,000) has no primary source. CYS, US and MAGMA flagged first insider unlocks. Discovery found UB, TRUMP, HBAR, RAVE candidates but perps were only shown on loris.tools (not CoinGecko/CoinGlass/exchange pages), so none were added.",
+      "decided": "No rule changes.",
+      "files": [
+        "data/news.json",
+        "data/unlocks.json",
+        "data/journal.json"
+      ]
+    },
+    {
+      "date": "2026-12-06",
       "title": "Past unlocks: weekly research (13 tokens checked, 6 added)",
       "did": "Researched 13 tokens for past unlocks in the window 2025-12-06 to 2026-11-21: the first 12 pending in the queue (AIOT, OBOL, SKYAI, AGT, AWE, B, PUFFER, SKATE, F, DMC, BULLA, IDOL) plus GF, which was in the upcoming list but not in the record. Two researchers, then one independent checker on the first-insider and large events. Merged with scripts/merge_past_research.py.",
       "found": "Added 6 tokens with 69 unlocks: OBOL 12, AGT 12, PUFFER 12, F 12, SKATE 11, DMC 10. One first insider unlock: OBOL on 7 May 2026, a lump (investor lock-up waived); its 134.6M amount is a ceiling, the floor is about 56M. The checker marked OBOL, AGT, SKATE and DMC partial: AGT and DMC first-insider flags were contradicted and set false (earlier investor rounds were already unlocking); SKATE's 9 Dec 2025 event was dropped because trackers disagree on whether the first step was 9 Dec or 9 Jan; DMC's 24 Dec 2025 event has no known amount and was left out. PUFFER and F were not re-checked. 7 tokens had no usable dated unlock: AIOT, SKYAI, AWE, B, BULLA (no schedule or fully circulating), IDOL (unconfirmed stream starts only), GF (dated monthly unlocks from April 2026 but the trackers disagree on every amount, so nothing was recorded). Most amounts are derived from tracker vesting terms, not project documents. The coingeckoId values are CoinGecko page slugs; the API could not be reached to confirm them (AWE stp-network vs awe-network, BULLA bulla-3, GF none).",
