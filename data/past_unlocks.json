@@ -15458,6 +15458,77 @@
       "confidence": 49,
       "scoredAt": "2026-12-04T00:04:19Z"
      }
+    },
+    {
+     "date": "2026-12-05",
+     "timeUTC": null,
+     "amountTokens": 93750000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 1,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "DropsTab Ethena vesting (Core Contributors 93.75M ENA, 'Unlock Tomorrow')",
+       "url": "https://dropstab.com/coins/ethena-labs/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist research: after overhaul, team 93.75M ENA monthly on the 5th to Mar 2028; Foundation 40.625M on the 2nd",
+       "url": "https://tokenomist.ai/research/ethena-bought-out-its-sellers-and-deleted-the-investor-unlock-calendar-the-buyback-replacing-it-arms-at-7-5b-usde",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Ethena docs: ENA tokenomics (core contributors 30%, 1-yr 25% cliff, then 3-yr linear monthly)",
+       "url": "https://docs.ethena.fi/overview/ena/tokenomics",
+       "kind": "primary",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "KuCoin blog: Ethena overhaul (investor vesting accelerated to 5 Oct 2026; team keeps existing terms)",
+       "url": "https://www.kucoin.com/blog/ethena-ena-tokenomics-buyback-vc-unlocks",
+       "kind": "news",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "Binance: ENA spot listing 2 Apr 2024 08:00 UTC",
+       "url": "https://www.binance.com/en/support/articles/6c216f219f0e42adb1849759dee3fbd9",
+       "kind": "primary",
+       "confirms": []
+      },
+      {
+       "label": "CoinMarketCap Ethena (market data)",
+       "url": "https://coinmarketcap.com/currencies/ethena/",
+       "kind": "aggregator",
+       "confirms": []
+      }
+     ],
+     "predicted": {
+      "grade": "Moderate",
+      "points": 2.0,
+      "confidence": 70,
+      "scoredAt": "2026-12-06T00:07:48Z"
+     }
     }
    ],
    "gaps": "No Ethena primary document opened this run; schedule rests on Tokenomist research plus news confirmations for specific months (Jan 5, May 2, Jun 2, Sep 2/5, Oct 2/5 2026). Months without a named source are included on the strength of the fixed monthly schedule. Ecosystem/airdrop allocation has no published schedule and is not listed. The 2nd-of-month recipient is disputed (Foundation per Tokenomist research vs 'Core Contributors' per Bittime). Listed month 2024-04 from earlier desk notes (The Defiant, 2 Apr 2024) and consistent with Tokenomist's April 2025 one-year cliff.",
