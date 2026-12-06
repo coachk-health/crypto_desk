@@ -972,10 +972,10 @@
    },
    "worstAgainst": 2.17,
    "mark": {
-    "date": "2026-12-04",
-    "price": 0.03013703,
-    "pnl": 16.41,
-    "r": 1.3
+    "date": "2026-12-05",
+    "price": 0.02804505,
+    "pnl": 22.17,
+    "r": 1.75
    }
   },
   {
@@ -1116,8 +1116,32 @@
     "big"
    ],
    "setup": "B",
-   "history": [],
-   "status": "watching"
+   "history": [
+    {
+     "at": "2026-12-06T08:59:55+00:00",
+     "event": "check day: called"
+    }
+   ],
+   "decision": {
+    "confidence": 62,
+    "pctCirculating": 11.12,
+    "investorsShare": 0.249,
+    "firstInsiderUnlock": false,
+    "usdM": 91.2,
+    "amount": "~33.41M PIEVERSE (tokenomics.com; Tokenomist 36.19M)",
+    "frozenAt": "2026-12-06T08:59:55+00:00"
+   },
+   "plan": {
+    "stop": 12,
+    "target": 35,
+    "cover": 14,
+    "zone": 1.0,
+    "rr": 2.92,
+    "riskPct": 12.66,
+    "pumpPct": 30.0,
+    "fromSignals": "2026-12-06T03:53:29Z"
+   },
+   "status": "called"
   },
   {
    "id": "MAGMA-2026-12-16",
@@ -1248,7 +1272,7 @@
    "status": "watching"
   }
  ],
- "updatedAt": "2026-12-05T21:21:45Z",
+ "updatedAt": "2026-12-06T08:59:55Z",
  "summary": {
   "closed": 4,
   "won": 2,
@@ -1257,7 +1281,7 @@
   "totalUsd": 232,
   "open": 1,
   "skipped": 6,
-  "watching": 9,
+  "watching": 8,
   "byTag": {
    "strong": {
     "closed": 2,
