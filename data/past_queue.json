@@ -711,40 +711,64 @@
    "why": "Quarterly unlocks on the 6th of Feb/May/Aug/Nov 2026 are confirmed as discrete (tokenomics.com, Tokenomist, Mavia April 2024 post), but the per-tranche amount is not: trackers give 9,688,300 vs 10.50M vs 11.89M and no primary source settles it, so no event could be recorded. Re-research when a primary table is found. The quarterly rhythm on the 6th holds: tokenomics.com lists 6 Feb, 6 May, 6 Aug a"
   },
   "AIOT": {
-   "status": "pending"
+   "status": "no_events",
+   "checkedAt": "2026-12-06T03:05:06Z",
+   "why": "No dated unlock found in the window. No published vesting schedule: DropsTab records no past or upcoming unlock events and says only the 2% Binance Wallet sale (unlocked at TGE 2025-04-25) and a 1% marketing reserve are documented; the rest is held under 'AIOT Foundation oversight' with no terms. CryptoRank lists only the 2% IDO. Circulating supply is only ~525-559M of 1B (CoinGecko/DropsTab), so "
   },
   "OBOL": {
-   "status": "pending"
+   "status": "added",
+   "checkedAt": "2026-12-06T03:05:06Z",
+   "events": 12
   },
   "SKYAI": {
-   "status": "pending"
+   "status": "no_events",
+   "checkedAt": "2026-12-06T03:05:06Z",
+   "why": "No dated unlock in the window: supply is reported fully circulating (998.4M of 1B on CoinGecko) and no vesting, lockup or emission schedule is documented (Yellow.com asset page; CoinGecko says 80% went to community). No allocation breakdown is published, so holder concentration is unknown. Tokenomist/tokenomics.com search hits for 'SKYAI' were other projects (Sky/MakerDAO, Skillful AI) and were di"
   },
   "AGT": {
-   "status": "pending"
+   "status": "added",
+   "checkedAt": "2026-12-06T03:05:06Z",
+   "events": 12
   },
   "AWE": {
-   "status": "pending"
+   "status": "no_events",
+   "checkedAt": "2026-12-06T03:05:06Z",
+   "why": "No dated unlock in the window: Tokenomist says the unlock schedule ended in 2022 and no cliff unlock is scheduled; 1.942B of 2B (97.12%) is circulating. The remaining ~57.6M (2.88%) has no dated schedule on any page opened. Per-event history is behind Tokenomist's paywall. coingeckoId not confirmed: CoinGecko serves this coin under both /coins/stp-network and /coins/awe-network and neither page pr"
   },
   "B": {
-   "status": "pending"
+   "status": "no_events",
+   "checkedAt": "2026-12-06T03:05:06Z",
+   "why": "No dated unlock in the window: the whole 1B supply is reported circulating (CoinGecko, Bitget) and the token launched on Four.meme in April 2025 with no vesting or lockup documented. No allocation breakdown was found, so large-holder concentration is unknown. No tracker vesting page was opened for it. That BUSDT on Binance futures is BUILDon was not confirmed by a page opened in this run (matched "
   },
   "PUFFER": {
-   "status": "pending"
+   "status": "added",
+   "checkedAt": "2026-12-06T03:05:06Z",
+   "events": 12
   },
   "SKATE": {
-   "status": "pending"
+   "status": "added",
+   "checkedAt": "2026-12-06T03:05:06Z",
+   "events": 11
   },
   "F": {
-   "status": "pending"
+   "status": "added",
+   "checkedAt": "2026-12-06T03:05:06Z",
+   "events": 12
   },
   "DMC": {
-   "status": "pending"
+   "status": "added",
+   "checkedAt": "2026-12-06T03:05:06Z",
+   "events": 10
   },
   "BULLA": {
-   "status": "pending"
+   "status": "no_events",
+   "checkedAt": "2026-12-06T03:05:06Z",
+   "why": "No dated unlock found. BULLAUSDT is the Hasbulla-themed meme token on BNB Smart Chain (contract 0x595e21b20e78674f8a64c1566a20b2b316bc3511; Binance Alpha 22 Jun 2025, Binance perpetual 4 Jul 2025 per RootData). RootData says allocations cover founder, treasury, grants, presale, liquidity and exchanges but gives no percentages or vesting; CoinMarketCap, MEXC, Yellow and Arkham pages give no lock or"
   },
   "IDOL": {
-   "status": "pending"
+   "status": "no_events",
+   "checkedAt": "2026-12-06T03:05:06Z",
+   "why": "No dated unlock could be confirmed. No tracker with dated events was readable: CoinMarketCap's unlock section shows no data, coinlaunch.space vesting pages failed to load, and no Tokenomics.com/Tokenomist/DropsTab page for MEET48 turned up. From the terms above, two vesting STARTS fall in the window if the terms are right, both streams rather than lumps and neither confirmed by a dated source: abo"
   },
   "CROSS": {
    "status": "pending"
@@ -1066,6 +1090,11 @@
    "status": "no_events",
    "checkedAt": "2026-11-29T03:06:32Z",
    "why": "No discrete unlock in the window. tokenomics.com draws the daily vesting as monthly steps on the 8th (2025-12-08 to 2026-11-08 would be in the window; ~169.9M WPAY, 1.7% of supply, 3.9%-5.1% of market cap each), but the project's table says daily linear, so they are not dated events. The team's 12-month cliff ended around 2025-10-07/08, before the window; no source opened says whether a block was "
+  },
+  "GF": {
+   "status": "no_events",
+   "checkedAt": "2026-12-06T03:05:06Z",
+   "why": "Dates are solid (Tokenomics.com lists each as a past unlock) but every amount is null: Tokenomics.com implies about 437.6M GF/month for Community Incentives, DropsTab 212.4M/month (linear over 120 months), and the project docs only say the rest is 'released gradually over ten years'. Whether release is in monthly steps or continuous is not stated by the project. TGE itself (6 Mar 2026, 17.5B GF) i"
   }
  },
  "note": "Binance USDT-perpetual tokens to check for dated unlocks. status: pending (not researched yet), added (in the track record), no_events (researched: no dated unlock in the window)."

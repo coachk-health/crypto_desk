@@ -833,6 +833,601 @@
    "harvested": true
   },
   {
+   "token": "AGT",
+   "name": "Alaya AI",
+   "coingeckoId": "alaya-ai",
+   "maxSupply": 5000000000,
+   "maxSupplyBasis": "max",
+   "listed": "2025-05",
+   "events": [
+    {
+     "date": "2025-12-16",
+     "timeUTC": null,
+     "amountTokens": 110130719,
+     "amountHow": "derived from tokenomics.com vesting terms: User rewards 82,352,941 (1.4B over 17 months) + Ecosystem Fund 13,888,889 + Community Treasury 8,333,333 (36 months after 6-month cliff) + KOL 5,555,556 (18 months after 6-month cliff). The model reproduces the page's 87.5M December 2026 step and its 1,420,833,328 remaining total. This date was not displayed individually.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0.05,
+      "community": 0.748,
+      "ecosystem": 0.202,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Alaya AI unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/alaya-ai/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date (16th monthly)",
+        "vesting terms per allocation",
+        "87.5M next step and recipient split",
+        "1,420,833,328 remaining over 29 events"
+       ]
+      },
+      {
+       "label": "tokenomics.com Alaya AI overview",
+       "url": "https://app.tokenomics.com/tokenomics/alaya-ai",
+       "kind": "aggregator",
+       "confirms": [
+        "release progress per allocation (confirms step counts)"
+       ]
+      },
+      {
+       "label": "DropsTab Alaya AI vesting",
+       "url": "https://dropstab.com/coins/alaya-ai/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "allocations",
+        "monthly unlocks continue",
+        "different step sizes"
+       ]
+      }
+     ],
+     "gaps": "Amount derived from tracker terms, not stated per event; no primary (Alaya docs) confirmation. About 75% is User rewards, which tokenomics.com counts as unlocked but which may not reach the market (it shows only 1.4B circulating versus 3.58B unlocked). DropsTab models User rewards over 18 months (77.8M per month, ending 16 Nov 2026) and other pools with slightly smaller steps."
+    },
+    {
+     "date": "2026-01-16",
+     "timeUTC": null,
+     "amountTokens": 110130719,
+     "amountHow": "derived from tokenomics.com vesting terms: User rewards 82,352,941 (1.4B over 17 months) + Ecosystem Fund 13,888,889 + Community Treasury 8,333,333 (36 months after 6-month cliff) + KOL 5,555,556 (18 months after 6-month cliff). The model reproduces the page's 87.5M December 2026 step and its 1,420,833,328 remaining total. This date was not displayed individually.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0.05,
+      "community": 0.748,
+      "ecosystem": 0.202,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Alaya AI unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/alaya-ai/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date (16th monthly)",
+        "vesting terms per allocation",
+        "87.5M next step and recipient split",
+        "1,420,833,328 remaining over 29 events"
+       ]
+      },
+      {
+       "label": "tokenomics.com Alaya AI overview",
+       "url": "https://app.tokenomics.com/tokenomics/alaya-ai",
+       "kind": "aggregator",
+       "confirms": [
+        "release progress per allocation (confirms step counts)"
+       ]
+      },
+      {
+       "label": "DropsTab Alaya AI vesting",
+       "url": "https://dropstab.com/coins/alaya-ai/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "allocations",
+        "monthly unlocks continue",
+        "different step sizes"
+       ]
+      }
+     ],
+     "gaps": "Amount derived from tracker terms, not stated per event; no primary (Alaya docs) confirmation. About 75% is User rewards, which tokenomics.com counts as unlocked but which may not reach the market (it shows only 1.4B circulating versus 3.58B unlocked). DropsTab models User rewards over 18 months (77.8M per month, ending 16 Nov 2026) and other pools with slightly smaller steps."
+    },
+    {
+     "date": "2026-02-16",
+     "timeUTC": null,
+     "amountTokens": 110130719,
+     "amountHow": "derived from tokenomics.com vesting terms: User rewards 82,352,941 (1.4B over 17 months) + Ecosystem Fund 13,888,889 + Community Treasury 8,333,333 (36 months after 6-month cliff) + KOL 5,555,556 (18 months after 6-month cliff). The model reproduces the page's 87.5M December 2026 step and its 1,420,833,328 remaining total. This date was not displayed individually.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0.05,
+      "community": 0.748,
+      "ecosystem": 0.202,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Alaya AI unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/alaya-ai/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date (16th monthly)",
+        "vesting terms per allocation",
+        "87.5M next step and recipient split",
+        "1,420,833,328 remaining over 29 events"
+       ]
+      },
+      {
+       "label": "tokenomics.com Alaya AI overview",
+       "url": "https://app.tokenomics.com/tokenomics/alaya-ai",
+       "kind": "aggregator",
+       "confirms": [
+        "release progress per allocation (confirms step counts)"
+       ]
+      },
+      {
+       "label": "DropsTab Alaya AI vesting",
+       "url": "https://dropstab.com/coins/alaya-ai/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "allocations",
+        "monthly unlocks continue",
+        "different step sizes"
+       ]
+      }
+     ],
+     "gaps": "Amount derived from tracker terms, not stated per event; no primary (Alaya docs) confirmation. About 75% is User rewards, which tokenomics.com counts as unlocked but which may not reach the market (it shows only 1.4B circulating versus 3.58B unlocked). DropsTab models User rewards over 18 months (77.8M per month, ending 16 Nov 2026) and other pools with slightly smaller steps."
+    },
+    {
+     "date": "2026-03-16",
+     "timeUTC": null,
+     "amountTokens": 110130719,
+     "amountHow": "derived from tokenomics.com vesting terms: User rewards 82,352,941 (1.4B over 17 months) + Ecosystem Fund 13,888,889 + Community Treasury 8,333,333 (36 months after 6-month cliff) + KOL 5,555,556 (18 months after 6-month cliff). The model reproduces the page's 87.5M December 2026 step and its 1,420,833,328 remaining total. This date was not displayed individually.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0.05,
+      "community": 0.748,
+      "ecosystem": 0.202,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Alaya AI unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/alaya-ai/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date (16th monthly)",
+        "vesting terms per allocation",
+        "87.5M next step and recipient split",
+        "1,420,833,328 remaining over 29 events"
+       ]
+      },
+      {
+       "label": "tokenomics.com Alaya AI overview",
+       "url": "https://app.tokenomics.com/tokenomics/alaya-ai",
+       "kind": "aggregator",
+       "confirms": [
+        "release progress per allocation (confirms step counts)"
+       ]
+      },
+      {
+       "label": "DropsTab Alaya AI vesting",
+       "url": "https://dropstab.com/coins/alaya-ai/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "allocations",
+        "monthly unlocks continue",
+        "different step sizes"
+       ]
+      }
+     ],
+     "gaps": "Amount derived from tracker terms, not stated per event; no primary (Alaya docs) confirmation. About 75% is User rewards, which tokenomics.com counts as unlocked but which may not reach the market (it shows only 1.4B circulating versus 3.58B unlocked). DropsTab models User rewards over 18 months (77.8M per month, ending 16 Nov 2026) and other pools with slightly smaller steps."
+    },
+    {
+     "date": "2026-04-16",
+     "timeUTC": null,
+     "amountTokens": 110130719,
+     "amountHow": "derived from tokenomics.com vesting terms: User rewards 82,352,941 (1.4B over 17 months) + Ecosystem Fund 13,888,889 + Community Treasury 8,333,333 (36 months after 6-month cliff) + KOL 5,555,556 (18 months after 6-month cliff). The model reproduces the page's 87.5M December 2026 step and its 1,420,833,328 remaining total. This date was not displayed individually.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0.05,
+      "community": 0.748,
+      "ecosystem": 0.202,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Alaya AI unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/alaya-ai/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date (16th monthly)",
+        "vesting terms per allocation",
+        "87.5M next step and recipient split",
+        "1,420,833,328 remaining over 29 events"
+       ]
+      },
+      {
+       "label": "tokenomics.com Alaya AI overview",
+       "url": "https://app.tokenomics.com/tokenomics/alaya-ai",
+       "kind": "aggregator",
+       "confirms": [
+        "release progress per allocation (confirms step counts)"
+       ]
+      },
+      {
+       "label": "DropsTab Alaya AI vesting",
+       "url": "https://dropstab.com/coins/alaya-ai/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "allocations",
+        "monthly unlocks continue",
+        "different step sizes"
+       ]
+      }
+     ],
+     "gaps": "Amount derived from tracker terms, not stated per event; no primary (Alaya docs) confirmation. About 75% is User rewards, which tokenomics.com counts as unlocked but which may not reach the market (it shows only 1.4B circulating versus 3.58B unlocked). DropsTab models User rewards over 18 months (77.8M per month, ending 16 Nov 2026) and other pools with slightly smaller steps."
+    },
+    {
+     "date": "2026-05-16",
+     "timeUTC": null,
+     "amountTokens": 169852941,
+     "amountHow": "derived from tokenomics.com vesting terms: the 110,130,719 running step plus Seed 22,222,222 + Private 22,222,222 (18 months after 12-month cliff), Team 11,111,111 (36 months) and Advisors 4,166,667 (24 months). Listed by tokenomics.com as a past event with 4 recipient groups; release-progress figures (Team 7/36, Seed 7/18 by Nov 2026) confirm the first step was 16 May 2026.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.09,
+      "investors": 0.294,
+      "community": 0.485,
+      "ecosystem": 0.131,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Alaya AI unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/alaya-ai/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date (16th monthly)",
+        "vesting terms per allocation",
+        "87.5M next step and recipient split",
+        "1,420,833,328 remaining over 29 events"
+       ]
+      },
+      {
+       "label": "tokenomics.com Alaya AI overview",
+       "url": "https://app.tokenomics.com/tokenomics/alaya-ai",
+       "kind": "aggregator",
+       "confirms": [
+        "release progress per allocation (confirms step counts)"
+       ]
+      },
+      {
+       "label": "DropsTab Alaya AI vesting",
+       "url": "https://dropstab.com/coins/alaya-ai/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "allocations",
+        "monthly unlocks continue",
+        "different step sizes"
+       ]
+      }
+     ],
+     "gaps": "Amount derived, not stated per event. DropsTab shows smaller steps (Seed/Private 21.05M each, Team 10.81M, Advisors 4.00M). User rewards share (48%) may not reach the market. First insider unlock: 12-month cliff ended and monthly linear vesting began, with no extra block (both trackers show 0% at TGE and linear after the cliff).",
+     "fixNote": "Re-check: KOL investor round (6-month cliff) was already unlocking from about Nov 2025, so not the first insider unlock; first step for team/seed/private/advisors."
+    },
+    {
+     "date": "2026-06-16",
+     "timeUTC": null,
+     "amountTokens": 169852941,
+     "amountHow": "derived from tokenomics.com vesting terms: the 110,130,719 running step plus Seed 22,222,222 + Private 22,222,222 (18 months after 12-month cliff), Team 11,111,111 (36 months) and Advisors 4,166,667 (24 months). Listed by tokenomics.com as a past event with 4 recipient groups; release-progress figures (Team 7/36, Seed 7/18 by Nov 2026) confirm the first step was 16 May 2026.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.09,
+      "investors": 0.294,
+      "community": 0.485,
+      "ecosystem": 0.131,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Alaya AI unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/alaya-ai/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date (16th monthly)",
+        "vesting terms per allocation",
+        "87.5M next step and recipient split",
+        "1,420,833,328 remaining over 29 events"
+       ]
+      },
+      {
+       "label": "tokenomics.com Alaya AI overview",
+       "url": "https://app.tokenomics.com/tokenomics/alaya-ai",
+       "kind": "aggregator",
+       "confirms": [
+        "release progress per allocation (confirms step counts)"
+       ]
+      },
+      {
+       "label": "DropsTab Alaya AI vesting",
+       "url": "https://dropstab.com/coins/alaya-ai/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "allocations",
+        "monthly unlocks continue",
+        "different step sizes"
+       ]
+      }
+     ],
+     "gaps": "Amount derived, not stated per event. DropsTab shows smaller steps (Seed/Private 21.05M each, Team 10.81M, Advisors 4.00M). User rewards share (48%) may not reach the market."
+    },
+    {
+     "date": "2026-07-16",
+     "timeUTC": null,
+     "amountTokens": 169852941,
+     "amountHow": "derived from tokenomics.com vesting terms: the 110,130,719 running step plus Seed 22,222,222 + Private 22,222,222 (18 months after 12-month cliff), Team 11,111,111 (36 months) and Advisors 4,166,667 (24 months). Listed by tokenomics.com as a past event with 4 recipient groups; release-progress figures (Team 7/36, Seed 7/18 by Nov 2026) confirm the first step was 16 May 2026.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.09,
+      "investors": 0.294,
+      "community": 0.485,
+      "ecosystem": 0.131,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Alaya AI unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/alaya-ai/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date (16th monthly)",
+        "vesting terms per allocation",
+        "87.5M next step and recipient split",
+        "1,420,833,328 remaining over 29 events"
+       ]
+      },
+      {
+       "label": "tokenomics.com Alaya AI overview",
+       "url": "https://app.tokenomics.com/tokenomics/alaya-ai",
+       "kind": "aggregator",
+       "confirms": [
+        "release progress per allocation (confirms step counts)"
+       ]
+      },
+      {
+       "label": "DropsTab Alaya AI vesting",
+       "url": "https://dropstab.com/coins/alaya-ai/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "allocations",
+        "monthly unlocks continue",
+        "different step sizes"
+       ]
+      }
+     ],
+     "gaps": "Amount derived, not stated per event. DropsTab shows smaller steps (Seed/Private 21.05M each, Team 10.81M, Advisors 4.00M). User rewards share (48%) may not reach the market."
+    },
+    {
+     "date": "2026-08-16",
+     "timeUTC": null,
+     "amountTokens": 169852941,
+     "amountHow": "derived from tokenomics.com vesting terms: the 110,130,719 running step plus Seed 22,222,222 + Private 22,222,222 (18 months after 12-month cliff), Team 11,111,111 (36 months) and Advisors 4,166,667 (24 months). Listed by tokenomics.com as a past event with 4 recipient groups; release-progress figures (Team 7/36, Seed 7/18 by Nov 2026) confirm the first step was 16 May 2026.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.09,
+      "investors": 0.294,
+      "community": 0.485,
+      "ecosystem": 0.131,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Alaya AI unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/alaya-ai/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date (16th monthly)",
+        "vesting terms per allocation",
+        "87.5M next step and recipient split",
+        "1,420,833,328 remaining over 29 events"
+       ]
+      },
+      {
+       "label": "tokenomics.com Alaya AI overview",
+       "url": "https://app.tokenomics.com/tokenomics/alaya-ai",
+       "kind": "aggregator",
+       "confirms": [
+        "release progress per allocation (confirms step counts)"
+       ]
+      },
+      {
+       "label": "DropsTab Alaya AI vesting",
+       "url": "https://dropstab.com/coins/alaya-ai/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "allocations",
+        "monthly unlocks continue",
+        "different step sizes"
+       ]
+      }
+     ],
+     "gaps": "Amount derived, not stated per event. DropsTab shows smaller steps (Seed/Private 21.05M each, Team 10.81M, Advisors 4.00M). User rewards share (48%) may not reach the market."
+    },
+    {
+     "date": "2026-09-16",
+     "timeUTC": null,
+     "amountTokens": 169852941,
+     "amountHow": "derived from tokenomics.com vesting terms: the 110,130,719 running step plus Seed 22,222,222 + Private 22,222,222 (18 months after 12-month cliff), Team 11,111,111 (36 months) and Advisors 4,166,667 (24 months). Listed by tokenomics.com as a past event with 4 recipient groups; release-progress figures (Team 7/36, Seed 7/18 by Nov 2026) confirm the first step was 16 May 2026.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.09,
+      "investors": 0.294,
+      "community": 0.485,
+      "ecosystem": 0.131,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Alaya AI unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/alaya-ai/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date (16th monthly)",
+        "vesting terms per allocation",
+        "87.5M next step and recipient split",
+        "1,420,833,328 remaining over 29 events"
+       ]
+      },
+      {
+       "label": "tokenomics.com Alaya AI overview",
+       "url": "https://app.tokenomics.com/tokenomics/alaya-ai",
+       "kind": "aggregator",
+       "confirms": [
+        "release progress per allocation (confirms step counts)"
+       ]
+      },
+      {
+       "label": "DropsTab Alaya AI vesting",
+       "url": "https://dropstab.com/coins/alaya-ai/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "allocations",
+        "monthly unlocks continue",
+        "different step sizes"
+       ]
+      }
+     ],
+     "gaps": "Amount derived, not stated per event. DropsTab shows smaller steps (Seed/Private 21.05M each, Team 10.81M, Advisors 4.00M). User rewards share (48%) may not reach the market."
+    },
+    {
+     "date": "2026-10-16",
+     "timeUTC": null,
+     "amountTokens": 169852941,
+     "amountHow": "derived from tokenomics.com vesting terms: the 110,130,719 running step plus Seed 22,222,222 + Private 22,222,222 (18 months after 12-month cliff), Team 11,111,111 (36 months) and Advisors 4,166,667 (24 months). Listed by tokenomics.com as a past event with 4 recipient groups; release-progress figures (Team 7/36, Seed 7/18 by Nov 2026) confirm the first step was 16 May 2026.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.09,
+      "investors": 0.294,
+      "community": 0.485,
+      "ecosystem": 0.131,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Alaya AI unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/alaya-ai/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date (16th monthly)",
+        "vesting terms per allocation",
+        "87.5M next step and recipient split",
+        "1,420,833,328 remaining over 29 events"
+       ]
+      },
+      {
+       "label": "tokenomics.com Alaya AI overview",
+       "url": "https://app.tokenomics.com/tokenomics/alaya-ai",
+       "kind": "aggregator",
+       "confirms": [
+        "release progress per allocation (confirms step counts)"
+       ]
+      },
+      {
+       "label": "DropsTab Alaya AI vesting",
+       "url": "https://dropstab.com/coins/alaya-ai/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "allocations",
+        "monthly unlocks continue",
+        "different step sizes"
+       ]
+      }
+     ],
+     "gaps": "Amount derived, not stated per event. DropsTab shows smaller steps (Seed/Private 21.05M each, Team 10.81M, Advisors 4.00M). User rewards share (48%) may not reach the market."
+    },
+    {
+     "date": "2026-11-16",
+     "timeUTC": null,
+     "amountTokens": 87500000,
+     "amountHow": "derived: same monthly step tokenomics.com states for 16 Dec 2026 (87,500,000; Private Investors 57.1%, Insiders 17.5%, Community/Ecosystem Fund 15.9%, Foundation 9.5%); User rewards finished in October in its model, and the page shows this event at about half October's share of market cap.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.175,
+      "investors": 0.571,
+      "community": 0,
+      "ecosystem": 0.254,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Alaya AI unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/alaya-ai/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date (16th monthly)",
+        "vesting terms per allocation",
+        "87.5M next step and recipient split",
+        "1,420,833,328 remaining over 29 events"
+       ]
+      },
+      {
+       "label": "tokenomics.com Alaya AI overview",
+       "url": "https://app.tokenomics.com/tokenomics/alaya-ai",
+       "kind": "aggregator",
+       "confirms": [
+        "release progress per allocation (confirms step counts)"
+       ]
+      },
+      {
+       "label": "DropsTab Alaya AI vesting",
+       "url": "https://dropstab.com/coins/alaya-ai/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "allocations",
+        "monthly unlocks continue",
+        "different step sizes"
+       ]
+      }
+     ],
+     "gaps": "DropsTab instead has User rewards finishing on 16 Nov 2026 (which would add about 77.8M) and a next step of 82.98M."
+    }
+   ],
+   "continuous": null,
+   "gaps": "Main gap: no primary source opened (Alaya GitBook not fetched; DefiLlama and CoinGecko pages failed), so all 12 monthly events are derived from tokenomics.com's vesting terms, and DropsTab uses different step counts. The trackers draw monthly steps on the 16th; whether the contracts release monthly or continuously is not confirmed. Circulating supply is inconsistent across sources (tokenomics.com 1.4B/28%, DropsTab 100%), so % of circulating is unreliable. TGE given as 15 May 2025 (tokenomics.com) or 16 May 2025 (DropsTab). coingeckoId is the CoinGecko page slug from search results (page itself failed to load).",
+   "verify": {
+    "status": "partial",
+    "notes": "Monthly-on-the-16th rhythm and a first team/seed/private/advisor step on 16 May 2026 hold across tokenomics.com, DropsTab and CoinGlass, with no extra block at the cliff. The 169.85M amount is derived and the trackers disagree on step size (tokenomics.com 87.5M now vs DropsTab/CoinGlass 82.98M; about 161M-170M for May 2026); no project source was found, and the KOL investor round was already unlocking from about Nov 2025.",
+    "checkedAt": "2026-12-06T03:05:06Z"
+   },
+   "addedAt": "2026-12-06T03:05:06Z"
+  },
+  {
    "token": "AKE",
    "name": "AKEDO",
    "coingeckoId": "akedo",
@@ -11160,6 +11755,404 @@
    }
   },
   {
+   "token": "DMC",
+   "name": "DeLorean",
+   "coingeckoId": "delorean",
+   "maxSupply": 12800000000,
+   "maxSupplyBasis": "max",
+   "listed": "2025-06",
+   "events": [
+    {
+     "date": "2026-01-24",
+     "timeUTC": null,
+     "amountTokens": 293009485,
+     "amountHow": "derived: Private Seed 2.048B/19 (107,789,474) + Team & Advisors 2,300,160,000/25 (92,006,400) + Treasury 1.522B/31 (49,094,194) + Strategic Partnerships 1.5B/34 (44,119,417). Equals the 293,009,485 DMC both Tokenomics.com and DropsTab state for the next (24 Dec 2026) tranche; the schedule reproduces DropsTab's 5.96B unlocked and Tokenomics.com's 3,721,706,935 remaining. Date not in the rows the page displayed (7 of 18 past events shown); it follows from the monthly schedule.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.314,
+      "investors": 0.3679,
+      "community": 0.1505,
+      "ecosystem": 0.1676,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomics.com DeLorean unlocks (terms, TGE 2025-06-24, 37 events, monthly dates on the 24th, Dec 24 2026 tranche 293,009,485 DMC with split, 19 events / 3,721,706,935 DMC remaining)",
+       "url": "https://app.tokenomics.com/tokenomics/delorean/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DropsTab DeLorean vesting (per-round next tranche: seed 107.79M, team 92.01M, treasury 49.09M, strategic partnerships 44.12M = 293.01M; unlocked share per round; pre-sale fully unlocked 24 Dec 2025)",
+       "url": "https://dropstab.com/coins/delorean/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": "'community' is the Strategic Partnerships allocation (Tokenomics.com groups it under Community; it may really be partners). 'ecosystem' is Treasury. No project doc opened."
+    },
+    {
+     "date": "2026-02-24",
+     "timeUTC": null,
+     "amountTokens": 293009485,
+     "amountHow": "derived: Private Seed 2.048B/19 (107,789,474) + Team & Advisors 2,300,160,000/25 (92,006,400) + Treasury 1.522B/31 (49,094,194) + Strategic Partnerships 1.5B/34 (44,119,417). Equals the 293,009,485 DMC both Tokenomics.com and DropsTab state for the next (24 Dec 2026) tranche; the schedule reproduces DropsTab's 5.96B unlocked and Tokenomics.com's 3,721,706,935 remaining. Date not in the rows the page displayed (7 of 18 past events shown); it follows from the monthly schedule.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.314,
+      "investors": 0.3679,
+      "community": 0.1505,
+      "ecosystem": 0.1676,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomics.com DeLorean unlocks (terms, TGE 2025-06-24, 37 events, monthly dates on the 24th, Dec 24 2026 tranche 293,009,485 DMC with split, 19 events / 3,721,706,935 DMC remaining)",
+       "url": "https://app.tokenomics.com/tokenomics/delorean/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DropsTab DeLorean vesting (per-round next tranche: seed 107.79M, team 92.01M, treasury 49.09M, strategic partnerships 44.12M = 293.01M; unlocked share per round; pre-sale fully unlocked 24 Dec 2025)",
+       "url": "https://dropstab.com/coins/delorean/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": "'community' is the Strategic Partnerships allocation (Tokenomics.com groups it under Community; it may really be partners). 'ecosystem' is Treasury. No project doc opened."
+    },
+    {
+     "date": "2026-03-24",
+     "timeUTC": null,
+     "amountTokens": 293009485,
+     "amountHow": "derived: Private Seed 2.048B/19 (107,789,474) + Team & Advisors 2,300,160,000/25 (92,006,400) + Treasury 1.522B/31 (49,094,194) + Strategic Partnerships 1.5B/34 (44,119,417). Equals the 293,009,485 DMC both Tokenomics.com and DropsTab state for the next (24 Dec 2026) tranche; the schedule reproduces DropsTab's 5.96B unlocked and Tokenomics.com's 3,721,706,935 remaining. Date not in the rows the page displayed (7 of 18 past events shown); it follows from the monthly schedule.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.314,
+      "investors": 0.3679,
+      "community": 0.1505,
+      "ecosystem": 0.1676,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomics.com DeLorean unlocks (terms, TGE 2025-06-24, 37 events, monthly dates on the 24th, Dec 24 2026 tranche 293,009,485 DMC with split, 19 events / 3,721,706,935 DMC remaining)",
+       "url": "https://app.tokenomics.com/tokenomics/delorean/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DropsTab DeLorean vesting (per-round next tranche: seed 107.79M, team 92.01M, treasury 49.09M, strategic partnerships 44.12M = 293.01M; unlocked share per round; pre-sale fully unlocked 24 Dec 2025)",
+       "url": "https://dropstab.com/coins/delorean/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": "'community' is the Strategic Partnerships allocation (Tokenomics.com groups it under Community; it may really be partners). 'ecosystem' is Treasury. No project doc opened."
+    },
+    {
+     "date": "2026-04-24",
+     "timeUTC": null,
+     "amountTokens": 293009485,
+     "amountHow": "derived: Private Seed 2.048B/19 (107,789,474) + Team & Advisors 2,300,160,000/25 (92,006,400) + Treasury 1.522B/31 (49,094,194) + Strategic Partnerships 1.5B/34 (44,119,417). Equals the 293,009,485 DMC both Tokenomics.com and DropsTab state for the next (24 Dec 2026) tranche; the schedule reproduces DropsTab's 5.96B unlocked and Tokenomics.com's 3,721,706,935 remaining. Date not in the rows the page displayed (7 of 18 past events shown); it follows from the monthly schedule.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.314,
+      "investors": 0.3679,
+      "community": 0.1505,
+      "ecosystem": 0.1676,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomics.com DeLorean unlocks (terms, TGE 2025-06-24, 37 events, monthly dates on the 24th, Dec 24 2026 tranche 293,009,485 DMC with split, 19 events / 3,721,706,935 DMC remaining)",
+       "url": "https://app.tokenomics.com/tokenomics/delorean/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DropsTab DeLorean vesting (per-round next tranche: seed 107.79M, team 92.01M, treasury 49.09M, strategic partnerships 44.12M = 293.01M; unlocked share per round; pre-sale fully unlocked 24 Dec 2025)",
+       "url": "https://dropstab.com/coins/delorean/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": "'community' is the Strategic Partnerships allocation (Tokenomics.com groups it under Community; it may really be partners). 'ecosystem' is Treasury. No project doc opened."
+    },
+    {
+     "date": "2026-05-24",
+     "timeUTC": null,
+     "amountTokens": 293009485,
+     "amountHow": "derived: Private Seed 2.048B/19 (107,789,474) + Team & Advisors 2,300,160,000/25 (92,006,400) + Treasury 1.522B/31 (49,094,194) + Strategic Partnerships 1.5B/34 (44,119,417). Equals the 293,009,485 DMC both Tokenomics.com and DropsTab state for the next (24 Dec 2026) tranche; the schedule reproduces DropsTab's 5.96B unlocked and Tokenomics.com's 3,721,706,935 remaining. Date is listed as a past unlock on Tokenomics.com.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.314,
+      "investors": 0.3679,
+      "community": 0.1505,
+      "ecosystem": 0.1676,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomics.com DeLorean unlocks (terms, TGE 2025-06-24, 37 events, monthly dates on the 24th, Dec 24 2026 tranche 293,009,485 DMC with split, 19 events / 3,721,706,935 DMC remaining)",
+       "url": "https://app.tokenomics.com/tokenomics/delorean/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DropsTab DeLorean vesting (per-round next tranche: seed 107.79M, team 92.01M, treasury 49.09M, strategic partnerships 44.12M = 293.01M; unlocked share per round; pre-sale fully unlocked 24 Dec 2025)",
+       "url": "https://dropstab.com/coins/delorean/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": "'community' is the Strategic Partnerships allocation (Tokenomics.com groups it under Community; it may really be partners). 'ecosystem' is Treasury. No project doc opened."
+    },
+    {
+     "date": "2026-06-24",
+     "timeUTC": null,
+     "amountTokens": 293009485,
+     "amountHow": "derived: Private Seed 2.048B/19 (107,789,474) + Team & Advisors 2,300,160,000/25 (92,006,400) + Treasury 1.522B/31 (49,094,194) + Strategic Partnerships 1.5B/34 (44,119,417). Equals the 293,009,485 DMC both Tokenomics.com and DropsTab state for the next (24 Dec 2026) tranche; the schedule reproduces DropsTab's 5.96B unlocked and Tokenomics.com's 3,721,706,935 remaining. Date is listed as a past unlock on Tokenomics.com.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.314,
+      "investors": 0.3679,
+      "community": 0.1505,
+      "ecosystem": 0.1676,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomics.com DeLorean unlocks (terms, TGE 2025-06-24, 37 events, monthly dates on the 24th, Dec 24 2026 tranche 293,009,485 DMC with split, 19 events / 3,721,706,935 DMC remaining)",
+       "url": "https://app.tokenomics.com/tokenomics/delorean/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DropsTab DeLorean vesting (per-round next tranche: seed 107.79M, team 92.01M, treasury 49.09M, strategic partnerships 44.12M = 293.01M; unlocked share per round; pre-sale fully unlocked 24 Dec 2025)",
+       "url": "https://dropstab.com/coins/delorean/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": "'community' is the Strategic Partnerships allocation (Tokenomics.com groups it under Community; it may really be partners). 'ecosystem' is Treasury. No project doc opened."
+    },
+    {
+     "date": "2026-07-24",
+     "timeUTC": null,
+     "amountTokens": 293009485,
+     "amountHow": "derived: Private Seed 2.048B/19 (107,789,474) + Team & Advisors 2,300,160,000/25 (92,006,400) + Treasury 1.522B/31 (49,094,194) + Strategic Partnerships 1.5B/34 (44,119,417). Equals the 293,009,485 DMC both Tokenomics.com and DropsTab state for the next (24 Dec 2026) tranche; the schedule reproduces DropsTab's 5.96B unlocked and Tokenomics.com's 3,721,706,935 remaining. Date is listed as a past unlock on Tokenomics.com.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.314,
+      "investors": 0.3679,
+      "community": 0.1505,
+      "ecosystem": 0.1676,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomics.com DeLorean unlocks (terms, TGE 2025-06-24, 37 events, monthly dates on the 24th, Dec 24 2026 tranche 293,009,485 DMC with split, 19 events / 3,721,706,935 DMC remaining)",
+       "url": "https://app.tokenomics.com/tokenomics/delorean/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DropsTab DeLorean vesting (per-round next tranche: seed 107.79M, team 92.01M, treasury 49.09M, strategic partnerships 44.12M = 293.01M; unlocked share per round; pre-sale fully unlocked 24 Dec 2025)",
+       "url": "https://dropstab.com/coins/delorean/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": "'community' is the Strategic Partnerships allocation (Tokenomics.com groups it under Community; it may really be partners). 'ecosystem' is Treasury. No project doc opened."
+    },
+    {
+     "date": "2026-08-24",
+     "timeUTC": null,
+     "amountTokens": 293009485,
+     "amountHow": "derived: Private Seed 2.048B/19 (107,789,474) + Team & Advisors 2,300,160,000/25 (92,006,400) + Treasury 1.522B/31 (49,094,194) + Strategic Partnerships 1.5B/34 (44,119,417). Equals the 293,009,485 DMC both Tokenomics.com and DropsTab state for the next (24 Dec 2026) tranche; the schedule reproduces DropsTab's 5.96B unlocked and Tokenomics.com's 3,721,706,935 remaining. Date is listed as a past unlock on Tokenomics.com.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.314,
+      "investors": 0.3679,
+      "community": 0.1505,
+      "ecosystem": 0.1676,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomics.com DeLorean unlocks (terms, TGE 2025-06-24, 37 events, monthly dates on the 24th, Dec 24 2026 tranche 293,009,485 DMC with split, 19 events / 3,721,706,935 DMC remaining)",
+       "url": "https://app.tokenomics.com/tokenomics/delorean/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DropsTab DeLorean vesting (per-round next tranche: seed 107.79M, team 92.01M, treasury 49.09M, strategic partnerships 44.12M = 293.01M; unlocked share per round; pre-sale fully unlocked 24 Dec 2025)",
+       "url": "https://dropstab.com/coins/delorean/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": "'community' is the Strategic Partnerships allocation (Tokenomics.com groups it under Community; it may really be partners). 'ecosystem' is Treasury. No project doc opened."
+    },
+    {
+     "date": "2026-09-24",
+     "timeUTC": null,
+     "amountTokens": 293009485,
+     "amountHow": "derived: Private Seed 2.048B/19 (107,789,474) + Team & Advisors 2,300,160,000/25 (92,006,400) + Treasury 1.522B/31 (49,094,194) + Strategic Partnerships 1.5B/34 (44,119,417). Equals the 293,009,485 DMC both Tokenomics.com and DropsTab state for the next (24 Dec 2026) tranche; the schedule reproduces DropsTab's 5.96B unlocked and Tokenomics.com's 3,721,706,935 remaining. Date is listed as a past unlock on Tokenomics.com.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.314,
+      "investors": 0.3679,
+      "community": 0.1505,
+      "ecosystem": 0.1676,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomics.com DeLorean unlocks (terms, TGE 2025-06-24, 37 events, monthly dates on the 24th, Dec 24 2026 tranche 293,009,485 DMC with split, 19 events / 3,721,706,935 DMC remaining)",
+       "url": "https://app.tokenomics.com/tokenomics/delorean/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DropsTab DeLorean vesting (per-round next tranche: seed 107.79M, team 92.01M, treasury 49.09M, strategic partnerships 44.12M = 293.01M; unlocked share per round; pre-sale fully unlocked 24 Dec 2025)",
+       "url": "https://dropstab.com/coins/delorean/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": "'community' is the Strategic Partnerships allocation (Tokenomics.com groups it under Community; it may really be partners). 'ecosystem' is Treasury. No project doc opened."
+    },
+    {
+     "date": "2026-10-24",
+     "timeUTC": null,
+     "amountTokens": 293009485,
+     "amountHow": "derived: Private Seed 2.048B/19 (107,789,474) + Team & Advisors 2,300,160,000/25 (92,006,400) + Treasury 1.522B/31 (49,094,194) + Strategic Partnerships 1.5B/34 (44,119,417). Equals the 293,009,485 DMC both Tokenomics.com and DropsTab state for the next (24 Dec 2026) tranche; the schedule reproduces DropsTab's 5.96B unlocked and Tokenomics.com's 3,721,706,935 remaining. Date is listed as a past unlock on Tokenomics.com.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.314,
+      "investors": 0.3679,
+      "community": 0.1505,
+      "ecosystem": 0.1676,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomics.com DeLorean unlocks (terms, TGE 2025-06-24, 37 events, monthly dates on the 24th, Dec 24 2026 tranche 293,009,485 DMC with split, 19 events / 3,721,706,935 DMC remaining)",
+       "url": "https://app.tokenomics.com/tokenomics/delorean/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DropsTab DeLorean vesting (per-round next tranche: seed 107.79M, team 92.01M, treasury 49.09M, strategic partnerships 44.12M = 293.01M; unlocked share per round; pre-sale fully unlocked 24 Dec 2025)",
+       "url": "https://dropstab.com/coins/delorean/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": "'community' is the Strategic Partnerships allocation (Tokenomics.com groups it under Community; it may really be partners). 'ecosystem' is Treasury. No project doc opened."
+    }
+   ],
+   "continuous": null,
+   "gaps": "The 24 Nov 2026 tranche (293,009,485 DMC) happened but falls after the window end (21 Nov 2026), so it is left out. Ecosystem & Community 22.3% and Public Sale 2.1% (about 3.12B DMC) have no published schedule on either tracker, so releases from them are not captured; circulating supply on CoinGecko/trackers (7.67B to 8.83B) is well above the tracked 5.96B unlocked, which suggests those untracked tokens are moving. Size of the 24 Dec 2025 event is uncertain (see event). No project doc opened. coingeckoId is the CoinGecko page slug (coingecko.com/en/coins/delorean); 'API ID' field not readable.",
+   "verify": {
+    "status": "partial",
+    "notes": "Tokenomics.com and DropsTab agree that team, seed and treasury began monthly steps on 24 Dec 2025 after a 6-month cliff with no block, but Tokenomist disagrees on the rhythm (next unlock 21 Dec 2026, 387.10M including Community & Ecosystem) and logs a 23 Jul 2025 tokenomics v2 from the DeLorean Labs site that changed Strategic Partnerships to a 4-month cliff and 32 months. The event amount is still unknown, the day could be the 21st rather than the 24th, and it was not the first investor unlock, so treat this as weak.",
+    "checkedAt": "2026-12-06T03:05:06Z"
+   },
+   "addedAt": "2026-12-06T03:05:06Z"
+  },
+  {
    "token": "DOLO",
    "name": "Dolomite",
    "coingeckoId": "dolomite",
@@ -15248,6 +16241,598 @@
     "notes": "19 Mar 2026 00:00 UTC appears only in one MEXC list ($12.76M). It does fit tokenomics.com's monthly cadence on the 19th. Under those terms it is also the end of the 8-month Private/Seed investor cliff from the 19 Jul 2025 TGE, so it is the first insider release. The token amount is still unstated; tokenomics.com terms imply about 38.3M, but no source prints that.",
     "checkedAt": "2026-10-26T11:51:16Z"
    }
+  },
+  {
+   "token": "EVAA",
+   "name": "EVAA Protocol",
+   "coingeckoId": "evaa-protocol",
+   "events": [
+    {
+     "date": "2026-12-03",
+     "timeUTC": null,
+     "amountTokens": 1890000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": null,
+     "sources": [
+      {
+       "label": "Tokenomist EVAA page (prior pass 2 Dec 2026; could not be opened this pass): 3 Dec 2026, ~1.89M EVAA; recipients Founders and Team, Seed, Pre-seed, Airdrop/LP rewards, DAO Treasury, Future Rounds, Advisors",
+       "url": "https://tokenomist.ai/evaa-protocol",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "EVAA docs tokenomics (read 3 Dec 2026): allocation shares Founders and Team 16.5%, DAO Treasury 20.08%, Pre-seed 6.11%, Seed 11.11%, Future Rounds 10%, Airdrop/LP rewards 22%, MM liquidity 10%, DEX liquidity 1.2%, Advisors 2%, KOLs 1%; unlock schedule is an image not readable",
+       "url": "https://evaa.gitbook.io/intro/details-of-protocol/token-and-tokenomics/tokenomics.md",
+       "kind": "primary",
+       "confirms": []
+      },
+      {
+       "label": "CoinMarketCap EVAA (read 3 Dec 2026): $16.54, mcap $295.38M, 24h vol $218.43M, circ 17.85M, max 50M; unlock section empty",
+       "url": "https://coinmarketcap.com/currencies/evaa-protocol/",
+       "kind": "aggregator",
+       "confirms": []
+      },
+      {
+       "label": "CoinDesk EVAA price (2 Dec 2026 10:59 PM EST): $11.26, mcap $214.38M, 24h vol $107.55M",
+       "url": "https://www.coindesk.com/fil/price/evaa-protocol",
+       "kind": "news",
+       "confirms": []
+      },
+      {
+       "label": "CoinEdition (30 Nov 2026): ~535K EVAA scheduled 27 Nov 2026 (Phemex citing CMC data), treasury and LP incentives among categories",
+       "url": "https://coinedition.com/id/prediksi-harga-evaa-protocol-2026-2030-tvl-unlock/",
+       "kind": "news",
+       "confirms": []
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 3,
+      "confidence": 33,
+      "scoredAt": "2026-12-04T00:04:19Z"
+     }
+    }
+   ],
+   "harvested": true
+  },
+  {
+   "token": "F",
+   "name": "SynFutures",
+   "coingeckoId": "synfutures",
+   "maxSupply": 10000000000,
+   "maxSupplyBasis": "max",
+   "listed": "2024-12",
+   "events": [
+    {
+     "date": "2025-12-06",
+     "timeUTC": null,
+     "amountTokens": 194791667,
+     "amountHow": "derived from vesting terms on Tokenomics.com: Backers & Advisors 2.35B/42 (55,952,381) + Core Contributors 1.5B/42 (35,714,286) + Foundation Treasury 2.5B x 98%/48 (51,041,667) + Protocol Development 0.5B x 90%/48 (9,375,000) + Ecosystem 2.05B/48 (42,708,333). Equals the 194,791,667 F stated for the 6 Dec 2026 tranche, and the schedule reproduces the page's 4,778,125,000 F still locked. Date not in the rows the page displayed (7 of 24 past events shown); it follows from the monthly schedule (49 events = TGE + 48 months).",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.1833,
+      "investors": 0.2872,
+      "community": 0.2193,
+      "ecosystem": 0.3102,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomics.com SynFutures unlocks (terms, TGE 2024-12-06, 49 events, monthly dates on the 6th, Dec 6 2026 tranche 194,791,667 F with split, 4,778,125,000 F still locked)",
+       "url": "https://app.tokenomics.com/tokenomics/synfutures/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist SynFutures (max supply 10B, allocation percentages, linear vesting into 2028, no cliff unlock scheduled; event table is paywalled)",
+       "url": "https://tokenomist.ai/synfutures/unlock-events",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "SynFutures Foundation press release 3 Dec 2024 (10B supply, launch/airdrop 6 Dec 2024, allocation categories; no vesting terms)",
+       "url": "https://prnewswire.co.uk/news-releases/synfutures-announces-foundation-f-token-airdrop-and-initial-exchange-listings-302319848.html",
+       "kind": "primary",
+       "confirms": []
+      }
+     ],
+     "gaps": "Routine monthly step; the first insider unlock (6-month cliff end) was June 2025, before the window. 'community' here is the 20.5% Ecosystem sub-allocation that sits inside the project's 28.5% Community bucket; 'ecosystem' is Foundation Treasury + Protocol Development. Backers & Advisors are counted as investors (advisor share not separable). Vesting terms come from aggregators, not from a project doc opened in this run."
+    },
+    {
+     "date": "2026-01-06",
+     "timeUTC": null,
+     "amountTokens": 194791667,
+     "amountHow": "derived from vesting terms on Tokenomics.com: Backers & Advisors 2.35B/42 (55,952,381) + Core Contributors 1.5B/42 (35,714,286) + Foundation Treasury 2.5B x 98%/48 (51,041,667) + Protocol Development 0.5B x 90%/48 (9,375,000) + Ecosystem 2.05B/48 (42,708,333). Equals the 194,791,667 F stated for the 6 Dec 2026 tranche, and the schedule reproduces the page's 4,778,125,000 F still locked. Date not in the rows the page displayed (7 of 24 past events shown); it follows from the monthly schedule (49 events = TGE + 48 months).",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.1833,
+      "investors": 0.2872,
+      "community": 0.2193,
+      "ecosystem": 0.3102,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomics.com SynFutures unlocks (terms, TGE 2024-12-06, 49 events, monthly dates on the 6th, Dec 6 2026 tranche 194,791,667 F with split, 4,778,125,000 F still locked)",
+       "url": "https://app.tokenomics.com/tokenomics/synfutures/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist SynFutures (max supply 10B, allocation percentages, linear vesting into 2028, no cliff unlock scheduled; event table is paywalled)",
+       "url": "https://tokenomist.ai/synfutures/unlock-events",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "SynFutures Foundation press release 3 Dec 2024 (10B supply, launch/airdrop 6 Dec 2024, allocation categories; no vesting terms)",
+       "url": "https://prnewswire.co.uk/news-releases/synfutures-announces-foundation-f-token-airdrop-and-initial-exchange-listings-302319848.html",
+       "kind": "primary",
+       "confirms": []
+      }
+     ],
+     "gaps": "Routine monthly step; the first insider unlock (6-month cliff end) was June 2025, before the window. 'community' here is the 20.5% Ecosystem sub-allocation that sits inside the project's 28.5% Community bucket; 'ecosystem' is Foundation Treasury + Protocol Development. Backers & Advisors are counted as investors (advisor share not separable). Vesting terms come from aggregators, not from a project doc opened in this run."
+    },
+    {
+     "date": "2026-02-06",
+     "timeUTC": null,
+     "amountTokens": 194791667,
+     "amountHow": "derived from vesting terms on Tokenomics.com: Backers & Advisors 2.35B/42 (55,952,381) + Core Contributors 1.5B/42 (35,714,286) + Foundation Treasury 2.5B x 98%/48 (51,041,667) + Protocol Development 0.5B x 90%/48 (9,375,000) + Ecosystem 2.05B/48 (42,708,333). Equals the 194,791,667 F stated for the 6 Dec 2026 tranche, and the schedule reproduces the page's 4,778,125,000 F still locked. Date not in the rows the page displayed (7 of 24 past events shown); it follows from the monthly schedule (49 events = TGE + 48 months).",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.1833,
+      "investors": 0.2872,
+      "community": 0.2193,
+      "ecosystem": 0.3102,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomics.com SynFutures unlocks (terms, TGE 2024-12-06, 49 events, monthly dates on the 6th, Dec 6 2026 tranche 194,791,667 F with split, 4,778,125,000 F still locked)",
+       "url": "https://app.tokenomics.com/tokenomics/synfutures/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist SynFutures (max supply 10B, allocation percentages, linear vesting into 2028, no cliff unlock scheduled; event table is paywalled)",
+       "url": "https://tokenomist.ai/synfutures/unlock-events",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "SynFutures Foundation press release 3 Dec 2024 (10B supply, launch/airdrop 6 Dec 2024, allocation categories; no vesting terms)",
+       "url": "https://prnewswire.co.uk/news-releases/synfutures-announces-foundation-f-token-airdrop-and-initial-exchange-listings-302319848.html",
+       "kind": "primary",
+       "confirms": []
+      }
+     ],
+     "gaps": "Routine monthly step; the first insider unlock (6-month cliff end) was June 2025, before the window. 'community' here is the 20.5% Ecosystem sub-allocation that sits inside the project's 28.5% Community bucket; 'ecosystem' is Foundation Treasury + Protocol Development. Backers & Advisors are counted as investors (advisor share not separable). Vesting terms come from aggregators, not from a project doc opened in this run."
+    },
+    {
+     "date": "2026-03-06",
+     "timeUTC": null,
+     "amountTokens": 194791667,
+     "amountHow": "derived from vesting terms on Tokenomics.com: Backers & Advisors 2.35B/42 (55,952,381) + Core Contributors 1.5B/42 (35,714,286) + Foundation Treasury 2.5B x 98%/48 (51,041,667) + Protocol Development 0.5B x 90%/48 (9,375,000) + Ecosystem 2.05B/48 (42,708,333). Equals the 194,791,667 F stated for the 6 Dec 2026 tranche, and the schedule reproduces the page's 4,778,125,000 F still locked. Date not in the rows the page displayed (7 of 24 past events shown); it follows from the monthly schedule (49 events = TGE + 48 months).",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.1833,
+      "investors": 0.2872,
+      "community": 0.2193,
+      "ecosystem": 0.3102,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomics.com SynFutures unlocks (terms, TGE 2024-12-06, 49 events, monthly dates on the 6th, Dec 6 2026 tranche 194,791,667 F with split, 4,778,125,000 F still locked)",
+       "url": "https://app.tokenomics.com/tokenomics/synfutures/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist SynFutures (max supply 10B, allocation percentages, linear vesting into 2028, no cliff unlock scheduled; event table is paywalled)",
+       "url": "https://tokenomist.ai/synfutures/unlock-events",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "SynFutures Foundation press release 3 Dec 2024 (10B supply, launch/airdrop 6 Dec 2024, allocation categories; no vesting terms)",
+       "url": "https://prnewswire.co.uk/news-releases/synfutures-announces-foundation-f-token-airdrop-and-initial-exchange-listings-302319848.html",
+       "kind": "primary",
+       "confirms": []
+      }
+     ],
+     "gaps": "Routine monthly step; the first insider unlock (6-month cliff end) was June 2025, before the window. 'community' here is the 20.5% Ecosystem sub-allocation that sits inside the project's 28.5% Community bucket; 'ecosystem' is Foundation Treasury + Protocol Development. Backers & Advisors are counted as investors (advisor share not separable). Vesting terms come from aggregators, not from a project doc opened in this run."
+    },
+    {
+     "date": "2026-04-06",
+     "timeUTC": null,
+     "amountTokens": 194791667,
+     "amountHow": "derived from vesting terms on Tokenomics.com: Backers & Advisors 2.35B/42 (55,952,381) + Core Contributors 1.5B/42 (35,714,286) + Foundation Treasury 2.5B x 98%/48 (51,041,667) + Protocol Development 0.5B x 90%/48 (9,375,000) + Ecosystem 2.05B/48 (42,708,333). Equals the 194,791,667 F stated for the 6 Dec 2026 tranche, and the schedule reproduces the page's 4,778,125,000 F still locked. Date not in the rows the page displayed (7 of 24 past events shown); it follows from the monthly schedule (49 events = TGE + 48 months).",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.1833,
+      "investors": 0.2872,
+      "community": 0.2193,
+      "ecosystem": 0.3102,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomics.com SynFutures unlocks (terms, TGE 2024-12-06, 49 events, monthly dates on the 6th, Dec 6 2026 tranche 194,791,667 F with split, 4,778,125,000 F still locked)",
+       "url": "https://app.tokenomics.com/tokenomics/synfutures/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist SynFutures (max supply 10B, allocation percentages, linear vesting into 2028, no cliff unlock scheduled; event table is paywalled)",
+       "url": "https://tokenomist.ai/synfutures/unlock-events",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "SynFutures Foundation press release 3 Dec 2024 (10B supply, launch/airdrop 6 Dec 2024, allocation categories; no vesting terms)",
+       "url": "https://prnewswire.co.uk/news-releases/synfutures-announces-foundation-f-token-airdrop-and-initial-exchange-listings-302319848.html",
+       "kind": "primary",
+       "confirms": []
+      }
+     ],
+     "gaps": "Routine monthly step; the first insider unlock (6-month cliff end) was June 2025, before the window. 'community' here is the 20.5% Ecosystem sub-allocation that sits inside the project's 28.5% Community bucket; 'ecosystem' is Foundation Treasury + Protocol Development. Backers & Advisors are counted as investors (advisor share not separable). Vesting terms come from aggregators, not from a project doc opened in this run."
+    },
+    {
+     "date": "2026-05-06",
+     "timeUTC": null,
+     "amountTokens": 194791667,
+     "amountHow": "derived from vesting terms on Tokenomics.com: Backers & Advisors 2.35B/42 (55,952,381) + Core Contributors 1.5B/42 (35,714,286) + Foundation Treasury 2.5B x 98%/48 (51,041,667) + Protocol Development 0.5B x 90%/48 (9,375,000) + Ecosystem 2.05B/48 (42,708,333). Equals the 194,791,667 F stated for the 6 Dec 2026 tranche, and the schedule reproduces the page's 4,778,125,000 F still locked. Date is listed as a past unlock on Tokenomics.com.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.1833,
+      "investors": 0.2872,
+      "community": 0.2193,
+      "ecosystem": 0.3102,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomics.com SynFutures unlocks (terms, TGE 2024-12-06, 49 events, monthly dates on the 6th, Dec 6 2026 tranche 194,791,667 F with split, 4,778,125,000 F still locked)",
+       "url": "https://app.tokenomics.com/tokenomics/synfutures/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist SynFutures (max supply 10B, allocation percentages, linear vesting into 2028, no cliff unlock scheduled; event table is paywalled)",
+       "url": "https://tokenomist.ai/synfutures/unlock-events",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "SynFutures Foundation press release 3 Dec 2024 (10B supply, launch/airdrop 6 Dec 2024, allocation categories; no vesting terms)",
+       "url": "https://prnewswire.co.uk/news-releases/synfutures-announces-foundation-f-token-airdrop-and-initial-exchange-listings-302319848.html",
+       "kind": "primary",
+       "confirms": []
+      }
+     ],
+     "gaps": "Routine monthly step; the first insider unlock (6-month cliff end) was June 2025, before the window. 'community' here is the 20.5% Ecosystem sub-allocation that sits inside the project's 28.5% Community bucket; 'ecosystem' is Foundation Treasury + Protocol Development. Backers & Advisors are counted as investors (advisor share not separable). Vesting terms come from aggregators, not from a project doc opened in this run."
+    },
+    {
+     "date": "2026-06-06",
+     "timeUTC": null,
+     "amountTokens": 194791667,
+     "amountHow": "derived from vesting terms on Tokenomics.com: Backers & Advisors 2.35B/42 (55,952,381) + Core Contributors 1.5B/42 (35,714,286) + Foundation Treasury 2.5B x 98%/48 (51,041,667) + Protocol Development 0.5B x 90%/48 (9,375,000) + Ecosystem 2.05B/48 (42,708,333). Equals the 194,791,667 F stated for the 6 Dec 2026 tranche, and the schedule reproduces the page's 4,778,125,000 F still locked. Date is listed as a past unlock on Tokenomics.com.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.1833,
+      "investors": 0.2872,
+      "community": 0.2193,
+      "ecosystem": 0.3102,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomics.com SynFutures unlocks (terms, TGE 2024-12-06, 49 events, monthly dates on the 6th, Dec 6 2026 tranche 194,791,667 F with split, 4,778,125,000 F still locked)",
+       "url": "https://app.tokenomics.com/tokenomics/synfutures/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist SynFutures (max supply 10B, allocation percentages, linear vesting into 2028, no cliff unlock scheduled; event table is paywalled)",
+       "url": "https://tokenomist.ai/synfutures/unlock-events",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "SynFutures Foundation press release 3 Dec 2024 (10B supply, launch/airdrop 6 Dec 2024, allocation categories; no vesting terms)",
+       "url": "https://prnewswire.co.uk/news-releases/synfutures-announces-foundation-f-token-airdrop-and-initial-exchange-listings-302319848.html",
+       "kind": "primary",
+       "confirms": []
+      }
+     ],
+     "gaps": "Routine monthly step; the first insider unlock (6-month cliff end) was June 2025, before the window. 'community' here is the 20.5% Ecosystem sub-allocation that sits inside the project's 28.5% Community bucket; 'ecosystem' is Foundation Treasury + Protocol Development. Backers & Advisors are counted as investors (advisor share not separable). Vesting terms come from aggregators, not from a project doc opened in this run."
+    },
+    {
+     "date": "2026-07-06",
+     "timeUTC": null,
+     "amountTokens": 194791667,
+     "amountHow": "derived from vesting terms on Tokenomics.com: Backers & Advisors 2.35B/42 (55,952,381) + Core Contributors 1.5B/42 (35,714,286) + Foundation Treasury 2.5B x 98%/48 (51,041,667) + Protocol Development 0.5B x 90%/48 (9,375,000) + Ecosystem 2.05B/48 (42,708,333). Equals the 194,791,667 F stated for the 6 Dec 2026 tranche, and the schedule reproduces the page's 4,778,125,000 F still locked. Date is listed as a past unlock on Tokenomics.com.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.1833,
+      "investors": 0.2872,
+      "community": 0.2193,
+      "ecosystem": 0.3102,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomics.com SynFutures unlocks (terms, TGE 2024-12-06, 49 events, monthly dates on the 6th, Dec 6 2026 tranche 194,791,667 F with split, 4,778,125,000 F still locked)",
+       "url": "https://app.tokenomics.com/tokenomics/synfutures/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist SynFutures (max supply 10B, allocation percentages, linear vesting into 2028, no cliff unlock scheduled; event table is paywalled)",
+       "url": "https://tokenomist.ai/synfutures/unlock-events",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "SynFutures Foundation press release 3 Dec 2024 (10B supply, launch/airdrop 6 Dec 2024, allocation categories; no vesting terms)",
+       "url": "https://prnewswire.co.uk/news-releases/synfutures-announces-foundation-f-token-airdrop-and-initial-exchange-listings-302319848.html",
+       "kind": "primary",
+       "confirms": []
+      }
+     ],
+     "gaps": "Routine monthly step; the first insider unlock (6-month cliff end) was June 2025, before the window. 'community' here is the 20.5% Ecosystem sub-allocation that sits inside the project's 28.5% Community bucket; 'ecosystem' is Foundation Treasury + Protocol Development. Backers & Advisors are counted as investors (advisor share not separable). Vesting terms come from aggregators, not from a project doc opened in this run."
+    },
+    {
+     "date": "2026-08-06",
+     "timeUTC": null,
+     "amountTokens": 194791667,
+     "amountHow": "derived from vesting terms on Tokenomics.com: Backers & Advisors 2.35B/42 (55,952,381) + Core Contributors 1.5B/42 (35,714,286) + Foundation Treasury 2.5B x 98%/48 (51,041,667) + Protocol Development 0.5B x 90%/48 (9,375,000) + Ecosystem 2.05B/48 (42,708,333). Equals the 194,791,667 F stated for the 6 Dec 2026 tranche, and the schedule reproduces the page's 4,778,125,000 F still locked. Date is listed as a past unlock on Tokenomics.com.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.1833,
+      "investors": 0.2872,
+      "community": 0.2193,
+      "ecosystem": 0.3102,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomics.com SynFutures unlocks (terms, TGE 2024-12-06, 49 events, monthly dates on the 6th, Dec 6 2026 tranche 194,791,667 F with split, 4,778,125,000 F still locked)",
+       "url": "https://app.tokenomics.com/tokenomics/synfutures/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist SynFutures (max supply 10B, allocation percentages, linear vesting into 2028, no cliff unlock scheduled; event table is paywalled)",
+       "url": "https://tokenomist.ai/synfutures/unlock-events",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "SynFutures Foundation press release 3 Dec 2024 (10B supply, launch/airdrop 6 Dec 2024, allocation categories; no vesting terms)",
+       "url": "https://prnewswire.co.uk/news-releases/synfutures-announces-foundation-f-token-airdrop-and-initial-exchange-listings-302319848.html",
+       "kind": "primary",
+       "confirms": []
+      }
+     ],
+     "gaps": "Routine monthly step; the first insider unlock (6-month cliff end) was June 2025, before the window. 'community' here is the 20.5% Ecosystem sub-allocation that sits inside the project's 28.5% Community bucket; 'ecosystem' is Foundation Treasury + Protocol Development. Backers & Advisors are counted as investors (advisor share not separable). Vesting terms come from aggregators, not from a project doc opened in this run."
+    },
+    {
+     "date": "2026-09-06",
+     "timeUTC": null,
+     "amountTokens": 194791667,
+     "amountHow": "derived from vesting terms on Tokenomics.com: Backers & Advisors 2.35B/42 (55,952,381) + Core Contributors 1.5B/42 (35,714,286) + Foundation Treasury 2.5B x 98%/48 (51,041,667) + Protocol Development 0.5B x 90%/48 (9,375,000) + Ecosystem 2.05B/48 (42,708,333). Equals the 194,791,667 F stated for the 6 Dec 2026 tranche, and the schedule reproduces the page's 4,778,125,000 F still locked. Date is listed as a past unlock on Tokenomics.com.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.1833,
+      "investors": 0.2872,
+      "community": 0.2193,
+      "ecosystem": 0.3102,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomics.com SynFutures unlocks (terms, TGE 2024-12-06, 49 events, monthly dates on the 6th, Dec 6 2026 tranche 194,791,667 F with split, 4,778,125,000 F still locked)",
+       "url": "https://app.tokenomics.com/tokenomics/synfutures/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist SynFutures (max supply 10B, allocation percentages, linear vesting into 2028, no cliff unlock scheduled; event table is paywalled)",
+       "url": "https://tokenomist.ai/synfutures/unlock-events",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "SynFutures Foundation press release 3 Dec 2024 (10B supply, launch/airdrop 6 Dec 2024, allocation categories; no vesting terms)",
+       "url": "https://prnewswire.co.uk/news-releases/synfutures-announces-foundation-f-token-airdrop-and-initial-exchange-listings-302319848.html",
+       "kind": "primary",
+       "confirms": []
+      }
+     ],
+     "gaps": "Routine monthly step; the first insider unlock (6-month cliff end) was June 2025, before the window. 'community' here is the 20.5% Ecosystem sub-allocation that sits inside the project's 28.5% Community bucket; 'ecosystem' is Foundation Treasury + Protocol Development. Backers & Advisors are counted as investors (advisor share not separable). Vesting terms come from aggregators, not from a project doc opened in this run."
+    },
+    {
+     "date": "2026-10-06",
+     "timeUTC": null,
+     "amountTokens": 194791667,
+     "amountHow": "derived from vesting terms on Tokenomics.com: Backers & Advisors 2.35B/42 (55,952,381) + Core Contributors 1.5B/42 (35,714,286) + Foundation Treasury 2.5B x 98%/48 (51,041,667) + Protocol Development 0.5B x 90%/48 (9,375,000) + Ecosystem 2.05B/48 (42,708,333). Equals the 194,791,667 F stated for the 6 Dec 2026 tranche, and the schedule reproduces the page's 4,778,125,000 F still locked. Date is listed as a past unlock on Tokenomics.com.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.1833,
+      "investors": 0.2872,
+      "community": 0.2193,
+      "ecosystem": 0.3102,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomics.com SynFutures unlocks (terms, TGE 2024-12-06, 49 events, monthly dates on the 6th, Dec 6 2026 tranche 194,791,667 F with split, 4,778,125,000 F still locked)",
+       "url": "https://app.tokenomics.com/tokenomics/synfutures/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist SynFutures (max supply 10B, allocation percentages, linear vesting into 2028, no cliff unlock scheduled; event table is paywalled)",
+       "url": "https://tokenomist.ai/synfutures/unlock-events",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "SynFutures Foundation press release 3 Dec 2024 (10B supply, launch/airdrop 6 Dec 2024, allocation categories; no vesting terms)",
+       "url": "https://prnewswire.co.uk/news-releases/synfutures-announces-foundation-f-token-airdrop-and-initial-exchange-listings-302319848.html",
+       "kind": "primary",
+       "confirms": []
+      }
+     ],
+     "gaps": "Routine monthly step; the first insider unlock (6-month cliff end) was June 2025, before the window. 'community' here is the 20.5% Ecosystem sub-allocation that sits inside the project's 28.5% Community bucket; 'ecosystem' is Foundation Treasury + Protocol Development. Backers & Advisors are counted as investors (advisor share not separable). Vesting terms come from aggregators, not from a project doc opened in this run."
+    },
+    {
+     "date": "2026-11-06",
+     "timeUTC": null,
+     "amountTokens": 194791667,
+     "amountHow": "derived from vesting terms on Tokenomics.com: Backers & Advisors 2.35B/42 (55,952,381) + Core Contributors 1.5B/42 (35,714,286) + Foundation Treasury 2.5B x 98%/48 (51,041,667) + Protocol Development 0.5B x 90%/48 (9,375,000) + Ecosystem 2.05B/48 (42,708,333). Equals the 194,791,667 F stated for the 6 Dec 2026 tranche, and the schedule reproduces the page's 4,778,125,000 F still locked. Date is listed as a past unlock on Tokenomics.com.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.1833,
+      "investors": 0.2872,
+      "community": 0.2193,
+      "ecosystem": 0.3102,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomics.com SynFutures unlocks (terms, TGE 2024-12-06, 49 events, monthly dates on the 6th, Dec 6 2026 tranche 194,791,667 F with split, 4,778,125,000 F still locked)",
+       "url": "https://app.tokenomics.com/tokenomics/synfutures/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist SynFutures (max supply 10B, allocation percentages, linear vesting into 2028, no cliff unlock scheduled; event table is paywalled)",
+       "url": "https://tokenomist.ai/synfutures/unlock-events",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "SynFutures Foundation press release 3 Dec 2024 (10B supply, launch/airdrop 6 Dec 2024, allocation categories; no vesting terms)",
+       "url": "https://prnewswire.co.uk/news-releases/synfutures-announces-foundation-f-token-airdrop-and-initial-exchange-listings-302319848.html",
+       "kind": "primary",
+       "confirms": []
+      }
+     ],
+     "gaps": "Routine monthly step; the first insider unlock (6-month cliff end) was June 2025, before the window. 'community' here is the 20.5% Ecosystem sub-allocation that sits inside the project's 28.5% Community bucket; 'ecosystem' is Foundation Treasury + Protocol Development. Backers & Advisors are counted as investors (advisor share not separable). Vesting terms come from aggregators, not from a project doc opened in this run."
+    }
+   ],
+   "continuous": null,
+   "gaps": "Per-event amounts are derived (and cross-checked against Tokenomics.com totals), not individually stated for past dates. Tokenomist's dated event table is paywalled; DefiLlama unlocks page failed to load; project docs with the vesting terms were not found, so monthly-step vs continuous release is not confirmed by a primary source. coingeckoId is the CoinGecko page slug (coingecko.com/en/coins/synfutures); the 'API ID' field was not readable.",
+   "verify": {
+    "status": "unchecked",
+    "checkedAt": "2026-12-06T03:05:06Z",
+    "notes": "Routine tranche dates come from tracker schedules and were not independently re-checked."
+   },
+   "addedAt": "2026-12-06T03:05:06Z"
   },
   {
    "token": "FF",
@@ -29730,6 +31315,68 @@
    "addedAt": "2026-11-17T06:29:11Z"
   },
   {
+   "token": "MMT",
+   "name": "Momentum",
+   "coingeckoId": "momentum-2",
+   "events": [
+    {
+     "date": "2026-12-04",
+     "timeUTC": null,
+     "amountTokens": 12298993,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0.42,
+      "community": 0.58,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com MMT unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/momentum/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Bitrue MMT unlock schedule (allocation/vesting table)",
+       "url": "https://www.bitrue.com/blog/momentum-mmt-token-unlock-schedule",
+       "kind": "news",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinGecko Momentum page (early supporters 24.78% with 1-year cliff; team 18% 4-year cliff)",
+       "url": "https://www.coingecko.com/coins/momentum-2",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist Momentum (next event now 4 Jan 2027, 4.93M to Ecosystem)",
+       "url": "https://tokenomist.ai/momentum-3/updates",
+       "kind": "aggregator",
+       "confirms": []
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 4.25,
+      "confidence": 37,
+      "scoredAt": "2026-12-05T08:10:06Z"
+     }
+    }
+   ],
+   "harvested": true
+  },
+  {
    "token": "MOCA",
    "name": "Moca Network",
    "coingeckoId": "mocaverse",
@@ -31971,6 +33618,642 @@
    "addedAt": "2026-11-17T06:29:11Z"
   },
   {
+   "token": "OBOL",
+   "name": "Obol",
+   "coingeckoId": "obol-2",
+   "maxSupply": 500000000,
+   "maxSupplyBasis": "max",
+   "listed": "2025-05",
+   "events": [
+    {
+     "date": "2025-12-07",
+     "timeUTC": null,
+     "amountTokens": 5706482,
+     "amountHow": "derived, not stated: tokenomics.com monthly community step 4,956,482 (Ecosystem Treasury 39-month linear + Community Incentives 36-month linear) plus 750,000 for the Coinlist sale (18M, 50% at TGE, rest 12-month linear to 7 May 2026 per Obol docs). tokenomics.com counts a monthly event on the 7th but did not display this month individually.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.308,
+      "ecosystem": 0.692,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Obol unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/obol-technologies/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "vesting terms",
+        "monthly amount 4,956,482",
+        "event list May-Nov 2026 by % of mcap"
+       ]
+      },
+      {
+       "label": "DropsTab Obol vesting",
+       "url": "https://dropstab.com/coins/obol-labs/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "allocations",
+        "Coinlist fully unlocked 2026-05-07",
+        "quarterly team/investor steps"
+       ]
+      },
+      {
+       "label": "Obol docs: token distribution",
+       "url": "https://docs.obol.org/community-and-governance/obol-token/token-distribution-and-liquidity",
+       "kind": "primary",
+       "confirms": [
+        "allocations",
+        "Coinlist 50% at TGE + 12 month linear"
+       ]
+      }
+     ],
+     "gaps": "Tracker-modelled monthly step of linear vesting; ~80% is the Ecosystem Treasury accruing to the Association, not a distribution. DropsTab models Community Incentives much smaller (about 33K per step) and treasury 3.90M. Per-event amount not shown by any source for this date."
+    },
+    {
+     "date": "2026-01-07",
+     "timeUTC": null,
+     "amountTokens": 5706482,
+     "amountHow": "derived, not stated: tokenomics.com monthly community step 4,956,482 (Ecosystem Treasury 39-month linear + Community Incentives 36-month linear) plus 750,000 for the Coinlist sale (18M, 50% at TGE, rest 12-month linear to 7 May 2026 per Obol docs). tokenomics.com counts a monthly event on the 7th but did not display this month individually.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.308,
+      "ecosystem": 0.692,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Obol unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/obol-technologies/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "vesting terms",
+        "monthly amount 4,956,482",
+        "event list May-Nov 2026 by % of mcap"
+       ]
+      },
+      {
+       "label": "DropsTab Obol vesting",
+       "url": "https://dropstab.com/coins/obol-labs/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "allocations",
+        "Coinlist fully unlocked 2026-05-07",
+        "quarterly team/investor steps"
+       ]
+      },
+      {
+       "label": "Obol docs: token distribution",
+       "url": "https://docs.obol.org/community-and-governance/obol-token/token-distribution-and-liquidity",
+       "kind": "primary",
+       "confirms": [
+        "allocations",
+        "Coinlist 50% at TGE + 12 month linear"
+       ]
+      }
+     ],
+     "gaps": "Tracker-modelled monthly step of linear vesting; ~80% is the Ecosystem Treasury accruing to the Association, not a distribution. DropsTab models Community Incentives much smaller (about 33K per step) and treasury 3.90M. Per-event amount not shown by any source for this date."
+    },
+    {
+     "date": "2026-02-07",
+     "timeUTC": null,
+     "amountTokens": 5706482,
+     "amountHow": "derived, not stated: tokenomics.com monthly community step 4,956,482 (Ecosystem Treasury 39-month linear + Community Incentives 36-month linear) plus 750,000 for the Coinlist sale (18M, 50% at TGE, rest 12-month linear to 7 May 2026 per Obol docs). tokenomics.com counts a monthly event on the 7th but did not display this month individually.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.308,
+      "ecosystem": 0.692,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Obol unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/obol-technologies/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "vesting terms",
+        "monthly amount 4,956,482",
+        "event list May-Nov 2026 by % of mcap"
+       ]
+      },
+      {
+       "label": "DropsTab Obol vesting",
+       "url": "https://dropstab.com/coins/obol-labs/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "allocations",
+        "Coinlist fully unlocked 2026-05-07",
+        "quarterly team/investor steps"
+       ]
+      },
+      {
+       "label": "Obol docs: token distribution",
+       "url": "https://docs.obol.org/community-and-governance/obol-token/token-distribution-and-liquidity",
+       "kind": "primary",
+       "confirms": [
+        "allocations",
+        "Coinlist 50% at TGE + 12 month linear"
+       ]
+      }
+     ],
+     "gaps": "Tracker-modelled monthly step of linear vesting; ~80% is the Ecosystem Treasury accruing to the Association, not a distribution. DropsTab models Community Incentives much smaller (about 33K per step) and treasury 3.90M. Per-event amount not shown by any source for this date."
+    },
+    {
+     "date": "2026-03-07",
+     "timeUTC": null,
+     "amountTokens": 5706482,
+     "amountHow": "derived, not stated: tokenomics.com monthly community step 4,956,482 (Ecosystem Treasury 39-month linear + Community Incentives 36-month linear) plus 750,000 for the Coinlist sale (18M, 50% at TGE, rest 12-month linear to 7 May 2026 per Obol docs). tokenomics.com counts a monthly event on the 7th but did not display this month individually.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.308,
+      "ecosystem": 0.692,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Obol unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/obol-technologies/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "vesting terms",
+        "monthly amount 4,956,482",
+        "event list May-Nov 2026 by % of mcap"
+       ]
+      },
+      {
+       "label": "DropsTab Obol vesting",
+       "url": "https://dropstab.com/coins/obol-labs/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "allocations",
+        "Coinlist fully unlocked 2026-05-07",
+        "quarterly team/investor steps"
+       ]
+      },
+      {
+       "label": "Obol docs: token distribution",
+       "url": "https://docs.obol.org/community-and-governance/obol-token/token-distribution-and-liquidity",
+       "kind": "primary",
+       "confirms": [
+        "allocations",
+        "Coinlist 50% at TGE + 12 month linear"
+       ]
+      }
+     ],
+     "gaps": "Tracker-modelled monthly step of linear vesting; ~80% is the Ecosystem Treasury accruing to the Association, not a distribution. DropsTab models Community Incentives much smaller (about 33K per step) and treasury 3.90M. Per-event amount not shown by any source for this date."
+    },
+    {
+     "date": "2026-04-07",
+     "timeUTC": null,
+     "amountTokens": 5706482,
+     "amountHow": "derived, not stated: tokenomics.com monthly community step 4,956,482 (Ecosystem Treasury 39-month linear + Community Incentives 36-month linear) plus 750,000 for the Coinlist sale (18M, 50% at TGE, rest 12-month linear to 7 May 2026 per Obol docs). tokenomics.com counts a monthly event on the 7th but did not display this month individually.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.308,
+      "ecosystem": 0.692,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Obol unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/obol-technologies/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "vesting terms",
+        "monthly amount 4,956,482",
+        "event list May-Nov 2026 by % of mcap"
+       ]
+      },
+      {
+       "label": "DropsTab Obol vesting",
+       "url": "https://dropstab.com/coins/obol-labs/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "allocations",
+        "Coinlist fully unlocked 2026-05-07",
+        "quarterly team/investor steps"
+       ]
+      },
+      {
+       "label": "Obol docs: token distribution",
+       "url": "https://docs.obol.org/community-and-governance/obol-token/token-distribution-and-liquidity",
+       "kind": "primary",
+       "confirms": [
+        "allocations",
+        "Coinlist 50% at TGE + 12 month linear"
+       ]
+      }
+     ],
+     "gaps": "Tracker-modelled monthly step of linear vesting; ~80% is the Ecosystem Treasury accruing to the Association, not a distribution. DropsTab models Community Incentives much smaller (about 33K per step) and treasury 3.90M. Per-event amount not shown by any source for this date."
+    },
+    {
+     "date": "2026-05-07",
+     "timeUTC": null,
+     "amountTokens": 134583982,
+     "amountHow": "derived, not stated: investors 118,000,000 (whole allocation; tokenomics.com shows Private Investors 100% released after the 12-month cliff, and the Obol Association waived the investor lock-up) + team first quarterly step 10,877,500 (95M less 8.4% TGE, over 8 quarterly steps) + community monthly 4,956,482 + last Coinlist step 750,000. Cross-check: tokenomics.com sizes the event at 84.9% of market cap versus 1.7% for the 4,956,482 step a month later, which implies roughly 134M.",
+     "type": "cliff",
+     "shape": "lump",
+     "firstInsiderUnlock": true,
+     "recipientsMix": {
+      "team": 0.081,
+      "investors": 0.877,
+      "community": 0.013,
+      "ecosystem": 0.029,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Obol unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/obol-technologies/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "vesting terms",
+        "monthly amount 4,956,482",
+        "event list May-Nov 2026 by % of mcap"
+       ]
+      },
+      {
+       "label": "DropsTab Obol vesting",
+       "url": "https://dropstab.com/coins/obol-labs/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "allocations",
+        "Coinlist fully unlocked 2026-05-07",
+        "quarterly team/investor steps"
+       ]
+      },
+      {
+       "label": "Obol docs: token distribution",
+       "url": "https://docs.obol.org/community-and-governance/obol-token/token-distribution-and-liquidity",
+       "kind": "primary",
+       "confirms": [
+        "allocations",
+        "Coinlist 50% at TGE + 12 month linear"
+       ]
+      },
+      {
+       "label": "Obol forum: Ending the Cliff Overhang (27 Apr 2026) + follow-ups",
+       "url": "https://community.obol.org/t/obol-token-update-ending-the-cliff-overhang-and-locking-in-investor-conviction/765",
+       "kind": "primary",
+       "confirms": [
+        "investor one-year cliff ~a week after 27 Apr 2026 would unlock 33%",
+        "investor lock-up waived",
+        "team vesting unchanged"
+       ]
+      }
+     ],
+     "gaps": "Exact effective date of the investor waiver is not stated: the 27 Apr 2026 post says the cliff was 'approximately a week away' and a 22 May post says 'two week after the unlock waiving', so 7 May 2026 (one year after TGE) is the best supported date but could be off by a few days. Original terms would have unlocked 33% of investor tokens at the cliff; the waiver made the rest transferable too (Association says ~78% still held two weeks later). Docs give investors 23.7% (118.5M); tokenomics.com uses 23.6% (118M). DropsTab still shows the old schedule (investors 50% unlocked, team step 9.64M), so the team step size conflicts (10.88M vs 9.64M). Re-check: amount is a ceiling (whole investor allocation after the waiver); floor about 56M under the original 33% cliff. No source states the exact amount or day."
+    },
+    {
+     "date": "2026-06-07",
+     "timeUTC": null,
+     "amountTokens": 4956482,
+     "amountHow": "stated by tokenomics.com as the monthly community step (shown for 7 Dec 2026; this date is listed as a past event at 1.7% of market cap with 1 recipient group)",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.203,
+      "ecosystem": 0.797,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Obol unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/obol-technologies/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "vesting terms",
+        "monthly amount 4,956,482",
+        "event list May-Nov 2026 by % of mcap"
+       ]
+      },
+      {
+       "label": "DropsTab Obol vesting",
+       "url": "https://dropstab.com/coins/obol-labs/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "allocations",
+        "Coinlist fully unlocked 2026-05-07",
+        "quarterly team/investor steps"
+       ]
+      },
+      {
+       "label": "Obol docs: token distribution",
+       "url": "https://docs.obol.org/community-and-governance/obol-token/token-distribution-and-liquidity",
+       "kind": "primary",
+       "confirms": [
+        "allocations",
+        "Coinlist 50% at TGE + 12 month linear"
+       ]
+      }
+     ],
+     "gaps": "Tracker-modelled monthly step; mostly Ecosystem Treasury accrual. Split derived from vesting terms."
+    },
+    {
+     "date": "2026-07-07",
+     "timeUTC": null,
+     "amountTokens": 4956482,
+     "amountHow": "stated by tokenomics.com as the monthly community step (shown for 7 Dec 2026; this date is listed as a past event at 1.7% of market cap with 1 recipient group)",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.203,
+      "ecosystem": 0.797,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Obol unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/obol-technologies/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "vesting terms",
+        "monthly amount 4,956,482",
+        "event list May-Nov 2026 by % of mcap"
+       ]
+      },
+      {
+       "label": "DropsTab Obol vesting",
+       "url": "https://dropstab.com/coins/obol-labs/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "allocations",
+        "Coinlist fully unlocked 2026-05-07",
+        "quarterly team/investor steps"
+       ]
+      },
+      {
+       "label": "Obol docs: token distribution",
+       "url": "https://docs.obol.org/community-and-governance/obol-token/token-distribution-and-liquidity",
+       "kind": "primary",
+       "confirms": [
+        "allocations",
+        "Coinlist 50% at TGE + 12 month linear"
+       ]
+      }
+     ],
+     "gaps": "Tracker-modelled monthly step; mostly Ecosystem Treasury accrual. Split derived from vesting terms."
+    },
+    {
+     "date": "2026-08-07",
+     "timeUTC": null,
+     "amountTokens": 15833982,
+     "amountHow": "derived: community monthly 4,956,482 + team/advisor quarterly step 10,877,500 (95M less 8.4% TGE, 8 quarterly steps after 12-month cliff, per tokenomics.com); matches the 15.8M tokenomics.com shows for the next quarterly date (7 Feb 2027, insiders 69%). Listed as a past event with 2 recipient groups.",
+     "type": "linear-monthly",
+     "shape": "lump",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.687,
+      "investors": 0,
+      "community": 0.064,
+      "ecosystem": 0.249,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Obol unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/obol-technologies/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "vesting terms",
+        "monthly amount 4,956,482",
+        "event list May-Nov 2026 by % of mcap"
+       ]
+      },
+      {
+       "label": "DropsTab Obol vesting",
+       "url": "https://dropstab.com/coins/obol-labs/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "allocations",
+        "Coinlist fully unlocked 2026-05-07",
+        "quarterly team/investor steps"
+       ]
+      },
+      {
+       "label": "Obol docs: token distribution",
+       "url": "https://docs.obol.org/community-and-governance/obol-token/token-distribution-and-liquidity",
+       "kind": "primary",
+       "confirms": [
+        "allocations",
+        "Coinlist 50% at TGE + 12 month linear"
+       ]
+      },
+      {
+       "label": "Obol forum: Ending the Cliff Overhang (27 Apr 2026) + follow-ups",
+       "url": "https://community.obol.org/t/obol-token-update-ending-the-cliff-overhang-and-locking-in-investor-conviction/765",
+       "kind": "primary",
+       "confirms": [
+        "investor one-year cliff ~a week after 27 Apr 2026 would unlock 33%",
+        "investor lock-up waived",
+        "team vesting unchanged"
+       ]
+      }
+     ],
+     "gaps": "Team step size conflicts: DropsTab shows 9.64M per quarter (and still shows a 9.88M investor quarterly step, which the lock-up waiver made moot). Obol forum says team vesting is unchanged."
+    },
+    {
+     "date": "2026-09-07",
+     "timeUTC": null,
+     "amountTokens": 4956482,
+     "amountHow": "stated by tokenomics.com as the monthly community step (shown for 7 Dec 2026; this date is listed as a past event with 1 recipient group)",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.203,
+      "ecosystem": 0.797,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Obol unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/obol-technologies/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "vesting terms",
+        "monthly amount 4,956,482",
+        "event list May-Nov 2026 by % of mcap"
+       ]
+      },
+      {
+       "label": "DropsTab Obol vesting",
+       "url": "https://dropstab.com/coins/obol-labs/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "allocations",
+        "Coinlist fully unlocked 2026-05-07",
+        "quarterly team/investor steps"
+       ]
+      },
+      {
+       "label": "Obol docs: token distribution",
+       "url": "https://docs.obol.org/community-and-governance/obol-token/token-distribution-and-liquidity",
+       "kind": "primary",
+       "confirms": [
+        "allocations",
+        "Coinlist 50% at TGE + 12 month linear"
+       ]
+      }
+     ],
+     "gaps": "Tracker-modelled monthly step; mostly Ecosystem Treasury accrual. Split derived from vesting terms."
+    },
+    {
+     "date": "2026-10-07",
+     "timeUTC": null,
+     "amountTokens": 4956482,
+     "amountHow": "stated by tokenomics.com as the monthly community step (shown for 7 Dec 2026; this date is listed as a past event with 1 recipient group)",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.203,
+      "ecosystem": 0.797,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Obol unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/obol-technologies/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "vesting terms",
+        "monthly amount 4,956,482",
+        "event list May-Nov 2026 by % of mcap"
+       ]
+      },
+      {
+       "label": "DropsTab Obol vesting",
+       "url": "https://dropstab.com/coins/obol-labs/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "allocations",
+        "Coinlist fully unlocked 2026-05-07",
+        "quarterly team/investor steps"
+       ]
+      },
+      {
+       "label": "Obol docs: token distribution",
+       "url": "https://docs.obol.org/community-and-governance/obol-token/token-distribution-and-liquidity",
+       "kind": "primary",
+       "confirms": [
+        "allocations",
+        "Coinlist 50% at TGE + 12 month linear"
+       ]
+      }
+     ],
+     "gaps": "Tracker-modelled monthly step; mostly Ecosystem Treasury accrual. Split derived from vesting terms."
+    },
+    {
+     "date": "2026-11-07",
+     "timeUTC": null,
+     "amountTokens": 15833982,
+     "amountHow": "derived: community monthly 4,956,482 + team/advisor quarterly step 10,877,500 (95M less 8.4% TGE, 8 quarterly steps after 12-month cliff, per tokenomics.com); matches the 15.8M tokenomics.com shows for the next quarterly date (7 Feb 2027, insiders 69%). Listed as a past event with 2 recipient groups.",
+     "type": "linear-monthly",
+     "shape": "lump",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.687,
+      "investors": 0,
+      "community": 0.064,
+      "ecosystem": 0.249,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Obol unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/obol-technologies/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "vesting terms",
+        "monthly amount 4,956,482",
+        "event list May-Nov 2026 by % of mcap"
+       ]
+      },
+      {
+       "label": "DropsTab Obol vesting",
+       "url": "https://dropstab.com/coins/obol-labs/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "allocations",
+        "Coinlist fully unlocked 2026-05-07",
+        "quarterly team/investor steps"
+       ]
+      },
+      {
+       "label": "Obol docs: token distribution",
+       "url": "https://docs.obol.org/community-and-governance/obol-token/token-distribution-and-liquidity",
+       "kind": "primary",
+       "confirms": [
+        "allocations",
+        "Coinlist 50% at TGE + 12 month linear"
+       ]
+      },
+      {
+       "label": "Obol forum: Ending the Cliff Overhang (27 Apr 2026) + follow-ups",
+       "url": "https://community.obol.org/t/obol-token-update-ending-the-cliff-overhang-and-locking-in-investor-conviction/765",
+       "kind": "primary",
+       "confirms": [
+        "investor one-year cliff ~a week after 27 Apr 2026 would unlock 33%",
+        "investor lock-up waived",
+        "team vesting unchanged"
+       ]
+      }
+     ],
+     "gaps": "Team step size conflicts: DropsTab shows 9.64M per quarter (and still shows a 9.88M investor quarterly step, which the lock-up waiver made moot). Obol forum says team vesting is unchanged."
+    }
+   ],
+   "continuous": null,
+   "gaps": "Main gap: the Obol docs give no cliff/vesting terms for investors, team or treasury (only the Coinlist sale), so every amount comes from tokenomics.com's model, cross-checked against DropsTab, which disagrees on step sizes. The 7 May 2026 event is the big one: the investor lock-up was waived (Obol forum, 27 Apr - 22 May 2026), so the whole investor allocation became free around the one-year mark rather than 33%; date and amount are derived. The monthly events are tracker-drawn steps of linear treasury/community vesting and may really be continuous. The Obol forum also says 'all community vests have been completed for more than half a year', which may contradict the trackers' Community Incentives line. coingeckoId is the CoinGecko page slug (API ID field not shown). docs.obol.org TGE FAQ returned no text.",
+   "verify": {
+    "status": "partial",
+    "notes": "Date (TGE 7 May 2025 + 12-month cliff), the investor lock-up waiver and a team quarterly step on 7 May 2026 are supported, but the 134.6M total is derived: no source opened states that 100% of the investor allocation became transferable that day or gives the waiver's exact effective date. Under the original terms only 33% of investor tokens (about 39.5M) would have unlocked, so the floor is about 56M and the researcher's figure is the ceiling; DropsTab still shows the old schedule (investors 50% unlocked).",
+    "checkedAt": "2026-12-06T03:05:06Z"
+   },
+   "addedAt": "2026-12-06T03:05:06Z"
+  },
+  {
    "token": "ONDO",
    "name": "Ondo",
    "coingeckoId": null,
@@ -34006,6 +36289,60 @@
    }
   },
   {
+   "token": "PROS",
+   "name": "Pharos",
+   "coingeckoId": "pharos-network",
+   "events": [
+    {
+     "date": "2026-11-28",
+     "timeUTC": null,
+     "amountTokens": 9850833,
+     "amountHow": "from the live page's researched row",
+     "type": "linear-monthly",
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.469,
+      "ecosystem": 0.531,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Pharos unlocks (read 28 Nov 2026): 28 Nov 2026, 9,850,833 PROS, Foundation 53.1% / Community 46.9%; previous 28 Oct 2026",
+       "url": "https://app.tokenomics.com/tokenomics/pharos/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "KuCoin News (Odaily): 1B supply; team and private sale 12-month lock then 36-month linear; some incentive/treasury allocations run 48-60 months",
+       "url": "https://www.kucoin.com/news/flash/pharos-launches-pros-token-model-with-1-billion-initial-supply-and-6-month-zero-inflation",
+       "kind": "news",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist Pharos: allocation table (Investors 20%, Team 20%, Ecosystem & Community 20%, Foundation 16%, ...); unlock event table did not load",
+       "url": "https://tokenomist.ai/pharos-network",
+       "kind": "aggregator",
+       "confirms": []
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 3.7,
+      "confidence": 37,
+      "scoredAt": "2026-11-29T00:07:18Z"
+     }
+    }
+   ],
+   "harvested": true
+  },
+  {
    "token": "PROVE",
    "name": "Succinct",
    "coingeckoId": "succinct",
@@ -34079,6 +36416,804 @@
     "notes": "BeInCrypto confirms 208.33M on 5 Aug 2026 by pool. tokenomics.com confirms TGE on 5 Aug 2025 and a 12-month cliff for every pool, so this is the first insider unlock. Contributors at 73.75M and investors at 26.25M are exactly 25% of their 29.5% and 10.5% allocations. The recipientsMix matches.",
     "checkedAt": "2026-10-26T11:51:16Z"
    }
+  },
+  {
+   "token": "PUFFER",
+   "name": "Puffer",
+   "coingeckoId": "puffer",
+   "maxSupply": 1000000000,
+   "maxSupplyBasis": "max",
+   "listed": "2024-10",
+   "events": [
+    {
+     "date": "2025-12-14",
+     "timeUTC": null,
+     "amountTokens": 19375000,
+     "amountHow": "stated by tokenomics.com as the monthly step (19,375,000 = Investors 10,833,333 + Early Contributors & Advisors 8,333,333 + Protocol Guild 208,333); matches 1-year cliff + 2-year vesting in Puffer's tokenomics post. Tokenomist and RootData give 19.17M (without Protocol Guild). Not displayed individually by tokenomics.com (it shows 7 of 26 past events); certain from the monthly schedule.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.43,
+      "investors": 0.559,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0.011
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Puffer unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/puffer-finance/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date (14th monthly)",
+        "amount 19,375,000",
+        "recipients split",
+        "TGE 2024-10-13, 12-month cliff + 24-month linear"
+       ]
+      },
+      {
+       "label": "Puffer Medium: tokenomics",
+       "url": "https://medium.com/puffer-fi/puffer-tokenomics-utility-c789352629e6",
+       "kind": "primary",
+       "confirms": [
+        "Investors 26% and Early Contributors & Advisors 20%: 3 years with 1-year cliff",
+        "Protocol Guild 1% over 4 years"
+       ]
+      },
+      {
+       "label": "Tokenomist Puffer unlock events",
+       "url": "https://www.tokenomist.ai/puffer-finance/unlock-events",
+       "kind": "aggregator",
+       "confirms": [
+        "19.17M step to Investors and Early Contributors & Advisors",
+        "30-day cadence (next 8 Dec 2026)"
+       ]
+      },
+      {
+       "label": "KuCoin flash (ChainCatcher/RootData): Puffer to unlock 19.17M",
+       "url": "https://www.kucoin.com/news/flash/puffer-finance-to-unlock-1-56m-in-puffer-tokens-in-one-week",
+       "kind": "news",
+       "confirms": [
+        "19.17M step size",
+        "14 Nov 2025 00:00 Beijing time for the prior month's step"
+       ]
+      },
+      {
+       "label": "CoinGlass PUFFER vesting",
+       "url": "https://www.coinglass.com/currencies/PUFFER/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "draws the same release as daily (~637K per day)"
+       ]
+      }
+     ],
+     "gaps": "Date conflict: tokenomics.com puts the step on the 14th; Tokenomist uses a 30-day cadence, which puts this step on about 2025-12-13 (my count back from its 8 Dec 2026 date, not stated); CoinGlass draws it as a daily stream. Protocol Guild share bucketed as other."
+    },
+    {
+     "date": "2026-01-14",
+     "timeUTC": null,
+     "amountTokens": 19375000,
+     "amountHow": "stated by tokenomics.com as the monthly step (19,375,000 = Investors 10,833,333 + Early Contributors & Advisors 8,333,333 + Protocol Guild 208,333); matches 1-year cliff + 2-year vesting in Puffer's tokenomics post. Tokenomist and RootData give 19.17M (without Protocol Guild). Not displayed individually by tokenomics.com (it shows 7 of 26 past events); certain from the monthly schedule.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.43,
+      "investors": 0.559,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0.011
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Puffer unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/puffer-finance/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date (14th monthly)",
+        "amount 19,375,000",
+        "recipients split",
+        "TGE 2024-10-13, 12-month cliff + 24-month linear"
+       ]
+      },
+      {
+       "label": "Puffer Medium: tokenomics",
+       "url": "https://medium.com/puffer-fi/puffer-tokenomics-utility-c789352629e6",
+       "kind": "primary",
+       "confirms": [
+        "Investors 26% and Early Contributors & Advisors 20%: 3 years with 1-year cliff",
+        "Protocol Guild 1% over 4 years"
+       ]
+      },
+      {
+       "label": "Tokenomist Puffer unlock events",
+       "url": "https://www.tokenomist.ai/puffer-finance/unlock-events",
+       "kind": "aggregator",
+       "confirms": [
+        "19.17M step to Investors and Early Contributors & Advisors",
+        "30-day cadence (next 8 Dec 2026)"
+       ]
+      },
+      {
+       "label": "KuCoin flash (ChainCatcher/RootData): Puffer to unlock 19.17M",
+       "url": "https://www.kucoin.com/news/flash/puffer-finance-to-unlock-1-56m-in-puffer-tokens-in-one-week",
+       "kind": "news",
+       "confirms": [
+        "19.17M step size",
+        "14 Nov 2025 00:00 Beijing time for the prior month's step"
+       ]
+      },
+      {
+       "label": "CoinGlass PUFFER vesting",
+       "url": "https://www.coinglass.com/currencies/PUFFER/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "draws the same release as daily (~637K per day)"
+       ]
+      }
+     ],
+     "gaps": "Date conflict: tokenomics.com puts the step on the 14th; Tokenomist uses a 30-day cadence, which puts this step on about 2026-01-12 (my count back from its 8 Dec 2026 date, not stated); CoinGlass draws it as a daily stream. Protocol Guild share bucketed as other."
+    },
+    {
+     "date": "2026-02-14",
+     "timeUTC": null,
+     "amountTokens": 19375000,
+     "amountHow": "stated by tokenomics.com as the monthly step (19,375,000 = Investors 10,833,333 + Early Contributors & Advisors 8,333,333 + Protocol Guild 208,333); matches 1-year cliff + 2-year vesting in Puffer's tokenomics post. Tokenomist and RootData give 19.17M (without Protocol Guild). Not displayed individually by tokenomics.com (it shows 7 of 26 past events); certain from the monthly schedule, and Tokenomist's weekly digest confirms a February 2026 step (dated 11 Feb).",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.43,
+      "investors": 0.559,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0.011
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Puffer unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/puffer-finance/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date (14th monthly)",
+        "amount 19,375,000",
+        "recipients split",
+        "TGE 2024-10-13, 12-month cliff + 24-month linear"
+       ]
+      },
+      {
+       "label": "Puffer Medium: tokenomics",
+       "url": "https://medium.com/puffer-fi/puffer-tokenomics-utility-c789352629e6",
+       "kind": "primary",
+       "confirms": [
+        "Investors 26% and Early Contributors & Advisors 20%: 3 years with 1-year cliff",
+        "Protocol Guild 1% over 4 years"
+       ]
+      },
+      {
+       "label": "Tokenomist Puffer unlock events",
+       "url": "https://www.tokenomist.ai/puffer-finance/unlock-events",
+       "kind": "aggregator",
+       "confirms": [
+        "19.17M step to Investors and Early Contributors & Advisors",
+        "30-day cadence (next 8 Dec 2026)"
+       ]
+      },
+      {
+       "label": "KuCoin flash (ChainCatcher/RootData): Puffer to unlock 19.17M",
+       "url": "https://www.kucoin.com/news/flash/puffer-finance-to-unlock-1-56m-in-puffer-tokens-in-one-week",
+       "kind": "news",
+       "confirms": [
+        "19.17M step size",
+        "14 Nov 2025 00:00 Beijing time for the prior month's step"
+       ]
+      },
+      {
+       "label": "CoinGlass PUFFER vesting",
+       "url": "https://www.coinglass.com/currencies/PUFFER/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "draws the same release as daily (~637K per day)"
+       ]
+      }
+     ],
+     "gaps": "Date conflict: tokenomics.com puts the step on the 14th; Tokenomist uses a 30-day cadence, which puts this step on about 2026-02-11 (stated by Tokenomist's digest); CoinGlass draws it as a daily stream. Protocol Guild share bucketed as other."
+    },
+    {
+     "date": "2026-03-14",
+     "timeUTC": null,
+     "amountTokens": 19375000,
+     "amountHow": "stated by tokenomics.com as the monthly step (19,375,000 = Investors 10,833,333 + Early Contributors & Advisors 8,333,333 + Protocol Guild 208,333); matches 1-year cliff + 2-year vesting in Puffer's tokenomics post. Tokenomist and RootData give 19.17M (without Protocol Guild). Not displayed individually by tokenomics.com (it shows 7 of 26 past events); certain from the monthly schedule.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.43,
+      "investors": 0.559,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0.011
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Puffer unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/puffer-finance/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date (14th monthly)",
+        "amount 19,375,000",
+        "recipients split",
+        "TGE 2024-10-13, 12-month cliff + 24-month linear"
+       ]
+      },
+      {
+       "label": "Puffer Medium: tokenomics",
+       "url": "https://medium.com/puffer-fi/puffer-tokenomics-utility-c789352629e6",
+       "kind": "primary",
+       "confirms": [
+        "Investors 26% and Early Contributors & Advisors 20%: 3 years with 1-year cliff",
+        "Protocol Guild 1% over 4 years"
+       ]
+      },
+      {
+       "label": "Tokenomist Puffer unlock events",
+       "url": "https://www.tokenomist.ai/puffer-finance/unlock-events",
+       "kind": "aggregator",
+       "confirms": [
+        "19.17M step to Investors and Early Contributors & Advisors",
+        "30-day cadence (next 8 Dec 2026)"
+       ]
+      },
+      {
+       "label": "KuCoin flash (ChainCatcher/RootData): Puffer to unlock 19.17M",
+       "url": "https://www.kucoin.com/news/flash/puffer-finance-to-unlock-1-56m-in-puffer-tokens-in-one-week",
+       "kind": "news",
+       "confirms": [
+        "19.17M step size",
+        "14 Nov 2025 00:00 Beijing time for the prior month's step"
+       ]
+      },
+      {
+       "label": "CoinGlass PUFFER vesting",
+       "url": "https://www.coinglass.com/currencies/PUFFER/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "draws the same release as daily (~637K per day)"
+       ]
+      }
+     ],
+     "gaps": "Date conflict: tokenomics.com puts the step on the 14th; Tokenomist uses a 30-day cadence, which puts this step on about 2026-03-13 (my count back from its 8 Dec 2026 date, not stated); CoinGlass draws it as a daily stream. Protocol Guild share bucketed as other."
+    },
+    {
+     "date": "2026-04-14",
+     "timeUTC": null,
+     "amountTokens": 19375000,
+     "amountHow": "stated by tokenomics.com as the monthly step (19,375,000 = Investors 10,833,333 + Early Contributors & Advisors 8,333,333 + Protocol Guild 208,333); matches 1-year cliff + 2-year vesting in Puffer's tokenomics post. Tokenomist and RootData give 19.17M (without Protocol Guild). Not displayed individually by tokenomics.com (it shows 7 of 26 past events); certain from the monthly schedule.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.43,
+      "investors": 0.559,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0.011
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Puffer unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/puffer-finance/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date (14th monthly)",
+        "amount 19,375,000",
+        "recipients split",
+        "TGE 2024-10-13, 12-month cliff + 24-month linear"
+       ]
+      },
+      {
+       "label": "Puffer Medium: tokenomics",
+       "url": "https://medium.com/puffer-fi/puffer-tokenomics-utility-c789352629e6",
+       "kind": "primary",
+       "confirms": [
+        "Investors 26% and Early Contributors & Advisors 20%: 3 years with 1-year cliff",
+        "Protocol Guild 1% over 4 years"
+       ]
+      },
+      {
+       "label": "Tokenomist Puffer unlock events",
+       "url": "https://www.tokenomist.ai/puffer-finance/unlock-events",
+       "kind": "aggregator",
+       "confirms": [
+        "19.17M step to Investors and Early Contributors & Advisors",
+        "30-day cadence (next 8 Dec 2026)"
+       ]
+      },
+      {
+       "label": "KuCoin flash (ChainCatcher/RootData): Puffer to unlock 19.17M",
+       "url": "https://www.kucoin.com/news/flash/puffer-finance-to-unlock-1-56m-in-puffer-tokens-in-one-week",
+       "kind": "news",
+       "confirms": [
+        "19.17M step size",
+        "14 Nov 2025 00:00 Beijing time for the prior month's step"
+       ]
+      },
+      {
+       "label": "CoinGlass PUFFER vesting",
+       "url": "https://www.coinglass.com/currencies/PUFFER/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "draws the same release as daily (~637K per day)"
+       ]
+      }
+     ],
+     "gaps": "Date conflict: tokenomics.com puts the step on the 14th; Tokenomist uses a 30-day cadence, which puts this step on about 2026-04-12 (my count back from its 8 Dec 2026 date, not stated); CoinGlass draws it as a daily stream. Protocol Guild share bucketed as other."
+    },
+    {
+     "date": "2026-05-14",
+     "timeUTC": null,
+     "amountTokens": 19375000,
+     "amountHow": "stated by tokenomics.com as the monthly step (19,375,000 = Investors 10,833,333 + Early Contributors & Advisors 8,333,333 + Protocol Guild 208,333); matches 1-year cliff + 2-year vesting in Puffer's tokenomics post. Tokenomist and RootData give 19.17M (without Protocol Guild). Listed by tokenomics.com as a past event on this date.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.43,
+      "investors": 0.559,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0.011
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Puffer unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/puffer-finance/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date (14th monthly)",
+        "amount 19,375,000",
+        "recipients split",
+        "TGE 2024-10-13, 12-month cliff + 24-month linear"
+       ]
+      },
+      {
+       "label": "Puffer Medium: tokenomics",
+       "url": "https://medium.com/puffer-fi/puffer-tokenomics-utility-c789352629e6",
+       "kind": "primary",
+       "confirms": [
+        "Investors 26% and Early Contributors & Advisors 20%: 3 years with 1-year cliff",
+        "Protocol Guild 1% over 4 years"
+       ]
+      },
+      {
+       "label": "Tokenomist Puffer unlock events",
+       "url": "https://www.tokenomist.ai/puffer-finance/unlock-events",
+       "kind": "aggregator",
+       "confirms": [
+        "19.17M step to Investors and Early Contributors & Advisors",
+        "30-day cadence (next 8 Dec 2026)"
+       ]
+      },
+      {
+       "label": "KuCoin flash (ChainCatcher/RootData): Puffer to unlock 19.17M",
+       "url": "https://www.kucoin.com/news/flash/puffer-finance-to-unlock-1-56m-in-puffer-tokens-in-one-week",
+       "kind": "news",
+       "confirms": [
+        "19.17M step size",
+        "14 Nov 2025 00:00 Beijing time for the prior month's step"
+       ]
+      },
+      {
+       "label": "CoinGlass PUFFER vesting",
+       "url": "https://www.coinglass.com/currencies/PUFFER/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "draws the same release as daily (~637K per day)"
+       ]
+      }
+     ],
+     "gaps": "Date conflict: tokenomics.com puts the step on the 14th; Tokenomist uses a 30-day cadence, which puts this step on about 2026-05-12 (my count back from its 8 Dec 2026 date, not stated); CoinGlass draws it as a daily stream. Protocol Guild share bucketed as other."
+    },
+    {
+     "date": "2026-06-14",
+     "timeUTC": null,
+     "amountTokens": 19375000,
+     "amountHow": "stated by tokenomics.com as the monthly step (19,375,000 = Investors 10,833,333 + Early Contributors & Advisors 8,333,333 + Protocol Guild 208,333); matches 1-year cliff + 2-year vesting in Puffer's tokenomics post. Tokenomist and RootData give 19.17M (without Protocol Guild). Listed by tokenomics.com as a past event on this date.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.43,
+      "investors": 0.559,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0.011
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Puffer unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/puffer-finance/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date (14th monthly)",
+        "amount 19,375,000",
+        "recipients split",
+        "TGE 2024-10-13, 12-month cliff + 24-month linear"
+       ]
+      },
+      {
+       "label": "Puffer Medium: tokenomics",
+       "url": "https://medium.com/puffer-fi/puffer-tokenomics-utility-c789352629e6",
+       "kind": "primary",
+       "confirms": [
+        "Investors 26% and Early Contributors & Advisors 20%: 3 years with 1-year cliff",
+        "Protocol Guild 1% over 4 years"
+       ]
+      },
+      {
+       "label": "Tokenomist Puffer unlock events",
+       "url": "https://www.tokenomist.ai/puffer-finance/unlock-events",
+       "kind": "aggregator",
+       "confirms": [
+        "19.17M step to Investors and Early Contributors & Advisors",
+        "30-day cadence (next 8 Dec 2026)"
+       ]
+      },
+      {
+       "label": "KuCoin flash (ChainCatcher/RootData): Puffer to unlock 19.17M",
+       "url": "https://www.kucoin.com/news/flash/puffer-finance-to-unlock-1-56m-in-puffer-tokens-in-one-week",
+       "kind": "news",
+       "confirms": [
+        "19.17M step size",
+        "14 Nov 2025 00:00 Beijing time for the prior month's step"
+       ]
+      },
+      {
+       "label": "CoinGlass PUFFER vesting",
+       "url": "https://www.coinglass.com/currencies/PUFFER/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "draws the same release as daily (~637K per day)"
+       ]
+      }
+     ],
+     "gaps": "Date conflict: tokenomics.com puts the step on the 14th; Tokenomist uses a 30-day cadence, which puts this step on about 2026-06-11 (my count back from its 8 Dec 2026 date, not stated); CoinGlass draws it as a daily stream. Protocol Guild share bucketed as other."
+    },
+    {
+     "date": "2026-07-14",
+     "timeUTC": null,
+     "amountTokens": 19375000,
+     "amountHow": "stated by tokenomics.com as the monthly step (19,375,000 = Investors 10,833,333 + Early Contributors & Advisors 8,333,333 + Protocol Guild 208,333); matches 1-year cliff + 2-year vesting in Puffer's tokenomics post. Tokenomist and RootData give 19.17M (without Protocol Guild). Listed by tokenomics.com as a past event on this date.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.43,
+      "investors": 0.559,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0.011
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Puffer unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/puffer-finance/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date (14th monthly)",
+        "amount 19,375,000",
+        "recipients split",
+        "TGE 2024-10-13, 12-month cliff + 24-month linear"
+       ]
+      },
+      {
+       "label": "Puffer Medium: tokenomics",
+       "url": "https://medium.com/puffer-fi/puffer-tokenomics-utility-c789352629e6",
+       "kind": "primary",
+       "confirms": [
+        "Investors 26% and Early Contributors & Advisors 20%: 3 years with 1-year cliff",
+        "Protocol Guild 1% over 4 years"
+       ]
+      },
+      {
+       "label": "Tokenomist Puffer unlock events",
+       "url": "https://www.tokenomist.ai/puffer-finance/unlock-events",
+       "kind": "aggregator",
+       "confirms": [
+        "19.17M step to Investors and Early Contributors & Advisors",
+        "30-day cadence (next 8 Dec 2026)"
+       ]
+      },
+      {
+       "label": "KuCoin flash (ChainCatcher/RootData): Puffer to unlock 19.17M",
+       "url": "https://www.kucoin.com/news/flash/puffer-finance-to-unlock-1-56m-in-puffer-tokens-in-one-week",
+       "kind": "news",
+       "confirms": [
+        "19.17M step size",
+        "14 Nov 2025 00:00 Beijing time for the prior month's step"
+       ]
+      },
+      {
+       "label": "CoinGlass PUFFER vesting",
+       "url": "https://www.coinglass.com/currencies/PUFFER/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "draws the same release as daily (~637K per day)"
+       ]
+      }
+     ],
+     "gaps": "Date conflict: tokenomics.com puts the step on the 14th; Tokenomist uses a 30-day cadence, which puts this step on about 2026-07-11 (my count back from its 8 Dec 2026 date, not stated); CoinGlass draws it as a daily stream. Protocol Guild share bucketed as other."
+    },
+    {
+     "date": "2026-08-14",
+     "timeUTC": null,
+     "amountTokens": 19375000,
+     "amountHow": "stated by tokenomics.com as the monthly step (19,375,000 = Investors 10,833,333 + Early Contributors & Advisors 8,333,333 + Protocol Guild 208,333); matches 1-year cliff + 2-year vesting in Puffer's tokenomics post. Tokenomist and RootData give 19.17M (without Protocol Guild). Listed by tokenomics.com as a past event on this date.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.43,
+      "investors": 0.559,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0.011
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Puffer unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/puffer-finance/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date (14th monthly)",
+        "amount 19,375,000",
+        "recipients split",
+        "TGE 2024-10-13, 12-month cliff + 24-month linear"
+       ]
+      },
+      {
+       "label": "Puffer Medium: tokenomics",
+       "url": "https://medium.com/puffer-fi/puffer-tokenomics-utility-c789352629e6",
+       "kind": "primary",
+       "confirms": [
+        "Investors 26% and Early Contributors & Advisors 20%: 3 years with 1-year cliff",
+        "Protocol Guild 1% over 4 years"
+       ]
+      },
+      {
+       "label": "Tokenomist Puffer unlock events",
+       "url": "https://www.tokenomist.ai/puffer-finance/unlock-events",
+       "kind": "aggregator",
+       "confirms": [
+        "19.17M step to Investors and Early Contributors & Advisors",
+        "30-day cadence (next 8 Dec 2026)"
+       ]
+      },
+      {
+       "label": "KuCoin flash (ChainCatcher/RootData): Puffer to unlock 19.17M",
+       "url": "https://www.kucoin.com/news/flash/puffer-finance-to-unlock-1-56m-in-puffer-tokens-in-one-week",
+       "kind": "news",
+       "confirms": [
+        "19.17M step size",
+        "14 Nov 2025 00:00 Beijing time for the prior month's step"
+       ]
+      },
+      {
+       "label": "CoinGlass PUFFER vesting",
+       "url": "https://www.coinglass.com/currencies/PUFFER/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "draws the same release as daily (~637K per day)"
+       ]
+      }
+     ],
+     "gaps": "Date conflict: tokenomics.com puts the step on the 14th; Tokenomist uses a 30-day cadence, which puts this step on about 2026-08-10 (my count back from its 8 Dec 2026 date, not stated); CoinGlass draws it as a daily stream. Protocol Guild share bucketed as other."
+    },
+    {
+     "date": "2026-09-14",
+     "timeUTC": null,
+     "amountTokens": 19375000,
+     "amountHow": "stated by tokenomics.com as the monthly step (19,375,000 = Investors 10,833,333 + Early Contributors & Advisors 8,333,333 + Protocol Guild 208,333); matches 1-year cliff + 2-year vesting in Puffer's tokenomics post. Tokenomist and RootData give 19.17M (without Protocol Guild). Listed by tokenomics.com as a past event on this date.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.43,
+      "investors": 0.559,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0.011
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Puffer unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/puffer-finance/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date (14th monthly)",
+        "amount 19,375,000",
+        "recipients split",
+        "TGE 2024-10-13, 12-month cliff + 24-month linear"
+       ]
+      },
+      {
+       "label": "Puffer Medium: tokenomics",
+       "url": "https://medium.com/puffer-fi/puffer-tokenomics-utility-c789352629e6",
+       "kind": "primary",
+       "confirms": [
+        "Investors 26% and Early Contributors & Advisors 20%: 3 years with 1-year cliff",
+        "Protocol Guild 1% over 4 years"
+       ]
+      },
+      {
+       "label": "Tokenomist Puffer unlock events",
+       "url": "https://www.tokenomist.ai/puffer-finance/unlock-events",
+       "kind": "aggregator",
+       "confirms": [
+        "19.17M step to Investors and Early Contributors & Advisors",
+        "30-day cadence (next 8 Dec 2026)"
+       ]
+      },
+      {
+       "label": "KuCoin flash (ChainCatcher/RootData): Puffer to unlock 19.17M",
+       "url": "https://www.kucoin.com/news/flash/puffer-finance-to-unlock-1-56m-in-puffer-tokens-in-one-week",
+       "kind": "news",
+       "confirms": [
+        "19.17M step size",
+        "14 Nov 2025 00:00 Beijing time for the prior month's step"
+       ]
+      },
+      {
+       "label": "CoinGlass PUFFER vesting",
+       "url": "https://www.coinglass.com/currencies/PUFFER/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "draws the same release as daily (~637K per day)"
+       ]
+      }
+     ],
+     "gaps": "Date conflict: tokenomics.com puts the step on the 14th; Tokenomist uses a 30-day cadence, which puts this step on about 2026-09-09 (my count back from its 8 Dec 2026 date, not stated); CoinGlass draws it as a daily stream. Protocol Guild share bucketed as other."
+    },
+    {
+     "date": "2026-10-14",
+     "timeUTC": null,
+     "amountTokens": 19375000,
+     "amountHow": "stated by tokenomics.com as the monthly step (19,375,000 = Investors 10,833,333 + Early Contributors & Advisors 8,333,333 + Protocol Guild 208,333); matches 1-year cliff + 2-year vesting in Puffer's tokenomics post. Tokenomist and RootData give 19.17M (without Protocol Guild). Listed by tokenomics.com as a past event on this date.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.43,
+      "investors": 0.559,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0.011
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Puffer unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/puffer-finance/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date (14th monthly)",
+        "amount 19,375,000",
+        "recipients split",
+        "TGE 2024-10-13, 12-month cliff + 24-month linear"
+       ]
+      },
+      {
+       "label": "Puffer Medium: tokenomics",
+       "url": "https://medium.com/puffer-fi/puffer-tokenomics-utility-c789352629e6",
+       "kind": "primary",
+       "confirms": [
+        "Investors 26% and Early Contributors & Advisors 20%: 3 years with 1-year cliff",
+        "Protocol Guild 1% over 4 years"
+       ]
+      },
+      {
+       "label": "Tokenomist Puffer unlock events",
+       "url": "https://www.tokenomist.ai/puffer-finance/unlock-events",
+       "kind": "aggregator",
+       "confirms": [
+        "19.17M step to Investors and Early Contributors & Advisors",
+        "30-day cadence (next 8 Dec 2026)"
+       ]
+      },
+      {
+       "label": "KuCoin flash (ChainCatcher/RootData): Puffer to unlock 19.17M",
+       "url": "https://www.kucoin.com/news/flash/puffer-finance-to-unlock-1-56m-in-puffer-tokens-in-one-week",
+       "kind": "news",
+       "confirms": [
+        "19.17M step size",
+        "14 Nov 2025 00:00 Beijing time for the prior month's step"
+       ]
+      },
+      {
+       "label": "CoinGlass PUFFER vesting",
+       "url": "https://www.coinglass.com/currencies/PUFFER/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "draws the same release as daily (~637K per day)"
+       ]
+      }
+     ],
+     "gaps": "Date conflict: tokenomics.com puts the step on the 14th; Tokenomist uses a 30-day cadence, which puts this step on about 2026-10-09 (my count back from its 8 Dec 2026 date, not stated); CoinGlass draws it as a daily stream. Protocol Guild share bucketed as other."
+    },
+    {
+     "date": "2026-11-14",
+     "timeUTC": null,
+     "amountTokens": 19375000,
+     "amountHow": "stated by tokenomics.com as the monthly step (19,375,000 = Investors 10,833,333 + Early Contributors & Advisors 8,333,333 + Protocol Guild 208,333); matches 1-year cliff + 2-year vesting in Puffer's tokenomics post. Tokenomist and RootData give 19.17M (without Protocol Guild). Listed by tokenomics.com as a past event on this date.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.43,
+      "investors": 0.559,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0.011
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Puffer unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/puffer-finance/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date (14th monthly)",
+        "amount 19,375,000",
+        "recipients split",
+        "TGE 2024-10-13, 12-month cliff + 24-month linear"
+       ]
+      },
+      {
+       "label": "Puffer Medium: tokenomics",
+       "url": "https://medium.com/puffer-fi/puffer-tokenomics-utility-c789352629e6",
+       "kind": "primary",
+       "confirms": [
+        "Investors 26% and Early Contributors & Advisors 20%: 3 years with 1-year cliff",
+        "Protocol Guild 1% over 4 years"
+       ]
+      },
+      {
+       "label": "Tokenomist Puffer unlock events",
+       "url": "https://www.tokenomist.ai/puffer-finance/unlock-events",
+       "kind": "aggregator",
+       "confirms": [
+        "19.17M step to Investors and Early Contributors & Advisors",
+        "30-day cadence (next 8 Dec 2026)"
+       ]
+      },
+      {
+       "label": "KuCoin flash (ChainCatcher/RootData): Puffer to unlock 19.17M",
+       "url": "https://www.kucoin.com/news/flash/puffer-finance-to-unlock-1-56m-in-puffer-tokens-in-one-week",
+       "kind": "news",
+       "confirms": [
+        "19.17M step size",
+        "14 Nov 2025 00:00 Beijing time for the prior month's step"
+       ]
+      },
+      {
+       "label": "CoinGlass PUFFER vesting",
+       "url": "https://www.coinglass.com/currencies/PUFFER/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "draws the same release as daily (~637K per day)"
+       ]
+      }
+     ],
+     "gaps": "Date conflict: tokenomics.com puts the step on the 14th; Tokenomist uses a 30-day cadence, which puts this step on about 2026-11-08 (my count back from its 8 Dec 2026 date, not stated); CoinGlass draws it as a daily stream. Protocol Guild share bucketed as other."
+    }
+   ],
+   "continuous": null,
+   "gaps": "Main gap: the exact unlock day. Sources agree on a ~19.2-19.4M monthly step to investors and contributors since the cliff ended in Oct 2025 (first insider unlock was before the window), but disagree on the day (14th of the month per tokenomics.com/RootData for Nov 2025; 30-day cadence drifting to the 8th-13th per Tokenomist) and CoinGlass shows it as a daily linear release, so it may really be continuous. Puffer's own post gives only '3 years with a 1-year cliff', no frequency. Ecosystem & Community (40%) and Airdrop Season 2 releases have no schedule and are not included. TGE is 13 Oct 2024 (tokenomics.com) / claims from 14 Oct 2024 (Puffer). The cryptorank.io Puffer vesting page returned garbled data (wrong ticker and amounts) and was discarded. coingeckoId is the CoinGecko page slug (API ID field not shown).",
+   "verify": {
+    "status": "unchecked",
+    "checkedAt": "2026-12-06T03:05:06Z",
+    "notes": "Routine tranche dates come from tracker schedules and were not independently re-checked."
+   },
+   "addedAt": "2026-12-06T03:05:06Z"
   },
   {
    "token": "PUMP",
@@ -37056,6 +40191,431 @@
     "notes": "28 Apr 2026 is confirmed (AICoin 18:00 Beijing = 10:00 UTC, ~401M; Tokenomist $7.11M, 20.78%). It is the first insider unlock: tokenomics.com puts the 12-month cliffs for Backers and Early Team on that day, and Tokenomist lists both as recipients. The 28 Jan event has a source but no amount, and it fits the quarterly Foundation/Ecosystem vesting. The split and the 401M itself are not reconciled with the terms.",
     "checkedAt": "2026-10-26T11:51:16Z"
    }
+  },
+  {
+   "token": "SKATE",
+   "name": "Skate",
+   "coingeckoId": "skate",
+   "maxSupply": 1000000000,
+   "maxSupplyBasis": "max",
+   "listed": "2025-06",
+   "events": [
+    {
+     "date": "2026-01-09",
+     "timeUTC": null,
+     "amountTokens": 8630952,
+     "amountHow": "derived from vesting terms on Tokenomics.com: investors 150M / 24 months (6,250,000) + team 100M / 42 months (2,380,952), both after a 6-month cliff from TGE 9 Jun 2025. Same figure is stated by Tokenomics.com for the 9 Dec 2026 tranche, and 30 remaining events x this schedule = the 146,428,560 SKATE the page says is left. Date not in the rows the page displayed (it shows 7 of 13 past events); it follows from the page's count of 13 past events = TGE + 12 monthly from 9 Dec 2025.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.276,
+      "investors": 0.724,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomics.com Skate unlocks (terms, TGE 2025-06-09, 43 events, monthly dates on the 9th, Dec 9 2026 tranche 8,630,952 SKATE with 72.4/27.6 split, 146,428,560 remaining over 30 events)",
+       "url": "https://app.tokenomics.com/tokenomics/skate/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "TokenRadar Skate tokenomics (allocation: investors 15%, team 10%; team vesting to 9 Jun 2029; cites Skate Foundation disclosures via Odaily)",
+       "url": "https://tokenradar.ai/tokens/skate/tokenomics",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": "No primary (project) source opened; not checked on-chain whether release is truly monthly or claimable continuously."
+    },
+    {
+     "date": "2026-02-09",
+     "timeUTC": null,
+     "amountTokens": 8630952,
+     "amountHow": "derived from vesting terms on Tokenomics.com: investors 150M / 24 months (6,250,000) + team 100M / 42 months (2,380,952), both after a 6-month cliff from TGE 9 Jun 2025. Same figure is stated by Tokenomics.com for the 9 Dec 2026 tranche, and 30 remaining events x this schedule = the 146,428,560 SKATE the page says is left. Date not in the rows the page displayed (it shows 7 of 13 past events); it follows from the page's count of 13 past events = TGE + 12 monthly from 9 Dec 2025.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.276,
+      "investors": 0.724,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomics.com Skate unlocks (terms, TGE 2025-06-09, 43 events, monthly dates on the 9th, Dec 9 2026 tranche 8,630,952 SKATE with 72.4/27.6 split, 146,428,560 remaining over 30 events)",
+       "url": "https://app.tokenomics.com/tokenomics/skate/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "TokenRadar Skate tokenomics (allocation: investors 15%, team 10%; team vesting to 9 Jun 2029; cites Skate Foundation disclosures via Odaily)",
+       "url": "https://tokenradar.ai/tokens/skate/tokenomics",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": "No primary (project) source opened; not checked on-chain whether release is truly monthly or claimable continuously."
+    },
+    {
+     "date": "2026-03-09",
+     "timeUTC": null,
+     "amountTokens": 8630952,
+     "amountHow": "derived from vesting terms on Tokenomics.com: investors 150M / 24 months (6,250,000) + team 100M / 42 months (2,380,952), both after a 6-month cliff from TGE 9 Jun 2025. Same figure is stated by Tokenomics.com for the 9 Dec 2026 tranche, and 30 remaining events x this schedule = the 146,428,560 SKATE the page says is left. Date not in the rows the page displayed (it shows 7 of 13 past events); it follows from the page's count of 13 past events = TGE + 12 monthly from 9 Dec 2025.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.276,
+      "investors": 0.724,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomics.com Skate unlocks (terms, TGE 2025-06-09, 43 events, monthly dates on the 9th, Dec 9 2026 tranche 8,630,952 SKATE with 72.4/27.6 split, 146,428,560 remaining over 30 events)",
+       "url": "https://app.tokenomics.com/tokenomics/skate/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "TokenRadar Skate tokenomics (allocation: investors 15%, team 10%; team vesting to 9 Jun 2029; cites Skate Foundation disclosures via Odaily)",
+       "url": "https://tokenradar.ai/tokens/skate/tokenomics",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": "No primary (project) source opened; not checked on-chain whether release is truly monthly or claimable continuously."
+    },
+    {
+     "date": "2026-04-09",
+     "timeUTC": null,
+     "amountTokens": 8630952,
+     "amountHow": "derived from vesting terms on Tokenomics.com: investors 150M / 24 months (6,250,000) + team 100M / 42 months (2,380,952), both after a 6-month cliff from TGE 9 Jun 2025. Same figure is stated by Tokenomics.com for the 9 Dec 2026 tranche, and 30 remaining events x this schedule = the 146,428,560 SKATE the page says is left. Date not in the rows the page displayed (it shows 7 of 13 past events); it follows from the page's count of 13 past events = TGE + 12 monthly from 9 Dec 2025.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.276,
+      "investors": 0.724,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomics.com Skate unlocks (terms, TGE 2025-06-09, 43 events, monthly dates on the 9th, Dec 9 2026 tranche 8,630,952 SKATE with 72.4/27.6 split, 146,428,560 remaining over 30 events)",
+       "url": "https://app.tokenomics.com/tokenomics/skate/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "TokenRadar Skate tokenomics (allocation: investors 15%, team 10%; team vesting to 9 Jun 2029; cites Skate Foundation disclosures via Odaily)",
+       "url": "https://tokenradar.ai/tokens/skate/tokenomics",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": "No primary (project) source opened; not checked on-chain whether release is truly monthly or claimable continuously."
+    },
+    {
+     "date": "2026-05-09",
+     "timeUTC": null,
+     "amountTokens": 8630952,
+     "amountHow": "derived from vesting terms on Tokenomics.com: investors 150M / 24 months (6,250,000) + team 100M / 42 months (2,380,952), both after a 6-month cliff from TGE 9 Jun 2025. Same figure is stated by Tokenomics.com for the 9 Dec 2026 tranche, and 30 remaining events x this schedule = the 146,428,560 SKATE the page says is left. Date is listed as a past unlock on Tokenomics.com.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.276,
+      "investors": 0.724,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomics.com Skate unlocks (terms, TGE 2025-06-09, 43 events, monthly dates on the 9th, Dec 9 2026 tranche 8,630,952 SKATE with 72.4/27.6 split, 146,428,560 remaining over 30 events)",
+       "url": "https://app.tokenomics.com/tokenomics/skate/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "TokenRadar Skate tokenomics (allocation: investors 15%, team 10%; team vesting to 9 Jun 2029; cites Skate Foundation disclosures via Odaily)",
+       "url": "https://tokenradar.ai/tokens/skate/tokenomics",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": "No primary (project) source opened; not checked on-chain whether release is truly monthly or claimable continuously."
+    },
+    {
+     "date": "2026-06-09",
+     "timeUTC": null,
+     "amountTokens": 8630952,
+     "amountHow": "derived from vesting terms on Tokenomics.com: investors 150M / 24 months (6,250,000) + team 100M / 42 months (2,380,952), both after a 6-month cliff from TGE 9 Jun 2025. Same figure is stated by Tokenomics.com for the 9 Dec 2026 tranche, and 30 remaining events x this schedule = the 146,428,560 SKATE the page says is left. Date is listed as a past unlock on Tokenomics.com.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.276,
+      "investors": 0.724,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomics.com Skate unlocks (terms, TGE 2025-06-09, 43 events, monthly dates on the 9th, Dec 9 2026 tranche 8,630,952 SKATE with 72.4/27.6 split, 146,428,560 remaining over 30 events)",
+       "url": "https://app.tokenomics.com/tokenomics/skate/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "TokenRadar Skate tokenomics (allocation: investors 15%, team 10%; team vesting to 9 Jun 2029; cites Skate Foundation disclosures via Odaily)",
+       "url": "https://tokenradar.ai/tokens/skate/tokenomics",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": "No primary (project) source opened; not checked on-chain whether release is truly monthly or claimable continuously."
+    },
+    {
+     "date": "2026-07-09",
+     "timeUTC": null,
+     "amountTokens": 8630952,
+     "amountHow": "derived from vesting terms on Tokenomics.com: investors 150M / 24 months (6,250,000) + team 100M / 42 months (2,380,952), both after a 6-month cliff from TGE 9 Jun 2025. Same figure is stated by Tokenomics.com for the 9 Dec 2026 tranche, and 30 remaining events x this schedule = the 146,428,560 SKATE the page says is left. Date is listed as a past unlock on Tokenomics.com.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.276,
+      "investors": 0.724,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomics.com Skate unlocks (terms, TGE 2025-06-09, 43 events, monthly dates on the 9th, Dec 9 2026 tranche 8,630,952 SKATE with 72.4/27.6 split, 146,428,560 remaining over 30 events)",
+       "url": "https://app.tokenomics.com/tokenomics/skate/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "TokenRadar Skate tokenomics (allocation: investors 15%, team 10%; team vesting to 9 Jun 2029; cites Skate Foundation disclosures via Odaily)",
+       "url": "https://tokenradar.ai/tokens/skate/tokenomics",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": "No primary (project) source opened; not checked on-chain whether release is truly monthly or claimable continuously."
+    },
+    {
+     "date": "2026-08-09",
+     "timeUTC": null,
+     "amountTokens": 8630952,
+     "amountHow": "derived from vesting terms on Tokenomics.com: investors 150M / 24 months (6,250,000) + team 100M / 42 months (2,380,952), both after a 6-month cliff from TGE 9 Jun 2025. Same figure is stated by Tokenomics.com for the 9 Dec 2026 tranche, and 30 remaining events x this schedule = the 146,428,560 SKATE the page says is left. Date is listed as a past unlock on Tokenomics.com.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.276,
+      "investors": 0.724,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomics.com Skate unlocks (terms, TGE 2025-06-09, 43 events, monthly dates on the 9th, Dec 9 2026 tranche 8,630,952 SKATE with 72.4/27.6 split, 146,428,560 remaining over 30 events)",
+       "url": "https://app.tokenomics.com/tokenomics/skate/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "TokenRadar Skate tokenomics (allocation: investors 15%, team 10%; team vesting to 9 Jun 2029; cites Skate Foundation disclosures via Odaily)",
+       "url": "https://tokenradar.ai/tokens/skate/tokenomics",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": "No primary (project) source opened; not checked on-chain whether release is truly monthly or claimable continuously."
+    },
+    {
+     "date": "2026-09-09",
+     "timeUTC": null,
+     "amountTokens": 8630952,
+     "amountHow": "derived from vesting terms on Tokenomics.com: investors 150M / 24 months (6,250,000) + team 100M / 42 months (2,380,952), both after a 6-month cliff from TGE 9 Jun 2025. Same figure is stated by Tokenomics.com for the 9 Dec 2026 tranche, and 30 remaining events x this schedule = the 146,428,560 SKATE the page says is left. Date is listed as a past unlock on Tokenomics.com.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.276,
+      "investors": 0.724,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomics.com Skate unlocks (terms, TGE 2025-06-09, 43 events, monthly dates on the 9th, Dec 9 2026 tranche 8,630,952 SKATE with 72.4/27.6 split, 146,428,560 remaining over 30 events)",
+       "url": "https://app.tokenomics.com/tokenomics/skate/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "TokenRadar Skate tokenomics (allocation: investors 15%, team 10%; team vesting to 9 Jun 2029; cites Skate Foundation disclosures via Odaily)",
+       "url": "https://tokenradar.ai/tokens/skate/tokenomics",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": "No primary (project) source opened; not checked on-chain whether release is truly monthly or claimable continuously."
+    },
+    {
+     "date": "2026-10-09",
+     "timeUTC": null,
+     "amountTokens": 8630952,
+     "amountHow": "derived from vesting terms on Tokenomics.com: investors 150M / 24 months (6,250,000) + team 100M / 42 months (2,380,952), both after a 6-month cliff from TGE 9 Jun 2025. Same figure is stated by Tokenomics.com for the 9 Dec 2026 tranche, and 30 remaining events x this schedule = the 146,428,560 SKATE the page says is left. Date is listed as a past unlock on Tokenomics.com.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.276,
+      "investors": 0.724,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomics.com Skate unlocks (terms, TGE 2025-06-09, 43 events, monthly dates on the 9th, Dec 9 2026 tranche 8,630,952 SKATE with 72.4/27.6 split, 146,428,560 remaining over 30 events)",
+       "url": "https://app.tokenomics.com/tokenomics/skate/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "TokenRadar Skate tokenomics (allocation: investors 15%, team 10%; team vesting to 9 Jun 2029; cites Skate Foundation disclosures via Odaily)",
+       "url": "https://tokenradar.ai/tokens/skate/tokenomics",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": "No primary (project) source opened; not checked on-chain whether release is truly monthly or claimable continuously."
+    },
+    {
+     "date": "2026-11-09",
+     "timeUTC": null,
+     "amountTokens": 8630952,
+     "amountHow": "derived from vesting terms on Tokenomics.com: investors 150M / 24 months (6,250,000) + team 100M / 42 months (2,380,952), both after a 6-month cliff from TGE 9 Jun 2025. Same figure is stated by Tokenomics.com for the 9 Dec 2026 tranche, and 30 remaining events x this schedule = the 146,428,560 SKATE the page says is left. Date is listed as a past unlock on Tokenomics.com.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.276,
+      "investors": 0.724,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomics.com Skate unlocks (terms, TGE 2025-06-09, 43 events, monthly dates on the 9th, Dec 9 2026 tranche 8,630,952 SKATE with 72.4/27.6 split, 146,428,560 remaining over 30 events)",
+       "url": "https://app.tokenomics.com/tokenomics/skate/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "TokenRadar Skate tokenomics (allocation: investors 15%, team 10%; team vesting to 9 Jun 2029; cites Skate Foundation disclosures via Odaily)",
+       "url": "https://tokenradar.ai/tokens/skate/tokenomics",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": "No primary (project) source opened; not checked on-chain whether release is truly monthly or claimable continuously."
+    }
+   ],
+   "continuous": null,
+   "gaps": "Community 45.5% (455M) and Ecosystem & Reserve 18% (180M) have no published dated schedule (Tokenomics.com: 'no information'; TokenRadar: undated), so any releases from them are not captured. Amounts are derived from aggregator-reported terms, no project doc opened. coingeckoId is the CoinGecko page slug (coingecko.com/en/coins/skate, 1B max supply, ~141M circulating); the 'API ID' field itself was not visible in the fetched page and the CoinGecko API was unreachable. coinlaunch.space vesting pages failed to load.",
+   "verify": {
+    "status": "partial",
+    "notes": "Amount (8,630,952 = investors 6.25M + team 2.38M), the 72.4/27.6 split, monthly-on-the-9th rhythm and stream shape are confirmed by an independent tracker (CoinLaunch). The date is not settled: tokenomics.com implies the first step on 9 Dec 2025, but CoinLaunch models a 7-month cliff with the first step on 9 Jan 2026, and TokenRadar's team end date of 9 Jun 2029 fits the January start. The 2025-12-09 event was dropped as unconfirmed; the first insider step was either 9 Dec 2025 or 9 Jan 2026 (a stream start, no block), so no event is flagged as the first insider unlock.",
+    "checkedAt": "2026-12-06T03:05:06Z"
+   },
+   "addedAt": "2026-12-06T03:05:06Z"
   },
   {
    "token": "SOLV",
@@ -50361,180 +53921,6 @@
     "notes": "The monthly rhythm on the 20th is confirmed: PANews 25.71M on 20 Dec 2025 at 11:00 UTC, and BeInCrypto/Coinotag 25.71M on 20 Sep 2026 with the 13.42/10.63/1.67 split, which fills the missing Sep amount. LayerZero's own blog says the Sep 2025 buyback cut the Strategic Partner monthly unlock from 15M to 12.7M, so 25.71M is a tracker figure that may be about 2.4M too high. The blog also says the repurchased FTX tokens were returned to Strategic Partners, so that 1.67M belongs in investors, not other.",
     "checkedAt": "2026-10-26T11:51:16Z"
    }
-  },
-  {
-   "token": "PROS",
-   "name": "Pharos",
-   "coingeckoId": "pharos-network",
-   "events": [
-    {
-     "date": "2026-11-28",
-     "timeUTC": null,
-     "amountTokens": 9850833,
-     "amountHow": "from the live page's researched row",
-     "type": "linear-monthly",
-     "recipientsMix": {
-      "team": 0,
-      "investors": 0,
-      "community": 0.469,
-      "ecosystem": 0.531,
-      "other": 0
-     },
-     "sources": [
-      {
-       "label": "tokenomics.com Pharos unlocks (read 28 Nov 2026): 28 Nov 2026, 9,850,833 PROS, Foundation 53.1% / Community 46.9%; previous 28 Oct 2026",
-       "url": "https://app.tokenomics.com/tokenomics/pharos/unlocks",
-       "kind": "aggregator",
-       "confirms": [
-        "date",
-        "amount",
-        "recipients"
-       ]
-      },
-      {
-       "label": "KuCoin News (Odaily): 1B supply; team and private sale 12-month lock then 36-month linear; some incentive/treasury allocations run 48-60 months",
-       "url": "https://www.kucoin.com/news/flash/pharos-launches-pros-token-model-with-1-billion-initial-supply-and-6-month-zero-inflation",
-       "kind": "news",
-       "confirms": [
-        "recipients"
-       ]
-      },
-      {
-       "label": "Tokenomist Pharos: allocation table (Investors 20%, Team 20%, Ecosystem & Community 20%, Foundation 16%, ...); unlock event table did not load",
-       "url": "https://tokenomist.ai/pharos-network",
-       "kind": "aggregator",
-       "confirms": []
-      }
-     ],
-     "predicted": {
-      "grade": "High",
-      "points": 3.7,
-      "confidence": 37,
-      "scoredAt": "2026-11-29T00:07:18Z"
-     }
-    }
-   ],
-   "harvested": true
-  },
-  {
-   "token": "EVAA",
-   "name": "EVAA Protocol",
-   "coingeckoId": "evaa-protocol",
-   "events": [
-    {
-     "date": "2026-12-03",
-     "timeUTC": null,
-     "amountTokens": 1890000,
-     "amountHow": "from the live page's researched row",
-     "type": "cliff",
-     "recipientsMix": null,
-     "sources": [
-      {
-       "label": "Tokenomist EVAA page (prior pass 2 Dec 2026; could not be opened this pass): 3 Dec 2026, ~1.89M EVAA; recipients Founders and Team, Seed, Pre-seed, Airdrop/LP rewards, DAO Treasury, Future Rounds, Advisors",
-       "url": "https://tokenomist.ai/evaa-protocol",
-       "kind": "aggregator",
-       "confirms": [
-        "date",
-        "amount",
-        "recipients"
-       ]
-      },
-      {
-       "label": "EVAA docs tokenomics (read 3 Dec 2026): allocation shares Founders and Team 16.5%, DAO Treasury 20.08%, Pre-seed 6.11%, Seed 11.11%, Future Rounds 10%, Airdrop/LP rewards 22%, MM liquidity 10%, DEX liquidity 1.2%, Advisors 2%, KOLs 1%; unlock schedule is an image not readable",
-       "url": "https://evaa.gitbook.io/intro/details-of-protocol/token-and-tokenomics/tokenomics.md",
-       "kind": "primary",
-       "confirms": []
-      },
-      {
-       "label": "CoinMarketCap EVAA (read 3 Dec 2026): $16.54, mcap $295.38M, 24h vol $218.43M, circ 17.85M, max 50M; unlock section empty",
-       "url": "https://coinmarketcap.com/currencies/evaa-protocol/",
-       "kind": "aggregator",
-       "confirms": []
-      },
-      {
-       "label": "CoinDesk EVAA price (2 Dec 2026 10:59 PM EST): $11.26, mcap $214.38M, 24h vol $107.55M",
-       "url": "https://www.coindesk.com/fil/price/evaa-protocol",
-       "kind": "news",
-       "confirms": []
-      },
-      {
-       "label": "CoinEdition (30 Nov 2026): ~535K EVAA scheduled 27 Nov 2026 (Phemex citing CMC data), treasury and LP incentives among categories",
-       "url": "https://coinedition.com/id/prediksi-harga-evaa-protocol-2026-2030-tvl-unlock/",
-       "kind": "news",
-       "confirms": []
-      }
-     ],
-     "predicted": {
-      "grade": "High",
-      "points": 3,
-      "confidence": 33,
-      "scoredAt": "2026-12-04T00:04:19Z"
-     }
-    }
-   ],
-   "harvested": true
-  },
-  {
-   "token": "MMT",
-   "name": "Momentum",
-   "coingeckoId": "momentum-2",
-   "events": [
-    {
-     "date": "2026-12-04",
-     "timeUTC": null,
-     "amountTokens": 12298993,
-     "amountHow": "from the live page's researched row",
-     "type": "cliff",
-     "recipientsMix": {
-      "team": 0,
-      "investors": 0.42,
-      "community": 0.58,
-      "ecosystem": 0,
-      "other": 0
-     },
-     "sources": [
-      {
-       "label": "tokenomics.com MMT unlocks",
-       "url": "https://app.tokenomics.com/tokenomics/momentum/unlocks",
-       "kind": "aggregator",
-       "confirms": [
-        "date",
-        "amount",
-        "recipients"
-       ]
-      },
-      {
-       "label": "Bitrue MMT unlock schedule (allocation/vesting table)",
-       "url": "https://www.bitrue.com/blog/momentum-mmt-token-unlock-schedule",
-       "kind": "news",
-       "confirms": [
-        "recipients"
-       ]
-      },
-      {
-       "label": "CoinGecko Momentum page (early supporters 24.78% with 1-year cliff; team 18% 4-year cliff)",
-       "url": "https://www.coingecko.com/coins/momentum-2",
-       "kind": "aggregator",
-       "confirms": [
-        "recipients"
-       ]
-      },
-      {
-       "label": "Tokenomist Momentum (next event now 4 Jan 2027, 4.93M to Ecosystem)",
-       "url": "https://tokenomist.ai/momentum-3/updates",
-       "kind": "aggregator",
-       "confirms": []
-      }
-     ],
-     "predicted": {
-      "grade": "High",
-      "points": 4.25,
-      "confidence": 37,
-      "scoredAt": "2026-12-05T08:10:06Z"
-     }
-    }
-   ],
-   "harvested": true
   }
  ],
  "dropped": [

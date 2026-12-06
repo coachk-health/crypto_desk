@@ -3,6 +3,18 @@
   "entries": [
     {
       "date": "2026-12-06",
+      "title": "Past unlocks: weekly research (13 tokens checked, 6 added)",
+      "did": "Researched 13 tokens for past unlocks in the window 2025-12-06 to 2026-11-21: the first 12 pending in the queue (AIOT, OBOL, SKYAI, AGT, AWE, B, PUFFER, SKATE, F, DMC, BULLA, IDOL) plus GF, which was in the upcoming list but not in the record. Two researchers, then one independent checker on the first-insider and large events. Merged with scripts/merge_past_research.py.",
+      "found": "Added 6 tokens with 69 unlocks: OBOL 12, AGT 12, PUFFER 12, F 12, SKATE 11, DMC 10. One first insider unlock: OBOL on 7 May 2026, a lump (investor lock-up waived); its 134.6M amount is a ceiling, the floor is about 56M. The checker marked OBOL, AGT, SKATE and DMC partial: AGT and DMC first-insider flags were contradicted and set false (earlier investor rounds were already unlocking); SKATE's 9 Dec 2025 event was dropped because trackers disagree on whether the first step was 9 Dec or 9 Jan; DMC's 24 Dec 2025 event has no known amount and was left out. PUFFER and F were not re-checked. 7 tokens had no usable dated unlock: AIOT, SKYAI, AWE, B, BULLA (no schedule or fully circulating), IDOL (unconfirmed stream starts only), GF (dated monthly unlocks from April 2026 but the trackers disagree on every amount, so nothing was recorded). Most amounts are derived from tracker vesting terms, not project documents. The coingeckoId values are CoinGecko page slugs; the API could not be reached to confirm them (AWE stp-network vs awe-network, BULLA bulla-3, GF none).",
+      "decided": "Nothing changed in the rules. 97 tokens still pending in the queue.",
+      "files": [
+        "data/past_unlocks.json",
+        "data/past_queue.json",
+        "data/journal.json"
+      ]
+    },
+    {
+      "date": "2026-12-06",
       "title": "06:52 desk update: bitcoin steadies near $43,000; more firms set out post-quantum plans",
       "did": "Refreshed public news, market snapshot and calendar. Lead: bitcoin low ~$40,833 (Binance, 13:09 UTC), rebound near $45,000, ~$43,289 at 21:08 UTC, -10.8% over 24h (Cryptonews); RSI 12.6. Story 2: encryption follow-ups (Fortune eight-company statement, labs' post-quantum move in H1 2027, River/OKX/Binance, NSA/CISA no immediate threat). Story 3 Trump Media margin call kept. New briefs: Tether passes ETH value, ETF outflows $5.24B since 17 Nov, 9,450 early-mined BTC moving, Bitcoin Core quantum proposals, Hyperliquid plan, Kraken trust bank, Iran exchange freeze. Market from Binance price pages (CoinGecko/CMC not reachable). Unlock loop skipped (checked 19h earlier).",
       "found": "Verifier checked 71 claims over 2 rounds; 6 removed (incl. FinCEN MEXC delay brief, as fincen.gov couldn't be opened this run; Fed press-conference time) and 2 corrected (24h vs on-the-day drop; stopgap attribution). CPI consensus differs by source (3.7% Economic Weekly vs 3.9% Continuum).",
