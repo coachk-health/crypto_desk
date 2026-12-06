@@ -1,4 +1,4 @@
-harvested 1 past rows from the live page
+harvested 0 past rows from the live page
 2Z (doublezero): 3 events
   prices: binance-futures 2ZUSDT (CoinGecko differed by a median 0.1%, at most 4.9%)
 ACE (endurance): 12 events
@@ -193,7 +193,7 @@ MMT (momentum-2): 1 events
   CoinGecko failed for momentum-2: HTTP Error 404: Not Found; trying DefiLlama prices
   price data unavailable (no price data for momentum-2); kept 0 earlier measurements
 MOCA (mocaverse): 11 events
-  prices: binance-futures MOCAUSDT (CoinGecko differed by a median 0.2%, at most 13.0%)
+  prices: coingecko  (CoinGecko differed by a median None%, at most None%)
 MON (monad): 1 events
   prices: binance-futures MONUSDT (CoinGecko differed by a median 0.1%, at most 3.3%)
 MOVE (movement): 12 events
@@ -242,6 +242,8 @@ PYTH (pyth-network): 1 events
 Q (quack-ai): 2 events
   prices: binance-futures QUSDT (CoinGecko differed by a median 0.3%, at most 2.8%)
 RAIN (rain): 1 events
+  rate limited, waiting 30s
+  rate limited, waiting 60s
   prices: coingecko  (CoinGecko differed by a median None%, at most None%)
 RECALL (recall): 1 events
   prices: binance-futures RECALLUSDT (CoinGecko differed by a median 0.2%, at most 2.3%)
@@ -339,4 +341,4 @@ ZORA (zora): 12 events
   prices: binance-futures ZORAUSDT (CoinGecko differed by a median 0.1%, at most 3.6%)
 ZRO (layerzero): 11 events
   prices: binance-futures ZROUSDT (CoinGecko differed by a median 0.1%, at most 3.4%)
-measured 1011 events (814 kept from earlier runs), skipped 13
+measured 1013 events (852 kept from earlier runs), skipped 11
