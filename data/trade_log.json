@@ -972,10 +972,10 @@
    },
    "worstAgainst": 2.17,
    "mark": {
-    "date": "2026-12-05",
-    "price": 0.02804505,
-    "pnl": 22.17,
-    "r": 1.75
+    "date": "2026-12-06",
+    "price": 0.0303726,
+    "pnl": 15.7,
+    "r": 1.24
    }
   },
   {
@@ -1120,6 +1120,10 @@
     {
      "at": "2026-12-06T08:59:55+00:00",
      "event": "check day: called"
+    },
+    {
+     "at": "2026-12-07T10:00:04+00:00",
+     "event": "entry day: skipped, pumped 134% in the 3 weeks before entry"
     }
    ],
    "decision": {
@@ -1141,7 +1145,17 @@
     "pumpPct": 30.0,
     "fromSignals": "2026-12-06T03:53:29Z"
    },
-   "status": "called"
+   "status": "skipped",
+   "ref": 3.84429,
+   "refSource": "coingecko",
+   "pump": 134.4,
+   "weekMove": 0.4,
+   "tags": [
+    "size10",
+    "weekFlatUp",
+    "repeat10to25"
+   ],
+   "skipReason": "pumped 134% in the 3 weeks before entry"
   },
   {
    "id": "MAGMA-2026-12-16",
@@ -1179,7 +1193,7 @@
    "id": "BLESS-2026-12-23",
    "token": "BLESS",
    "name": "Bless Network",
-   "coingeckoId": null,
+   "coingeckoId": "bless-2",
    "unlockDate": "2026-12-23",
    "checkDate": "2026-12-15",
    "entryDate": "2026-12-16",
@@ -1272,7 +1286,7 @@
    "status": "watching"
   }
  ],
- "updatedAt": "2026-12-06T21:24:05Z",
+ "updatedAt": "2026-12-07T10:00:04Z",
  "summary": {
   "closed": 4,
   "won": 2,
@@ -1280,7 +1294,7 @@
   "rTotal": 2.32,
   "totalUsd": 232,
   "open": 1,
-  "skipped": 6,
+  "skipped": 7,
   "watching": 8,
   "byTag": {
    "strong": {
