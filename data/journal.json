@@ -3,6 +3,18 @@
   "entries": [
     {
       "date": "2026-12-08",
+      "title": "18:52 desk update: bitcoin steadies near $47,800 as the Fed meeting opens; treasury companies Ionic and Empery sell their bitcoin; NYT report on an encryption weakness",
+      "did": "Refreshed news.json: market snapshot, three stories (Fed meeting with ~95% odds of a quarter-point rise; $214M ETF inflow alongside treasury-company selling; NYT report on an elliptic-curve weakness and the bitcoin post-quantum plan), five briefs and the 7-day calendar. Unlock loop skipped (checked 04:14 UTC, under 24h); score.py re-run.",
+      "found": "Independent check: 78 claims checked over 2 rounds, 4 removed (EBA bank survey not in cited sources, Adobe/Broadcom earnings day unconfirmed, the chair's first name, an unsourced cause of last week's crash); Jan FOMC Bangkok dates corrected to 26-28 Jan. Core CPI prior corrected to 2.6% (Newsquawk). ETH 24h change disagrees between Binance.US (-1.19%) and Binance.com (-4%).",
+      "decided": "Dropped day-old briefs that were not re-checked this run and the Deribit weekly-expiry row (no sourced time or size).",
+      "files": [
+        "data/news.json",
+        "data/unlocks.json",
+        "data/journal.json"
+      ]
+    },
+    {
+      "date": "2026-12-08",
       "title": "14:52 desk update: bitcoin holds near $47,500 as the Fed meeting starts; US bitcoin funds take in $214M on Monday",
       "did": "Refreshed news, market snapshot and calendar; independent verifier checked 69 claims over 3 rounds (7 removed or reworded, 2 briefs re-sourced). Unlock loop skipped (checked 4h earlier); score.py re-run.",
       "found": "Spot bitcoin funds took in a net $214M on Monday 7 Dec (FBTC +$340.4M, IBIT -$119.6M) after a $1.8B outflow week. CPI consensus differs: Newsquawk 0.0% headline / 0.2% core a month, Dow Jones -0.1% / 0.3%. Broadcom and Adobe EPS estimates now $3.83 / $6.33. The 11:59pm time for the 11 Dec funding deadline could not be confirmed.",
