@@ -1,33 +1,50 @@
 {
   "date": "2026-12-08",
-  "updated": "2026-12-08T12:01:38Z",
-  "headline": "Bitcoin steadies near $47,800 as the Fed's two-day meeting opens with markets pricing about a 95% chance of a rate rise on Wednesday, while more bitcoin treasury companies sell their coins.",
+  "updated": "2026-12-08T16:10:21Z",
+  "headline": "The SEC proposes rules that would let US brokers hold crypto for customers, while bitcoin waits for Wednesday's expected Fed rate rise.",
   "market": {
-    "asOf": "BTC and SOL from CoinMarketCap, read at about 12:00 UTC Tue 8 Dec; ETH from Binance.US (dated 8 Dec, no time shown) and Binance.com (10:07 UTC), which disagree on the 24h change. Use the live prices on this page for newer figures.",
+    "asOf": "Read between about 15:55 and 16:10 UTC Tue 8 Dec, but the pages were older: BTC from Binance.US (dated 8 Dec, no time shown); ETH from Binance.com (updated 14:11 UTC); SOL from Binance.com (updated 05:29 UTC). Use the live prices on this page for newer figures.",
     "btc": {
-      "price": 47844.47,
-      "chg24h": 0.75
+      "price": 46511.53,
+      "chg24h": -2.61
     },
     "eth": {
-      "price": 1458.06,
-      "chg24h": -1.19
+      "price": 1448.02,
+      "chg24h": -0.55
     },
     "sol": {
-      "price": 60.34,
-      "chg24h": -2.65
+      "price": 59.67,
+      "chg24h": -3.77
     },
-    "fearGreed": "Extreme fear on every gauge: the Crypto Fear & Greed Index read 7 for 8 Dec per TokenPost and KuCoin's daily report (neither names the provider); CoinMarketCap's own index showed 3 out of 100 on a copy read at 23:19 UTC Mon 7 Dec; CoinDesk put it at 4 on Tuesday morning. ETH's 24h change: -1.19% on Binance.US, -4% on Binance.com (10:07 UTC)."
+    "fearGreed": "Extreme fear: the alternative.me Crypto Fear & Greed Index read 6 out of 100 (8 the day before) on a copy of the page stored at 19:47 UTC Mon 7 Dec. SOL's 24h change: Binance's page shows -3.77% in its price table and -2.77% in its summary text."
   },
   "stories": [
     {
-      "title": "Bitcoin steadies near $47,800 as the Fed opens a meeting expected to end in a rate rise",
-      "mood": "volatile",
-      "summary": "Bitcoin was about $47,900 on Tuesday morning US time, up about 1% since midnight UTC, per CoinDesk, as the Fed began its two-day meeting. Futures markets price about a 95% chance of a quarter-point rate rise on Wednesday.",
+      "title": "SEC proposes rules that would let US brokers hold crypto for customers",
+      "mood": "bullish",
+      "summary": "On 8 December the SEC proposed changes to the rules that protect brokerage customers' money, plus a new rule for crypto. Chairman Paul Atkins said it creates \"a clear pathway for broker-dealers to custody non-security crypto assets on behalf of their customers.\"",
       "points": [
-        "The Fed meets 8-9 December; the decision is at 2:00pm ET Wednesday and the press conference at 2:30pm ET (Federal Reserve calendar).",
-        "CME FedWatch: 94.9% chance of a quarter-point rise from today's 3.75-4.00% range and 5.1% chance of a half-point rise, per RTTNews.",
-        "Bitcoin's 24h range was $46,066 to $48,234 and it is down 46% this year, per RTTNews; its yearly low was $40,832 on Saturday, per FXStreet.",
-        "Options traders are paying up for protection: near-dated bitcoin implied volatility is above 80%, and puts cost more than calls, per CoinDesk.",
+        "The proposal sets capital charges for payment stablecoins, tokenized securities and other crypto assets held by brokers, per the SEC.",
+        "It covers custody of customers' tokenized securities and adds a new customer-protection rule for crypto assets that are not securities, per the SEC.",
+        "The public can comment for 60 days after the proposal appears in the Federal Register, per the SEC.",
+        "Why it matters: ordinary US brokerages could hold crypto for customers under protection rules like those for stocks. This is a proposal, not a final rule."
+      ],
+      "sources": [
+        {
+          "label": "SEC press release 2026-126",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets"
+        }
+      ]
+    },
+    {
+      "title": "Bitcoin waits for a Fed decision expected to raise rates",
+      "mood": "volatile",
+      "summary": "Bitcoin was around $47,900 on Tuesday morning, up 1% since midnight UTC, per CoinDesk (6:37am ET), as the Fed began its two-day meeting. Futures price about a 95% chance of a quarter-point rate rise on Wednesday.",
+      "points": [
+        "The Fed decision is at 2:00pm ET Wednesday, with Chair Warsh's press conference 30 minutes later, per Newsquawk. Kalshi traders put a quarter-point rise at 97% on Tuesday.",
+        "US spot bitcoin funds took in a net $214 million on Monday, the first inflow since Wednesday: Fidelity's FBTC +$340.4 million, BlackRock's IBIT -$119.6 million. They are still down about $1.2 billion for December, per CoinDesk citing Farside.",
+        "Bitcoin is down about 43% since September and fell more than 20% to nearly $40,000 last week, per CoinDesk's Daybook.",
+        "Options traders are paying up for protection: near-dated implied volatility is above 80% and puts cost more than calls, per CoinDesk.",
         "Why it matters: higher rates make borrowing dearer and usually weigh on risky assets, and November consumer prices follow on Thursday."
       ],
       "sources": [
@@ -36,108 +53,80 @@
           "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision"
         },
         {
-          "label": "RTTNews: cryptos muted ahead of FOMC",
-          "url": "https://www.rttnews.com/3721283/cryptos-muted-ahead-of-fomc.aspx"
+          "label": "CoinDesk Daybook: fourth-quarter playbook",
+          "url": "https://www.coindesk.com/daybook-us/2026/12/08/bitcoin-and-the-dollar-are-scrapping-their-usual-fourth-quarter-playbooks"
         },
         {
-          "label": "FXStreet (via Mitrade): bitcoin and ether outlook",
-          "url": "https://mitrade.com/insights/crypto-analysis/bitcoin/fxstreet-BTCUSDETHUSD-202612081823"
+          "label": "Kalshi: December Fed decision market",
+          "url": "https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec"
         },
         {
-          "label": "Federal Reserve: December 2026 calendar",
-          "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+          "label": "Newsquawk: week in focus",
+          "url": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
         }
       ]
     },
     {
-      "title": "Bitcoin funds take in $214 million as treasury companies sell their coins",
-      "mood": "bearish",
-      "summary": "US spot bitcoin funds took in a net $214 million on Monday 7 December, the first inflow since Wednesday, per CoinDesk citing Farside. At the same time, companies that held bitcoin as a treasury asset are selling: Ionic Digital sold all 2,991 of its bitcoin for about $175 million.",
-      "points": [
-        "Monday by fund: Fidelity's FBTC took in $340.4 million and BlackRock's IBIT lost $119.6 million; the funds are still down about $1.2 billion for December, per CoinDesk.",
-        "Ionic Digital sold at an average of $58,446 a coin to fund a move into AI data centers and now holds $561 million in cash with no debt, per The Block.",
-        "Empery Digital sold its remaining bitcoin in the week to 4 December, repaid its loan and now holds no bitcoin, per The Block.",
-        "Strategy bought 500 bitcoin last week and holds 853,000, per FXStreet.",
-        "Why it matters: one day of fund inflows does not undo weeks of selling, and treasury companies selling to pay debts or fund other projects adds supply."
-      ],
-      "sources": [
-        {
-          "label": "CoinDesk: ETF inflows return",
-          "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision"
-        },
-        {
-          "label": "The Block: Ionic Digital sells entire bitcoin treasury",
-          "url": "https://theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236"
-        },
-        {
-          "label": "The Block: Empery Digital sells remaining BTC",
-          "url": "https://www.theblock.co/news/business/2026-12-07-bitcoin-treasury-firm-empery-digital-sells-remaining-btc-451139"
-        },
-        {
-          "label": "FXStreet (via Mitrade): bitcoin and ether outlook",
-          "url": "https://mitrade.com/insights/crypto-analysis/bitcoin/fxstreet-BTCUSDETHUSD-202612081823"
-        }
-      ]
-    },
-    {
-      "title": "NYT report on an encryption weakness keeps bitcoin's security upgrade in focus",
+      "title": "AI-found cryptography weakness: labs and US agencies say no immediate threat",
       "mood": "volatile",
-      "summary": "The New York Times reported that Anthropic found a weakness in elliptic-curve cryptography, the kind of math bitcoin signatures use, and OpenAI replicated it, per The Block. How serious it is remains unclear; the two companies said on 5 December the weaknesses are not an immediate threat to the public.",
+      "summary": "The New York Times reported that the weakness Anthropic found, and OpenAI's models largely reproduced, lies in elliptic-curve cryptography, the kind of math bitcoin signatures use, per Unchained. Neither lab has confirmed that; both say it is not an immediate threat.",
       "points": [
-        "Nine bitcoin developers, including Pieter Wuille and Matt Corallo, aim for a full post-quantum signature proposal by the end of January 2027, per Crypto Briefing.",
-        "The companies' statement did not mention bitcoin or its signature scheme, per ForkLog.",
-        "An early miner moved about 18,450 bitcoin (about $879 million), untouched since 2009-2010, to newer address types between 3 and 7 December, per The Block.",
-        "Why it matters: bitcoin's signatures rely on elliptic-curve math, and the developer plans are proposals, not an upgrade that is switched on."
+        "Anthropic found the weakness in October and OpenAI's models reached largely the same finding in November; the NSA asked both labs to keep further work to a small team, per the NYT report as summarized by Unchained.",
+        "A joint statement from the White House cyber office, the NSA and CISA said the advances \"don't present an immediate and widespread threat\", per Gizmodo.",
+        "The Ethereum Foundation said a curve called BN254 \"should now be treated as insecure\" but that ETH in ordinary wallets is not affected; it told Tornado Cash users to calmly withdraw in the coming weeks, per Decrypt.",
+        "Sources disagree on what kind of attack it is: Investing.com says Anthropic called the risks theoretical and dependent on quantum advances, while the Ethereum Foundation and Paradigm's Matt Huang (via Gizmodo) describe a classical, non-quantum attack.",
+        "Nine core Bitcoin developers expect to submit a draft switch to post-quantum signatures by end-January 2027, per Investing.com; that is a proposal, not an upgrade that is switched on."
       ],
       "sources": [
         {
-          "label": "The Block: NYT on elliptic-curve weakness",
-          "url": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185"
+          "label": "Unchained: NYT says weakness involves elliptic curves",
+          "url": "https://unchainedcrypto.com/anthropic-and-openais-encryption-finding-involves-elliptic-curves-new-york-times-reports/"
         },
         {
-          "label": "Decrypt: not an immediate threat, say Anthropic and OpenAI",
-          "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai"
+          "label": "Decrypt: Ethereum Foundation flags BN254 flaw",
+          "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw"
         },
         {
-          "label": "ForkLog: bitcoin pares losses after statement",
-          "url": "https://forklog.com/en/bitcoin-pares-losses-after-anthropic-openai-cryptography-statement/"
+          "label": "Gizmodo: best guesses about the encryption flaws",
+          "url": "https://gizmodo.com/here-are-the-best-guesses-about-the-undisclosed-encryption-flaws-found-by-anthropic-and-openai-2000849470"
         },
         {
-          "label": "Crypto Briefing: developers back post-quantum signatures",
-          "url": "https://cryptobriefing.com/bitcoin-core-developers-post-quantum-signatures/"
-        },
-        {
-          "label": "The Block: early miner moves $879 million",
-          "url": "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216"
+          "label": "Investing.com (via Yahoo): bitcoin rebound stalls",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rebound-stalls-47k-encryption-034522719.html"
         }
       ]
     }
   ],
   "briefs": [
     {
-      "title": "Binance delists four tokens",
-      "summary": "Binance will end spot trading for GLMR, GNS, HEI and MOVR on 22 December at 03:00 UTC, and adds Xiaomi, Zhongji Innolight and Costco tokenized stocks as margin collateral on 9 December.",
-      "url": "https://crypto.news/binance-bstocks-collateral-expansion-crypto-delistings"
+      "title": "EU proposes KuCoin ban",
+      "summary": "EU policymakers proposed banning transactions with crypto exchange KuCoin in a new Russia sanctions package that needs every member state's approval; Austria's regulator barred KuCoin's EU arm, which says it will challenge that in court.",
+      "url": "https://www.coindesk.com/policy/2026/12/08/eu-policy-makers-propose-ban-on-crypto-exchange-kucoin-in-latest-russia-sanctions"
     },
     {
-      "title": "DBS launches tokenized gold",
-      "summary": "Singapore's DBS lets retail customers buy tokenized physical gold from 1 gram in its digibank app; each token is backed by one gram of gold in a DBS vault.",
-      "url": "https://crypto.news/dbs-launches-tokenized-physical-gold-for-retail-investors-in-singapore"
+      "title": "Tether to invest in Ethena",
+      "summary": "Tether plans a strategic investment in Ethena Labs (amount not disclosed); Ethena plans to start lending USDT to institutions in the first quarter of 2027 against bitcoin, ether, gold tokens and other assets.",
+      "url": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491"
     },
     {
-      "title": "Fewer liquidations than last week",
-      "summary": "Forced liquidations over 24 hours were about $374 million ($233 million of bets on rising prices), per RTTNews; CoinDesk put the figure at $399 million.",
-      "url": "https://www.rttnews.com/3721283/cryptos-muted-ahead-of-fomc.aspx"
+      "title": "US trade gap widens",
+      "summary": "The US trade deficit widened to $120.3 billion in October from a revised $104.5 billion in September: exports $331.4 billion, imports $451.6 billion (Commerce Department, BEA).",
+      "url": "https://www.bea.gov/sites/default/files/2026-12/trad1026.pdf"
     },
     {
-      "title": "Smarter Web sells 805 bitcoin",
-      "summary": "UK-listed Smarter Web sold 805 bitcoin to repay Coinbase debt, per 24/7 Wall St.",
-      "url": "https://247wallst.com/investing/cryptocurrency/2026/12/07/a-bitcoin-treasury-company-just-sold-805-btc-at-a-loss-who-could-be-next/"
+      "title": "Treasury companies keep selling",
+      "summary": "Smarter Web sold 805 bitcoin to repay its Coinbase credit line in full, and four public companies sold or handed over more than 1,100 bitcoin, per CoinDesk's Daybook.",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/08/bitcoin-and-the-dollar-are-scrapping-their-usual-fourth-quarter-playbooks"
     },
     {
-      "title": "ETH funds lose $34 million",
-      "summary": "US spot ether funds had a net outflow of $34 million on Monday, per RTTNews.",
-      "url": "https://www.rttnews.com/3721283/cryptos-muted-ahead-of-fomc.aspx"
+      "title": "Strategy buys 500 bitcoin",
+      "summary": "Strategy bought 500 bitcoin for $24.1 million between 30 November and 6 December and holds 853,000, per CoinGabbar.",
+      "url": "https://www.coingabbar.com/en/crypto-news-today-bitcoin-ethereum-market-moves-dec-8-2026"
+    },
+    {
+      "title": "Fewer liquidations",
+      "summary": "Forced liquidations over 24 hours fell 35.6% to $399 million, per CoinDesk.",
+      "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision"
     }
   ],
   "calendar": [
@@ -155,7 +144,7 @@
       "event": "US trade balance (Oct)",
       "impact": "neutral",
       "key": false,
-      "note": "Consensus -$119.0 billion (TD Economics) or -$119.3 billion (Dow Jones); prior -$105.0 billion. Revised Q3 productivity at the same time (Dow Jones expects +4.5%, prior +3.6%)."
+      "note": "Out: deficit $120.3 billion, wider than September's revised $104.5 billion (BEA)."
     },
     {
       "et": "Wed 9 Dec · 9:45am",
@@ -171,7 +160,15 @@
       "event": "Fed decision",
       "impact": "volatile",
       "key": true,
-      "note": "All 93 economists in a Reuters poll expect a quarter-point rise to 4.00-4.25% (Newsquawk); CME FedWatch shows 94.9% for a quarter point and 5.1% for a half point (RTTNews). New projections; Chair Warsh's press conference at 2:30pm ET."
+      "note": "All 93 economists in a Reuters poll expect a quarter-point rise to 4.00-4.25% (Newsquawk); Kalshi traders put it at 97% on Tuesday. New projections; Chair Warsh's press conference at 2:30pm ET (Newsquawk)."
+    },
+    {
+      "et": "Wed 9 Dec · after close",
+      "bkk": "Thu 10 · morning",
+      "event": "Broadcom and Adobe earnings",
+      "impact": "neutral",
+      "key": false,
+      "note": "Broadcom guided about $34.8 billion revenue (analysts $34.89 billion); Adobe guided $6.80-6.85 billion (analysts $6.85 billion), per Regards of Wall Street."
     },
     {
       "et": "Thu 10 Dec · 3:30am",
@@ -182,20 +179,20 @@
       "note": "Expected to hold at 0.00% (Newsquawk)."
     },
     {
-      "et": "Thu 10 Dec · 8:30am",
-      "bkk": "Thu 10 · 20:30",
+      "et": "Thu 10 Dec",
+      "bkk": "Thu 10 Dec",
       "event": "US consumer prices (CPI, Nov)",
       "impact": "volatile",
       "key": true,
-      "note": "Headline a month: 0.0% expected per Newsquawk, -0.1% per Dow Jones (prior +0.4%); 3.7% a year. Core a month: 0.2% per Newsquawk, 0.3% per Dow Jones (prior 0.3%); 2.9% a year expected, prior 2.6% (Newsquawk). Weekly jobless claims at the same time (Dow Jones: 190K expected, prior 181K)."
+      "note": "Consensus per Newsquawk: headline unchanged on the month (prior +0.4%), 3.7% a year; core +0.2% on the month, 2.9% a year (prior 2.6%). Barclays expects -0.1% headline."
     },
     {
       "et": "Fri 11 Dec · 9:40am",
       "bkk": "Fri 11 · 21:40",
-      "event": "First Fed speakers after the decision",
+      "event": "Fed's Goolsbee speaks",
       "impact": "neutral",
       "key": false,
-      "note": "Goolsbee at 9:40am ET (TD Economics); Waller at 2:00pm ET and Cook at 2:15pm ET (Federal Reserve calendar)."
+      "note": "Goolsbee at 9:40am ET (Chicago Fed)."
     },
     {
       "et": "Fri 11 Dec",
@@ -203,7 +200,7 @@
       "event": "US government funding deadline",
       "impact": "volatile",
       "key": true,
-      "note": "Funding runs out on 11 December unless Congress acts; Bloomberg Government (30 Nov) called a short-term stopgap the most likely outcome."
+      "note": "Funding runs out on 11 December unless Congress acts. On 3 December senators saw a path to a deal (GV Wire) and prediction markets put shutdown odds near 20% (Newsweek); no newer status confirmed."
     },
     {
       "et": "Tue 15 Dec · 8:30am",
@@ -224,8 +221,8 @@
   ],
   "breaking": [],
   "verification": {
-    "checkedAt": "2026-12-08T12:06:12Z",
-    "claimsChecked": 78,
+    "checkedAt": "2026-12-08T16:10:21Z",
+    "claimsChecked": 53,
     "claimsRemoved": 4,
     "rounds": 2,
     "method": "Independent source check: every claim re-opened at its cited URL"
