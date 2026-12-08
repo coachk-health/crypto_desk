@@ -24757,6 +24757,58 @@
       }
      ],
      "gaps": "AMOUNT IS LOW-CONFIDENCE: Tokenomics.com models investors at 255M/12 = 21.25M per month from 7 May 2026. DropsTab shows 14.17M per month (255M/18), and Tokenomist's cumulative unlocked figure (542.6M by Nov 2026) fits 14.17M per month counted from Feb 2026. INFINIT's own docs (docs.infinit.tech/tokenomics/token-distribution) were not reachable to settle it."
+    },
+    {
+     "date": "2026-12-07",
+     "timeUTC": null,
+     "amountTokens": null,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": null,
+     "sources": [
+      {
+       "label": "tokenomics.com INFINIT unlocks (stored copy 6 Dec 2026 04:00 UTC): next unlock 7 Dec 2026, 27,125,031 IN; Private Investors 78.3%, Community 21.7%; previous 7 Nov 2026",
+       "url": "https://app.tokenomics.com/tokenomics/infinit/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DropsTab INFINIT vesting (stored copy 6 Dec 2026 04:00 UTC): 'Unlock Tomorrow', 24.22M IN = Investors 14.17M, Community & Ecosystem 5.88M, Core Contributors 4.17M",
+       "url": "https://dropstab.com/coins/infinit-2/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist INFINIT page: next unlock 7 Dec 2026, 5.86M IN to Community & Ecosystem",
+       "url": "https://tokenomist.ai/infinit/competitor-analysis",
+       "kind": "aggregator",
+       "confirms": [
+        "date"
+       ]
+      },
+      {
+       "label": "INFINIT Labs Telegram post 79 (undated on page): investor unlock moved Feb 7 to May 7 2026; core contributor lock 12 to 15 months, then 3-year vesting",
+       "url": "https://t.me/s/infinit_labs/84",
+       "kind": "primary",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Not enough data",
+      "points": 0,
+      "confidence": 67,
+      "scoredAt": "2026-12-08T12:06:12Z"
+     }
     }
    ],
    "continuous": null,
