@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "snapshot": "Research snapshot 18–19 Oct 2026. Sources: PANews/KuCoin weekly unlock posts, DefiLlama, Tokenomist, project docs.",
  "upcoming": [
   {
@@ -4158,7 +4158,7 @@
      "label": "Recently re-checked",
      "points": 0,
      "max": 15,
-     "detail": "independently re-checked 30 days ago"
+     "detail": "independently re-checked 31 days ago"
     }
    ],
    "impact": {
@@ -4325,7 +4325,7 @@
      "label": "Recently re-checked",
      "points": 0,
      "max": 15,
-     "detail": "independently re-checked 30 days ago"
+     "detail": "independently re-checked 31 days ago"
     }
    ],
    "impact": {
@@ -4537,7 +4537,7 @@
      "label": "Recently re-checked",
      "points": 0,
      "max": 15,
-     "detail": "independently re-checked 29 days ago"
+     "detail": "independently re-checked 30 days ago"
     },
     {
      "label": "Re-check found a conflict",
@@ -4713,7 +4713,7 @@
      "label": "Recently re-checked",
      "points": 0,
      "max": 15,
-     "detail": "independently re-checked 28 days ago"
+     "detail": "independently re-checked 29 days ago"
     }
    ],
    "impact": {
@@ -4899,7 +4899,7 @@
      "label": "Recently re-checked",
      "points": 0,
      "max": 15,
-     "detail": "independently re-checked 28 days ago"
+     "detail": "independently re-checked 29 days ago"
     }
    ],
    "impact": {
@@ -14211,7 +14211,7 @@
      "label": "Recently re-checked",
      "points": 15,
      "max": 15,
-     "detail": "independently re-checked 1 days ago"
+     "detail": "independently re-checked 2 days ago"
     }
    ],
    "impact": {
@@ -14592,7 +14592,7 @@
      "label": "Recently re-checked",
      "points": 15,
      "max": 15,
-     "detail": "independently re-checked 0 days ago"
+     "detail": "independently re-checked 1 days ago"
     }
    ],
    "impact": {
@@ -15001,13 +15001,13 @@
    "name": "HumidiFi",
    "coingeckoId": "humidifi",
    "amountTokens": null,
-   "amountText": "disputed: 192.5M WET (tokenomics.com, Crypto Briefing) vs 256.67M WET (Tokenomist; BeInCrypto used 256.67M for the June 2026 tranche)",
+   "amountText": "disputed: 192.5M WET (tokenomics.com, Crypto Briefing) vs ~256.67M WET (Tokenomist: about $7.75M at its $0.030 price)",
    "usdM": null,
    "type": "cliff",
    "pctCirculating": null,
    "sources": [
     {
-     "label": "tokenomics.com HumidiFi unlocks (stored copy 6 Dec 2026 06:44 UTC): next unlock 9 Dec 2026, 192,500,000 WET; Foundation 41.6%, Insiders 32.5%, Community 26.0%; previous 9 Jun 2026; TGE 9 Dec 2025",
+     "label": "tokenomics.com HumidiFi unlocks (copy 7 Dec 2026 18:42 UTC): next unlock 9 Dec 2026, 192.5M WET (19.3% of supply, $5.8M); Foundation 41.6%, Insiders 32.5%, Community 26.0%; previous 9 Jun 2026",
      "url": "https://app.tokenomics.com/tokenomics/humidifi/unlocks",
      "kind": "aggregator",
      "confirms": [
@@ -15017,7 +15017,7 @@
      ]
     },
     {
-     "label": "Tokenomist HumidiFi tokenomics: next unlock 9 Dec 2026, 256.67M WET to Foundation, Labs, Ecosystem",
+     "label": "Tokenomist HumidiFi: next unlock 9 Dec 2026, worth about $7.75M, to Foundation, Labs and Ecosystem; circulating 230,000,000; price $0.030",
      "url": "https://www.tokenomist.ai/humidifi/tokenomics",
      "kind": "aggregator",
      "confirms": [
@@ -15026,7 +15026,7 @@
      ]
     },
     {
-     "label": "Crypto Briefing (30 Nov 2026): ~192.5M WET cliff expected around 3-9 Dec 2026 (cites unnamed research and Solanafloor)",
+     "label": "Crypto Briefing (30 Nov 2026): WET cliff unlock of about 192.5M tokens expected around 3-9 Dec 2026 (cites unnamed research and Solanafloor)",
      "url": "https://cryptobriefing.com/solana-december-2026-token-unlocks-trump-pump-wet/",
      "kind": "news",
      "confirms": [
@@ -15034,7 +15034,7 @@
      ]
     },
     {
-     "label": "KuCoin News / BlockBeats (2 Dec 2025): ICO 10% fully unlocked; Foundation 40% (8% at TGE), Ecosystem 25% (5% at TGE), Lab 25% locked; remainder over 24 months",
+     "label": "KuCoin News (2 Dec 2025): ICO 10% fully unlocked at TGE; Foundation 40% (8% at TGE), Ecosystem 25% (5% at TGE), Lab 25% locked at TGE; remainders unlock linearly over 24 months",
      "url": "https://www.kucoin.com/news/flash/humidifi-reveals-wet-tokenomics-10-allocated-for-ico",
      "kind": "news",
      "confirms": [
@@ -15042,7 +15042,7 @@
      ]
     }
    ],
-   "sourceDisagreements": "Amount: tokenomics.com and Crypto Briefing 192.5M vs Tokenomist 256.67M. KuCoin's terms (TGE float 100M ICO + 80M Foundation + 50M Ecosystem = 230M, matching every tracker's circulating figure) leave 770M to vest over 24 months: four 6-month tranches = 192.5M each (Foundation 80M, Labs 62.5M, Ecosystem 50M = tokenomics.com's 41.6/32.5/26.0 split); Tokenomist's 256.67M equals 770M/3. KuCoin calls the vesting linear while both aggregators show 6-monthly lumps. CoinGecko (undated copy) still shows 770M locked and 230M circulating, which conflicts with a June 2026 release having happened.",
+   "sourceDisagreements": "Amount: tokenomics.com and Crypto Briefing say 192.5M; Tokenomist's $7.75M at $0.030 implies ~258M (matches the earlier-recorded 256.67M = 770M/3). KuCoin's terms (230M TGE float, 770M vesting over 24 months) fit four 6-month tranches of 192.5M (Foundation 80M, Lab 62.5M, Ecosystem 50M = 41.6/32.5/26.0%). KuCoin calls the vesting linear while both trackers show a dated lump. Every source still shows 230M circulating, which conflicts with a June 2026 tranche having entered circulation.",
    "recipients": "HumidiFi Foundation (~80M), HumidiFi Labs (~62.5M, insiders) and the Ecosystem pool (~50M). No VC allocation; ICO buyers were fully unlocked at TGE.",
    "recipientsMix": {
     "team": 0.325,
@@ -15052,42 +15052,42 @@
     "other": 0
    },
    "market": {
-    "priceUsd": 0.02999,
-    "mcapUsdM": 6.9,
-    "advUsdM": 0.63,
+    "priceUsd": 0.03035,
+    "mcapUsdM": 6.98,
+    "advUsdM": 0.55,
     "advBasis": "24h",
     "circPctOfMax": 23.0,
     "listed": "2025-12",
-    "asOf": "2026-12-07 04:00 UTC CoinDesk (6 Dec 11:00 PM EST)",
+    "asOf": "2026-12-08 03:58 UTC CoinDesk (7 Dec 10:58 pm EST)",
     "source": "https://www.coindesk.com/fil/price/wet"
    },
    "investorEntry": null,
-   "sellerNotes": "Recipients are the HumidiFi Foundation, HumidiFi Labs and the Ecosystem pool; there are no outside VC investors. The tranche is about 84% (192.5M) or 112% (256.67M) of the current 230M circulating supply, depending on the tracker. No sourced evidence found of how these wallets handled the June 2026 release.",
+   "sellerNotes": "Recipients are the HumidiFi Foundation, HumidiFi Labs and the Ecosystem pool; there are no outside VC investors. The tranche equals about 84% (192.5M) or ~112% (256.67M) of the 230M circulating supply, depending on the tracker. No sourced evidence found of how these wallets handled the June 2026 release.",
    "sellerSources": [
     "https://app.tokenomics.com/tokenomics/humidifi/unlocks",
     "https://www.kucoin.com/news/flash/humidifi-reveals-wet-tokenomics-10-allocated-for-ico"
    ],
-   "gaps": "192.5M vs 256.67M unresolved by any primary HumidiFi document; 192.5M kept because it fits the published 24-month terms and tokenomics.com's exact split (on 256.67M: ~$7.70M, 111.6% of circ). Lump vs linear not settled by a primary source. UTC time unknown. Labs bucketed as team; Foundation and Ecosystem as ecosystem. 30-day volume not found (24h: CoinDesk $0.63M; CoinGecko stored copy $6.1M is stale). CoinGecko page did not show the API ID; 'humidifi' is the web slug. Whether the June tranche actually entered circulation is unclear (circulating still 230M everywhere). DefiLlama unlocks failed to load.",
+   "gaps": "192.5M vs ~256.67M unresolved by any primary HumidiFi document (at $0.03035: 192.5M = ~$5.84M, 83.7% of circ; 256.67M = ~$7.79M, 111.6%). Lump vs linear not settled by a primary source; type kept as cliff because both trackers show a dated lump. No UTC time. 30-day volume not found (CoinDesk 24h $548K). CoinGecko page shows no API ID ('humidifi' is the web slug) and its stored copy is stale ($12.05M mcap). DefiLlama and coinlaunch.space failed to load. Whether the June tranche actually entered circulation is unclear.",
    "firstInsiderUnlock": false,
    "lastDistribution": {
     "date": "2026-06-09",
-    "amount": "192.5M WET by schedule math (tokenomics.com: 83.70% of mcap, unlocked 422.5M = 230M TGE float + 192.5M); a 7 Jun 2026 X roundup cited by CMC AI said 256.7M WET",
-    "recipients": "Foundation, Labs (insiders), Ecosystem (3 recipients per tokenomics.com)",
+    "amount": "not stated in tokens on any page opened this run (tokenomics.com lists it at 83.70% of mcap; 192.5M by schedule math)",
+    "recipients": "Foundation, Labs (insiders), Ecosystem per tokenomics.com recipient list",
     "kind": "6-month tranche (first post-TGE release)"
    },
-   "amount": "192.5M WET",
+   "amount": "disputed: 192.5M WET (tokenomics.com, Crypto Briefing) vs ~256.67M WET (Tokenomist: about $7.75M at its $0.030 price)",
    "source": "https://app.tokenomics.com/tokenomics/humidifi/unlocks",
-   "pct": 83.7,
-   "pctBasis": "of circulating",
-   "note": "Amount: tokenomics.com and Crypto Briefing 192.5M vs Tokenomist 256.67M. KuCoin's terms (TGE float 100M ICO + 80M Foundation + 50M Ecosystem = 230M, matching every tracker's circulating figure) leave 770M to vest over 24 months: four 6-month tranches = 192.5M each (Foundation 80M, Labs 62.5M, Ecosystem 50M = tokenomics.com's 41.6/32.5/26.0 split); Tokenomist's 256.67M equals 770M/3. KuCoin calls the vesting linear while both aggregators show 6-monthly lumps. CoinGecko (undated copy) still shows 770M locked and 230M circulating, which conflicts with a June 2026 release having happened.",
+   "pct": null,
+   "pctBasis": null,
+   "note": "Amount: tokenomics.com and Crypto Briefing say 192.5M; Tokenomist's $7.75M at $0.030 implies ~258M (matches the earlier-recorded 256.67M = 770M/3). KuCoin's terms (230M TGE float, 770M vesting over 24 months) fit four 6-month tranches of 192.5M (Foundation 80M, Lab 62.5M, Ecosystem 50M = 41.6/32.5/26.0%). KuCoin calls the vesting linear while both trackers show a dated lump. Every source still shows 230M circulating, which conflicts with a June 2026 tranche having entered circulation.",
    "confidence": "confirmed",
    "verify": {
-    "checkedAt": "2026-12-07T04:14:46Z",
-    "status": "contradicted",
-    "notes": "Date 9 Dec agreed by tokenomics.com and Tokenomist, and the recipient split (Foundation ~41.6% / Labs ~32.5% / Ecosystem ~26%) matches both. Amount is not settled: Tokenomist still shows 256.67M, and BeInCrypto (via CoinStats) used 256.67M (Foundation 106.67M, Labs 83.33M, Ecosystem 66.67M) for the June 2026 tranche, against 192.5M on tokenomics.com and Crypto Briefing. KuCoin calls the vesting linear over 24 months, so a lump is not confirmed either."
+    "checkedAt": "2026-12-08T04:14:16Z",
+    "status": "partial",
+    "notes": "Date 9 Dec 2026 confirmed by tokenomics.com and Tokenomist; market data confirmed on CoinDesk (price $0.03035, mcap $6.98M, 24h vol $548K, circ 230M, max 1B, 7 Dec 10:58 pm EST). Size still disputed (tokenomics.com/Crypto Briefing 192.5M vs Tokenomist 256.67M, ~$7.75M), and KuCoin describes the vesting as linear over 24 months, not a lump; circulating still shows 230M after the June tranche, so whether these tranches are real transfers is unproven."
    },
-   "confidenceScore": 30,
-   "confidenceLabel": "Unverified",
+   "confidenceScore": 62,
+   "confidenceLabel": "Good",
    "confidenceParts": [
     {
      "label": "Date",
@@ -15124,17 +15124,11 @@
      "points": 15,
      "max": 15,
      "detail": "independently re-checked 0 days ago"
-    },
-    {
-     "label": "Re-check found a conflict",
-     "points": 0,
-     "max": 0,
-     "detail": "Date 9 Dec agreed by tokenomics.com and Tokenomist, and the recipient split (Foundation ~41.6% / Labs ~32.5% / Ecosystem ~26%) matches both. Amount is not settled: Tokenomist still shows 256.67M, and BeInCrypto (via CoinStats) used 256.67M (Foundation 106.67M, Labs 83.33M, Ecosystem 66.67M) for the June 2026 tranche, against 192.5M on tokenomics.com and Crypto Briefing. KuCoin calls the vesting linear over 24 months, so a lump is not confirmed either."
     }
    ],
    "impact": {
-    "grade": "High",
-    "points": 4.31,
+    "grade": "Not enough data",
+    "points": 1.31,
     "maxPoints": 10,
     "factors": [
      {
@@ -15148,9 +15142,9 @@
      {
       "key": "size",
       "label": "Size vs. circulating supply",
-      "points": 3,
+      "points": null,
       "max": 3,
-      "detail": "83.7% of circulating supply",
+      "detail": "share of circulating supply not confirmed",
       "evidence": "keyrock"
      },
      {
@@ -15179,13 +15173,13 @@
    "name": "Movement",
    "coingeckoId": "movement",
    "amountTokens": 164583333,
-   "amountText": "164.58M MOVE",
-   "usdM": 0.63,
+   "amountText": "164.58M MOVE (of which 62.5M Early Backers is the only slice Tokenomist dates as a lump)",
+   "usdM": 0.61,
    "type": "cliff",
    "pctCirculating": 3.41,
    "sources": [
     {
-     "label": "tokenomics.com Movement unlocks (stored copy 6 Dec 2026 04:01 UTC): 164,583,333 MOVE on 9 Dec 2026; Private Investors 38.0%, Community 30.4%, Insiders 22.1%, Foundation 9.5%; previous 9 Nov 2026",
+     "label": "tokenomics.com Movement unlocks (copy 8 Dec 2026 01:39 UTC): 164,583,333 MOVE on 9 Dec 2026; Private Investors 38.0%, Community 30.4%, Insiders 22.1%, Foundation 9.5%; previous 9 Nov 2026; circulating 4,825,000,000",
      "url": "https://app.tokenomics.com/tokenomics/movement-labs/unlocks",
      "kind": "aggregator",
      "confirms": [
@@ -15195,8 +15189,8 @@
      ]
     },
     {
-     "label": "Tokenomist Movement (updated 7 Dec 2026 03:56 UTC): 9 Dec 2026, 62.50M MOVE to Early Backers; CoinGecko's unlock widget (Tokenomist data, not independent) lists upcoming Early Backers 62.5M, Early Contributors 36.46M, Ecosystem + Community 50M, Foundation 15.63M",
-     "url": "https://tokenomist.ai/movement/unlock-events",
+     "label": "Tokenomist Movement: next unlock 9 Dec 2026 worth about $232.38K (= 62.5M at its $0.003718 price) to Early Backers",
+     "url": "https://tokenomist.ai/movement",
      "kind": "aggregator",
      "confirms": [
       "date",
@@ -15204,23 +15198,16 @@
      ]
     },
     {
-     "label": "TokenRadar Movement tokenomics: modelled Dec 2026 releases from Early Backers, Ecosystem and Community, Early Contributors, Foundation (estimates, page updated 30 Sep 2026)",
-     "url": "https://tokenradar.ai/tokens/movement/tokenomics",
+     "label": "CoinGecko Movement (stored copy, undated; unlock widget uses Tokenomist data, not independent): upcoming Early Backers 62.5M, Early Contributors 36.46M, Ecosystem + Community 50M, Foundation 15.63M",
+     "url": "https://www.coingecko.com/en/coins/movement",
      "kind": "aggregator",
      "confirms": [
-      "recipients"
-     ]
-    },
-    {
-     "label": "Movement Network Foundation MOVE announcement: allocations Ecosystem + Community 40%, Early Backers 22.5%, Early Contributors 17.5%, Foundation 10%, Initial Claims 10%",
-     "url": "https://movementnetwork.xyz/article/movement-foundation-move-token",
-     "kind": "primary",
-     "confirms": [
+      "amount",
       "recipients"
      ]
     }
    ],
-   "sourceDisagreements": "Tokenomist's dated event for 9 Dec lists only the 62.5M Early Backers lump, while tokenomics.com and the CoinGecko/Tokenomist widget list all four slices totalling 164.58M; the other three slices may be treated as streams by Tokenomist. TokenRadar prorates the same four slices daily (~132.7M for 7-31 Dec). Circulating: CMC/tokenomics.com/Tokenomist 4.825B vs CoinGecko stored copy 4.331B (stale).",
+   "sourceDisagreements": "Tokenomist's dated event for 9 Dec lists only the 62.5M Early Backers lump, while tokenomics.com and the CoinGecko/Tokenomist widget list all four slices totalling 164.58M; the other three slices may be streams on Tokenomist. Circulating: CMC/tokenomics.com/Tokenomist 4.825B vs CoinGecko stored copy 4.331B (stale).",
    "recipients": "Monthly tranche: Early Backers 62.5M (38.0%), Ecosystem + Community 50M (30.4%), Early Contributors 36.46M (22.1%), Foundation 15.63M (9.5%).",
    "recipientsMix": {
     "team": 0.221,
@@ -15230,22 +15217,22 @@
     "other": 0
    },
    "market": {
-    "priceUsd": 0.003798,
-    "mcapUsdM": 18.32,
-    "advUsdM": 35.25,
+    "priceUsd": 0.003704,
+    "mcapUsdM": 17.87,
+    "advUsdM": 30.78,
     "advBasis": "24h",
     "circPctOfMax": 48.25,
     "listed": "2024-12",
-    "asOf": "~2026-12-07 CoinMarketCap (no timestamp; ATL 5 Dec shown as '2d ago'); Tokenomist $0.003819 at 7 Dec 03:56 UTC",
+    "asOf": "~2026-12-08 CoinMarketCap (no timestamp; ATL 5 Dec shown as '3d ago'); Tokenomist $0.003718",
     "source": "https://coinmarketcap.com/currencies/MOVEMENT"
    },
    "investorEntry": null,
-   "sellerNotes": "Early backers receive the largest slice, with early contributors, the ecosystem/community pool and the Foundation. In March 2025 Binance said a MOVE market maker sold about 66M MOVE in total, starting the day after the 10 December 2024 listing; the Foundation said it would use the frozen ~38M USDT for a buyback. On 9 Dec 2025 Arkham data (via MarsBit/KuCoin) showed 99.9999M MOVE moved from Movement Network to an anonymous address; no sale was reported.",
+   "sellerNotes": "Early backers receive the largest slice, with early contributors, the ecosystem/community pool and the Foundation. In March 2025 Binance said a MOVE market maker sold about 66M MOVE starting the day after the December 2024 listing, and the Foundation said it would use the frozen ~38M USDT for a buyback. On 9 Dec 2025 Arkham data (via KuCoin) showed 99.9999M MOVE moved from Movement Network to an anonymous address; no sale was reported.",
    "sellerSources": [
-    "https://www.theblock.co/amp/post/347931/binance-move-market-maker-movement-38-million-usdt-buyback-program",
+    "https://cointelegraph.com/news/movement-network-binance-38-million-buyback",
     "https://www.kucoin.com/news/flash/99-9999-million-move-tokens-worth-4-21m-moved-from-movement-network"
    ],
-   "gaps": "Only Early Backers' 62.5M is a dated lump on both trackers; the other 102.1M may be a stream. No UTC time. 'Ecosystem + Community' bucketed as community (it covers staking rewards, grants and incentives, so part could be ecosystem). No public per-token investor price. 30-day volume not found; 24h volume $35.25M (CMC) vs $8.7M (CoinGecko stale copy). CoinGecko page did not show the API ID; 'movement' is the web slug. Last distribution token amount not found. DefiLlama and coinlaunch.space failed to load.",
+   "gaps": "Seller-note sources (The Block, KuCoin) carried from the previous pass and not re-opened this run. Only the 62.5M Early Backers slice is a dated lump on both trackers; the other 102.1M may stream. No UTC time. 'Ecosystem + Community' bucketed as community. No public per-token investor price. 30-day volume not found; 24h CMC $30.78M vs CoinGecko stale $8.7M. CoinGecko page shows no API ID; 'movement' is the web slug. Last distribution token amount not found. coinlaunch.space failed to load.",
    "firstInsiderUnlock": false,
    "lastDistribution": {
     "date": "2026-11-09",
@@ -15253,19 +15240,19 @@
     "recipients": "monthly tranche (early backers, early contributors, ecosystem + community, foundation)",
     "kind": "monthly"
    },
-   "amount": "164.58M MOVE",
+   "amount": "164.58M MOVE (of which 62.5M Early Backers is the only slice Tokenomist dates as a lump)",
    "source": "https://app.tokenomics.com/tokenomics/movement-labs/unlocks",
    "pct": 3.41,
    "pctBasis": "of circulating",
-   "note": "Tokenomist's dated event for 9 Dec lists only the 62.5M Early Backers lump, while tokenomics.com and the CoinGecko/Tokenomist widget list all four slices totalling 164.58M; the other three slices may be treated as streams by Tokenomist. TokenRadar prorates the same four slices daily (~132.7M for 7-31 Dec). Circulating: CMC/tokenomics.com/Tokenomist 4.825B vs CoinGecko stored copy 4.331B (stale).",
+   "note": "Tokenomist's dated event for 9 Dec lists only the 62.5M Early Backers lump, while tokenomics.com and the CoinGecko/Tokenomist widget list all four slices totalling 164.58M; the other three slices may be streams on Tokenomist. Circulating: CMC/tokenomics.com/Tokenomist 4.825B vs CoinGecko stored copy 4.331B (stale).",
    "confidence": "confirmed",
    "verify": {
-    "checkedAt": "2026-12-07T04:14:46Z",
+    "checkedAt": "2026-12-08T04:14:16Z",
     "status": "partial",
-    "notes": "9 Dec confirmed by tokenomics.com (164.58M, four slices) and Tokenomist (updated 7 Dec 03:56 UTC: only the 62.5M Early Backers lump is dated). The other ~102M may be streamed rather than a lump. Market figures match CMC ($0.003798, 24h $35.25M, circ 4.825B); usdM and % circ check out. The Block says the market maker sold ~66M MOVE in total starting the day after listing, not 66M a day, so the seller note is reworded."
+    "notes": "Date 9 Dec confirmed by tokenomics.com (164,583,333 MOVE, Private Investors 38.0/Community 30.4/Insiders 22.1/Foundation 9.5) and Tokenomist, but Tokenomist dates only 62.5M to Early Backers (~$232K), so the size is 62.5M-164.58M. CMC confirms price $0.003704, mcap $17.87M, 24h vol $30.78M, circ 4.825B, max 10B (no timestamp). Seller notes: The Block page was blocked; Cointelegraph (25 Mar 2025) confirms 66M MOVE sold after listing and the 38M USDT buyback reserve; KuCoin confirms 99,999,900 MOVE moved 9 Dec 2025 to an anonymous address (Arkham), no sale reported. Separately, crypto.news reports original developer MVMT Labs filed Chapter 11 on 15 Jul 2026."
    },
-   "confidenceScore": 55,
-   "confidenceLabel": "Low",
+   "confidenceScore": 62,
+   "confidenceLabel": "Good",
    "confidenceParts": [
     {
      "label": "Date",
@@ -15275,9 +15262,9 @@
     },
     {
      "label": "Amount",
-     "points": 10,
+     "points": 22,
      "max": 30,
-     "detail": "one source only"
+     "detail": "confirmed by 2 independent sources"
     },
     {
      "label": "Sources disagree",
@@ -15287,9 +15274,9 @@
     },
     {
      "label": "Who receives it",
-     "points": 15,
+     "points": 10,
      "max": 15,
-     "detail": "confirmed by the project itself"
+     "detail": "confirmed by 2 independent sources"
     },
     {
      "label": "Exact time",
@@ -15352,12 +15339,12 @@
    "coingeckoId": "janction",
    "amountTokens": 1176602500,
    "amountText": "1.18B JCT",
-   "usdM": 0.79,
+   "usdM": 0.98,
    "type": "cliff",
    "pctCirculating": 10.58,
    "sources": [
     {
-     "label": "tokenomics.com Janction unlocks: 1,176,602,500 JCT on 10 Dec 2026; Community 40.8%, Foundation 30.6%, Private Investors 22.4%, Insiders 6.2%; previous 10 Nov 2026; TGE 10 Nov 2025",
+     "label": "tokenomics.com Janction unlocks (copy 7 Dec 2026 04:01 UTC): 1,176,602,500 JCT on 10 Dec 2026; Community 40.8%, Foundation 30.6%, Private Investors 22.4%, Insiders 6.2%; previous 10 Nov 2026",
      "url": "https://app.tokenomics.com/tokenomics/janction/unlocks",
      "kind": "aggregator",
      "confirms": [
@@ -15367,7 +15354,7 @@
      ]
     },
     {
-     "label": "CoinGlass JCT vesting (stored copy 6 Dec 2026 04:02 UTC): 1.18B on 2026-12-10, then 1.18B monthly on the 10th, 1.47B from May 2027",
+     "label": "CoinGlass JCT vesting (copy 8 Dec 2026 00:23 UTC): next unlock 2026-12-10, 1.18B JCT (~$980.11K), mainly Ecosystem and Foundation",
      "url": "https://www.coinglass.com/currencies/JCT/vesting",
      "kind": "aggregator",
      "confirms": [
@@ -15376,33 +15363,26 @@
      ]
     },
     {
-     "label": "DropsTab Janction vesting: ~1.18B = Ecosystem 480.06M, Foundation 360.00M, Investors 263.17M, Advisors 73.40M; Team first unlock 288.09M ~154 days out",
+     "label": "DropsTab Janction vesting (copy 7 Dec 2026 04:01 UTC): 1.18B in 3 days = Ecosystem 480.06M, Foundation 360.00M, Investors 263.17M, Advisors 73.40M; Team next unlock in 154 days",
      "url": "https://dropstab.com/id/coins/janction/vesting",
      "kind": "aggregator",
      "confirms": [
+      "date",
       "amount",
       "recipients"
      ]
     },
     {
-     "label": "Bitrue blog (10 Nov 2026): Nov unlock ~1.2B with the same four-way split; Founder and Team pool still fully locked",
+     "label": "Bitrue blog: Nov 10 2026 unlock ~1.2B with the same four-way split; Founder and Team pool (25.01%) remains fully locked",
      "url": "https://www.bitrue.com/blog/jct-token-unlock",
-     "kind": "news",
-     "confirms": [
-      "recipients"
-     ]
-    },
-    {
-     "label": "Phemex (updated 22 Oct 2026): cliffs - Ecosystem/Foundation/Advisors 1y then 2y, Investors 1y then 18 months, Team 18 months (to early May 2027) then 3y",
-     "url": "https://phemex.com/blogs/janction-jct-price-prediction-2026-2030-unlock-schedule",
      "kind": "news",
      "confirms": [
       "recipients"
      ]
     }
    ],
-   "sourceDisagreements": "Tokenomist (updated 7 Dec 03:53 UTC) says Janction 'has no upcoming cliff unlock scheduled' and treats releases as linear, while tokenomics.com, CoinGlass and DropsTab show a monthly 1.18B lump on the 10th. tokenomics.com labels the 480M slice 'Community'; DropsTab and CoinGlass call it 'Ecosystem'. Price spread is wide: CMC $0.000643 (6 Dec 00:30 UTC), CoinGlass $0.000669 (6 Dec 04:02 UTC), DropsTab $0.000819 and Tokenomist $0.000808 (undated). Circulating: CoinGlass/DropsTab/CMC 11.12B vs tokenomics.com/Tokenomist 11.49B.",
-   "recipients": "Ecosystem/community fund 480.06M, Foundation 360.00M, private investors 263.17M, advisors 73.40M. The team pool stays locked until about May 2027.",
+   "sourceDisagreements": "tokenomics.com labels the 480M slice 'Community'; DropsTab and CoinGlass call it 'Ecosystem'. Price spread: CoinGlass $0.000833 (8 Dec copy) vs DropsTab $0.000819 (7 Dec copy); tokenomics.com's $746.4K value implies ~$0.00063. Circulating: CoinGlass/DropsTab 11.12B vs tokenomics.com 11.49B. The previous pass noted Tokenomist treats Janction as linear with no cliff; Tokenomist's page returned 404 this run.",
+   "recipients": "Ecosystem/community fund 480.06M, Foundation 360.00M, private investors 263.17M, advisors 73.40M. The team pool stays locked (DropsTab: next team unlock in 154 days, ~May 2027).",
    "recipientsMix": {
     "team": 0.062,
     "investors": 0.224,
@@ -15411,26 +15391,25 @@
     "other": 0
    },
    "market": {
-    "priceUsd": 0.000669,
-    "mcapUsdM": 7.42,
-    "advUsdM": 3.63,
+    "priceUsd": 0.000833,
+    "mcapUsdM": 9.25,
+    "advUsdM": 1.18,
     "advBasis": "24h",
     "circPctOfMax": 22.24,
     "listed": "2025-11",
-    "asOf": "2026-12-06 04:02 UTC CoinGlass (stored copy)",
+    "asOf": "2026-12-08 00:23 UTC CoinGlass (stored copy)",
     "source": "https://www.coinglass.com/currencies/JCT/vesting"
    },
    "investorEntry": null,
-   "sellerNotes": "Recipients are mainly the ecosystem fund and Foundation, plus seed investors and advisors in their second monthly release. A CoinGecko headline said JCT dropped 22% after a $10.4M token unlock (the month is not stated, most likely November) following a 150% weekly rally; a 1 Dec 2026 CMC community analysis (via CMC AI) said the later rebound was futures-driven with negative spot flows. No sourced wallet-level evidence of recipients selling.",
+   "sellerNotes": "Recipients are mainly the ecosystem fund and Foundation, plus private investors and advisors in their second monthly release. Bitrue notes no burn or buyback activity in the prior 30 days. No sourced wallet-level evidence of recipients selling after the 10 Nov 2026 release.",
    "sellerSources": [
-    "https://www.coingecko.com/en/coins/janction",
-    "https://coinmarketcap.com/cmc-ai/janction/latest-updates/"
+    "https://www.bitrue.com/blog/jct-token-unlock"
    ],
-   "gaps": "No unlock time. Seed round (14 Feb 2025, RootData) amount and price undisclosed, so investorEntry null. 30-day volume not found; 24h spot used (CMC shows $17.38M incl. other venues). Price fell ~50% over the week to 6 Dec; USD value is sensitive to which snapshot is used. Advisors bucketed as team. CoinGecko page did not show the API ID; 'janction' is the web slug.",
+   "gaps": "No unlock time. Seed round price undisclosed, so investorEntry null. 30-day volume not found; 24h spot volume $1.18M (CoinGlass). Advisors bucketed as team. CoinGecko API id not confirmed; 'janction' is the web slug. Tokenomist page 404.",
    "firstInsiderUnlock": false,
    "lastDistribution": {
     "date": "2026-11-10",
-    "amount": "~1.18B JCT (Community/Ecosystem 480.1M, Foundation 360.0M, Private Investors 263.2M, Insiders/Advisors 73.4M; Bitrue rounds to 1.2B)",
+    "amount": "~1.18B JCT (Bitrue: 1.2B; Community/Ecosystem 480.1M, Foundation 360.0M, Private Investors 263.2M, Insiders/Advisors 73.4M)",
     "recipients": "ecosystem/community, foundation, private investors, advisors",
     "kind": "cliff (first post-TGE release, one year after the 10 Nov 2025 TGE)"
    },
@@ -15438,7 +15417,7 @@
    "source": "https://app.tokenomics.com/tokenomics/janction/unlocks",
    "pct": 10.58,
    "pctBasis": "of circulating",
-   "note": "Tokenomist (updated 7 Dec 03:53 UTC) says Janction 'has no upcoming cliff unlock scheduled' and treats releases as linear, while tokenomics.com, CoinGlass and DropsTab show a monthly 1.18B lump on the 10th. tokenomics.com labels the 480M slice 'Community'; DropsTab and CoinGlass call it 'Ecosystem'. Price spread is wide: CMC $0.000643 (6 Dec 00:30 UTC), CoinGlass $0.000669 (6 Dec 04:02 UTC), DropsTab $0.000819 and Tokenomist $0.000808 (undated). Circulating: CoinGlass/DropsTab/CMC 11.12B vs tokenomics.com/Tokenomist 11.49B.",
+   "note": "tokenomics.com labels the 480M slice 'Community'; DropsTab and CoinGlass call it 'Ecosystem'. Price spread: CoinGlass $0.000833 (8 Dec copy) vs DropsTab $0.000819 (7 Dec copy); tokenomics.com's $746.4K value implies ~$0.00063. Circulating: CoinGlass/DropsTab 11.12B vs tokenomics.com 11.49B. The previous pass noted Tokenomist treats Janction as linear with no cliff; Tokenomist's page returned 404 this run.",
    "confidence": "confirmed",
    "lastDistributionSources": [
     {
@@ -15455,9 +15434,9 @@
     }
    ],
    "verify": {
-    "checkedAt": "2026-12-07T04:14:46Z",
-    "status": "partial",
-    "notes": "1.18B on 10 Dec confirmed by tokenomics.com and CoinGlass, with the four-way split matched by DropsTab and Bitrue (Nov tranche). Tokenomist (not re-opened here) treats releases as linear. CoinGlass price/vol/circ match, and usdM and % circ check out. Seller notes trimmed: neither cited seller source names DWF Labs or MH Ventures, and the CoinGecko headline gives a $10.4M unlock without naming the month."
+    "checkedAt": "2026-12-08T04:14:16Z",
+    "status": "confirmed",
+    "notes": "Date 10 Dec and ~1.18B JCT confirmed by tokenomics.com (1,176,602,500), CoinGlass (1.18B, ~$980K) and DropsTab (Ecosystem 480.06M, Foundation 360.00M, Investors 263.17M, Advisors 73.40M). CoinGlass confirms price $0.000833, mcap $9.25M, 24h vol $1.18M, circ 11.12B of 50B; usdM and pctCirculating check out. Listing month not re-checked."
    },
    "confidenceScore": 62,
    "confidenceLabel": "Good",
@@ -15466,7 +15445,7 @@
      "label": "Date",
      "points": 25,
      "max": 35,
-     "detail": "confirmed by 2 independent sources"
+     "detail": "confirmed by 3 independent sources"
     },
     {
      "label": "Amount",
@@ -15484,7 +15463,7 @@
      "label": "Who receives it",
      "points": 10,
      "max": 15,
-     "detail": "confirmed by 4 independent sources"
+     "detail": "confirmed by 3 independent sources"
     },
     {
      "label": "Exact time",
@@ -15500,16 +15479,16 @@
     }
    ],
    "impact": {
-    "grade": "High",
-    "points": 3.99,
+    "grade": "Very high",
+    "points": 4.99,
     "maxPoints": 10,
     "factors": [
      {
       "key": "volume",
       "label": "Size vs. daily trading",
-      "points": 0,
+      "points": 1,
       "max": 3,
-      "detail": "0.22 days of trading volume (from 24h volume)",
+      "detail": "0.83 days of trading volume (from 24h volume)",
       "evidence": "thetie"
      },
      {
@@ -15534,176 +15513,6 @@
       "points": 1,
       "max": 1,
       "detail": "22.24% of max supply circulating, listed 2025-11",
-      "evidence": "tokenomist"
-     }
-    ]
-   }
-  },
-  {
-   "date": "2026-12-10",
-   "timeUTC": null,
-   "token": "LINEA",
-   "name": "Linea",
-   "coingeckoId": "linea",
-   "amountTokens": null,
-   "amountText": "disputed: 750,164,071 LINEA (tokenomics.com) vs 480.07M LINEA (Tokenomist)",
-   "usdM": null,
-   "type": "cliff",
-   "pctCirculating": null,
-   "sources": [
-    {
-     "label": "tokenomics.com Linea unlocks (stored copy 6 Dec 2026 04:08 UTC): next unlock 10 Dec 2026, 750,164,071 LINEA, Community 100%; previous 10 Nov 2026; TGE 10 Sep 2025",
-     "url": "https://app.tokenomics.com/tokenomics/linea/unlocks",
-     "kind": "aggregator",
-     "confirms": [
-      "date",
-      "amount",
-      "recipients"
-     ]
-    },
-    {
-     "label": "Tokenomist Linea (updated 7 Dec 2026 03:58 UTC): next unlock 10 Dec 2026, 480.07M LINEA to Linea Consortium - Long term alignment",
-     "url": "https://www.tokenomist.ai/linea",
-     "kind": "aggregator",
-     "confirms": [
-      "date",
-      "amount",
-      "recipients"
-     ]
-    },
-    {
-     "label": "Tokenomist weekly digest (Sep 2026): 10 Sep 2026 release split between Linea Consortium Ignition and Long-term alignment programs, classed as Community",
-     "url": "https://tokenomist.ai/research/weekly-unlock-digest-sep-7-13-2026-lineas-community-cliff-2",
-     "kind": "aggregator",
-     "confirms": [
-      "recipients"
-     ]
-    },
-    {
-     "label": "TokenRadar Linea tokenomics (updated 30 Sep 2026): no dated release in the next 12 months; Consortium Ecosystem Fund timing depends on governance",
-     "url": "https://tokenradar.ai/tokens/linea/tokenomics",
-     "kind": "aggregator",
-     "confirms": []
-    }
-   ],
-   "sourceDisagreements": "Date 10 Dec 2026 now agreed by tokenomics.com and Tokenomist. Amount differs: 750.16M (tokenomics.com) vs 480.07M (Tokenomist, Long-term alignment only); the gap may be an Ignition slice Tokenomist omits. TokenRadar (stale, Sep 2026) shows no dated release. Circulating: CMC 22.26B vs tokenomics.com 30.62B vs Tokenomist 24.53B. Nov 2026 event listed by tokenomics.com but not by Tokenomist's events page.",
-   "recipients": "Linea Consortium ecosystem-fund programs (Tokenomist: Long-term alignment; tokenomics.com: 'Community'). Linea has no team or investor allocation.",
-   "recipientsMix": {
-    "team": 0,
-    "investors": 0,
-    "community": 0,
-    "ecosystem": 1.0,
-    "other": 0
-   },
-   "market": {
-    "priceUsd": 0.0016,
-    "mcapUsdM": 35.62,
-    "advUsdM": 14.73,
-    "advBasis": "24h",
-    "circPctOfMax": 30.9,
-    "listed": "2025-09",
-    "asOf": "~2026-12-07 CoinMarketCap (no timestamp; ATL 5 Dec shown as '2d ago'); Tokenomist/CoinGecko $0.001607 at 7 Dec 03:58 UTC",
-    "source": "https://coinmarketcap.com/currencies/linea/"
-   },
-   "investorEntry": null,
-   "sellerNotes": "Tokens go to Linea Consortium ecosystem programs rather than a team or investors. No sourced evidence found of how earlier consortium releases were handled.",
-   "sellerSources": [
-    "https://www.tokenomist.ai/linea"
-   ],
-   "gaps": "Amount unresolved (750.16M vs 480.07M), so amountTokens, usdM and pctCirculating are null; at $0.0016 and 22.26B circ: 750.16M = ~$1.20M, 3.37%; 480.07M = ~$0.77M, 2.16%. Mix set to all ecosystem because both trackers put the whole tranche in one consortium/ecosystem-fund bucket (tokenomics.com's 'Community' label bucketed as ecosystem). No 2026 unlock time. 30-day volume not found. CoinGecko page failed to load; API id not confirmed, 'linea' is the web slug. Last distribution amount not found.",
-   "firstInsiderUnlock": false,
-   "lastDistribution": {
-    "date": "2026-11-10",
-    "amount": "not stated in tokens (tokenomics.com: 2.50% of mcap); Tokenomist's events page lists no November 2026 event",
-    "recipients": "tokenomics.com: Community; earlier Tokenomist copy: Consensys Treasury",
-    "kind": "monthly"
-   },
-   "amount": "disputed: 750,164,071 LINEA (tokenomics.com) vs 480.07M LINEA (Tokenomist)",
-   "source": "https://app.tokenomics.com/tokenomics/linea/unlocks",
-   "pct": null,
-   "pctBasis": null,
-   "note": "Date 10 Dec 2026 now agreed by tokenomics.com and Tokenomist. Amount differs: 750.16M (tokenomics.com) vs 480.07M (Tokenomist, Long-term alignment only); the gap may be an Ignition slice Tokenomist omits. TokenRadar (stale, Sep 2026) shows no dated release. Circulating: CMC 22.26B vs tokenomics.com 30.62B vs Tokenomist 24.53B. Nov 2026 event listed by tokenomics.com but not by Tokenomist's events page.",
-   "confidence": "confirmed",
-   "verify": {
-    "checkedAt": "2026-12-07T04:14:46Z",
-    "status": "partial",
-    "notes": "10 Dec confirmed by tokenomics.com (750.16M, 'Community') and Tokenomist (480.07M, Consortium Long-term alignment, updated 7 Dec 03:58 UTC); amount stays disputed. CMC market figures match. Blockworks' filing confirms that no tokens went to employees or investors (Consensys' 15% is locked until Aug 2030) but gives no dated release amounts."
-   },
-   "confidenceScore": 62,
-   "confidenceLabel": "Good",
-   "confidenceParts": [
-    {
-     "label": "Date",
-     "points": 25,
-     "max": 35,
-     "detail": "confirmed by 2 independent sources"
-    },
-    {
-     "label": "Amount",
-     "points": 22,
-     "max": 30,
-     "detail": "confirmed by 2 independent sources"
-    },
-    {
-     "label": "Sources disagree",
-     "points": -10,
-     "max": 0,
-     "detail": "details below"
-    },
-    {
-     "label": "Who receives it",
-     "points": 10,
-     "max": 15,
-     "detail": "confirmed by 2 independent sources"
-    },
-    {
-     "label": "Exact time",
-     "points": 0,
-     "max": 5,
-     "detail": "day known, time not published"
-    },
-    {
-     "label": "Recently re-checked",
-     "points": 15,
-     "max": 15,
-     "detail": "independently re-checked 0 days ago"
-    }
-   ],
-   "impact": {
-    "grade": "Not enough data",
-    "points": -0.5,
-    "maxPoints": 10,
-    "factors": [
-     {
-      "key": "volume",
-      "label": "Size vs. daily trading",
-      "points": null,
-      "max": 3,
-      "detail": "volume or USD size not confirmed",
-      "evidence": "thetie"
-     },
-     {
-      "key": "size",
-      "label": "Size vs. circulating supply",
-      "points": null,
-      "max": 3,
-      "detail": "share of circulating supply not confirmed",
-      "evidence": "keyrock"
-     },
-     {
-      "key": "recipients",
-      "label": "Who receives it",
-      "points": -0.5,
-      "max": 2,
-      "detail": "ecosystem 100%",
-      "evidence": "keyrock"
-     },
-     {
-      "key": "float",
-      "label": "Early-stage, thin float",
-      "points": 0,
-      "max": 1,
-      "detail": "30.9% of max supply circulating, listed 2025-09",
       "evidence": "tokenomist"
      }
     ]
@@ -15903,7 +15712,7 @@
    "pctCirculating": null,
    "sources": [
     {
-     "label": "tokenomics.com Velvet unlocks (stored copy 6 Dec 2026 14:12 UTC): 10 Dec 2026, 19,634,425 VELVET; Insiders 28.3%, Community 27.3%, Private Investors 25.5%, Foundation 17.9%, Public Investors 1.0%; previous 10 Nov 2026; TGE 10 Jul 2025",
+     "label": "tokenomics.com Velvet unlocks (copy 7 Dec 2026 17:18 UTC): 10 Dec 2026, 19,634,425 VELVET (~$1.3M); Insiders 28.3%, Community 27.3%, Private Investors 25.5%, Foundation 17.9%, Public Investors 1.0%; previous 10 Nov 2026; circulating ~473,856,247",
      "url": "https://app.tokenomics.com/tokenomics/velvet-capital/unlocks",
      "kind": "aggregator",
      "confirms": [
@@ -15913,7 +15722,7 @@
      ]
     },
     {
-     "label": "DropsTab Velvet vesting: allocations 'unlock in 3 days', 10.40M = Team & Advisors 5.41M, Early Backers 4.81M, Community Round 0.19M",
+     "label": "DropsTab Velvet vesting (copy 7 Dec 2026 04:03 UTC): 'Unlock in 3 days' 10.40M = Team & Advisors 5.41M, Early Backers 4.81M, Community Round 0.19M",
      "url": "https://dropstab.com/coins/velvet/vesting",
      "kind": "aggregator",
      "confirms": [
@@ -15923,7 +15732,7 @@
      ]
     },
     {
-     "label": "tokenomics.com Velvet tokenomics: Team & Advisors 12-month cliff then 36-month linear; Early Backers 12-month cliff then 30-month linear; Early Backers price $0.025",
+     "label": "tokenomics.com Velvet tokenomics: TGE 10 Jul 2025; Team & Advisors 12-month cliff then 36-month linear; Early Backers 12-month cliff then 30-month linear; Early Backers entry $0.025 (FAQ $0.0247)",
      "url": "https://app.tokenomics.com/tokenomics/velvet-capital",
      "kind": "aggregator",
      "confirms": [
@@ -15931,21 +15740,17 @@
      ]
     },
     {
-     "label": "Velvet docs tokenomics: allocation shares (Team & Advisors 20%, Early Backers ~15%, Foundation ~18%, Ecosystem & Community ~17.5%)",
-     "url": "https://docs.velvet.capital/governance/tokenomics.md",
-     "kind": "primary",
-     "confirms": []
-    },
-    {
-     "label": "KuCoin / CoinEdition (27 Jun 2026): monthly unlocks on the 10th from July; ~10.4M tied to investor vesting; project-linked wallets and DWF Labs moved ~28.7M VELVET to exchanges",
+     "label": "KuCoin News (27 Jun 2026): monthly unlocks on the 10th from 10 Jul 2026, ~10.4M VELVET; project-linked wallets ~22M and DWF Labs 6.68M VELVET moved to exchanges (on-chain trackers)",
      "url": "https://www.kucoin.com/news/flash/velvet-surges-37-in-a-day-amid-insider-sales-and-upcoming-token-unlocks",
      "kind": "news",
      "confirms": [
+      "date",
+      "amount",
       "recipients"
      ]
     }
    ],
-   "sourceDisagreements": "Scope differs: DropsTab tracks only team & advisors, early backers and the community round (10.40M; it warns it may miss rounds), while tokenomics.com adds community/ecosystem and foundation streams (19.63M). Insider + investor slices roughly agree (DropsTab 5.41M + 4.81M; tokenomics.com ~5.56M + ~5.01M). tokenomics.com marks the Foundation Treasury as 'Finished' yet lists Foundation as 17.9% of this tranche. Price: DropsTab $0.06789 vs CoinGecko stored copy ~$0.049 (stale).",
+   "sourceDisagreements": "Scope differs: DropsTab tracks only team & advisors, early backers and the community round (10.40M; it warns it may miss rounds), while tokenomics.com adds community/ecosystem and foundation streams (19.63M). The team + investor part roughly agrees (~10.2-10.6M). tokenomics.com gives Foundation Treasury as 12-month linear from TGE (which would have ended Jul 2026) yet lists Foundation as 17.9% of this tranche. Price: DropsTab $0.06789 vs CoinGecko undated copy mcap $31.70M (~$0.0669).",
    "recipients": "Monthly vesting slice: team & advisors (~5.4-5.6M) and early backers (~4.8-5.0M), a small community-round slice, plus (per tokenomics.com only) community/ecosystem and foundation streams.",
    "recipientsMix": null,
    "market": {
@@ -15955,37 +15760,37 @@
     "advBasis": "24h",
     "circPctOfMax": 47.39,
     "listed": "2025-07",
-    "asOf": "~2026-12-07 DropsTab (no timestamp; allocations show 'unlock in 3 days' to 10 Dec)",
+    "asOf": "2026-12-07 04:03 UTC DropsTab (stored copy)",
     "source": "https://dropstab.com/coins/velvet/vesting"
    },
    "investorEntry": {
     "priceUsd": 0.025,
-    "round": "Early Backers (FAQ also gives $0.0247)",
+    "round": "Early Backers (FAQ gives $0.0247; raised $3.7M)",
     "source": "https://app.tokenomics.com/tokenomics/velvet-capital"
    },
-   "sellerNotes": "The tranche goes mainly to team & advisors and early backers, who per tokenomics.com paid about $0.025 versus a price near $0.068. In late June 2026 on-chain trackers cited by KuCoin said project-linked wallets moved ~22M VELVET and market maker DWF Labs ~6.68M to exchanges during a rally; sales were not confirmed.",
+   "sellerNotes": "The tranche goes mainly to team & advisors and early backers, who per tokenomics.com paid about $0.025 versus a price near $0.068. In late June 2026, on-chain trackers cited by KuCoin said project-linked wallets moved ~22M VELVET and market maker DWF Labs ~6.68M to exchanges during a rally; sales were not confirmed.",
    "sellerSources": [
     "https://www.kucoin.com/news/flash/velvet-surges-37-in-a-day-amid-insider-sales-and-upcoming-token-unlocks",
     "https://app.tokenomics.com/tokenomics/velvet-capital"
    ],
-   "gaps": "Total tranche size unresolved (19.63M vs 10.40M), so amountTokens, usdM, pctCirculating and mix are null; at $0.06789 and 473.86M circ: 19.63M = ~$1.33M, 4.14%; 10.40M = ~$0.71M, 2.19%. Team/investor share of the tranche is ~10.2-10.6M on both trackers. No time. Official 'launch allocation & unlock schedule' docs page returns 'not found'. 30-day volume not found; 24h used. CoinGecko page did not show the API ID; 'velvet' is the web slug. Nov 10 tranche token amount not found.",
+   "gaps": "Total tranche size unresolved (19.63M vs 10.40M), so amountTokens, usdM, pctCirculating and mix are null; at $0.06789 and 473.86M circ: 19.63M = ~$1.33M, 4.14%; 10.40M = ~$0.71M, 2.19%. No time. Official 'launch allocation & unlock schedule' docs page returns not found. 30-day volume not found; 24h used (CoinGecko $2.39M, DropsTab $2.65M). CoinGecko API id not shown; 'velvet' is the web slug. Nov 10 tranche token amount not found.",
    "firstInsiderUnlock": false,
    "lastDistribution": {
     "date": "2026-11-10",
-    "amount": "not stated in tokens (tokenomics.com: 4.30% of mcap, 5 recipients)",
-    "recipients": "insiders (team & advisors), early backers, community/ecosystem streams, foundation, public investors",
+    "amount": "not stated in tokens (tokenomics.com: 4.30% of mcap)",
+    "recipients": "monthly vesting (team & advisors, early backers, community/ecosystem streams, foundation, public investors per tokenomics.com)",
     "kind": "monthly"
    },
    "amount": "disputed: 19,634,425 VELVET (tokenomics.com, all streams) vs 10.40M VELVET (DropsTab, team/backers/community round only)",
    "source": "https://app.tokenomics.com/tokenomics/velvet-capital/unlocks",
    "pct": null,
    "pctBasis": null,
-   "note": "Scope differs: DropsTab tracks only team & advisors, early backers and the community round (10.40M; it warns it may miss rounds), while tokenomics.com adds community/ecosystem and foundation streams (19.63M). Insider + investor slices roughly agree (DropsTab 5.41M + 4.81M; tokenomics.com ~5.56M + ~5.01M). tokenomics.com marks the Foundation Treasury as 'Finished' yet lists Foundation as 17.9% of this tranche. Price: DropsTab $0.06789 vs CoinGecko stored copy ~$0.049 (stale).",
+   "note": "Scope differs: DropsTab tracks only team & advisors, early backers and the community round (10.40M; it warns it may miss rounds), while tokenomics.com adds community/ecosystem and foundation streams (19.63M). The team + investor part roughly agrees (~10.2-10.6M). tokenomics.com gives Foundation Treasury as 12-month linear from TGE (which would have ended Jul 2026) yet lists Foundation as 17.9% of this tranche. Price: DropsTab $0.06789 vs CoinGecko undated copy mcap $31.70M (~$0.0669).",
    "confidence": "confirmed",
    "verify": {
-    "checkedAt": "2026-12-07T04:14:46Z",
+    "checkedAt": "2026-12-08T04:14:16Z",
     "status": "partial",
-    "notes": "10 Dec confirmed by tokenomics.com and DropsTab ('in 3 days'), and KuCoin's June 2026 article confirms the monthly unlocks on the 10th with ~10.4M investor/team vesting, which supports DropsTab's figure. tokenomics.com's own FAQ says the Foundation Treasury vested over 12 months from the Jul 2025 TGE, which conflicts with its 17.9% Foundation slice. Seller notes trimmed: the cited sources do not name YZi Labs or Selini, and the KuCoin article (27 Jun) does not mention a 12 Jun ATH."
+    "notes": "Date 10 Dec confirmed by tokenomics.com (19,634,425 VELVET, ~$1.3M) and DropsTab (10.40M: Team & Advisors 5.41M, Early Backers 4.81M, Community Round 0.19M); total size still disputed. DropsTab confirms price $0.06789, mcap $32.17M, 24h vol $2.65M, circ 473.86M of 1B. Investor entry $0.025 (FAQ $0.0247) is as listed by tokenomics.com; seller notes match KuCoin (27 Jun 2026: ~22M moved by project-linked wallets, DWF Labs ~6.68M, sales not confirmed)."
    },
    "confidenceScore": 62,
    "confidenceLabel": "Good",
@@ -15994,13 +15799,13 @@
      "label": "Date",
      "points": 25,
      "max": 35,
-     "detail": "confirmed by 2 independent sources"
+     "detail": "confirmed by 3 independent sources"
     },
     {
      "label": "Amount",
      "points": 22,
      "max": 30,
-     "detail": "confirmed by 2 independent sources"
+     "detail": "confirmed by 3 independent sources"
     },
     {
      "label": "Sources disagree",
@@ -16075,12 +15880,12 @@
    "coingeckoId": "cysic",
    "amountTokens": 29729722,
    "amountText": "29.73M CYS",
-   "usdM": 1.05,
+   "usdM": 1.11,
    "type": "cliff",
    "pctCirculating": 18.49,
    "sources": [
     {
-     "label": "tokenomics.com Cysic unlocks (stored copy 6 Dec 2026): 11 Dec 2026, 29,729,722 CYS; private investors 66.2%, insiders 11.3%, community 11.3%, foundation 11.2%; previous 11 Nov 2026",
+     "label": "tokenomics.com Cysic unlocks (stored copy 7 Dec 2026 08:50 UTC): 11 Dec 2026, 29,729,722 CYS (~$934.8K); private investors 66.2%, insiders 11.3%, community 11.3%, foundation 11.2%; previous 11 Nov 2026 (1.70% of mcap, 1 recipient)",
      "url": "https://app.tokenomics.com/tokenomics/cysic/unlocks",
      "kind": "aggregator",
      "confirms": [
@@ -16090,73 +15895,54 @@
      ]
     },
     {
-     "label": "tokenomics.com Cysic tokenomics (stored copy 4 Dec 2026): TGE 11 Dec 2025; investors 23.62% 12-mo cliff + 12-mo linear; contributors 12.11% 12-mo cliff + 36-mo linear; foundation 8% 12-mo cliff + 24-mo linear; ecosystem 40.19% 120-mo linear; investor round ~$0.0763",
-     "url": "https://app.tokenomics.com/tokenomics/cysic",
-     "kind": "aggregator",
-     "confirms": [
-      "date",
-      "recipients"
-     ]
-    },
-    {
-     "label": "Bitget research: investors 23.62% (12-mo cliff, 12-mo linear), core contributors 12.11% (12-mo cliff, 36-mo linear), ecosystem 40.19% (10-yr linear), foundation 8%",
-     "url": "https://www.bitget.cloud/news/detail/12560605106527",
+     "label": "KuCoin news (9 Dec 2025): 160.8M CYS circulating at TGE of 1B total supply",
+     "url": "https://www.kucoin.com/news/flash/cysic-utility-token-cys-to-launch-with-updated-tokenomics",
      "kind": "news",
-     "confirms": [
-      "recipients"
-     ]
-    },
-    {
-     "label": "MEXC Learn guide (Nov 2026, read only): same allocations; foundation 12-mo cliff + 24-mo linear",
-     "url": "https://www.mexc.com/tr-CT/learn/article/what-is-cysic-cys-complete-guide-to-the-computefi-revolution-in-decentralized-computing/1",
-     "kind": "news",
-     "confirms": [
-      "recipients"
-     ]
+     "confirms": []
     }
    ],
-   "sourceDisagreements": "Only tokenomics.com states the 11 Dec size directly; it equals schedule arithmetic from the published terms (236.2M/12 + 121.1M/36 + 80M/24 + 401.9M/120 = 29.73M). Input lead cited Infopovod ~26M (not re-opened). Price: Bybit/CoinGecko $0.03519 (7 Dec) vs CMC $0.03525 (undated); CoinGecko stored page ($0.11-0.12) and CoinDesk ($0.15, Oct) are stale.",
-   "recipients": "End of the 12-month cliffs from the 11 Dec 2025 TGE: first monthly slice for investors (~19.7M), core contributors (~3.4M) and foundation treasury (~3.3M), plus the routine monthly ecosystem-incentive slice (~3.4M).",
+   "sourceDisagreements": "Only one tracker (tokenomics.com) gives the 11 Dec date and size; Coinlaunch vesting pages failed to load and CMC shows no unlock data. Price: Bybit/CoinGecko $0.0372 (8 Dec) vs CMC $0.03525 (7 Dec) vs tokenomics.com implied ~$0.031 ($934.8K / 29.73M). 24h volume: Bybit $1.18M vs CMC $2.72M.",
+   "recipients": "Per tokenomics.com: private investors 66.2%, insiders 11.3%, community 11.3%, foundation 11.2%. The prior month's event had a single recipient, so this appears to be the first tranche that includes investors and insiders (end of their cliff, one year after the Dec 2025 TGE).",
    "recipientsMix": {
     "team": 0.113,
     "investors": 0.662,
-    "community": 0,
-    "ecosystem": 0.225,
+    "community": 0.113,
+    "ecosystem": 0.112,
     "other": 0
    },
    "market": {
-    "priceUsd": 0.03519,
-    "mcapUsdM": 5.66,
-    "advUsdM": 1.26,
+    "priceUsd": 0.0372,
+    "mcapUsdM": 5.98,
+    "advUsdM": 1.18,
     "advBasis": "24h",
     "circPctOfMax": 16.08,
     "listed": "2025-12",
-    "asOf": "2026-12-07 11:58 UTC Bybit price page (CoinGecko data)",
+    "asOf": "2026-12-08 Bybit price page (CoinGecko data; page stamp 11:56 UTC)",
     "source": "https://www.bybit.com/en/price/cysic/"
    },
    "investorEntry": {
-    "priceUsd": 0.0763,
+    "priceUsd": 0.076,
     "implied": true,
-    "round": "blended: $18M total raised (Seed $6M Feb 2023 at ~$60M valuation; pre-Series A $12M May 2024 at ~$120M) divided by the 236.2M investor allocation; no per-token price disclosed",
-    "source": "https://dropstab.com/coins/cysic/fundraising"
+    "round": "Implied from entry FDV $76.3M / 1B supply (tokenomics.com investor table; FAQ $0.07629; $18.0M raised). No per-token price disclosed by the project.",
+    "source": "https://app.tokenomics.com/tokenomics/cysic"
    },
-   "sellerNotes": "Investors, core contributors and the foundation receive their first post-cliff monthly slice. No sourced record of insider selling yet (none had unlocked). Separate supply event: a bridge exploit minted 10M unauthorized CYS on BNB Chain on 17 Oct 2026; 7.2M were burned on 28 Oct and ~2.8M frozen.",
+   "sellerNotes": "Investors, insiders and the foundation appear to receive their first tokens (tokenomics.com split). No sourced record of insider selling, since none had unlocked. Separate supply event: a bridge exploit minted 10M unauthorized CYS on BNB Smart Chain on 17 Oct 2026; Cysic confirmed a 7,200,002 CYS burn on 28 Oct and about 2.8M remained frozen.",
    "sellerSources": [
     "https://coinmarketcap.com/cmc-ai/cysic/latest-updates"
    ],
-   "gaps": "No time of day. Stream, not lump: tokenomics.com shows one monthly slice per pool, no catch-up. Ecosystem-incentive pool counted as ecosystem (tokenomics.com labels it 'community'). Investor price from one aggregator only. 30-day ADV not found; 24h used. CoinGecko API id not shown on page; 'cysic' is the web slug. Bitget original URL, DropsTab and Coinlaunch could not be opened; Infopovod ~26M not re-checked. Last distribution token amount not stated by any opened source.",
+   "gaps": "No time of day. Only one tracker dates and sizes it (Coinlaunch failed, CMC has no unlock data, CoinGecko page failed). Vesting terms (cliff and linear lengths) were not re-opened this run, so 'first insider unlock' rests on tokenomics.com's split plus its single-recipient Nov event. Stream vs lump not confirmed; likely first monthly slice (stream). Investor entry price set to null: the previous implied $0.0763 (DropStab $18M raised / 236.2M investor tokens) was not re-opened this run. 30-day ADV not found; 24h used. CoinGecko API id not shown; 'cysic' is the web slug. Listing month from KuCoin TGE article (Dec 2025). tokenomics.com's community 11.3% here is the ecosystem-incentive pool in earlier research; kept as community per the tracker label.",
    "firstInsiderUnlock": true,
    "lastDistribution": {
     "date": "2026-11-11",
-    "amount": "not stated in tokens (tokenomics.com: 1.70% of mcap, 1 recipient); ~3.35M CYS by ecosystem-incentive schedule arithmetic",
-    "recipients": "one pool (ecosystem incentives by schedule); no insider pool had unlocked",
+    "amount": "not stated in tokens (tokenomics.com: 1.70% of market cap, 1 recipient)",
+    "recipients": "one recipient pool; no insider pool shown as unlocked before",
     "kind": "monthly"
    },
    "amount": "29.73M CYS",
    "source": "https://app.tokenomics.com/tokenomics/cysic/unlocks",
    "pct": 18.49,
    "pctBasis": "of circulating",
-   "note": "Only tokenomics.com states the 11 Dec size directly; it equals schedule arithmetic from the published terms (236.2M/12 + 121.1M/36 + 80M/24 + 401.9M/120 = 29.73M). Input lead cited Infopovod ~26M (not re-opened). Price: Bybit/CoinGecko $0.03519 (7 Dec) vs CMC $0.03525 (undated); CoinGecko stored page ($0.11-0.12) and CoinDesk ($0.15, Oct) are stale.",
+   "note": "Only one tracker (tokenomics.com) gives the 11 Dec date and size; Coinlaunch vesting pages failed to load and CMC shows no unlock data. Price: Bybit/CoinGecko $0.0372 (8 Dec) vs CMC $0.03525 (7 Dec) vs tokenomics.com implied ~$0.031 ($934.8K / 29.73M). 24h volume: Bybit $1.18M vs CMC $2.72M.",
    "confidence": "confirmed",
    "lastDistributionSources": [
     {
@@ -16173,11 +15959,11 @@
     }
    ],
    "verify": {
-    "checkedAt": "2026-12-07T04:14:46Z",
+    "checkedAt": "2026-12-08T04:14:16Z",
     "status": "partial",
-    "notes": "29.73M on 11 Dec is on tokenomics.com only. It matches the published cliff/vesting terms, but no second tracker independently dates it, and it assumes the first linear slice lands at cliff end. Bybit/CoinGecko market data match, and usdM and % circ check out. The $0.0763 investor price is not disclosed: DropsTab shows Seed $6M (~$60M valuation) and pre-Series A $12M (~$120M) with no token price, and $0.0763 equals $18M / 236.2M investor tokens."
+    "notes": "Date 11 Dec and 29,729,722 CYS rest on one tracker (tokenomics.com), but its vesting terms fit exactly: TGE 11 Dec 2025; Investors 23.62% 12-month cliff + 12-month linear (=19.68M/month = 66.2%), Contributors 12.11% 12+36, Foundation 8% 12+24, Ecosystem 40.19% 120-month linear, so this is the first monthly slice after the cliff. Coinlaunch failed to load. Bybit confirms price $0.0372, 24h vol $1.18M, circ 160.8M of 1B, mcap $5.98M. tokenomics.com lists investor entry $0.076 from a $76.3M FDV, so it is implied. Exploit/burn notes match CMC AI updates."
    },
-   "confidenceScore": 37,
+   "confidenceScore": 33,
    "confidenceLabel": "Unverified",
    "confidenceParts": [
     {
@@ -16200,9 +15986,9 @@
     },
     {
      "label": "Who receives it",
-     "points": 10,
+     "points": 6,
      "max": 15,
-     "detail": "confirmed by 3 independent sources"
+     "detail": "one source only"
     },
     {
      "label": "Exact time",
@@ -16219,7 +16005,7 @@
    ],
    "impact": {
     "grade": "Very high",
-    "points": 5.53,
+    "points": 5.7,
     "maxPoints": 10,
     "factors": [
      {
@@ -16227,7 +16013,7 @@
       "label": "Size vs. daily trading",
       "points": 1,
       "max": 3,
-      "detail": "0.83 days of trading volume (from 24h volume)",
+      "detail": "0.94 days of trading volume (from 24h volume)",
       "evidence": "thetie"
      },
      {
@@ -16241,9 +16027,9 @@
      {
       "key": "recipients",
       "label": "Who receives it",
-      "points": 0.78,
+      "points": 0.95,
       "max": 2,
-      "detail": "investors 66%, ecosystem 22%, team 11%",
+      "detail": "investors 66%, team 11%, community 11%, ecosystem 11%",
       "evidence": "keyrock"
      },
      {
@@ -16273,12 +16059,12 @@
    "coingeckoId": "talus-2",
    "amountTokens": 1325556500,
    "amountText": "1.33B US",
-   "usdM": 3.23,
+   "usdM": 3.21,
    "type": "cliff",
-   "pctCirculating": 45.55,
+   "pctCirculating": 46.19,
    "sources": [
     {
-     "label": "tokenomics.com Talus unlocks (stored copy 6 Dec 2026): 11 Dec 2026, 1,325,556,500 US; private investors 51.5%, insiders 41.5%, community 3.8%, foundation 3.2%; then 195M/month from 11 Jan 2027",
+     "label": "tokenomics.com Talus unlocks (stored copy 7 Dec 2026 11:39 UTC): 11 Dec 2026, 1,325,556,500 US (~$3.3M); private investors 51.5%, insiders 41.5%, community 3.8%, foundation 3.2%; previous 11 Nov 2026",
      "url": "https://app.tokenomics.com/tokenomics/talus-network/unlocks",
      "kind": "aggregator",
      "confirms": [
@@ -16288,16 +16074,17 @@
      ]
     },
     {
-     "label": "DropsTab Talus vesting: investors 682.65M, core contributors 550M, community & ecosystem 50M 'in 4 days'; investors and contributors 0 unlocked so far",
+     "label": "DropsTab Talus vesting (stored copy 7 Dec 2026 03:59 UTC): investors 682.65M, core contributors 550M, community & ecosystem 50M 'in 4 days'; investors and contributors 0 unlocked so far",
      "url": "https://dropstab.com/id/coins/talus-network/vesting",
      "kind": "aggregator",
      "confirms": [
+      "date",
       "amount",
       "recipients"
      ]
     },
     {
-     "label": "KuCoin news: total 10B; investors 20.5% 12-mo cliff + 24-mo linear; core contributors 22% 12-mo cliff + 36-mo linear; 0% at TGE for both",
+     "label": "KuCoin news (11 Dec 2025): investors 20.5% 12-mo cliff + 24-mo linear; core contributors 22% 12-mo cliff + 36-mo linear; 0% at TGE for both",
      "url": "https://www.kucoin.com/news/flash/talus-tokenomics-the-foundation-of-the-autonomous-agent-economy",
      "kind": "news",
      "confirms": [
@@ -16305,8 +16092,8 @@
      ]
     }
    ],
-   "sourceDisagreements": "tokenomics.com total 1,325.56M vs DropsTab's three pools 1,282.65M; the investor/contributor/community parts match, the ~42.9M difference is a foundation slice DropsTab does not list for that day. KuCoin says investors vest 24 months after the cliff; tracker sizes (682.65M = 2.05B x 12/36) imply a catch-up on a 36-month-from-TGE basis. Price: CoinDesk $0.00244 (7 Dec 03:59 UTC) vs DropsTab ~$0.00239 vs CoinGecko stored copy ~$0.0051 (stale). Circulating: CoinDesk 2.91B vs DropsTab 2.87B vs tokenomics.com 2.22B.",
-   "recipients": "End of the 12-month cliff for investors (~682.65M) and core contributors (550M), released as a catch-up lump, plus ~50M community & ecosystem and ~42.9M foundation.",
+   "sourceDisagreements": "Size: tokenomics.com 1,325.56M vs DropsTab's three pools 1,282.65M (the ~42.9M gap is a foundation slice only tokenomics.com lists that day; DropsTab shows foundation as a separate small daily stream, 1.39M on 8 Dec). Schedule: KuCoin says investors vest over 24 months after the cliff (~85M/month), but both trackers show a 682.65M catch-up lump (= 2.05B x 12/36), so the lump is a tracker model. Circulating: CMC/DropsTab 2.87B vs tokenomics.com 2.22B (pctCirculating 59.7% on 2.22B). Price: CMC $0.002423 vs DropsTab $0.00239.",
+   "recipients": "End of the 12-month cliff for investors (~682.65M) and core contributors (550M), shown by trackers as a catch-up lump, plus ~50M community & ecosystem and (tokenomics.com only) ~42.9M foundation.",
    "recipientsMix": {
     "team": 0.415,
     "investors": 0.515,
@@ -16315,45 +16102,52 @@
     "other": 0
    },
    "market": {
-    "priceUsd": 0.00244,
-    "mcapUsdM": 7.11,
-    "advUsdM": 2.06,
+    "priceUsd": 0.002423,
+    "mcapUsdM": 6.96,
+    "advUsdM": 1.28,
     "advBasis": "24h",
-    "circPctOfMax": 29.1,
+    "circPctOfMax": 28.7,
     "listed": "2025-12",
-    "asOf": "2026-12-06 22:59 EST (2026-12-07 03:59 UTC) CoinDesk",
-    "source": "https://www.coindesk.com/fil/price/talus-token"
+    "asOf": "CoinMarketCap page, early Dec 2026 (no stamp; DropsTab 7 Dec 03:59 UTC shows $0.00239, circ 2.87B, 24h vol $0.62M)",
+    "source": "https://coinmarketcap.com/currencies/talus-network/us/usd/"
    },
-   "investorEntry": null,
-   "sellerNotes": "Investors and core contributors receive their first tokens (cliff end, catch-up lump). No sourced record of how they handled tokens; none had unlocked before.",
-   "sellerSources": [],
-   "gaps": "No time of day. Lump at cliff end per tracker sizes; not confirmed by the project. Foundation share for the day only from tokenomics.com. Investor entry price not public (KuCoin article lists none). 30-day ADV not found; 24h used. CoinGecko page shows no API id; 'talus-2' is the web slug (Coinbase uses the same slug). Last distribution token amount not stated.",
+   "investorEntry": {
+    "priceUsd": 0.003,
+    "implied": true,
+    "round": "Implied only: Feb 2024 round $3M at ~$30M valuation / 10B supply = ~$0.003; Nov 2024 strategic $6M at $150M = ~$0.015; Sep 2025 Sui Foundation $1M at ~$10M. No per-token price disclosed.",
+    "source": "https://dropstab.com/ru/coins/talus-network/fundraising"
+   },
+   "sellerNotes": "Investors (lead backer Polychain Capital, per DropsTab) and core contributors receive their first tokens at cliff end. No sourced record of how they handle tokens; none had unlocked before.",
+   "sellerSources": [
+    "https://dropstab.com/ru/coins/talus-network/fundraising"
+   ],
+   "gaps": "No time of day. Catch-up lump is a tracker model that conflicts with KuCoin's 24-month investor vesting; the project has not confirmed the day-one size. Investor entry is implied from round valuations only; even the earliest implied price (~$0.003) is above today's ~$0.0024. 30-day ADV not found; 24h used (CMC $1.28M vs DropsTab $0.62M). CoinGecko page shows no API id; 'talus-2' is the web slug. Last distribution token amount not stated.",
    "firstInsiderUnlock": true,
    "lastDistribution": {
     "date": "2026-11-11",
-    "amount": "not stated in tokens (tokenomics.com: 2.80% of mcap, 2 recipients)",
+    "amount": "not stated in tokens (tokenomics.com: 2.80% of market cap, 2 recipients)",
     "recipients": "community & ecosystem and foundation streams (DropsTab: investors and core contributors 0 unlocked so far)",
     "kind": "monthly"
    },
    "amount": "1.33B US",
    "source": "https://app.tokenomics.com/tokenomics/talus-network/unlocks",
-   "pct": 45.55,
+   "pct": 46.19,
    "pctBasis": "of circulating",
-   "note": "tokenomics.com total 1,325.56M vs DropsTab's three pools 1,282.65M; the investor/contributor/community parts match, the ~42.9M difference is a foundation slice DropsTab does not list for that day. KuCoin says investors vest 24 months after the cliff; tracker sizes (682.65M = 2.05B x 12/36) imply a catch-up on a 36-month-from-TGE basis. Price: CoinDesk $0.00244 (7 Dec 03:59 UTC) vs DropsTab ~$0.00239 vs CoinGecko stored copy ~$0.0051 (stale). Circulating: CoinDesk 2.91B vs DropsTab 2.87B vs tokenomics.com 2.22B.",
+   "note": "Size: tokenomics.com 1,325.56M vs DropsTab's three pools 1,282.65M (the ~42.9M gap is a foundation slice only tokenomics.com lists that day; DropsTab shows foundation as a separate small daily stream, 1.39M on 8 Dec). Schedule: KuCoin says investors vest over 24 months after the cliff (~85M/month), but both trackers show a 682.65M catch-up lump (= 2.05B x 12/36), so the lump is a tracker model. Circulating: CMC/DropsTab 2.87B vs tokenomics.com 2.22B (pctCirculating 59.7% on 2.22B). Price: CMC $0.002423 vs DropsTab $0.00239.",
    "confidence": "confirmed",
    "verify": {
-    "checkedAt": "2026-12-07T04:14:46Z",
+    "checkedAt": "2026-12-08T04:14:16Z",
     "status": "partial",
-    "notes": "tokenomics.com (1,325.56M on 11 Dec) and DropsTab (investors 682.65M, contributors 550M, community 50M, 'in 4 days'; investors and contributors 0 unlocked) agree; CoinDesk market data match, and usdM and % circ check out. The catch-up lump at cliff end is a tracker model: KuCoin's terms (12-month cliff then 24-month linear for investors) would give a smaller first slice, and the 42.9M foundation slice appears only on tokenomics.com."
+    "notes": "Date 11 Dec (12-month cliff end after the 11 Dec 2025 TGE) confirmed by tokenomics.com, DropsTab and KuCoin's vesting terms. Size is a tracker model: both trackers show catch-up lumps (Investors 682.65M, Core Contributors 550M), but KuCoin gives investors a 12-month cliff then 24-month linear and contributors 12+36, which without a catch-up would be only ~85M + ~61M a month; the project has not confirmed day-one size. CMC confirms price $0.002423, mcap $6.97M, 24h vol $1.28M, circ 2.87B of 10B; DropsTab confirms rounds ($3M at ~$30M, $6M at $150M, $1M at ~$10M, Polychain lead), so entry is implied only."
    },
-   "confidenceScore": 49,
-   "confidenceLabel": "Low",
+   "confidenceScore": 62,
+   "confidenceLabel": "Good",
    "confidenceParts": [
     {
      "label": "Date",
-     "points": 12,
+     "points": 25,
      "max": 35,
-     "detail": "one source only"
+     "detail": "confirmed by 2 independent sources"
     },
     {
      "label": "Amount",
@@ -16388,7 +16182,7 @@
    ],
    "impact": {
     "grade": "Very high",
-    "points": 7.37,
+    "points": 7.12,
     "maxPoints": 10,
     "factors": [
      {
@@ -16396,7 +16190,7 @@
       "label": "Size vs. daily trading",
       "points": 2,
       "max": 3,
-      "detail": "1.57 days of trading volume (from 24h volume)",
+      "detail": "2.51 days of trading volume (from 24h volume)",
       "evidence": "thetie"
      },
      {
@@ -16404,7 +16198,7 @@
       "label": "Size vs. circulating supply",
       "points": 3,
       "max": 3,
-      "detail": "45.55% of circulating supply",
+      "detail": "46.19% of circulating supply",
       "evidence": "keyrock"
      },
      {
@@ -16420,8 +16214,16 @@
       "label": "Early-stage, thin float",
       "points": 1,
       "max": 1,
-      "detail": "29.1% of max supply circulating, listed 2025-12",
+      "detail": "28.7% of max supply circulating, listed 2025-12",
       "evidence": "tokenomist"
+     },
+     {
+      "key": "profit",
+      "label": "Investors' paper profit",
+      "points": -0.25,
+      "max": 1,
+      "detail": "price is 0.8x what investors paid (worked out from a reported valuation, so counted at half weight)",
+      "evidence": "reasoning"
      }
     ]
    }
@@ -16434,13 +16236,13 @@
    "coingeckoId": "memecore",
    "amountTokens": 56111112,
    "amountText": "56.11M M",
-   "usdM": 28.7,
+   "usdM": 34.64,
    "type": "cliff",
-   "pctCirculating": 2.44,
+   "pctCirculating": 2.43,
    "sources": [
     {
-     "label": "Tokenomist MemeCore fundraising/next-unlock panel (Dec 12, 56.11M, ~$28.16M)",
-     "url": "https://tokenomist.ai/memecore/fundraising",
+     "label": "Tokenomist MemeCore claim page: next unlock 12 Dec 2026, 56.11M M (~$34.95M), to community, investors, foundation, core contributors",
+     "url": "https://tokenomist.ai/memecore/claim",
      "kind": "aggregator",
      "confirms": [
       "date",
@@ -16449,8 +16251,8 @@
      ]
     },
     {
-     "label": "Tokenomist MemeCore claim page (Dec 12, 56.11M)",
-     "url": "https://tokenomist.ai/memecore/claim",
+     "label": "Tokenomist MemeCore fundraising page: same 12 Dec, 56.11M (same feed, not independent)",
+     "url": "https://tokenomist.ai/memecore/fundraising",
      "kind": "aggregator",
      "confirms": [
       "date",
@@ -16458,7 +16260,7 @@
      ]
     },
     {
-     "label": "crypto.news (26 Nov 2026): Dec 12, 56.11M M, split community 24.31M / investors 12.5M / foundation 11.67M / core contributors 7.64M",
+     "label": "crypto.news (26 Nov 2026): 'scheduled for Dec. 12', ~56.11M M; community 24.31M, investors 12.5M, foundation 11.67M, core contributors 7.64M (no source cited; may draw on Tokenomist)",
      "url": "https://crypto.news/memecore-price-surges-12-but-can-the-rally-hold-through-december/",
      "kind": "news",
      "confirms": [
@@ -16468,25 +16270,34 @@
      ]
     },
     {
-     "label": "CoinGabbar December 2026 calendar (M, Dec 12, $43.5M)",
-     "url": "https://www.coingabbar.com/en/december-2026-token-unlocks",
-     "kind": "news",
-     "confirms": [
-      "date"
-     ]
-    },
-    {
-     "label": "KuCoin news: Sep 2 2026 tranche 56,111,112 M, same recipient split, monthly series",
+     "label": "KuCoin news (Sep 2026, citing DefiLlama emission model): 2 Sep 2026 02:46 UTC, 56,111,112 M; same 4-way split; monthly since Dec 2025, next in early Oct, Nov and Dec 2026",
      "url": "https://www.kucoin.com/news/flash/memecore-unlocks-56m-m-tokens-on-september-2-2026",
      "kind": "news",
      "confirms": [
       "amount",
       "recipients"
      ]
+    },
+    {
+     "label": "Bitrue blog: 2 Oct 2026 13:15 UTC, ~56.11M M, same split",
+     "url": "https://www.bitrue.com/blog/memecore-token-unlock",
+     "kind": "news",
+     "confirms": [
+      "amount",
+      "recipients"
+     ]
+    },
+    {
+     "label": "CryptoTicker (26 Oct 2026, citing TokenPost): next tranche 1 Nov 23:44 UTC, 56.11M; CMC says only 'early November'",
+     "url": "https://cryptoticker.io/en/memecore-trading-volume-token-tranche/",
+     "kind": "news",
+     "confirms": [
+      "amount"
+     ]
     }
    ],
-   "sourceDisagreements": "Date conflict: Tokenomist (new model v1, 17 Nov 2026), crypto.news and CoinGabbar (unverified, likely Tokenomist-derived) give 12 Dec. KuCoin (Sep 2026, citing DefiLlama's emission model) expects early December, and the tranche times drift ~10.5h later each month (Sep 2 02:46, Oct 2 13:15, Nov 1 23:44 UTC), which points to about 2 Dec 2026 ~10:00 UTC, already past. No source confirms whether a Dec 2 tranche occurred.",
-   "recipients": "Monthly tranche: community 24.31M, investors 12.5M, MemeCore foundation 11.67M, core contributors 7.64M.",
+   "sourceDisagreements": "Date conflict not resolved. Tokenomist and crypto.news (likely Tokenomist-derived) say 12 Dec. The DefiLlama-based series (KuCoin) put tranches in early each month, and observed times drift ~10.5h later each month (2 Sep 02:46, 2 Oct 13:15, 1 Nov 23:44 UTC), which points to about 2 Dec ~10:00 UTC, already past. No opened source confirms whether a 2 Dec tranche happened. Tokenomist unlock-events page returns 404. Price: CMC $0.6174 (8 Dec 03:29 UTC) and CoinDesk $0.6175 agree; Tokenomist $0.623.",
+   "recipients": "Monthly tranche: community 24.31M, investors 12.5M, foundation 11.67M, core contributors (team) 7.64M.",
    "recipientsMix": {
     "team": 0.136,
     "investors": 0.223,
@@ -16495,40 +16306,39 @@
     "other": 0
    },
    "market": {
-    "priceUsd": 0.5117,
-    "mcapUsdM": 1170,
-    "advUsdM": 2.43,
+    "priceUsd": 0.6174,
+    "mcapUsdM": 1420,
+    "advUsdM": 3.51,
     "advBasis": "24h",
-    "circPctOfMax": 23,
-    "listed": "2025-07",
-    "asOf": "CoinMarketCap page, stored copy retrieved 2026-12-06 07:47 UTC; CoinGlass agg price $0.5014 at 2026-12-07 04:00 UTC",
-    "source": "https://coinmarketcap.com/currencies/memecore/"
+    "circPctOfMax": null,
+    "listed": null,
+    "asOf": "2026-12-08 03:29 UTC CoinMarketCap (CoinDesk 7 Dec 22:59 EST: $0.6175, mcap $1.42B, 24h vol $2.87M, circ 2.31B, total 5.45B, max unlimited)",
+    "source": "https://coinmarketcap.com/currencies/memecore/m/usd/"
    },
    "investorEntry": null,
-   "sellerNotes": "Recipients are community, investors (CryptoRank lists backers including DWF Labs and one Strategic round, 11 Jul 2025), the foundation and core contributors. In August 2026 Nasdaq-listed ZeroStack took in 925.9M M (about 40.9% of circulating) from several investors in exchange for shares; former MemeCore Chief Growth Officer Rudy Rong was named as a major source and became ZeroStack's President. No sourced evidence of how recipients of earlier monthly tranches sold or moved tokens.",
+   "sellerNotes": "Recipients are community, investors, the foundation and core contributors. In August 2026 Nasdaq-listed ZeroStack acquired 925,925,926 M (about 40.9% of circulating) from several investors for shares and warrants (Form 8-K, 19 Aug 2026); former MemeCore Chief Growth Officer Rudy Rong, named a major source of the tokens, became ZeroStack's President. No sourced evidence of how earlier monthly tranches were sold or moved. Price rose ~22.6% in the 24h to 8 Dec 03:29 UTC (CMC) on thin volume.",
    "sellerSources": [
     "https://cryptoticker.io/de/memecore-unlock-zerostack/",
-    "https://cryptorank.io/ico/memecore",
     "https://cryptoticker.io/en/memecore-trading-volume-token-tranche/"
    ],
-   "gaps": "Time of day not published. Tokenomist unlock-events page returned 404 and DefiLlama/CoinGecko main pages were blocked or stale, so CoinMarketCap used for market data. CoinGecko API ID not displayed; 'memecore' is the URL slug. Investor entry price not public (CryptoRank lists one Strategic round, 11 Jul 2025, no price). Listing month '2025-07' is based on futures listings (MEXC 3 Jul 2025, Binance 7 Jul 2025), not a confirmed spot TGE date. Nov 1 last-distribution date is from a pre-event article (CryptoTicker citing TokenPost), not confirmed after the fact. 24h volume is very thin (~$2.4M), so the tranche is ~12x daily volume. 30-day average volume not found.",
+   "gaps": "Exact date unresolved (12 Dec vs a possible ~2 Dec tranche already past); time of day not published for 12 Dec. Max supply listed as unlimited (CoinDesk), so circPctOfMax set null (circ 2.31B is 42% of the 5.45B total supply). Listing month not re-confirmed this run. Investor entry price not public. 30-day ADV not found; 24h used. CoinGecko page failed; API id not confirmed ('memecore' slug). Nov 1 last distribution is from a pre-event report, not confirmed after the fact.",
    "firstInsiderUnlock": false,
    "lastDistribution": {
     "date": "2026-11-01",
-    "amount": "56.11M M",
+    "amount": "56.11M M (pre-event report)",
     "recipients": "community, investors, foundation, team",
     "kind": "monthly"
    },
    "amount": "56.11M M",
-   "source": "https://tokenomist.ai/memecore/fundraising",
-   "pct": 2.44,
+   "source": "https://tokenomist.ai/memecore/claim",
+   "pct": 2.43,
    "pctBasis": "of circulating",
-   "note": "Earlier tranches fell early in the month (Sep 2 02:46 UTC, Oct 2 13:15 UTC, Nov 1 23:44 UTC per TokenPost via CryptoTicker); Tokenomist and crypto.news put the December tranche on Dec 12. Articles attribute time drift to block-height scheduling. crypto.news may draw on Tokenomist, so the two may not be independent.",
+   "note": "Date conflict not resolved. Tokenomist and crypto.news (likely Tokenomist-derived) say 12 Dec. The DefiLlama-based series (KuCoin) put tranches in early each month, and observed times drift ~10.5h later each month (2 Sep 02:46, 2 Oct 13:15, 1 Nov 23:44 UTC), which points to about 2 Dec ~10:00 UTC, already past. No opened source confirms whether a 2 Dec tranche happened. Tokenomist unlock-events page returns 404. Price: CMC $0.6174 (8 Dec 03:29 UTC) and CoinDesk $0.6175 agree; Tokenomist $0.623.",
    "confidence": "confirmed",
    "verify": {
-    "checkedAt": "2026-12-07T04:14:46Z",
+    "checkedAt": "2026-12-08T04:14:16Z",
     "status": "contradicted",
-    "notes": "Tokenomist (model version 1 published 17 Nov 2026) and crypto.news say 12 Dec, 56.11M, with the split confirmed. However, KuCoin's Sep 2026 article (citing DefiLlama's emission model) says the next tranches fall in early October, November and December, and the earlier tranches landed Sep 2 02:46, Oct 2 13:15 and Nov 1 23:44 UTC. That drift points to about 2 Dec, which may already have passed. Not resolved; market figures (CMC $0.5117, circ 2.306B) and usdM/% circ check out."
+    "notes": "Tokenomist (claim and updates pages) says 12 Dec 2026, 56.11M M (~$34.95M), and crypto.news repeats it without a source. The DefiLlama-based series (KuCoin/CryptoTicker) has the same tranche in early each month (2 Sep 02:46, 2 Oct 13:15, 1 Nov 23:44 UTC) and says 'early December', which would already be past; no opened source confirms whether an early-December tranche happened, so the 12 Dec date is unresolved. CMC confirms price $0.6174, +22.57% 24h, mcap $1.42B, 24h vol $3.51M, circ 2.31B at 8 Dec 03:29 UTC; ZeroStack note confirmed by CryptoTicker (925,925,926 M, 40.9% of circ, 8-K 19 Aug 2026, Rudy Rong President)."
    },
    "confidenceScore": 30,
    "confidenceLabel": "Unverified",
@@ -16537,197 +16347,13 @@
      "label": "Date",
      "points": 25,
      "max": 35,
-     "detail": "confirmed by 3 independent sources"
-    },
-    {
-     "label": "Amount",
-     "points": 22,
-     "max": 30,
-     "detail": "confirmed by 3 independent sources"
-    },
-    {
-     "label": "Sources disagree",
-     "points": -10,
-     "max": 0,
-     "detail": "details below"
-    },
-    {
-     "label": "Who receives it",
-     "points": 10,
-     "max": 15,
-     "detail": "confirmed by 3 independent sources"
-    },
-    {
-     "label": "Exact time",
-     "points": 0,
-     "max": 5,
-     "detail": "day known, time not published"
-    },
-    {
-     "label": "Recently re-checked",
-     "points": 15,
-     "max": 15,
-     "detail": "independently re-checked 0 days ago"
-    },
-    {
-     "label": "Re-check found a conflict",
-     "points": 0,
-     "max": 0,
-     "detail": "Tokenomist (model version 1 published 17 Nov 2026) and crypto.news say 12 Dec, 56.11M, with the split confirmed. However, KuCoin's Sep 2026 article (citing DefiLlama's emission model) says the next tranches fall in early October, November and December, and the earlier tranches landed Sep 2 02:46, Oct 2 13:15 and Nov 1 23:44 UTC. That drift points to about 2 Dec, which may already have passed. Not resolved; market figures (CMC $0.5117, circ 2.306B) and usdM/% circ check out."
-    }
-   ],
-   "impact": {
-    "grade": "Very high",
-    "points": 5.82,
-    "maxPoints": 10,
-    "factors": [
-     {
-      "key": "volume",
-      "label": "Size vs. daily trading",
-      "points": 3,
-      "max": 3,
-      "detail": "11.81 days of trading volume (from 24h volume)",
-      "evidence": "thetie"
-     },
-     {
-      "key": "size",
-      "label": "Size vs. circulating supply",
-      "points": 1,
-      "max": 3,
-      "detail": "2.44% of circulating supply",
-      "evidence": "keyrock"
-     },
-     {
-      "key": "recipients",
-      "label": "Who receives it",
-      "points": 0.82,
-      "max": 2,
-      "detail": "community 43%, investors 22%, ecosystem 21%, team 14%",
-      "evidence": "keyrock"
-     },
-     {
-      "key": "float",
-      "label": "Early-stage, thin float",
-      "points": 1,
-      "max": 1,
-      "detail": "23% of max supply circulating, listed 2025-07",
-      "evidence": "tokenomist"
-     }
-    ]
-   }
-  },
-  {
-   "date": "2026-12-12",
-   "timeUTC": null,
-   "token": "PUMP",
-   "name": "Pump.fun",
-   "coingeckoId": "pump-fun",
-   "amountTokens": 6875000000,
-   "amountText": "6.875B PUMP",
-   "usdM": 16.23,
-   "type": "linear",
-   "pctCirculating": 1.96,
-   "sources": [
-    {
-     "label": "tokenomics.com PUMP unlocks (stored copy 6 Dec 2026): 12 Dec 2026, 9,166,666,667 PUMP; insiders 60.6%, private investors 39.4%; previous 12 Nov 2026",
-     "url": "https://app.tokenomics.com/tokenomics/pump-fun/unlocks",
-     "kind": "aggregator",
-     "confirms": [
-      "date",
-      "recipients"
-     ]
-    },
-    {
-     "label": "Crypto Briefing (30 Nov 2026): ~6.88B PUMP to team and existing investors, 11-14 Dec, post-cliff linear vesting",
-     "url": "https://cryptobriefing.com/solana-december-2026-token-unlocks-trump-pump-wet/",
-     "kind": "news",
-     "confirms": [
-      "amount",
-      "recipients"
-     ]
-    },
-    {
-     "label": "KuCoin news (10 Aug 2026): 6.875B on 12 Aug; team ~4.17B, existing investors ~2.71B; 12-mo cliff ended July 2026, then 3-year linear",
-     "url": "https://www.kucoin.com/news/flash/pump-fun-faces-pressure-as-6-875b-pump-unlock-approaches",
-     "kind": "news",
-     "confirms": [
-      "amount",
-      "recipients"
-     ]
-    },
-    {
-     "label": "crypto.news (15 Jul 2026): 57.279B PUMP sent to 121 team and investor wallets at cliff end; 3-year vesting begins",
-     "url": "https://crypto.news/pump-fun-unlocks-86m-in-pump-as-three-year-vesting-begins/",
-     "kind": "news",
-     "confirms": [
-      "recipients"
-     ]
-    },
-    {
-     "label": "CMC Top Stories (15 Nov 2026): ~1.458B newly unlocked PUMP sent to Coinbase from three team-linked wallets on 13 Nov (X thread, unverified)",
-     "url": "https://coinmarketcap.com/top-stories/6af9d7d219ea3e3530cef078/",
-     "kind": "news",
-     "confirms": []
-    }
-   ],
-   "sourceDisagreements": "Size: 6.875B (KuCoin, Crypto Briefing) vs 9.167B (tokenomics.com, = 330B/36, which ignores the July catch-up). Day: tokenomics.com 12 Dec vs Crypto Briefing window 11-14 Dec; Tokenomist shows no upcoming event (paywalled). Market: Bybit/CoinGecko $0.002361, mcap $827M, circ 350.6B vs CMC $0.002396, mcap $1.08B, circ 454.16B (pctCirculating 1.51% on CMC circ).",
-   "recipients": "Monthly tranche of the 3-year linear vesting of the team (~4.17B) and existing-investor (~2.71B) allocations that began after the July 2026 cliff. Routine tranche.",
-   "recipientsMix": {
-    "team": 0.606,
-    "investors": 0.394,
-    "community": 0,
-    "ecosystem": 0,
-    "other": 0
-   },
-   "market": {
-    "priceUsd": 0.002361,
-    "mcapUsdM": 827.36,
-    "advUsdM": 80.78,
-    "advBasis": "24h",
-    "circPctOfMax": 35.06,
-    "listed": "2025-07",
-    "asOf": "2026-12-07 Bybit price page (CoinGecko data; page stamp 09:15 UTC)",
-    "source": "https://www.bybit.com/en/price/pump-fun/"
-   },
-   "investorEntry": null,
-   "sellerNotes": "Team and existing investors receive a routine monthly slice. After the November tranche, about 1.458B newly unlocked PUMP was reported sent to Coinbase from three team-linked wallets on 13 Nov (unverified X thread cited by CMC). Earlier, on 6 Mar 2026, a Pump.fun-linked wallet moved 1.75B PUMP to Bitget (Solscan data via AMBCrypto).",
-   "sellerSources": [
-    "https://coinmarketcap.com/top-stories/6af9d7d219ea3e3530cef078/",
-    "https://ambcrypto.com/pump-fun-team-moves-1-75b-pump-can-bulls-offset-selling-pressure/"
-   ],
-   "gaps": "Exact day (12 Dec per tokenomics.com; 11-14 Dec window per Crypto Briefing) and time not confirmed. Monthly block ('lump' each month), not first insider unlock. DefiLlama failed to load; Tokenomist history paywalled. Existing-investor entry price not public. 30-day ADV not found; 24h used. CoinGecko API id not shown; 'pump-fun' is the web slug.",
-   "firstInsiderUnlock": false,
-   "lastDistribution": {
-    "date": "2026-11-12",
-    "amount": "not stated in tokens (tokenomics.com: 1.30% of mcap); ~1.458B newly unlocked PUMP reported sent to Coinbase on 13 Nov",
-    "recipients": "team + existing investors",
-    "kind": "monthly"
-   },
-   "amount": "6.875B PUMP",
-   "source": "https://app.tokenomics.com/tokenomics/pump-fun/unlocks",
-   "pct": 1.96,
-   "pctBasis": "of circulating",
-   "note": "Size: 6.875B (KuCoin, Crypto Briefing) vs 9.167B (tokenomics.com, = 330B/36, which ignores the July catch-up). Day: tokenomics.com 12 Dec vs Crypto Briefing window 11-14 Dec; Tokenomist shows no upcoming event (paywalled). Market: Bybit/CoinGecko $0.002361, mcap $827M, circ 350.6B vs CMC $0.002396, mcap $1.08B, circ 454.16B (pctCirculating 1.51% on CMC circ).",
-   "confidence": "confirmed",
-   "verify": {
-    "checkedAt": "2026-12-07T04:14:46Z",
-    "status": "partial",
-    "notes": "Re-opened tokenomics.com (12 Dec, 9.17B, insiders 60.6%/investors 39.4%) and Crypto Briefing (~6.88B, 11-14 Dec, team and investors); PrimeXBT only copies Crypto Briefing, so no new independent source. Size (6.875B vs 9.17B) and exact day stay unresolved. Price, circ and 24h volume match Bybit (7 Dec 09:15 UTC); usdM and pctCirculating arithmetic checks out. Both seller claims match their sources (CMC: 1.458B to Coinbase 13 Nov, unverified X thread; AMBCrypto: 1.75B to Bitget 6 Mar 2026, Solscan)."
-   },
-   "confidenceScore": 49,
-   "confidenceLabel": "Low",
-   "confidenceParts": [
-    {
-     "label": "Date",
-     "points": 12,
-     "max": 35,
-     "detail": "one source only"
-    },
-    {
-     "label": "Amount",
-     "points": 22,
-     "max": 30,
      "detail": "confirmed by 2 independent sources"
+    },
+    {
+     "label": "Amount",
+     "points": 22,
+     "max": 30,
+     "detail": "confirmed by 5 independent sources"
     },
     {
      "label": "Sources disagree",
@@ -16752,19 +16378,181 @@
      "points": 15,
      "max": 15,
      "detail": "independently re-checked 0 days ago"
+    },
+    {
+     "label": "Re-check found a conflict",
+     "points": 0,
+     "max": 0,
+     "detail": "Tokenomist (claim and updates pages) says 12 Dec 2026, 56.11M M (~$34.95M), and crypto.news repeats it without a source. The DefiLlama-based series (KuCoin/CryptoTicker) has the same tranche in early each month (2 Sep 02:46, 2 Oct 13:15, 1 Nov 23:44 UTC) and says 'early December', which would already be past; no opened source confirms whether an early-December tranche happened, so the 12 Dec date is unresolved. CMC confirms price $0.6174, +22.57% 24h, mcap $1.42B, 24h vol $3.51M, circ 2.31B at 8 Dec 03:29 UTC; ZeroStack note confirmed by CryptoTicker (925,925,926 M, 40.9% of circ, 8-K 19 Aug 2026, Rudy Rong President)."
     }
    ],
    "impact": {
-    "grade": "Moderate",
-    "points": 2.11,
+    "grade": "Very high",
+    "points": 4.82,
     "maxPoints": 10,
     "factors": [
      {
       "key": "volume",
       "label": "Size vs. daily trading",
-      "points": 0,
+      "points": 3,
       "max": 3,
-      "detail": "0.20 days of trading volume (from 24h volume)",
+      "detail": "9.87 days of trading volume (from 24h volume)",
+      "evidence": "thetie"
+     },
+     {
+      "key": "size",
+      "label": "Size vs. circulating supply",
+      "points": 1,
+      "max": 3,
+      "detail": "2.43% of circulating supply",
+      "evidence": "keyrock"
+     },
+     {
+      "key": "recipients",
+      "label": "Who receives it",
+      "points": 0.82,
+      "max": 2,
+      "detail": "community 43%, investors 22%, ecosystem 21%, team 14%",
+      "evidence": "keyrock"
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "timeUTC": null,
+   "token": "PUMP",
+   "name": "Pump.fun",
+   "coingeckoId": "pump-fun",
+   "amountTokens": 6875000000,
+   "amountText": "6.875B PUMP",
+   "usdM": 16.01,
+   "type": "linear",
+   "pctCirculating": 1.96,
+   "sources": [
+    {
+     "label": "Crypto Briefing (30 Nov 2026): ~6.88B PUMP to team and existing investors, 11-14 Dec 2026, post-cliff linear vesting, $17-18M",
+     "url": "https://cryptobriefing.com/solana-december-2026-token-unlocks-trump-pump-wet/",
+     "kind": "news",
+     "confirms": [
+      "date",
+      "amount",
+      "recipients"
+     ]
+    },
+    {
+     "label": "KuCoin news (10 Aug 2026, citing CryptoBriefing): 6.875B on 12 Aug 2026; team ~4.17B, existing investors ~2.71B; 12-month cliff ended July 2026, then 3-year linear",
+     "url": "https://www.kucoin.com/news/flash/pump-fun-faces-pressure-as-6-875b-pump-unlock-approaches",
+     "kind": "news",
+     "confirms": [
+      "amount",
+      "recipients"
+     ]
+    },
+    {
+     "label": "crypto.news (15 Jul 2026): 57.279B PUMP sent to 121 team and investor wallets on 15 Jul 2026 as the 3-year vesting began after a one-year lockup",
+     "url": "https://crypto.news/pump-fun-unlocks-86m-in-pump-as-three-year-vesting-begins/",
+     "kind": "news",
+     "confirms": [
+      "recipients"
+     ]
+    }
+   ],
+   "sourceDisagreements": "Day: Crypto Briefing gives an 11-14 Dec window; the 12th follows from the 12 Aug monthly tranche (KuCoin); tokenomics.com (12 Dec, 9.17B in an earlier run) could not be opened this run. Size: 6.875B (KuCoin, Crypto Briefing) vs 9.17B (tokenomics.com earlier). KuCoin and Crypto Briefing share a source (KuCoin cites CryptoBriefing). Circulating: Bybit/CoinGecko 350.42B vs CMC 453.98B (pctCirculating 1.51% on CMC). Seller evidence date: EdgeX/EmberCN puts the 1.458B Coinbase Prime transfer on 13 Oct 2026; an earlier run cited CMC for 13 Nov (could not re-open).",
+   "recipients": "Monthly slice of the 3-year linear vesting that began after the July 2026 cliff: team ~4.17B and existing investors ~2.71B. Routine tranche.",
+   "recipientsMix": {
+    "team": 0.607,
+    "investors": 0.393,
+    "community": 0,
+    "ecosystem": 0,
+    "other": 0
+   },
+   "market": {
+    "priceUsd": 0.0023289,
+    "mcapUsdM": 816.1,
+    "advUsdM": 55.06,
+    "advBasis": "24h",
+    "circPctOfMax": 35.04,
+    "listed": "2025-07",
+    "asOf": "2026-12-08 Bybit price page (CoinGecko data; stored copy 02:25 UTC); CMC $0.002335, mcap $1.06B, 24h vol $60.4M",
+    "source": "https://www.bybit.com/en/price/pump-fun/"
+   },
+   "investorEntry": null,
+   "sellerNotes": "Team and existing investors receive a routine monthly slice. On 13 Oct 2026, three Solana wallets moved 1.458B PUMP (~$7.58M) to Coinbase Prime, per on-chain analyst EmberCN (EdgeX news). The 15 Jul 2026 cliff release went to 121 team and investor wallets; that article says transfers do not show whether recipients sold.",
+   "sellerSources": [
+    "https://pro.edgex.exchange/en-US/news/article/pump-fun-wallets-move-1-45b-pump-to-coinbase-prime",
+    "https://crypto.news/pump-fun-unlocks-86m-in-pump-as-three-year-vesting-begins/"
+   ],
+   "gaps": "Exact day (12th inferred from the 12 Aug tranche; Crypto Briefing window 11-14 Dec) and time not confirmed. tokenomics.com, DefiLlama and CMC top-story pages could not be opened this run; CMC page shows no unlock data. Monthly block each month ('lump'), not first insider unlock (that was 15 Jul 2026). Listing month 2025-07 inferred from the one-year lockup ending July 2026. Existing-investor entry price not public. 30-day ADV not found; 24h used. CoinGecko API id not shown; 'pump-fun' is the web slug.",
+   "firstInsiderUnlock": false,
+   "lastDistribution": {
+    "date": "2026-11-12",
+    "amount": "~6.875B PUMP by monthly schedule (KuCoin Aug 2026 terms); not confirmed after the fact this run",
+    "recipients": "team + existing investors",
+    "kind": "monthly"
+   },
+   "amount": "6.875B PUMP",
+   "source": "https://cryptobriefing.com/solana-december-2026-token-unlocks-trump-pump-wet/",
+   "pct": 1.96,
+   "pctBasis": "of circulating",
+   "note": "Day: Crypto Briefing gives an 11-14 Dec window; the 12th follows from the 12 Aug monthly tranche (KuCoin); tokenomics.com (12 Dec, 9.17B in an earlier run) could not be opened this run. Size: 6.875B (KuCoin, Crypto Briefing) vs 9.17B (tokenomics.com earlier). KuCoin and Crypto Briefing share a source (KuCoin cites CryptoBriefing). Circulating: Bybit/CoinGecko 350.42B vs CMC 453.98B (pctCirculating 1.51% on CMC). Seller evidence date: EdgeX/EmberCN puts the 1.458B Coinbase Prime transfer on 13 Oct 2026; an earlier run cited CMC for 13 Nov (could not re-open).",
+   "confidence": "confirmed",
+   "verify": {
+    "checkedAt": "2026-12-08T04:14:16Z",
+    "status": "partial",
+    "notes": "Crypto Briefing (30 Nov) re-opened: ~6.88B PUMP to team and existing investors, 'between December 11 and 14', $17-18M; KuCoin (10 Aug) confirms 6.875B with team ~4.17B / investors ~2.71B and the 3-year linear schedule after the July 2026 cliff. Tokenomist says 'Pump.fun has no upcoming cliff unlock scheduled' (it models a continuous linear stream), so the 12 Dec day is inferred, not published, and KuCoin cites Crypto Briefing (one news chain). Market (Bybit $0.0023289, 350.42B circ, $55.06M 24h) and the EmberCN 13 Oct 1.458B Coinbase Prime transfer confirmed."
+   },
+   "confidenceScore": 49,
+   "confidenceLabel": "Low",
+   "confidenceParts": [
+    {
+     "label": "Date",
+     "points": 12,
+     "max": 35,
+     "detail": "one source only"
+    },
+    {
+     "label": "Amount",
+     "points": 22,
+     "max": 30,
+     "detail": "confirmed by 2 independent sources"
+    },
+    {
+     "label": "Sources disagree",
+     "points": -10,
+     "max": 0,
+     "detail": "details below"
+    },
+    {
+     "label": "Who receives it",
+     "points": 10,
+     "max": 15,
+     "detail": "confirmed by 3 independent sources"
+    },
+    {
+     "label": "Exact time",
+     "points": 0,
+     "max": 5,
+     "detail": "day known, time not published"
+    },
+    {
+     "label": "Recently re-checked",
+     "points": 15,
+     "max": 15,
+     "detail": "independently re-checked 0 days ago"
+    }
+   ],
+   "impact": {
+    "grade": "High",
+    "points": 3.11,
+    "maxPoints": 10,
+    "factors": [
+     {
+      "key": "volume",
+      "label": "Size vs. daily trading",
+      "points": 1,
+      "max": 3,
+      "detail": "0.29 days of trading volume (from 24h volume)",
       "evidence": "thetie"
      },
      {
@@ -16788,7 +16576,7 @@
       "label": "Early-stage, thin float",
       "points": 0,
       "max": 1,
-      "detail": "35.06% of max supply circulating, listed 2025-07",
+      "detail": "35.04% of max supply circulating, listed 2025-07",
       "evidence": "tokenomist"
      },
      {
@@ -16810,12 +16598,12 @@
    "coingeckoId": "pieverse",
    "amountTokens": 33411329,
    "amountText": "33.41M PIEVERSE (Tokenomist 36.19M)",
-   "usdM": 101.2,
+   "usdM": 127.63,
    "type": "linear",
    "pctCirculating": 12.16,
    "sources": [
     {
-     "label": "tokenomics.com PIEVERSE unlocks (stored copy 6 Dec 2026): 14 Dec 2026, 33,411,329; community 33.5%, insiders 24.9%, private investors 24.9%, foundation 16.6%; monthly to 14 Nov 2028",
+     "label": "tokenomics.com PIEVERSE unlocks (stored copy 7 Dec 2026 20:46 UTC): 14 Dec 2026, 33,411,329 (~$117.4M, 9.2% of mcap); community 33.5%, insiders 24.9%, private investors 24.9%, foundation 16.6%; previous 14 Nov 2026",
      "url": "https://app.tokenomics.com/tokenomics/pieverse/unlocks",
      "kind": "aggregator",
      "confirms": [
@@ -16825,8 +16613,8 @@
      ]
     },
     {
-     "label": "Tokenomist PIEVERSE unlock events: 14 Dec 2026, 36.19M to foundation reserve, investors, team & advisors, community growth, ecosystem & marketing (no split)",
-     "url": "https://tokenomist.ai/pieverse/unlock-events",
+     "label": "Tokenomist Pieverse overview: next unlock 14 Dec 2026, 36.19M (~$151.27M) to foundation reserve, investors, team & advisors, community growth, ecosystem & marketing",
+     "url": "https://tokenomist.ai/pieverse",
      "kind": "aggregator",
      "confirms": [
       "date",
@@ -16835,7 +16623,7 @@
      ]
     },
     {
-     "label": "Coinranking (updated 15 Nov 2026): insider 12-month lock ended 14 Nov 2026, linear vesting after; team & advisors 20%, investors 15%; project has not published monthly sizes",
+     "label": "Coinranking (15 Nov 2026): 12-month insider lockup from 14 Nov 2025 TGE ended 14 Nov 2026, linear vesting began; team & advisors 20%, investors 15%; project has not published monthly sizes",
      "url": "https://coinranking.com/news/pieverse-insider-token-lockup-ends-november-14-starting-linear",
      "kind": "news",
      "confirms": [
@@ -16843,7 +16631,13 @@
      ]
     },
     {
-     "label": "KuCoin news: allocations community 27.6%, ecosystem 27.4%, team & advisors 20%, investors 15%, foundation 10%; insiders 12-month lock then linear; $10M raised (Animoca, UOB Venture, CMS)",
+     "label": "CoinStats (citing CMC unlock data): 14 Nov 2026 00:00 UTC, ~86.38M split by pool",
+     "url": "https://coinstats.app/news/feea642b97155efe8acaaa64b3c3c8a50632e89f54ed0169dcbbca822c00d485_Pieverse-unlock-on-November-14-86-million-tokens-meet-300-million-in-circulation/",
+     "kind": "news",
+     "confirms": []
+    },
+    {
+     "label": "KuCoin news (8 Nov 2025): allocations community 27.6%, ecosystem 27.4%, team & advisors 20%, investors 15%, foundation 10%; insiders 12-month lock then linear; $10M raised",
      "url": "https://www.kucoin.com/news/flash/pieverse-reveals-native-token-pieverse-economic-model-with-1-billion-supply",
      "kind": "news",
      "confirms": [
@@ -16851,8 +16645,8 @@
      ]
     }
    ],
-   "sourceDisagreements": "Size: tokenomics.com 33.41M vs Tokenomist 36.19M; both are tracker models (project has not published monthly sizes). CoinStats/CMC model of the Nov event had investors 25.0M linear, not matching others' 18-month model. Circulating: Bybit/CoinGecko 274.75M vs CMC 300.35M (pctCirculating 11.12% on CMC). Price: Bybit $3.03 (6 Dec 12:58 UTC) vs CMC $3.16-3.46 (6 Dec) vs Tokenomist $3.60.",
-   "recipients": "Second monthly slice of the linear release that began when the 12-month insider lock ended on 14 Nov 2026: team & advisers, investors, community and foundation pools (tokenomics.com split).",
+   "sourceDisagreements": "Size: tokenomics.com 33.41M vs Tokenomist 36.19M; both are tracker models (project has not published monthly sizes, per Coinranking). Price moving fast: Bybit $3.82 (stamp 8 Dec 00:13 UTC), CMC $3.62 (7 Dec), Tokenomist $4.18 (undated), tokenomics.com implied ~$3.51; usdM ~$117-151M depending on source. Circulating: Bybit/CoinGecko/tokenomics.com 274.75M vs CMC 300.35M (pctCirculating 11.12% on CMC). Tokenomist also states 367.6M unlocked (36.76% float), inconsistent with its own 274.75M. CoinStats notes CMC's investor model (25M = 1/6 of 150M) conflicts with an 18-month linear model elsewhere.",
+   "recipients": "Second monthly slice of the linear release that began when the 12-month insider lock ended on 14 Nov 2026: community, team & advisers, investors and foundation pools (tokenomics.com split).",
    "recipientsMix": {
     "team": 0.249,
     "investors": 0.249,
@@ -16861,38 +16655,38 @@
     "other": 0.001
    },
    "market": {
-    "priceUsd": 3.03,
-    "mcapUsdM": 832.48,
-    "advUsdM": 22.38,
+    "priceUsd": 3.82,
+    "mcapUsdM": 1050,
+    "advUsdM": 114.93,
     "advBasis": "24h",
     "circPctOfMax": 27.48,
     "listed": "2025-11",
-    "asOf": "2026-12-06 12:58 UTC Bybit price page (CoinGecko data)",
+    "asOf": "2026-12-08 Bybit price page (CoinGecko data; page stamp 00:13 UTC); CMC $3.62, mcap $1.09B, 24h vol $74.31M",
     "source": "https://www.bybit.com/en/price/pieverse/"
    },
    "investorEntry": null,
-   "sellerNotes": "Team, investors, foundation and community pools receive a routine monthly slice. No sourced record found of team, investor or foundation wallets moving or selling after the 14 Nov unlock; CMC's updates page does not mention the unlock, and its 30 Nov and 5 Dec community notes only warn that holdings are concentrated.",
+   "sellerNotes": "Team, investors, foundation and community pools receive a routine monthly slice. Investors include Animoca Brands and UOB Venture ($7M strategic round) and CMS Holdings ($3M), per KuCoin; no token price disclosed. No sourced record found of insider wallets moving or selling after the 14 Nov unlock. Price rose ~13-17% in the 24h before reads on 7-8 Dec.",
    "sellerSources": [
-    "https://coinmarketcap.com/cmc-ai/pieverse/latest-updates/"
+    "https://www.kucoin.com/news/flash/pieverse-reveals-native-token-pieverse-economic-model-with-1-billion-supply"
    ],
-   "gaps": "Time of day not found (Nov event was 00:00 UTC per CoinStats). Monthly size and split are tracker models, not official. Investor round token prices not public. 30-day ADV not found; 24h used. CoinGecko page failed to load, API id unconfirmed. Stream, not first insider unlock (that was 14 Nov 2026).",
+   "gaps": "Time of day not found (Nov event was 00:00 UTC per CMC via CoinStats). Monthly size and split are tracker models, not official. Investor round token prices not public. 30-day ADV not found; 24h used. CoinGecko page not opened; API id unconfirmed ('pieverse' slug). Stream, not first insider unlock (that was 14 Nov 2026). Tokenomist unlock-events page returned 404.",
    "firstInsiderUnlock": false,
    "lastDistribution": {
     "date": "2026-11-14",
-    "amount": "~86.4M PIEVERSE per CMC data cited by CoinStats (investors 25.0M, foundation 25.0M, ecosystem & marketing 19.75M, team & advisers 8.33M, community 8.3M); tokenomics.com gives 10.1% of mcap only",
-    "recipients": "end of 12-month lock: team & advisers, investors, foundation, ecosystem & marketing, community",
+    "amount": "~86.38M PIEVERSE at 00:00 UTC per CMC data cited by CoinStats (investors 25.0M, foundation reserve 25.0M, ecosystem & marketing 19.75M, team & advisers 8.33M, community growth 8.3M); tokenomics.com gives 10.10% of mcap, 4 recipient groups",
+    "recipients": "end of 12-month insider lock: team & advisers, investors, foundation, ecosystem & marketing, community",
     "kind": "cliff"
    },
    "amount": "33.41M PIEVERSE (Tokenomist 36.19M)",
    "source": "https://app.tokenomics.com/tokenomics/pieverse/unlocks",
    "pct": 12.16,
    "pctBasis": "of circulating",
-   "note": "Size: tokenomics.com 33.41M vs Tokenomist 36.19M; both are tracker models (project has not published monthly sizes). CoinStats/CMC model of the Nov event had investors 25.0M linear, not matching others' 18-month model. Circulating: Bybit/CoinGecko 274.75M vs CMC 300.35M (pctCirculating 11.12% on CMC). Price: Bybit $3.03 (6 Dec 12:58 UTC) vs CMC $3.16-3.46 (6 Dec) vs Tokenomist $3.60.",
+   "note": "Size: tokenomics.com 33.41M vs Tokenomist 36.19M; both are tracker models (project has not published monthly sizes, per Coinranking). Price moving fast: Bybit $3.82 (stamp 8 Dec 00:13 UTC), CMC $3.62 (7 Dec), Tokenomist $4.18 (undated), tokenomics.com implied ~$3.51; usdM ~$117-151M depending on source. Circulating: Bybit/CoinGecko/tokenomics.com 274.75M vs CMC 300.35M (pctCirculating 11.12% on CMC). Tokenomist also states 367.6M unlocked (36.76% float), inconsistent with its own 274.75M. CoinStats notes CMC's investor model (25M = 1/6 of 150M) conflicts with an 18-month linear model elsewhere.",
    "confidence": "confirmed",
    "verify": {
-    "checkedAt": "2026-12-07T04:14:46Z",
+    "checkedAt": "2026-12-08T04:14:16Z",
     "status": "partial",
-    "notes": "Date confirmed by tokenomics.com and Tokenomist (14 Dec). Size is still tracker-only and disputed (33.41M vs 36.19M). Price is uncertain: Bybit $3.03 (6 Dec 12:58), CMC $3.16 on 6 Dec, and Tokenomist $3.60 (7 Dec 03:46 UTC), so usdM could be about $101-120M. The CMC updates page does not say that no wallets moved; it does not mention the unlock at all, so the seller note has been reworded."
+    "notes": "Date confirmed by tokenomics.com (33,411,329, $117.4M, 9.2% of mcap; Community 33.5 / Insiders 24.9 / Private Investors 24.9 / Foundation 16.6) and Tokenomist (36.19M, ~$151.27M, 9.84% of released supply; page updated 8 Dec 03:54 UTC). Sizes are tracker models: Coinranking says the project 'has published the shape of the curve but not monthly release sizes'. Bybit price $3.82, 274.75M circ, $114.93M 24h confirmed; arithmetic checks."
    },
    "confidenceScore": 62,
    "confidenceLabel": "Good",
@@ -16936,15 +16730,15 @@
    ],
    "impact": {
     "grade": "Very high",
-    "points": 7.5,
+    "points": 6.5,
     "maxPoints": 10,
     "factors": [
      {
       "key": "volume",
       "label": "Size vs. daily trading",
-      "points": 3,
+      "points": 2,
       "max": 3,
-      "detail": "4.52 days of trading volume (from 24h volume)",
+      "detail": "1.11 days of trading volume (from 24h volume)",
       "evidence": "thetie"
      },
      {
@@ -17156,22 +16950,12 @@
    "coingeckoId": "starknet",
    "amountTokens": 127000000,
    "amountText": "127M STRK",
-   "usdM": 4.58,
+   "usdM": 7.66,
    "type": "cliff",
    "pctCirculating": 1.61,
    "sources": [
     {
-     "label": "Starknet docs, STRK lock-up schedule: up to 127M (1.27%) on the 15th of each month, 15 Apr 2025 to 15 Mar 2027, investors and early contributors",
-     "url": "https://docs.starknet.io/architecture/strk/",
-     "kind": "primary",
-     "confirms": [
-      "date",
-      "amount",
-      "recipients"
-     ]
-    },
-    {
-     "label": "Blockworks: revised schedule, 1.27% per month on the 15th for 24 months until 15 Mar 2027",
+     "label": "Blockworks: revised STRK schedule, 1.27% monthly on the 15th for 24 months until 15 Mar 2027, core contributors and investors",
      "url": "https://blockworks.co/news/starkware-airdrop-token-lockup",
      "kind": "news",
      "confirms": [
@@ -17181,7 +16965,17 @@
      ]
     },
     {
-     "label": "CoinStats/Cryptoticker (6 Nov 2026, Tokenomist data): 127M on 15 Nov; remaining dates 15 Dec, 15 Jan, 15 Feb, 15 Mar",
+     "label": "Tokenomist STRK unlock events: 15 Dec 2026, 127.00M STRK (~$7.48M) to Early Contributors and Investors",
+     "url": "https://tokenomist.ai/starknet/unlock-events",
+     "kind": "aggregator",
+     "confirms": [
+      "date",
+      "amount",
+      "recipients"
+     ]
+    },
+    {
+     "label": "CoinStats/Cryptoticker (6 Nov 2026, Tokenomist data): 127M on 15 Nov; remaining dates 15 Dec, 15 Jan, 15 Feb, 15 Mar 2027",
      "url": "https://coinstats.app/news/73db637485e7687c404d58bfc067c5a6877f239009c1555541c867263479ede4_Starknet-STRK-the-November-15-unlock-weighs-seven-times-more-than-Octobers/",
      "kind": "news",
      "confirms": [
@@ -17191,7 +16985,7 @@
      ]
     },
     {
-     "label": "CoinGecko Starknet page, Tokenomist unlock widget (cached, showed an April tranche): 127M split 66.61M early contributors / 60.39M investors",
+     "label": "CoinGecko Starknet page, Tokenomist widget (stale copy, April tranche): 127M split 66.61M early contributors / 60.39M investors",
      "url": "https://coingecko.com/en/coins/starknet",
      "kind": "aggregator",
      "confirms": [
@@ -17200,7 +16994,7 @@
      ]
     }
    ],
-   "sourceDisagreements": "Starknet docs say 'up to' 127M per month. The input lead noted tokenomics.com models a separate 20 Dec 2026 event (175.4M STRK); not re-opened this pass. CoinGecko page served stale data (price $0.03479, circulating 5.65B, next unlock 'April 15'); CMC used for market data.",
+   "sourceDisagreements": "tokenomics.com models no 15 Dec event; instead it lists 20 Dec 2026, 175,399,776 STRK ($10.3M) split Insiders 31.7% / Investors 28.8% / Foundation 24.1% / Community 15.4% (and 20 Nov previously), i.e. a different model that bundles foundation and community releases. Tokenomist calls 127M '3.15% of released supply' vs 1.61% of CMC circulating (7.906B). CoinStats and the CoinGecko widget both use Tokenomist data, so they are not independent of Tokenomist.",
    "recipients": "StarkWare early contributors and investors; routine monthly tranche of the revised schedule, which ends 15 Mar 2027.",
    "recipientsMix": {
     "team": 0.5245,
@@ -17210,21 +17004,21 @@
     "other": 0
    },
    "market": {
-    "priceUsd": 0.03604,
-    "mcapUsdM": 284.93,
-    "advUsdM": 264.16,
+    "priceUsd": 0.06034,
+    "mcapUsdM": 477.09,
+    "advUsdM": 602.16,
     "advBasis": "24h",
     "circPctOfMax": 77.6,
     "listed": "2024-02",
-    "asOf": "2026-12-05 CoinMarketCap (read ~04:00-05:00 UTC)",
+    "asOf": "2026-12-08 ~04:15 UTC CoinMarketCap (page has no timestamp; price up 11.38% in 24h)",
     "source": "https://coinmarketcap.com/assets/starknet-token"
    },
    "investorEntry": null,
-   "sellerNotes": "Recipients are StarkWare early contributors and investors. No sourced evidence of how they handled earlier monthly tranches was found; CoinStats notes the October tranche was followed by a 33% fall in a week but says it cannot separate the unlock from a post-rally pullback.",
+   "sellerNotes": "Recipients are StarkWare early contributors and investors. No sourced evidence of how they handled earlier monthly tranches; CoinStats notes STRK fell 33% in the week after the 15 Oct tranche ($0.0816 to $0.0548) but says it cannot show how much was due to the unlock.",
    "sellerSources": [
     "https://coinstats.app/news/73db637485e7687c404d58bfc067c5a6877f239009c1555541c867263479ede4_Starknet-STRK-the-November-15-unlock-weighs-seven-times-more-than-Octobers/"
    ],
-   "gaps": "Time of day not published. The contributor/investor mix is Tokenomist's per-tranche model (pro-rata to allocations 20.04% / 18.17%), read from a cached CoinGecko widget for an earlier tranche, not a project statement. Investor entry price not public. 30-day average volume not found (24h used; CMC 24h volume is very high today). circPctOfMax uses CMC total supply 10.19B (no fixed max; 79.1% of the 10B genesis supply). CoinGecko API ID not displayed; 'starknet' is the web slug. CMC page at /currencies/starknet-token was blocked; /assets/starknet-token used. Lump on the 15th, not first insider unlock (first was 15 Apr 2024).",
+   "gaps": "Starknet docs (docs.starknet.io) could not be opened this run (permission not granted), so no primary source opened; Blockworks reports the schedule. Time of day not published for 2026 (a Dec 2025 KuCoin item said 8 AM, no zone; not used). Contributor/investor mix is Tokenomist's per-tranche model from a stale CoinGecko widget (April tranche), not a project statement; CoinStats says the published schedule does not split the 127M. 30-day ADV not found; CMC 24h volume ($602M) is unusually high today after an 11% move. circPctOfMax uses CMC total supply 10.19B (max shown as infinite). CoinGecko API id not shown; 'starknet' is the web slug. Lump on the 15th; not first insider unlock (first was 15 Apr 2024). Listing month from The Block (14 Feb 2024: trading starts 'next week').",
    "firstInsiderUnlock": false,
    "lastDistribution": {
     "date": "2026-11-15",
@@ -17233,30 +17027,30 @@
     "kind": "monthly"
    },
    "amount": "127M STRK",
-   "source": "https://docs.starknet.io/architecture/strk/",
+   "source": "https://blockworks.co/news/starkware-airdrop-token-lockup",
    "pct": 1.61,
    "pctBasis": "of circulating",
-   "note": "Starknet docs say 'up to' 127M per month. The input lead noted tokenomics.com models a separate 20 Dec 2026 event (175.4M STRK); not re-opened this pass. CoinGecko page served stale data (price $0.03479, circulating 5.65B, next unlock 'April 15'); CMC used for market data.",
+   "note": "tokenomics.com models no 15 Dec event; instead it lists 20 Dec 2026, 175,399,776 STRK ($10.3M) split Insiders 31.7% / Investors 28.8% / Foundation 24.1% / Community 15.4% (and 20 Nov previously), i.e. a different model that bundles foundation and community releases. Tokenomist calls 127M '3.15% of released supply' vs 1.61% of CMC circulating (7.906B). CoinStats and the CoinGecko widget both use Tokenomist data, so they are not independent of Tokenomist.",
    "confidence": "confirmed",
    "verify": {
-    "checkedAt": "2026-12-05T04:17:37Z",
+    "checkedAt": "2026-12-08T04:14:16Z",
     "status": "confirmed",
-    "notes": "Starknet docs (up to 127M on the 15th, Apr 2025 to 15 Mar 2027), Blockworks and CoinStats/Cryptoticker (15 Dec listed) agree; CMC $0.03604 x 127M = $4.58M and 127M / 7.906B = 1.61%. The 52/48 contributor/investor mix is Tokenomist's pro-rata model, not a project statement; the separate tokenomics.com 20 Dec 175.4M event was not checked."
+    "notes": "Blockworks confirms the revised schedule: 1.27% a month on the 15th for 24 months to 15 Mar 2027, to core contributors and investors (127M of 10B). Tokenomist independently lists 15 Dec, ~$7.48M, to Early Contributors and Investors. The contributor/investor split per tranche is Tokenomist's model, not a project statement. usdM and pct arithmetic check."
    },
-   "confidenceScore": 85,
-   "confidenceLabel": "High",
+   "confidenceScore": 62,
+   "confidenceLabel": "Good",
    "confidenceParts": [
     {
      "label": "Date",
-     "points": 35,
+     "points": 25,
      "max": 35,
-     "detail": "confirmed by the project itself"
+     "detail": "confirmed by 3 independent sources"
     },
     {
      "label": "Amount",
-     "points": 30,
+     "points": 22,
      "max": 30,
-     "detail": "confirmed by the project itself"
+     "detail": "confirmed by 3 independent sources"
     },
     {
      "label": "Sources disagree",
@@ -17266,9 +17060,9 @@
     },
     {
      "label": "Who receives it",
-     "points": 15,
+     "points": 10,
      "max": 15,
-     "detail": "confirmed by the project itself"
+     "detail": "confirmed by 3 independent sources"
     },
     {
      "label": "Exact time",
@@ -17280,7 +17074,7 @@
      "label": "Recently re-checked",
      "points": 15,
      "max": 15,
-     "detail": "independently re-checked 2 days ago"
+     "detail": "independently re-checked 0 days ago"
     }
    ],
    "impact": {
@@ -17293,7 +17087,7 @@
       "label": "Size vs. daily trading",
       "points": 0,
       "max": 3,
-      "detail": "0.02 days of trading volume (from 24h volume)",
+      "detail": "0.01 days of trading volume (from 24h volume)",
       "evidence": "thetie"
      },
      {
@@ -17330,14 +17124,14 @@
    "name": "Sei",
    "coingeckoId": "sei-network",
    "amountTokens": 55560000,
-   "amountText": "55.56M SEI (Tokenomist; tokenomics.com 111.53M)",
-   "usdM": 1.83,
-   "type": "linear",
+   "amountText": "55.56M SEI (Tokenomist; tokenomics.com 111.5M)",
+   "usdM": 1.72,
+   "type": "cliff",
    "pctCirculating": 0.71,
    "sources": [
     {
-     "label": "Tokenomist SEI",
-     "url": "https://tokenomist.ai/sei-network",
+     "label": "Tokenomist SEI tokenomics: next unlock 15 Dec 2026, 55.56M SEI (~$1.73M) to the Team",
+     "url": "https://tokenomist.ai/sei-network/tokenomics",
      "kind": "aggregator",
      "confirms": [
       "date",
@@ -17346,58 +17140,68 @@
      ]
     },
     {
-     "label": "Bitrue blog (Oct 2026, citing tokenomics.com: 111.53M monthly, 50/38/12 split; lists 15 Nov and 15 Dec)",
-     "url": "https://www.bitrue.com/blog/sei-token-unlock",
-     "kind": "news",
+     "label": "tokenomics.com SEI unlocks: next unlock 15 Dec 2026, 111.5M SEI ($3.2M, 1.5% of mcap), Private Investors 49.8% / Insiders 37.9% / Community 12.3%",
+     "url": "https://app.tokenomics.com/tokenomics/sei/unlocks",
+     "kind": "aggregator",
      "confirms": [
       "date",
+      "amount",
       "recipients"
      ]
     },
     {
-     "label": "BeInCrypto, Dec 2025: 55.56M SEI to team on 15 Dec 2025 (prior-year pattern)",
+     "label": "Bitrue blog (13 Oct 2026, citing tokenomics.com): calendar lists releases on 15 Nov and 15 Dec 2026; 15 Oct event 111,527,778 SEI at 12:00 UTC, with a separate 55.56M cliff entry",
+     "url": "https://www.bitrue.com/blog/sei-token-unlock",
+     "kind": "news",
+     "confirms": [
+      "date"
+     ]
+    },
+    {
+     "label": "BeInCrypto (15 Dec 2025): 55.56M SEI to the team on 15 Dec 2025 (prior-year pattern)",
      "url": "https://beincrypto.com/crypto-token-unlocks-in-the-third-week-of-december",
      "kind": "news",
      "confirms": [
-      "amount",
       "recipients"
      ]
     }
    ],
-   "sourceDisagreements": "Size and recipients: Tokenomist 55.56M SEI, 100% team. Bitrue (citing tokenomics.com) shows 111.53M for 15 Oct 2026 split private investors ~50% / team ~38% / community ~12%, and lists 15 Nov and 15 Dec without amounts. DefiLlama shows no 15 Dec event, only a separate 13 Dec 11:22 UTC stream of 22.08M (staking rewards 13.75M + strategic allocation 8.33M). Circulating: CMC 7.82B vs Tokenomist 6.74B / DefiLlama 6.73B.",
-   "recipients": "Routine monthly slice of insider vesting on the 15th: team only per Tokenomist, or private investors + team + community per tokenomics.com.",
+   "sourceDisagreements": "Size and recipients: Tokenomist 55.56M SEI, 100% team; tokenomics.com 111.5M split private investors 49.8% / insiders 37.9% / community 12.3% (the extra ~55.6M looks like a private-investor slice Tokenomist does not show for this date). DefiLlama lists no 15 Dec event, only 13 Dec 2026 11:22 UTC, 22.08M SEI (staking rewards 13.75M + strategic allocation 8.33M). Circulating: CMC 7.81B vs Tokenomist 6.72B / DefiLlama 6.733B. An older stored Tokenomist overview (26 Oct) showed the next unlock going to the Ecosystem Reserve.",
+   "recipients": "Routine monthly insider tranche on the 15th: team only per Tokenomist, or private investors + team + community per tokenomics.com.",
    "recipientsMix": null,
    "market": {
-    "priceUsd": 0.03293,
-    "mcapUsdM": 257.5,
-    "advUsdM": 28.22,
+    "priceUsd": 0.03095,
+    "mcapUsdM": 242.03,
+    "advUsdM": 18.54,
     "advBasis": "24h",
     "circPctOfMax": 78.1,
     "listed": null,
-    "asOf": "2026-12-04 ~04:00 UTC CoinMarketCap",
+    "asOf": "2026-12-07 20:26 UTC CoinMarketCap (stored copy)",
     "source": "https://coinmarketcap.com/currencies/sei/"
    },
    "investorEntry": null,
-   "sellerNotes": "Recipients are the Sei team (and possibly private-sale investors per tokenomics.com). No sourced evidence of their behaviour at earlier tranches was found.",
-   "sellerSources": [],
-   "gaps": "Time of day not found. Size and recipients disputed between trackers (55.56M team-only vs 111.53M mixed), so mix is null. tokenomics.com and CoinGecko pages could not be opened this pass. Listing month not confirmed by a source opened. Investor entry price not checked/found. 30-day average volume not found (24h used). Last tranche amount not confirmed. Routine tranche, not first insider unlock.",
+   "sellerNotes": "Recipients are the Sei team and possibly private-sale investors. No sourced evidence of how they handled earlier tranches; tokenomics.com shows worst moves of -15.5% within 11 days after 15 Nov 2026 and -17.7% within 13 days after 15 Oct 2026, without attributing them to the unlock.",
+   "sellerSources": [
+    "https://app.tokenomics.com/tokenomics/sei/unlocks"
+   ],
+   "gaps": "Time of day not found for 15 Dec 2026 (Bitrue gives 12:00 UTC for the 15 Oct event only). Size and recipients disputed (55.56M team vs 111.5M mixed), so mix is null; usdM/pct use the Tokenomist 55.56M (111.5M would be ~$3.45M, 1.43%). CoinGecko page failed to load, so API id 'sei-network' unconfirmed. Listing month not confirmed. Investor entry price not found. 30-day ADV not found (24h used). Last tranche token amount not stated.",
    "firstInsiderUnlock": false,
    "lastDistribution": {
     "date": "2026-11-15",
-    "amount": "not confirmed in tokens; same monthly schedule (Tokenomist 55.56M team; tokenomics.com ~111.53M)",
-    "recipients": "team (Tokenomist) or private investors + team + community (tokenomics.com)",
+    "amount": "not stated in tokens (tokenomics.com: 1.50% of mcap)",
+    "recipients": "private investors + insiders + community (tokenomics.com model)",
     "kind": "monthly"
    },
-   "amount": "55.56M SEI (Tokenomist; tokenomics.com 111.53M)",
-   "source": "https://tokenomist.ai/sei-network",
+   "amount": "55.56M SEI (Tokenomist; tokenomics.com 111.5M)",
+   "source": "https://tokenomist.ai/sei-network/tokenomics",
    "pct": 0.71,
    "pctBasis": "of circulating",
-   "note": "Size and recipients: Tokenomist 55.56M SEI, 100% team; tokenomics.com (via Bitrue) 111.53M split private investors ~50% / team ~38% / community ~12%. DefiLlama shows no 15 Dec event, only a separate 13 Dec 11:22 UTC stream of 22.08M (staking rewards 13.75M + strategic allocation 8.33M). Circulating: CMC 7.81B vs Tokenomist 6.74B / DefiLlama 6.73B.",
+   "note": "Size and recipients: Tokenomist 55.56M SEI, 100% team; tokenomics.com 111.5M split private investors 49.8% / insiders 37.9% / community 12.3% (the extra ~55.6M looks like a private-investor slice Tokenomist does not show for this date). DefiLlama lists no 15 Dec event, only 13 Dec 2026 11:22 UTC, 22.08M SEI (staking rewards 13.75M + strategic allocation 8.33M). Circulating: CMC 7.81B vs Tokenomist 6.72B / DefiLlama 6.733B. An older stored Tokenomist overview (26 Oct) showed the next unlock going to the Ecosystem Reserve.",
    "confidence": "confirmed",
    "verify": {
-    "checkedAt": "2026-12-04T04:16:18Z",
+    "checkedAt": "2026-12-08T04:14:16Z",
     "status": "partial",
-    "notes": "Tokenomist shows 15 Dec 2026, 55.56M SEI, 100% team. Bitrue says tokenomics.com's calendar lists 15 Dec but gives no amount for it; its 111.53M and 50/38/12 split are for the 15 Oct 2026 event. CMC price $0.03293, mcap $257.5M, volume $28.22M and circulating 7.82B match. Size and recipients are still disputed; the listing month is unconfirmed."
+    "notes": "Date confirmed by Tokenomist (55.56M SEI, 0.81% of released supply, ~$1.73M, to Team) and tokenomics.com (111,527,778 SEI, $3.2M, 1.5% of mcap; Private Investors 49.8 / Insiders 37.9 / Community 12.3). Size and recipients remain disputed between the two trackers, as the row says. CMC market figures (stored copy 7 Dec 20:26 UTC: $0.03095, 7.82B circ, $18.54M 24h) confirmed."
    },
    "confidenceScore": 62,
    "confidenceLabel": "Good",
@@ -17406,7 +17210,7 @@
      "label": "Date",
      "points": 25,
      "max": 35,
-     "detail": "confirmed by 2 independent sources"
+     "detail": "confirmed by 3 independent sources"
     },
     {
      "label": "Amount",
@@ -17436,12 +17240,12 @@
      "label": "Recently re-checked",
      "points": 15,
      "max": 15,
-     "detail": "independently re-checked 3 days ago"
+     "detail": "independently re-checked 0 days ago"
     }
    ],
    "impact": {
     "grade": "Low",
-    "points": -0.5,
+    "points": 0,
     "maxPoints": 10,
     "factors": [
      {
@@ -17449,7 +17253,7 @@
       "label": "Size vs. daily trading",
       "points": 0,
       "max": 3,
-      "detail": "0.06 days of trading volume (from 24h volume)",
+      "detail": "0.09 days of trading volume (from 24h volume)",
       "evidence": "thetie"
      },
      {
@@ -17475,14 +17279,6 @@
       "max": 1,
       "detail": "78.1% of max supply circulating",
       "evidence": "tokenomist"
-     },
-     {
-      "key": "linear",
-      "label": "Released gradually",
-      "points": -0.5,
-      "max": 0,
-      "detail": "linear release, not a one-day cliff",
-      "evidence": "keyrock"
      }
     ]
    }
@@ -17617,7 +17413,7 @@
      "label": "Recently re-checked",
      "points": 15,
      "max": 15,
-     "detail": "independently re-checked 0 days ago"
+     "detail": "independently re-checked 1 days ago"
     }
    ],
    "impact": {
@@ -17963,7 +17759,7 @@
      "label": "Recently re-checked",
      "points": 15,
      "max": 15,
-     "detail": "independently re-checked 1 days ago"
+     "detail": "independently re-checked 2 days ago"
     }
    ],
    "impact": {
@@ -18141,7 +17937,7 @@
      "label": "Recently re-checked",
      "points": 15,
      "max": 15,
-     "detail": "independently re-checked 0 days ago"
+     "detail": "independently re-checked 1 days ago"
     }
    ],
    "impact": {
@@ -18197,7 +17993,7 @@
    "pctCirculating": 7.54,
    "sources": [
     {
-     "label": "tokenomics.com MAGMA unlocks: next unlock 16 Dec 2026, 23,125,000 MAGMA ($5.5M, 7.5% of mcap); Community 46% / Insiders 27% / Private Investors 27%; past unlocks monthly on the 16th with 1 recipient",
+     "label": "tokenomics.com MAGMA unlocks: 16 Dec 2026, 23,125,000 MAGMA ($4.9M, 7.5% of mcap), Community 46% / Insiders 27% / Private Investors 27%",
      "url": "https://app.tokenomics.com/tokenomics/magma-finance/unlocks",
      "kind": "aggregator",
      "confirms": [
@@ -18207,7 +18003,7 @@
      ]
     },
     {
-     "label": "tokenomics.com MAGMA tokenomics: TGE 16 Dec 2025; ecosystem reserve 51% 48-month linear; contributors 15% and investors 15% 12-month cliff then 24-month linear; investor entry $0.040 ($40M FDV, $6M raised). 510M/48 + 150M/24 + 150M/24 = 23.125M",
+     "label": "tokenomics.com MAGMA tokenomics (same provider): TGE 16 Dec 2025; ecosystem 51% 48-mo linear; contributors 15% and investors 15% 12-mo cliff + 24-mo linear, 0% released; investor entry $0.040 ($40M FDV, $6M raised)",
      "url": "https://app.tokenomics.com/tokenomics/magma-finance",
      "kind": "aggregator",
      "confirms": [
@@ -18217,32 +18013,26 @@
      ]
     },
     {
-     "label": "Tokenomist MAGMA: same allocation split (ecosystem 51%, contributors 15%, investors 15%); 'no upcoming cliff unlock scheduled'",
+     "label": "DropsTab MAGMA: next event 16 Dec 2026, ~22.41M MAGMA (~$5.22M), 3 rounds; FAQ says the Dec 2026 cliff applies to Investors and Contributors",
+     "url": "https://dropstab.com/id/coins/magma-finance",
+     "kind": "aggregator",
+     "confirms": [
+      "date",
+      "amount",
+      "recipients"
+     ]
+    },
+    {
+     "label": "Tokenomist MAGMA: allocation ecosystem 51% / contributors 15% / investors 15%; 'no upcoming cliff unlock scheduled'",
      "url": "https://tokenomist.ai/magma-finance/tokenomics",
      "kind": "aggregator",
      "confirms": [
       "recipients"
      ]
-    },
-    {
-     "label": "Phemex Academy: same allocation split; token launched Dec 2025; $6M round with HashKey Capital and SNZ Holding",
-     "url": "https://phemex.com/academy/what-is-magma-magma",
-     "kind": "news",
-     "confirms": [
-      "recipients"
-     ]
-    },
-    {
-     "label": "KuCoin News (16 Dec 2025): MEXC lists MAGMA spot 16 Dec 2025, the TGE date the 12-month cliff counts from",
-     "url": "https://www.kucoin.com/news/flash/mexc-to-launch-magma-finance-magma-spot-futures-and-instant-exchange-trading-on-december-16",
-     "kind": "news",
-     "confirms": [
-      "date"
-     ]
     }
    ],
-   "sourceDisagreements": "Tokenomist says no upcoming cliff (treats post-cliff release as linear). Input lead noted DropsTab 22.41M (not re-opened). tokenomics.com labels the 46% 'Community', but the schedule shows it is the ecosystem reserve. Circulating: CMC 306.87M vs CoinGecko/Tokenomist/tokenomics.com 190M (TGE figure); CMC used. CryptoRank vesting page is garbled (shows 'CTT 283.7B', 2029) and was not used.",
-   "recipients": "Monthly ecosystem-reserve tranche (~10.6M) plus the first monthly tranches for contributors (~6.25M) and investors (~6.25M) as their 12-month cliff from the 16 Dec 2025 TGE ends. Insider part is a stream (1/24 per month), not a lump.",
+   "sourceDisagreements": "Amount: tokenomics.com 23.125M vs DropsTab ~22.41M. Tokenomist shows no upcoming cliff (treats release as linear). tokenomics.com labels the 46% 'Community' but its schedule shows it is the ecosystem reserve. Circulating: CMC 306.87M vs CoinGecko/Tokenomist/tokenomics.com/DropsTab 190M; CMC used. CryptoRank vesting page is garbled ('CTT 283.7B', 2029) and not used. USD: tokenomics.com $4.9M vs DropsTab $5.22M.",
+   "recipients": "Monthly ecosystem-reserve tranche (~10.6M) plus the first monthly slices for contributors (~6.25M) and investors (~6.25M) as their 12-month cliff from the 16 Dec 2025 TGE ends. The insider part starts a 24-month stream, not a lump.",
    "recipientsMix": {
     "team": 0.27,
     "investors": 0.27,
@@ -18253,28 +18043,29 @@
    "market": {
     "priceUsd": 0.2354,
     "mcapUsdM": 72.24,
-    "advUsdM": 4.72,
+    "advUsdM": 4.73,
     "advBasis": "24h",
     "circPctOfMax": 30.7,
     "listed": "2025-12",
-    "asOf": "2026-12-03 17:17 UTC CoinMarketCap (stored copy)",
+    "asOf": "2026-12-03 17:17 UTC CoinMarketCap (stored copy; CoinGlass price $0.2339 and DropsTab $0.2337 read 2026-12-08)",
     "source": "https://coinmarketcap.com/currencies/magma-finance/"
    },
    "investorEntry": {
     "priceUsd": 0.04,
     "round": "single investor round ($6.0M raised, $40M entry FDV)",
-    "source": "https://app.tokenomics.com/tokenomics/magma-finance"
+    "source": "https://app.tokenomics.com/tokenomics/magma-finance",
+    "implied": true
    },
-   "sellerNotes": "First release of contributor and investor tokens; tokenomics.com lists the investor entry price at $0.040, about 6x below the ~$0.235 price. These holders have never unlocked before, so there is no record of their behaviour. tokenomics.com shows worst 14-day moves after recent monthly ecosystem unlocks of -24.0% (16 Nov) and -21.7% (16 Sep).",
+   "sellerNotes": "First release of contributor and investor tokens; tokenomics.com lists the investor entry at $0.040, about 6x below the ~$0.234 price. These holders have never unlocked before, so there is no record of their behaviour. tokenomics.com shows worst 14-day moves after recent monthly ecosystem unlocks of -24.0% (16 Nov), -4.6% (16 Oct) and -21.7% (16 Sep).",
    "sellerSources": [
     "https://app.tokenomics.com/tokenomics/magma-finance",
     "https://app.tokenomics.com/tokenomics/magma-finance/unlocks"
    ],
-   "gaps": "No time of day. No primary project doc found; all vesting terms from tokenomics.com. CoinGecko page loaded but did not show the API ID; 'magma-finance' is the URL slug. 30-day volume not found. Last distribution amount inferred from schedule.",
+   "gaps": "No time of day. No primary project doc found; vesting terms and entry price from tokenomics.com alone. CMC market page is a 3 Dec stored copy (fresh CMC not served); CoinGecko shows mcap $46.1M on 190M circulating. CoinGecko API id not shown; 'magma-finance' is the slug. 30-day ADV not found. Last distribution amount inferred from schedule. CoinGlass shows a Binance MAGMAUSDT perpetual (open interest $8.77M).",
    "firstInsiderUnlock": true,
    "lastDistribution": {
     "date": "2026-11-16",
-    "amount": "not stated (tokenomics.com: 3.60% of mcap, 1 recipient); schedule implies ~10.6M MAGMA (510M ecosystem reserve / 48 months)",
+    "amount": "not stated in tokens (tokenomics.com: 3.60% of mcap, 1 recipient); schedule implies ~10.6M MAGMA (510M ecosystem reserve / 48)",
     "recipients": "ecosystem reserve",
     "kind": "monthly"
    },
@@ -18282,15 +18073,15 @@
    "source": "https://app.tokenomics.com/tokenomics/magma-finance/unlocks",
    "pct": 7.54,
    "pctBasis": "of circulating",
-   "note": "Tokenomist says no upcoming cliff (treats post-cliff release as linear). Input lead noted DropsTab 22.41M (not re-opened). tokenomics.com labels the 46% 'Community', but the schedule shows it is the ecosystem reserve. Circulating: CMC 306.87M vs CoinGecko/Tokenomist/tokenomics.com 190M (TGE figure); CMC used. CryptoRank vesting page is garbled (shows 'CTT 283.7B', 2029) and was not used.",
+   "note": "Amount: tokenomics.com 23.125M vs DropsTab ~22.41M. Tokenomist shows no upcoming cliff (treats release as linear). tokenomics.com labels the 46% 'Community' but its schedule shows it is the ecosystem reserve. Circulating: CMC 306.87M vs CoinGecko/Tokenomist/tokenomics.com/DropsTab 190M; CMC used. CryptoRank vesting page is garbled ('CTT 283.7B', 2029) and not used. USD: tokenomics.com $4.9M vs DropsTab $5.22M.",
    "confidence": "confirmed",
    "verify": {
-    "checkedAt": "2026-12-06T04:14:59Z",
+    "checkedAt": "2026-12-08T04:14:16Z",
     "status": "partial",
-    "notes": "tokenomics.com confirms 16 Dec 2026, 23.1M MAGMA ($5.5M, 7.5% of mcap), the 46/27/27 split, the TGE (16 Dec 2025) and the 12-month cliff + 24-month terms, so the arithmetic holds. No independent source gives the date or amount (Tokenomist shows no upcoming cliff; CryptoRank shows $6M raised but no round price), so the $0.040 entry price rests on tokenomics.com alone and equals $40M FDV / 1B supply. CMC market data and the -24.0% / -21.7% moves confirmed."
+    "notes": "tokenomics.com confirms 16 Dec, 23.1M MAGMA, $4.9M, 7.5% of mcap, Community 46 / Insiders 27 / Private Investors 27, TGE 16 Dec 2025, contributors and investors 15% each with 12-month cliff + 24-month linear. DropsTab confirms the date (22.41M; its FAQ says the investor/contributor cliff ends 16 Dec 2026 then 6M a month, inconsistent with its own events list). Investor entry $0.040 equals tokenomics.com's $40M entry FDV / 1B supply, so it is worked out from a valuation: marked implied. DropsTab and tokenomics.com circulating is 190M (pct would be ~12.2%) vs CMC 306.87M used in the row."
    },
-   "confidenceScore": 50,
-   "confidenceLabel": "Low",
+   "confidenceScore": 62,
+   "confidenceLabel": "Good",
    "confidenceParts": [
     {
      "label": "Date",
@@ -18300,9 +18091,9 @@
     },
     {
      "label": "Amount",
-     "points": 10,
+     "points": 22,
      "max": 30,
-     "detail": "one source only"
+     "detail": "confirmed by 2 independent sources"
     },
     {
      "label": "Sources disagree",
@@ -18326,12 +18117,12 @@
      "label": "Recently re-checked",
      "points": 15,
      "max": 15,
-     "detail": "independently re-checked 1 days ago"
+     "detail": "independently re-checked 0 days ago"
     }
    ],
    "impact": {
     "grade": "Very high",
-    "points": 5.08,
+    "points": 4.58,
     "maxPoints": 10,
     "factors": [
      {
@@ -18377,9 +18168,9 @@
      {
       "key": "profit",
       "label": "Investors' paper profit",
-      "points": 1,
+      "points": 0.5,
       "max": 1,
-      "detail": "price is 5.9x what investors paid",
+      "detail": "price is 5.9x what investors paid (worked out from a reported valuation, so counted at half weight)",
       "evidence": "reasoning"
      }
     ]
@@ -18697,7 +18488,7 @@
      "label": "Recently re-checked",
      "points": 15,
      "max": 15,
-     "detail": "independently re-checked 1 days ago"
+     "detail": "independently re-checked 2 days ago"
     }
    ],
    "impact": {
@@ -18868,7 +18659,7 @@
      "label": "Recently re-checked",
      "points": 15,
      "max": 15,
-     "detail": "independently re-checked 0 days ago"
+     "detail": "independently re-checked 1 days ago"
     }
    ],
    "impact": {
@@ -19074,7 +18865,7 @@
      "label": "Recently re-checked",
      "points": 15,
      "max": 15,
-     "detail": "independently re-checked 0 days ago"
+     "detail": "independently re-checked 1 days ago"
     }
    ],
    "impact": {
@@ -19450,7 +19241,7 @@
      "label": "Recently re-checked",
      "points": 15,
      "max": 15,
-     "detail": "independently re-checked 1 days ago"
+     "detail": "independently re-checked 2 days ago"
     }
    ],
    "impact": {
@@ -19630,7 +19421,7 @@
      "label": "Recently re-checked",
      "points": 15,
      "max": 15,
-     "detail": "independently re-checked 0 days ago"
+     "detail": "independently re-checked 1 days ago"
     }
    ],
    "impact": {
@@ -19814,7 +19605,7 @@
      "label": "Recently re-checked",
      "points": 15,
      "max": 15,
-     "detail": "independently re-checked 0 days ago"
+     "detail": "independently re-checked 1 days ago"
     }
    ],
    "impact": {
@@ -19990,7 +19781,7 @@
      "label": "Recently re-checked",
      "points": 15,
      "max": 15,
-     "detail": "independently re-checked 0 days ago"
+     "detail": "independently re-checked 1 days ago"
     }
    ],
    "impact": {
@@ -20160,7 +19951,7 @@
      "label": "Recently re-checked",
      "points": 15,
      "max": 15,
-     "detail": "independently re-checked 0 days ago"
+     "detail": "independently re-checked 1 days ago"
     }
    ],
    "impact": {
@@ -20376,7 +20167,7 @@
      "label": "Recently re-checked",
      "points": 15,
      "max": 15,
-     "detail": "independently re-checked 0 days ago"
+     "detail": "independently re-checked 1 days ago"
     }
    ],
    "impact": {
@@ -20749,7 +20540,7 @@
      "label": "Recently re-checked",
      "points": 15,
      "max": 15,
-     "detail": "independently re-checked 1 days ago"
+     "detail": "independently re-checked 2 days ago"
     }
    ],
    "impact": {
@@ -21117,7 +20908,7 @@
      "label": "Recently re-checked",
      "points": 15,
      "max": 15,
-     "detail": "independently re-checked 1 days ago"
+     "detail": "independently re-checked 2 days ago"
     }
    ],
    "impact": {
@@ -21300,7 +21091,7 @@
      "label": "Recently re-checked",
      "points": 15,
      "max": 15,
-     "detail": "independently re-checked 1 days ago"
+     "detail": "independently re-checked 2 days ago"
     }
    ],
    "impact": {
@@ -21481,7 +21272,7 @@
      "label": "Recently re-checked",
      "points": 15,
      "max": 15,
-     "detail": "independently re-checked 0 days ago"
+     "detail": "independently re-checked 1 days ago"
     }
    ],
    "impact": {
@@ -21670,7 +21461,7 @@
      "label": "Recently re-checked",
      "points": 15,
      "max": 15,
-     "detail": "independently re-checked 0 days ago"
+     "detail": "independently re-checked 1 days ago"
     }
    ],
    "impact": {
@@ -22108,7 +21899,17 @@
    "pctCirculating": 7.26,
    "sources": [
     {
-     "label": "tokenomics.com Pharos tokenomics: TGE 28 Apr 2026; foundation 16% (16% at TGE, 36-mo linear), ecosystem 15% (6% TGE, 48-mo), node & liquidity 14% (28% TGE, 60-mo), Labs Co treasury 9% (60-mo), investors/team 20% each 12-mo cliff + 36-mo linear; next unlock in 23 days for the linear pools, 144 days for team/investors; investor round $0.26",
+     "label": "tokenomics.com Pharos unlocks: 28 Dec 2026, 9,850,833 PROS ($5.4M, 6.4% of mcap), Foundation 53.1% / Community 46.9%; monthly on the 28th since May 2026",
+     "url": "https://app.tokenomics.com/tokenomics/pharos/unlocks",
+     "kind": "aggregator",
+     "confirms": [
+      "date",
+      "amount",
+      "recipients"
+     ]
+    },
+    {
+     "label": "tokenomics.com Pharos tokenomics (same provider): TGE 28 Apr 2026; foundation 16% / ecosystem 15% / node & liquidity 14% / Labs Co 9% vest linearly, next unlock in 23 days; team and investors 12-mo cliff + 36-mo linear, next in 144 days",
      "url": "https://app.tokenomics.com/tokenomics/pharos",
      "kind": "aggregator",
      "confirms": [
@@ -22117,30 +21918,30 @@
      ]
     },
     {
-     "label": "Coinlive (21 Apr 2026): team and private sale 12-month lock + 36-month linear; some incentive/treasury pools 48-60 months",
-     "url": "https://www.coinlive.com/news-flash/1093639",
+     "label": "KuCoin News (21 Apr 2026): team and private sale 12-month lock-up then 36-month linear; some incentive/treasury pools 48-60 months",
+     "url": "https://www.kucoin.com/news/flash/pharos-launches-pros-token-model-with-1-billion-initial-supply-and-6-month-zero-inflation",
      "kind": "news",
      "confirms": [
       "recipients"
      ]
     },
     {
-     "label": "Odaily (21 Apr 2026): same vesting terms, citing the Pharos blog",
-     "url": "https://www.odaily.news/en/newsflash/477644",
-     "kind": "news",
+     "label": "Tokenomist Pharos: 'no upcoming cliff unlock scheduled'; allocations incl. Team 20%, Investors 20%",
+     "url": "https://tokenomist.ai/pharos-network",
+     "kind": "aggregator",
      "confirms": [
       "recipients"
      ]
     }
    ],
-   "sourceDisagreements": "The tokenomics.com unlocks page (input lead: 28 Dec, 9,850,833 PROS) could not be re-opened this pass; the amount equals schedule arithmetic from the tokenomics page (160M x 0.84/36 + 150M x 0.94/48 + 140M x 0.72/60 + 90M/60 = 9.851M). Coinlive and Odaily are the same press item. Price: CMC $0.5707 (undated) vs CoinGecko spot ~$0.50-0.61 (two pages, undated) vs CoinDesk $0.58 (6 Dec, mcap computed on total supply). CMC/CoinGecko circulating stays 135.6M, so monthly pool releases may not enter circulation.",
+   "sourceDisagreements": "Only tokenomics.com gives the date and amount; Tokenomist shows no cliff, DefiLlama and Coinlaunch failed to load. Price: CMC $0.5707 (7 Dec ~04:00 UTC) vs CoinGecko ~$0.61 (undated) vs CoinDesk $0.589 (7 Dec 11 PM ET; its $589M mcap is on total supply). CMC/CoinGecko circulating stays 135.6M, so monthly pool releases may not enter circulation; Tokenomist says ~207.7M unlocked.",
    "recipients": "Monthly linear slices of the foundation treasury (~3.73M), ecosystem (~2.94M), node & liquidity incentives (~1.68M) and Labs Co treasury (~1.5M). Team and investors stay locked until ~28 Apr 2027.",
    "recipientsMix": {
     "team": 0,
     "investors": 0,
-    "community": 0.171,
-    "ecosystem": 0.677,
-    "other": 0.152
+    "community": 0.469,
+    "ecosystem": 0.531,
+    "other": 0
    },
    "market": {
     "priceUsd": 0.5707,
@@ -22149,33 +21950,33 @@
     "advBasis": "24h",
     "circPctOfMax": 13.56,
     "listed": "2026-04",
-    "asOf": "2026-12-07 CoinMarketCap (no timestamp; circ 135.6M of 1B total, max unlimited)",
+    "asOf": "2026-12-07 ~04:02 UTC CoinMarketCap (stored copy; circ 135.6M of 1B total, max unlimited)",
     "source": "https://coinmarketcap.com/currencies/pharos/"
    },
    "investorEntry": null,
-   "sellerNotes": "Foundation, ecosystem, incentive and Labs Co treasury pools receive monthly slices; no team or investor tokens. No sourced evidence of how these pools handled earlier monthly releases.",
+   "sellerNotes": "Foundation, ecosystem, incentive and Labs Co treasury pools receive monthly slices; no team or investor tokens. No sourced evidence of how these pools handled earlier releases; tokenomics.com shows worst 14-day moves after the last monthly unlocks of -24.2% (28 Nov) and -20.4% (28 Oct), without attributing them to the unlock.",
    "sellerSources": [
     "https://app.tokenomics.com/tokenomics/pharos/unlocks",
     "https://app.tokenomics.com/tokenomics/pharos"
    ],
-   "gaps": "Date is the monthly 28th pattern implied by tokenomics.com ('23 days', TGE 28 Apr); the unlocks page and DefiLlama could not be opened. Mix re-bucketed from tokenomics.com's 53.1% foundation / 46.9% community: Labs Co treasury put in 'other', ecosystem pool in 'ecosystem'. Investor round $0.26 exists but investors are not in this tranche. Time unknown. 30-day ADV not found; 24h used. CoinGecko shows PROS at both /coins/pharos and /coins/pharos.xyz with no API id, so 'pharos' is unconfirmed. Released tokens may not enter circulation.",
+   "gaps": "No second independent tracker confirms date or amount (DefiLlama and Coinlaunch failed to load; Tokenomist shows no cliff). Time unknown. Mix re-bucketed from schedule: Labs Co treasury in 'other', foundation treasury + ecosystem in 'ecosystem', node & liquidity incentives in 'community'. Investor round $0.26 exists (tokenomics.com) but investors are not in this tranche. 30-day ADV not found; 24h used. CoinGecko shows no API id; 'pharos' unconfirmed. Released tokens may not enter circulation. Coinlive/Odaily not re-opened this run.",
    "firstInsiderUnlock": false,
    "lastDistribution": {
     "date": "2026-11-28",
-    "amount": "~9.85M PROS by schedule arithmetic (not stated in tokens by an opened source)",
+    "amount": "not stated in tokens (tokenomics.com: 6.90% of mcap); ~9.85M PROS by schedule arithmetic",
     "recipients": "foundation treasury, ecosystem, node & liquidity incentives, Labs Co treasury",
     "kind": "monthly"
    },
    "amount": "9.85M PROS",
-   "source": "https://app.tokenomics.com/tokenomics/pharos",
+   "source": "https://app.tokenomics.com/tokenomics/pharos/unlocks",
    "pct": 7.26,
    "pctBasis": "of circulating",
-   "note": "The tokenomics.com unlocks page (input lead: 28 Dec, 9,850,833 PROS) could not be re-opened this pass; the amount equals schedule arithmetic from the tokenomics page (160M x 0.84/36 + 150M x 0.94/48 + 140M x 0.72/60 + 90M/60 = 9.851M). Coinlive and Odaily are the same press item. Price: CMC $0.5707 (undated) vs CoinGecko spot ~$0.50-0.61 (two pages, undated) vs CoinDesk $0.58 (6 Dec, mcap computed on total supply). CMC/CoinGecko circulating stays 135.6M, so monthly pool releases may not enter circulation.",
+   "note": "Only tokenomics.com gives the date and amount; Tokenomist shows no cliff, DefiLlama and Coinlaunch failed to load. Price: CMC $0.5707 (7 Dec ~04:00 UTC) vs CoinGecko ~$0.61 (undated) vs CoinDesk $0.589 (7 Dec 11 PM ET; its $589M mcap is on total supply). CMC/CoinGecko circulating stays 135.6M, so monthly pool releases may not enter circulation; Tokenomist says ~207.7M unlocked.",
    "confidence": "confirmed",
    "verify": {
-    "checkedAt": "2026-12-07T04:14:46Z",
+    "checkedAt": "2026-12-08T04:14:16Z",
     "status": "partial",
-    "notes": "The tokenomics.com unlocks page now opens and confirms 28 Dec 2026, 9,850,833 PROS, Foundation 53.1% / Community 46.9%, matching the schedule arithmetic; the cliffs (team/private 12 months + 36 linear) match KuCoin/Odaily. No second independent tracker gives the date or amount (Tokenomist only says no cliff is scheduled, DefiLlama failed), and CMC circulating stays at 135.6M, so releases may not reach the market. The seller note's facts come from tokenomics.com, which was missing from sellerSources."
+    "notes": "Only tokenomics.com gives the date and amount (9,850,833 PROS, $5.4M, 6.4% of mcap, monthly on the 28th since May); Tokenomist says 'no upcoming cliff unlock scheduled' (linear) and CMC circulating stays at 135.6M although Tokenomist counts ~207.7M unlocked, so monthly pool releases may not reach the market. tokenomics.com states the split as Foundation 53.1% / Community 46.9%; the row's community/ecosystem/other mix was the researcher's own arithmetic, not a stated split, so replaced with the source's split (foundation mapped to ecosystem, as on the PIEVERSE row). CMC market figures confirmed."
    },
    "confidenceScore": 37,
    "confidenceLabel": "Unverified",
@@ -22188,9 +21989,15 @@
     },
     {
      "label": "Amount",
-     "points": 0,
+     "points": 10,
      "max": 30,
-     "detail": "not confirmed"
+     "detail": "one source only"
+    },
+    {
+     "label": "Sources disagree",
+     "points": -10,
+     "max": 0,
+     "detail": "details below"
     },
     {
      "label": "Who receives it",
@@ -22212,8 +22019,8 @@
     }
    ],
    "impact": {
-    "grade": "High",
-    "points": 4.41,
+    "grade": "Very high",
+    "points": 4.7,
     "maxPoints": 10,
     "factors": [
      {
@@ -22235,9 +22042,9 @@
      {
       "key": "recipients",
       "label": "Who receives it",
-      "points": -0.09,
+      "points": 0.2,
       "max": 2,
-      "detail": "ecosystem 68%, community 17%, other 15%",
+      "detail": "ecosystem 53%, community 47%",
       "evidence": "keyrock"
      },
      {
@@ -22583,7 +22390,7 @@
      "label": "Recently re-checked",
      "points": 15,
      "max": 15,
-     "detail": "independently re-checked 1 days ago"
+     "detail": "independently re-checked 2 days ago"
     }
    ],
    "impact": {
@@ -22946,7 +22753,7 @@
      "label": "Recently re-checked",
      "points": 15,
      "max": 15,
-     "detail": "independently re-checked 0 days ago"
+     "detail": "independently re-checked 1 days ago"
     }
    ],
    "impact": {
@@ -23128,7 +22935,7 @@
      "label": "Recently re-checked",
      "points": 15,
      "max": 15,
-     "detail": "independently re-checked 0 days ago"
+     "detail": "independently re-checked 1 days ago"
     }
    ],
    "impact": {
@@ -24029,8 +23836,8 @@
    "source": "https://defillama.com/chain/bitcoin"
   }
  ],
- "checkedAt": "2026-12-07T04:14:46Z",
- "scoredAt": "2026-12-08T00:05:55Z",
+ "checkedAt": "2026-12-08T04:14:16Z",
+ "scoredAt": "2026-12-08T04:15:27Z",
  "scoring": {
   "version": 1,
   "evidence": {
