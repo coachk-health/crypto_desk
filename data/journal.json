@@ -3,6 +3,18 @@
   "entries": [
     {
       "date": "2026-12-08",
+      "title": "14:52 desk update: bitcoin holds near $47,500 as the Fed meeting starts; US bitcoin funds take in $214M on Monday",
+      "did": "Refreshed news, market snapshot and calendar; independent verifier checked 69 claims over 3 rounds (7 removed or reworded, 2 briefs re-sourced). Unlock loop skipped (checked 4h earlier); score.py re-run.",
+      "found": "Spot bitcoin funds took in a net $214M on Monday 7 Dec (FBTC +$340.4M, IBIT -$119.6M) after a $1.8B outflow week. CPI consensus differs: Newsquawk 0.0% headline / 0.2% core a month, Dow Jones -0.1% / 0.3%. Broadcom and Adobe EPS estimates now $3.83 / $6.33. The 11:59pm time for the 11 Dec funding deadline could not be confirmed.",
+      "decided": "Replaced the weekly-outflow story with the Monday inflow story; dropped the Ethereum Foundation brief (source unreachable this run) and the unconfirmed weekend-low comparison; added STRK and SEI (15 Dec) to the unlock calendar row; added Gemini, Binance/FSRA, Nvidia filing and MSTFinance briefs.",
+      "files": [
+        "data/news.json",
+        "data/unlocks.json",
+        "data/journal.json"
+      ]
+    },
+    {
+      "date": "2026-12-08",
       "title": "10:52 desk update: bitcoin's bounce stalls near $47,000 before the Fed; unlock re-check of 14 rows, LINEA removed",
       "did": "Refreshed news, market snapshot and calendar; independent verifier checked 75 claims over 2 rounds (8 removed or reworded, 1 corrected). Ran the daily unlock loop: researched 14 shortable unlocks in the next 30 days plus 3 new candidates, independent re-check of 16 rows; skipped 5 can't-short rows (WPAY, ADI, RAIN, YZY, KNTQ).",
       "found": "Re-check judged LINEA 10 Dec a tracker model (only tokenomics.com, sizes from 381M to 1.08B, no on-chain transfer) and HBAR 31 Dec a quarterly forecast (actual 2026 releases far smaller). M (MemeCore) 12 Dec date is contradicted by a series that puts December's tranche earlier; kept with its contradicted flag. Fed is expected to raise to 4.00-4.25% Wednesday (Reuters poll, 93 of 93). RBA held at 4.85%.",
