@@ -972,10 +972,10 @@
    },
    "worstAgainst": 2.17,
    "mark": {
-    "date": "2026-12-06",
-    "price": 0.0303726,
-    "pnl": 15.7,
-    "r": 1.24
+    "date": "2026-12-07",
+    "price": 0.03027242,
+    "pnl": 15.95,
+    "r": 1.26
    }
   },
   {
@@ -1170,8 +1170,33 @@
     "first"
    ],
    "setup": "B",
-   "history": [],
-   "status": "watching"
+   "history": [
+    {
+     "at": "2026-12-08T03:03:55+00:00",
+     "event": "check day: skipped (unlock data not confirmed (confidence 50))"
+    }
+   ],
+   "decision": {
+    "confidence": 50,
+    "pctCirculating": 7.54,
+    "investorsShare": 0.27,
+    "firstInsiderUnlock": true,
+    "usdM": 5.44,
+    "amount": "23.125M MAGMA",
+    "frozenAt": "2026-12-08T03:03:55+00:00"
+   },
+   "plan": {
+    "stop": 12,
+    "target": 35,
+    "cover": 14,
+    "zone": 1.0,
+    "rr": 2.92,
+    "riskPct": 12.66,
+    "pumpPct": 30.0,
+    "fromSignals": "2026-12-07T11:19:53Z"
+   },
+   "status": "skipped",
+   "skipReason": "unlock data not confirmed (confidence 50)"
   },
   {
    "id": "ERA-2026-12-17",
@@ -1286,7 +1311,7 @@
    "status": "watching"
   }
  ],
- "updatedAt": "2026-12-07T10:00:04Z",
+ "updatedAt": "2026-12-08T03:03:55Z",
  "summary": {
   "closed": 4,
   "won": 2,
@@ -1294,8 +1319,8 @@
   "rTotal": 2.32,
   "totalUsd": 232,
   "open": 1,
-  "skipped": 7,
-  "watching": 8,
+  "skipped": 8,
+  "watching": 7,
   "byTag": {
    "strong": {
     "closed": 2,

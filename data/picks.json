@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T10:02:20Z",
+ "generatedAt": "2026-12-08T03:05:41Z",
  "rules": {
   "version": "v5",
   "frozenOn": "2026-11-25",
@@ -95,33 +95,21 @@
    "venueNotes": [],
    "venue": "binance",
    "symbol": "MONUSDT",
-   "pump": -30.7,
-   "pumpTo": "2026-11-17",
    "call": "TAKE",
    "why": "passes every rule",
    "entry": 0.01501,
    "stop": 0.0168112,
    "target": 0.0097565,
+   "pump": -30.7,
+   "pumpTo": "2026-11-17",
    "lateCall": true,
    "practice": {
-    "entries": {
-     "-14": 0.0166,
-     "-7": 0.01501,
-     "-3": 0.01313
-    },
+    "entries": {},
     "exits": {
-     "1": 0.01104,
-     "3": 0.01018,
      "7": 0.00861
     },
     "lastClose": 0.00742,
-    "asOf": "2026-12-06",
-    "shadowPartial": {
-     "status": "closed",
-     "pct": 34.4,
-     "why": "target + trailing stop",
-     "day": 1
-    }
+    "asOf": "2026-12-06"
    }
   },
   {
@@ -145,24 +133,12 @@
    "pumpTo": "2026-11-18",
    "lateCall": true,
    "practice": {
-    "entries": {
-     "-14": 0.017,
-     "-7": 0.01481,
-     "-3": 0.01891
-    },
+    "entries": {},
     "exits": {
-     "1": 0.01588,
-     "3": 0.01451,
      "7": 0.01422
     },
     "lastClose": 0.01206,
-    "asOf": "2026-12-06",
-    "shadowPartial": {
-     "status": "closed",
-     "pct": -12.6,
-     "why": "stopped",
-     "day": -7
-    }
+    "asOf": "2026-12-06"
    }
   },
   {
@@ -189,8 +165,6 @@
    "venueNotes": [],
    "venue": "binance",
    "symbol": "HUMAUSDT",
-   "pump": -67.4,
-   "pumpTo": "2026-11-18",
    "oiChange": 29.7,
    "oiTo": "2026-11-18",
    "call": "TAKE",
@@ -198,26 +172,16 @@
    "entry": 0.008463,
    "stop": 0.00947856,
    "target": 0.00550095,
+   "pump": -67.4,
+   "pumpTo": "2026-11-18",
    "lateCall": false,
    "practice": {
-    "entries": {
-     "-14": 0.008021,
-     "-7": 0.008463,
-     "-3": 0.00836
-    },
+    "entries": {},
     "exits": {
-     "1": 0.006914,
-     "3": 0.006277,
      "7": 0.005912
     },
     "lastClose": 0.005175,
-    "asOf": "2026-12-06",
-    "shadowPartial": {
-     "status": "closed",
-     "pct": -12.6,
-     "why": "stopped",
-     "day": -7
-    }
+    "asOf": "2026-12-06"
    }
   },
   {
@@ -244,32 +208,22 @@
    "venueNotes": [],
    "venue": "binance",
    "symbol": "GRVTUSDT",
-   "pump": -33.1,
-   "pumpTo": "2026-11-23",
    "call": "TAKE",
    "why": "passes every rule",
    "entry": 0.1459,
    "stop": 0.163408,
    "target": 0.094835,
+   "pump": -33.1,
+   "pumpTo": "2026-11-23",
    "lateCall": true,
    "practice": {
-    "entries": {
-     "-14": 0.1727,
-     "-7": 0.1459,
-     "-3": 0.1278
-    },
+    "entries": {},
     "exits": {
      "1": 0.1078,
      "3": 0.1045
     },
     "lastClose": 0.0987,
-    "asOf": "2026-12-06",
-    "shadowPartial": {
-     "status": "closed",
-     "pct": 34.8,
-     "why": "target + trailing stop",
-     "day": 0
-    }
+    "asOf": "2026-12-06"
    }
   },
   {
@@ -296,17 +250,16 @@
    "venueNotes": [],
    "venue": "binance",
    "symbol": "WETUSDT",
-   "pump": -23.9,
-   "pumpTo": "2026-12-02",
    "call": "TAKE",
    "why": "passes every rule",
    "entry": 0.0365,
    "stop": 0.04088,
    "target": 0.023725,
+   "pump": -23.9,
+   "pumpTo": "2026-12-02",
    "lateCall": true,
    "practice": {
     "entries": {
-     "-14": 0.03669,
      "-7": 0.0365,
      "-3": 0.02811
     },
@@ -344,13 +297,13 @@
    "venueNotes": [],
    "venue": "binance",
    "symbol": "USUSDT",
-   "pump": -25.9,
-   "pumpTo": "2026-12-03",
    "call": "TAKE",
    "why": "passes every rule",
    "entry": 0.003186,
    "stop": 0.00356832,
    "target": 0.0020709,
+   "pump": -25.9,
+   "pumpTo": "2026-12-03",
    "lateCall": false,
    "practice": null
   },
@@ -417,8 +370,8 @@
    "venue": "okx",
    "tradeLink": "https://www.okx.com/trade-swap/lit-usdt-swap",
    "symbol": "LIT-USDT-SWAP",
-   "pump": -15.5,
-   "pumpTo": "2026-12-06",
+   "pump": -16.8,
+   "pumpTo": "2026-12-07",
    "oiChange": null,
    "oiTo": null,
    "call": "WATCH",
@@ -440,12 +393,12 @@
    "where": [],
    "alsoListed": [],
    "venueNotes": [
-    "Bitget: different asset: price 351.6 vs ~6.96 (CoinGecko's price)",
-    "Gate: different asset: price 350.7 vs ~6.96 (CoinGecko's price)",
-    "Bybit: different asset: price 343.9 vs ~6.96 (CoinGecko's price)"
+    "Bitget: different asset: price 339 vs ~7.04 (CoinGecko's price)",
+    "Gate: different asset: price 339.7 vs ~7.04 (CoinGecko's price)",
+    "Bybit: different asset: price 342.3 vs ~7.04 (CoinGecko's price)"
    ],
    "venueCheck": {
-    "at": "2026-12-07 10:02 UTC",
+    "at": "2026-12-08 03:05 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -485,12 +438,12 @@
    "venueNotes": [],
    "venue": "binance",
    "symbol": "CYSUSDT",
-   "pump": -43.5,
-   "pumpTo": "2026-12-03",
    "oiChange": 0.5,
    "oiTo": "2026-12-03",
    "call": "SKIP",
    "why": "open interest +0% (needs to fall 10%+)",
+   "pump": -43.5,
+   "pumpTo": "2026-12-03",
    "lateCall": false,
    "practice": null
   },
@@ -510,7 +463,7 @@
    "alsoListed": [],
    "venueNotes": [],
    "venueCheck": {
-    "at": "2026-12-07 10:02 UTC",
+    "at": "2026-12-08 03:05 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -523,7 +476,7 @@
     "unreachable": []
    },
    "call": "SKIP",
-   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-07 10:02 UTC; MEXC is never used)",
+   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-08 03:05 UTC; MEXC is never used)",
    "practice": null
   }
  ],
@@ -992,7 +945,6 @@
    },
    "practice": {
     "entries": {
-     "-14": 0.03669,
      "-7": 0.0365,
      "-3": 0.02811
     },
