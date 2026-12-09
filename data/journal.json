@@ -2,6 +2,18 @@
  "about": "Running record of what we have done on the desk: every change, test and decision, newest first. Entries are only ever added, never edited or removed. Add one entry per working session (see CLAUDE.md).",
  "entries": [
   {
+   "date": "2026-12-10",
+   "title": "02:52 desk update: Fed raises to 4.00-4.25% and signals more in 2027",
+   "did": "Four-hourly news refresh (3 stories, 3 briefs, 12-row calendar) checked by independent verifiers in 2 rounds (74 claims, 10 removed, 1 corrected). Unlock loop skipped (checked 04:06 UTC 9 Dec, under 24h); scores refreshed with score.py.",
+   "found": "Fed raised a quarter point to 4.00-4.25%, 12-0; median 2027 rate forecast 4.6% (from 4.1%). Bitcoin peaked at $51,081 before the decision and touched $49,589 after (Bitcoin Magazine). House passed the stopgap to 19 March 2027 by 344-74; Senate has not acted. GameStop sold its 3,858 BTC; Binance patched a trade-exposing notification flaw. Fear & Greed indexes disagree: 6 (Alternative.me via Datawallet) vs 37 (AltIndex).",
+   "decided": "Rewrote the quantum story from the CoinDesk Indices column because The Block pages could not be re-opened. Dropped five carried-over briefs (SEC broker rules, EU/KuCoin, Tether/Ethena, Broadridge, Bank of Canada) whose pages could not be re-opened. Corrected 4 Dec ETF outflow to Friday. Fed decision moved from calendar to lead story; added SNB and Waller/Cook rows. Next run should add Broadcom/Adobe results and Wednesday ETF flows.",
+   "files": [
+    "data/news.json",
+    "data/unlocks.json",
+    "data/journal.json"
+   ]
+  },
+  {
    "date": "2026-12-09",
    "title": "22:52 desk update: bitcoin back above $50,000 hours before the Fed",
    "did": "Four-hourly news refresh (3 stories, 8 briefs, 12-row calendar) checked by independent verifiers in 3 rounds (74 claims, 6 removed, 2 reworded). Unlock loop skipped (checked 04:06 UTC today); scores refreshed with score.py.",
