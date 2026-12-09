@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T00:14:13Z",
+ "generatedAt": "2026-12-09T13:01:45Z",
  "rules": {
   "version": "v5",
   "frozenOn": "2026-11-25",
@@ -106,10 +106,11 @@
    "practice": {
     "entries": {},
     "exits": {
-     "7": 0.00861
+     "7": 0.00861,
+     "14": 0.00755
     },
-    "lastClose": 0.00777,
-    "asOf": "2026-12-07"
+    "lastClose": 0.00755,
+    "asOf": "2026-12-08"
    }
   },
   {
@@ -137,8 +138,8 @@
     "exits": {
      "7": 0.01422
     },
-    "lastClose": 0.01172,
-    "asOf": "2026-12-07"
+    "lastClose": 0.01246,
+    "asOf": "2026-12-08"
    }
   },
   {
@@ -180,8 +181,8 @@
     "exits": {
      "7": 0.005912
     },
-    "lastClose": 0.005314,
-    "asOf": "2026-12-07"
+    "lastClose": 0.005188,
+    "asOf": "2026-12-08"
    }
   },
   {
@@ -223,8 +224,8 @@
      "3": 0.1045,
      "7": 0.1188
     },
-    "lastClose": 0.1188,
-    "asOf": "2026-12-07"
+    "lastClose": 0.1247,
+    "asOf": "2026-12-08"
    }
   },
   {
@@ -236,7 +237,7 @@
    "pctCirculating": 46.19,
    "firstInsider": true,
    "setup": "Big unlock",
-   "recipients": "End of the 12-month cliff for investors (~682.65M) and core contributors (550M), shown by trackers as a catch-up lump, plus ~50M community & ecosystem and (tokenomics.com only) ~42.9M foundation.",
+   "recipients": "End of the 12-month cliff for investors and core contributors (first insider tokens), plus community & ecosystem and foundation streams.",
    "confidence": "confirmed",
    "source": "https://app.tokenomics.com/tokenomics/talus-network/unlocks",
    "where": [
@@ -308,12 +309,12 @@
    "where": [],
    "alsoListed": [],
    "venueNotes": [
-    "Bitget: different asset: price 338.1 vs ~6.99 (CoinGecko's price)",
-    "Gate: different asset: price 337.6 vs ~6.99 (CoinGecko's price)",
-    "Bybit: different asset: price 335.8 vs ~6.99 (CoinGecko's price)"
+    "Bitget: different asset: price 336 vs ~7.11 (CoinGecko's price)",
+    "Gate: different asset: price 337.6 vs ~7.11 (CoinGecko's price)",
+    "Bybit: different asset: price 332.4 vs ~7.11 (CoinGecko's price)"
    ],
    "venueCheck": {
-    "at": "2026-12-09 00:14 UTC",
+    "at": "2026-12-09 13:01 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -339,7 +340,7 @@
    "pctCirculating": 18.49,
    "firstInsider": true,
    "setup": "First insider unlock",
-   "recipients": "Per tokenomics.com: private investors 66.2%, insiders 11.3%, community 11.3%, foundation 11.2%. The prior month's event had a single recipient, so this appears to be the first tranche that includes investors and insiders (end of their cliff, one year after the Dec 2025 TGE).",
+   "recipients": "Per tokenomics.com: private investors 66.2%, insiders 11.3%, community 11.3%, foundation 11.2%. Earlier monthly events (May-Nov 2026) had a single recipient, so this is the first tranche that includes investors and insiders, one year after the Dec 2025 TGE.",
    "confidence": "confirmed",
    "source": "https://app.tokenomics.com/tokenomics/cysic/unlocks",
    "where": [
@@ -368,7 +369,7 @@
    "unlockDate": "2026-12-16",
    "entryDate": "2026-12-09",
    "coverDate": "2026-12-30",
-   "pctCirculating": 7.54,
+   "pctCirculating": 12.17,
    "firstInsider": true,
    "setup": "First insider unlock",
    "recipients": "Monthly ecosystem-reserve tranche (~10.6M) plus the first monthly slices for contributors (~6.25M) and investors (~6.25M) as their 12-month cliff from the 16 Dec 2025 TGE ends. The insider part starts a 24-month stream, not a lump.",
@@ -391,13 +392,14 @@
    "oiTo": "2026-12-07",
    "call": "SKIP",
    "why": "open interest +7% (needs to fall 10%+)",
+   "lateCall": false,
    "practice": {
     "entries": {
      "-14": 0.2524
     },
     "exits": {},
-    "lastClose": 0.23042,
-    "asOf": "2026-12-07"
+    "lastClose": 0.23148,
+    "asOf": "2026-12-08"
    }
   },
   {
@@ -416,7 +418,7 @@
    "alsoListed": [],
    "venueNotes": [],
    "venueCheck": {
-    "at": "2026-12-09 00:14 UTC",
+    "at": "2026-12-09 13:01 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -429,7 +431,7 @@
     "unreachable": []
    },
    "call": "SKIP",
-   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-09 00:14 UTC; MEXC is never used)",
+   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-09 13:01 UTC; MEXC is never used)",
    "practice": null
   }
  ],
@@ -892,9 +894,9 @@
    "lateCall": true,
    "result": {
     "status": "open",
-    "lastClose": 0.0303,
-    "openPct": 17.0,
-    "asOf": "2026-12-07"
+    "lastClose": 0.03054,
+    "openPct": 16.3,
+    "asOf": "2026-12-08"
    },
    "practice": {
     "entries": {
@@ -902,13 +904,13 @@
      "-3": 0.02811
     },
     "exits": {},
-    "lastClose": 0.0303,
-    "asOf": "2026-12-07",
+    "lastClose": 0.03054,
+    "asOf": "2026-12-08",
     "shadowPartial": {
      "status": "open",
-     "pct": 17.0,
+     "pct": 16.3,
      "why": "no target yet",
-     "day": -2
+     "day": -1
     }
    }
   },
@@ -1024,8 +1026,8 @@
      "-14": 0.2524
     },
     "exits": {},
-    "lastClose": 0.23042,
-    "asOf": "2026-12-07"
+    "lastClose": 0.23148,
+    "asOf": "2026-12-08"
    }
   }
  ]
