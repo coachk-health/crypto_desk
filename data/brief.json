@@ -1,20 +1,15 @@
 {
- "made": "2026-12-08 08:33 UTC",
- "day": "2026-12-08",
+ "made": "2026-12-09 00:14 UTC",
+ "day": "2026-12-09",
  "rules": "v5, frozen 25 Nov 2026: only unlocks we can short. Short 25%+ unlocks, or first insider unlocks with open interest down 10%+; skip anything up 30%+ going in. Short the day -7 open, stop 12%, target 35%, out day +14. Short on Binance; if Binance has no perp, on OKX, Bitget, Gate, Hyperliquid or KuCoin (never MEXC), only where the price confirms it's the same token.",
  "shortable": {
-  "checkedAt": "2026-12-08 08:33 UTC",
+  "checkedAt": "2026-12-09 00:13 UTC",
   "counts": {
-   "yes": 69,
-   "no": 8,
+   "yes": 67,
+   "no": 7,
    "unknown": 0
   },
   "no": [
-   {
-    "token": "RYO",
-    "date": "2026-11-24",
-    "notes": []
-   },
    {
     "token": "GF",
     "date": "2026-12-06",
@@ -34,9 +29,9 @@
     "token": "ADI",
     "date": "2026-12-09",
     "notes": [
-     "Bitget: different asset: price 339 vs ~6.96 (CoinGecko's price)",
-     "Gate: different asset: price 339.7 vs ~6.96 (CoinGecko's price)",
-     "Bybit: different asset: price 342 vs ~6.96 (CoinGecko's price)"
+     "Bitget: different asset: price 338.1 vs ~6.99 (CoinGecko's price)",
+     "Gate: different asset: price 337.6 vs ~6.99 (CoinGecko's price)",
+     "Bybit: different asset: price 335.8 vs ~6.99 (CoinGecko's price)"
     ]
    },
    {
@@ -95,40 +90,6 @@
    "asOf": "2026-12-07"
   },
   {
-   "id": "MAGMA|2026-12-16",
-   "section": "coming",
-   "token": "MAGMA",
-   "name": "Magma Finance",
-   "setup": "First insider unlock",
-   "unlockDate": "2026-12-16",
-   "entryDate": "2026-12-09",
-   "coverDate": "2026-12-30",
-   "sizePct": 7.5,
-   "firstInsider": true,
-   "pumpPct": -12.1,
-   "oiChangePct": 6.6,
-   "call": "WATCH",
-   "why": "open interest +7% (needs to fall 10%+)",
-   "action": "Decided at the 9 Dec open. Needs: price not up 30%+ since 30 days before the unlock; open interest down 10%+ in the week before entry. Now: open interest +7% (needs to fall 10%+).",
-   "entry": null,
-   "stop": null,
-   "target": null,
-   "chart": "https://www.tradingview.com/chart/?symbol=BINANCE:MAGMAUSDT.P",
-   "chartLabel": "Chart on TradingView",
-   "lateCall": false,
-   "venue": "Binance",
-   "where": [
-    "Binance",
-    "Bitget",
-    "Gate",
-    "KuCoin",
-    "Bybit"
-   ],
-   "alsoListed": [],
-   "venueNotes": [],
-   "daysToEntry": 1
-  },
-  {
    "id": "LIT|2026-12-27",
    "section": "coming",
    "token": "LIT",
@@ -139,7 +100,7 @@
    "coverDate": "2027-01-10",
    "sizePct": 5.6,
    "firstInsider": true,
-   "pumpPct": -16.8,
+   "pumpPct": -24.0,
    "oiChangePct": null,
    "call": "WATCH",
    "why": "open interest not available yet",
@@ -161,7 +122,7 @@
    ],
    "alsoListed": [],
    "venueNotes": [],
-   "daysToEntry": 12
+   "daysToEntry": 11
   },
   {
    "id": "MON|2026-11-24",
@@ -366,8 +327,8 @@
    "pumpPct": null,
    "oiChangePct": null,
    "call": "SKIP",
-   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-08 08:33 UTC; MEXC is never used)",
-   "action": "Skip: can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-08 08:33 UTC; MEXC is never used).",
+   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-09 00:14 UTC; MEXC is never used)",
+   "action": "Skip: can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-09 00:14 UTC; MEXC is never used).",
    "entry": null,
    "stop": null,
    "target": null,
@@ -378,7 +339,7 @@
    "where": [],
    "alsoListed": [],
    "venueNotes": [],
-   "daysToEntry": 12
+   "daysToEntry": 11
   }
  ],
  "record": [
@@ -400,6 +361,26 @@
   }
  ],
  "calls": [
+  {
+   "token": "MAGMA",
+   "name": "Magma Finance",
+   "setup": "First insider unlock",
+   "unlockDate": "2026-12-16",
+   "entryDate": "2026-12-09",
+   "coverDate": "2026-12-30",
+   "pctCirculating": 7.54,
+   "firstInsider": true,
+   "pump": -12.1,
+   "oiChange": 6.6,
+   "call": "SKIP",
+   "why": "open interest +7% (needs to fall 10%+)",
+   "lateCall": false,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "calledAt": "2026-12-09T00:14:10Z",
+   "result": null
+  },
   {
    "token": "CYS",
    "name": "Cysic",
@@ -485,9 +466,9 @@
    "calledAt": "2026-12-04T13:36:18Z",
    "result": {
     "status": "open",
-    "lastClose": 0.03035,
-    "openPct": 16.8,
-    "asOf": "2026-12-06"
+    "lastClose": 0.0303,
+    "openPct": 17.0,
+    "asOf": "2026-12-07"
    }
   },
   {

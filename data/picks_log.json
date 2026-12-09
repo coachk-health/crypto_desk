@@ -452,9 +452,9 @@
    "lateCall": true,
    "result": {
     "status": "open",
-    "lastClose": 0.03035,
-    "openPct": 16.8,
-    "asOf": "2026-12-06"
+    "lastClose": 0.0303,
+    "openPct": 17.0,
+    "asOf": "2026-12-07"
    },
    "practice": {
     "entries": {
@@ -462,13 +462,13 @@
      "-3": 0.02811
     },
     "exits": {},
-    "lastClose": 0.03035,
-    "asOf": "2026-12-06",
+    "lastClose": 0.0303,
+    "asOf": "2026-12-07",
     "shadowPartial": {
      "status": "open",
-     "pct": 16.8,
+     "pct": 17.0,
      "why": "no target yet",
-     "day": -3
+     "day": -2
     }
    }
   },
@@ -546,6 +546,47 @@
    "entry": 0.003186,
    "stop": 0.00356832,
    "target": 0.0020709
+  },
+  {
+   "token": "MAGMA",
+   "name": "Magma Finance",
+   "unlockDate": "2026-12-16",
+   "entryDate": "2026-12-09",
+   "coverDate": "2026-12-30",
+   "pctCirculating": 7.54,
+   "firstInsider": true,
+   "setup": "First insider unlock",
+   "recipients": "Monthly ecosystem-reserve tranche (~10.6M) plus the first monthly slices for contributors (~6.25M) and investors (~6.25M) as their 12-month cliff from the 16 Dec 2025 TGE ends. The insider part starts a 24-month stream, not a lump.",
+   "confidence": "confirmed",
+   "source": "https://app.tokenomics.com/tokenomics/magma-finance/unlocks",
+   "where": [
+    "Binance",
+    "Bitget",
+    "Gate",
+    "KuCoin",
+    "Bybit"
+   ],
+   "alsoListed": [],
+   "venueNotes": [],
+   "venue": "binance",
+   "symbol": "MAGMAUSDT",
+   "pump": -12.1,
+   "pumpTo": "2026-12-07",
+   "oiChange": 6.6,
+   "oiTo": "2026-12-07",
+   "call": "SKIP",
+   "why": "open interest +7% (needs to fall 10%+)",
+   "rules": "v5",
+   "calledAt": "2026-12-09T00:14:10Z",
+   "lateCall": false,
+   "practice": {
+    "entries": {
+     "-14": 0.2524
+    },
+    "exits": {},
+    "lastClose": 0.23042,
+    "asOf": "2026-12-07"
+   }
   }
  ]
 }

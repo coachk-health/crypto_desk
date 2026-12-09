@@ -972,10 +972,10 @@
    },
    "worstAgainst": 2.17,
    "mark": {
-    "date": "2026-12-07",
-    "price": 0.03027242,
-    "pnl": 15.95,
-    "r": 1.26
+    "date": "2026-12-08",
+    "price": 0.03046738,
+    "pnl": 15.38,
+    "r": 1.21
    }
   },
   {
@@ -1211,8 +1211,32 @@
     "big"
    ],
    "setup": "B",
-   "history": [],
-   "status": "watching"
+   "history": [
+    {
+     "at": "2026-12-09T00:12:15+00:00",
+     "event": "check day: called"
+    }
+   ],
+   "decision": {
+    "confidence": 67,
+    "pctCirculating": 15.8,
+    "investorsShare": 0.484,
+    "firstInsiderUnlock": false,
+    "usdM": 0.93,
+    "amount": "~23.47M ERA (range 23.3M-26.41M)",
+    "frozenAt": "2026-12-09T00:12:15+00:00"
+   },
+   "plan": {
+    "stop": 12,
+    "target": 35,
+    "cover": 14,
+    "zone": 1.0,
+    "rr": 2.92,
+    "riskPct": 12.66,
+    "pumpPct": 30.0,
+    "fromSignals": "2026-12-08T13:10:44Z"
+   },
+   "status": "called"
   },
   {
    "id": "BLESS-2026-12-23",
@@ -1311,7 +1335,7 @@
    "status": "watching"
   }
  ],
- "updatedAt": "2026-12-08T03:03:55Z",
+ "updatedAt": "2026-12-09T00:12:15Z",
  "summary": {
   "closed": 4,
   "won": 2,
@@ -1320,7 +1344,7 @@
   "totalUsd": 232,
   "open": 1,
   "skipped": 8,
-  "watching": 7,
+  "watching": 6,
   "byTag": {
    "strong": {
     "closed": 2,
