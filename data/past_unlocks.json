@@ -54264,6 +54264,68 @@
     }
    ],
    "harvested": true
+  },
+  {
+   "token": "WPAY",
+   "name": "Wirex Pay",
+   "coingeckoId": null,
+   "events": [
+    {
+     "date": "2026-12-08",
+     "timeUTC": null,
+     "amountTokens": 169883000,
+     "amountHow": "from the live page's researched row",
+     "type": "linear-monthly",
+     "recipientsMix": {
+      "team": 0.327,
+      "investors": 0,
+      "community": 0.3224,
+      "ecosystem": 0.3016,
+      "other": 0.049
+     },
+     "sources": [
+      {
+       "label": "Wirex blog 'Unveiling WPAY tokenomics': 10B supply; Team 20% (12-mo cliff, 36-mo linear daily); Treasury 38.14% (10% TGE, 67-mo linear daily); Node rewards 20% (2-mo cliff, 60-mo linear daily); veWPAY 12.86% (6-mo cliff, 60-mo); Liquidity 4% (50% TGE, 7-mo cliff, 24-mo); Airdrop 5%; no investor bucket",
+       "url": "https://www.wirexapp.com/post/unveiling-wpay-tokenomics-earning-potential-and-community-driven-growth",
+       "kind": "primary",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Rootdata Wirex Pay: WPAY launched 8 Oct 2024; 169.9M WPAY released 7 Aug, split Foundation 35.1% / Insiders 32.7% / Community 32.2%; no funding rounds listed",
+       "url": "https://www.rootdata.com/projects/detail/Wirex%20Pay?k=MTQyMTE%3D",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinMarketCap WPAY (ES page, read 2026-11-24): $0.9386, mcap $545.69M on self-reported circ 581.4M, 24h vol $2.85M, max 10B",
+       "url": "https://coinmarketcap.com/es/currencies/wpay/",
+       "kind": "aggregator",
+       "confirms": []
+      },
+      {
+       "label": "PR Newswire (10 Jul 2024): 20% of supply for node operators; no investors named; incubated by Wirex",
+       "url": "https://prnewswire.com/news-releases/wirex-pay-reveals-wpay-tokenomics-ahead-of-mainnet-launch-and-node-sale-302193526.html",
+       "kind": "primary",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 3.35,
+      "confidence": 35,
+      "scoredAt": "2026-12-09T12:05:31Z"
+     }
+    }
+   ],
+   "harvested": true
   }
  ],
  "dropped": [
