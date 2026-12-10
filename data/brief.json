@@ -1,54 +1,57 @@
 {
- "made": "2026-12-10 04:23 UTC",
+ "made": "2026-12-10 11:33 UTC",
  "day": "2026-12-10",
  "rules": "v5, frozen 25 Nov 2026: only unlocks we can short. Short 25%+ unlocks, or first insider unlocks with open interest down 10%+; skip anything up 30%+ going in. Short the day -7 open, stop 12%, target 35%, out day +14. Short on Binance; if Binance has no perp, on OKX, Bitget, Gate, Hyperliquid or KuCoin (never MEXC), only where the price confirms it's the same token.",
  "shortable": {
-  "checkedAt": "2026-12-10 04:23 UTC",
+  "checkedAt": "2026-12-10 11:33 UTC",
   "counts": {
-   "yes": 65,
-   "no": 0,
-   "unknown": 8
+   "yes": 66,
+   "no": 7,
+   "unknown": 0
   },
-  "no": []
+  "no": [
+   {
+    "token": "GF",
+    "date": "2026-12-06",
+    "notes": []
+   },
+   {
+    "token": "TON",
+    "date": "2026-12-06",
+    "notes": []
+   },
+   {
+    "token": "WPAY",
+    "date": "2026-12-08",
+    "notes": []
+   },
+   {
+    "token": "ADI",
+    "date": "2026-12-09",
+    "notes": [
+     "Bitget: different asset: price 347.3 vs ~7.01 (CoinGecko's price)",
+     "Gate: different asset: price 345.6 vs ~7.01 (CoinGecko's price)",
+     "Bybit: different asset: price 340.8 vs ~7.01 (CoinGecko's price)"
+    ]
+   },
+   {
+    "token": "RAIN",
+    "date": "2026-12-10",
+    "notes": []
+   },
+   {
+    "token": "YZY",
+    "date": "2026-12-14",
+    "notes": []
+   },
+   {
+    "token": "KNTQ",
+    "date": "2026-12-27",
+    "notes": []
+   }
+  ]
  },
  "setups": [
-  {
-   "id": "WET|2026-12-09",
-   "section": "open",
-   "token": "WET",
-   "name": "HumidiFi",
-   "setup": "Big unlock",
-   "unlockDate": "2026-12-09",
-   "entryDate": "2026-12-02",
-   "coverDate": "2026-12-23",
-   "sizePct": 83.7,
-   "firstInsider": false,
-   "pumpPct": -23.9,
-   "oiChangePct": null,
-   "call": "TAKE",
-   "why": "passes every rule",
-   "action": "Open short. Out by 23 Dec unless the stop or target hits first. Called late, not counted.",
-   "entry": 0.0365,
-   "stop": 0.04088,
-   "target": 0.023725,
-   "chart": "https://www.tradingview.com/chart/?symbol=BINANCE:WETUSDT.P",
-   "chartLabel": "Chart on TradingView",
-   "lateCall": true,
-   "venue": "Binance",
-   "where": [
-    "Binance",
-    "OKX",
-    "Bitget",
-    "Gate",
-    "KuCoin",
-    "Bybit"
-   ],
-   "alsoListed": [],
-   "venueNotes": [],
-   "lastClose": 0.03054,
-   "shortPct": 16.3,
-   "asOf": "2026-12-08"
-  },
   {
    "id": "LIT|2026-12-27",
    "section": "coming",
@@ -240,6 +243,41 @@
    "resultR": 2.74
   },
   {
+   "id": "WET|2026-12-09",
+   "section": "closed",
+   "token": "WET",
+   "name": "HumidiFi",
+   "setup": "Big unlock",
+   "unlockDate": "2026-12-09",
+   "entryDate": "2026-12-02",
+   "coverDate": "2026-12-23",
+   "sizePct": 83.7,
+   "firstInsider": false,
+   "pumpPct": -23.9,
+   "oiChangePct": null,
+   "call": "TAKE",
+   "why": "passes every rule",
+   "action": "Closed: stopped (called late, not counted).",
+   "entry": 0.0365,
+   "stop": 0.04088,
+   "target": 0.023725,
+   "chart": "https://www.tradingview.com/chart/?symbol=BINANCE:WETUSDT.P",
+   "chartLabel": "Chart on TradingView",
+   "lateCall": true,
+   "venue": "Binance",
+   "where": [
+    "Binance",
+    "OKX",
+    "Bitget",
+    "Gate",
+    "KuCoin",
+    "Bybit"
+   ],
+   "alsoListed": [],
+   "venueNotes": [],
+   "resultR": -1.02
+  },
+  {
    "id": "US|2026-12-11",
    "section": "closed",
    "token": "US",
@@ -287,8 +325,8 @@
    "pumpPct": null,
    "oiChangePct": null,
    "call": "SKIP",
-   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-10 04:23 UTC; MEXC is never used)",
-   "action": "Skip: can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-10 04:23 UTC; MEXC is never used).",
+   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-10 11:33 UTC; MEXC is never used)",
+   "action": "Skip: can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-10 11:33 UTC; MEXC is never used).",
    "entry": null,
    "stop": null,
    "target": null,
