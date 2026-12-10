@@ -3,6 +3,18 @@
  "entries": [
   {
    "date": "2026-12-10",
+   "title": "10:52 desk update: shutdown deadline joins the Fed and CPI; unlock loop re-checked 23 rows and added 4",
+   "did": "Full refresh. News: 3 stories (Fed hike, shutdown risk, 401(k) rule + SEC wallet priorities), 5 briefs, 11-row calendar, checked by independent verifiers in 2 rounds (88 claims checked, 9 removed, 4 corrected). Unlock loop: 23 rows researched in 4 batches and re-checked by 3 separate verifiers; RAIN, YZY and KNTQ skipped as can't-short; new-unlock search added UB, BABY, HOME and ME (OKX USDT perps) after research and re-check.",
+   "found": "House passed a stopgap to 19 March (344-74 per Fox 5/AP, 344-77 per The Hill); Senate rejected Thune's broader package 45-50. Labor Dept final 401(k) rule on 8 Dec; SEC's Selway listed a self-custody wallet framework first of his priorities. US (Talus) size disputed: 1.33B tracker model vs 244.58M on Coinlaunch (verifier: contradicted). PROS 28 Dec looks like a tracker model (DefiLlama: next unlock Apr 2027). BR now 4.92M seed-only on Tokenomist. LIT date 27 Dec (Tokenomist) vs about 30 Dec (DropsTab); tokenomics.com shows 28 Jan 2027.",
+   "decided": "Removed PROS 28 Dec (no real transfer). Kept US with its dispute recorded; score fell 62 to 30. Dropped PPI and retail-sales calendar rows (date pages not opened), three carry-over briefs and the Fed press-release link (pages not reopened). Grade changes: VELVET and BR to High, SEI to Moderate, GPS to High (from Very high), NEWT to High, SUI to Low.",
+   "files": [
+    "data/news.json",
+    "data/unlocks.json",
+    "data/journal.json"
+   ]
+  },
+  {
+   "date": "2026-12-10",
    "title": "06:52 desk update: bitcoin back around $50,000 after the Fed; CPI and funding deadline next",
    "did": "Four-hourly news refresh (3 stories, 5 briefs, 12-row calendar) checked by independent verifiers in 2 rounds (61 claims, 1 removed, 3 corrected). Unlock loop skipped (checked 04:06 UTC 9 Dec, under 24h); scores refreshed with score.py.",
    "found": "Fed chair is Kevin Warsh (CoinDesk, The Block); bitcoin fell about 3% to about $49,400 after the hike, then got back above $50,000 during his press conference. Spot bitcoin ETFs took in $418.13M on 8 Dec (SoSoValue via The Block); Wednesday flows not yet found. 83 firms signed a post-quantum letter. Senate has not passed a funding bill; funding lapses at midnight Friday. CPI core consensus differs: +0.3% (Dow Jones) vs +0.2% (Investing.com). Fear & Greed: 6 (Alternative.me via Datawallet), 5 (CoinMarketCap).",
