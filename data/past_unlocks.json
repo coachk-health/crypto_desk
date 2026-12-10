@@ -828,6 +828,62 @@
       "confidence": 62,
       "scoredAt": "2026-11-10T08:12:18Z"
      }
+    },
+    {
+     "date": "2026-12-09",
+     "timeUTC": null,
+     "amountTokens": 11437060,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.1205,
+      "investors": 0.1442,
+      "community": 0.4213,
+      "ecosystem": 0.1935,
+      "other": 0.1205
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com ADI Chain unlocks (read 2026-11-22): 9 Dec 2026, 11,437,060 ADI, 1.1% of supply, $84.1M, 6.6% of mcap; Community 54.1% / Foundation 19.2% / Private Investors 14.6% / Insiders 12.1%; monthly events on the 9th May-Nov 2026 with 2 recipients each",
+       "url": "https://app.tokenomics.com/tokenomics/adi-chain/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DropsTab ADI vesting (read 2026-11-22): next unlock ~11.38M ADI = Community fund 4.79M, Treasury 2.20M, Private Investors 1.64M, Team 1.37M, Partnerships 1.37M; Team/Partnerships/Private Investors 0% unlocked so far; per-row countdown 17 days (no calendar date; page countdown inconsistent)",
+       "url": "https://dropstab.com/vi/coins/adi-token/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Bitrue ADI unlock schedule: TGE 9 Dec 2025; Private Investors 12%, Team 10%, Partnerships 10% each 12-month cliff + 72-month linear; Community Fund 72m, Treasury 108m; Dec 9 2026 = 6.6% of mcap / 1.1% of supply",
+       "url": "https://www.bitrue.com/blog/adi-chain-token-unlock",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinMarketCap ADI page (market data only; unlock section empty)",
+       "url": "https://coinmarketcap.com/currencies/adi-token/",
+       "kind": "aggregator",
+       "confirms": []
+      }
+     ],
+     "predicted": {
+      "grade": "Very high",
+      "points": 7.77,
+      "confidence": 47,
+      "scoredAt": "2026-12-10T12:12:01Z"
+     }
     }
    ],
    "harvested": true
@@ -32724,6 +32780,47 @@
       "confidence": 62,
       "scoredAt": "2026-11-10T08:12:18Z"
      }
+    },
+    {
+     "date": "2026-12-09",
+     "timeUTC": null,
+     "amountTokens": 164583333,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.221,
+      "investors": 0.38,
+      "community": 0.304,
+      "ecosystem": 0.095,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Movement unlocks (copy 8 Dec 2026 01:39 UTC): 9 Dec 2026, 164,583,333 MOVE (~$574.9K); Private Investors 38.0%, Community 30.4%, Insiders 22.1%, Foundation 9.5%; previous 9 Nov 2026 (3.60% of mcap); circulating ~4.825B",
+       "url": "https://app.tokenomics.com/tokenomics/movement-labs/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinGecko Movement page unlock widget (Tokenomist data; undated stored copy): Early Backers 62.5M, Early Contributors 36.46M, Ecosystem + Community 50M, Foundation 15.63M (sum 164.59M), no dates shown",
+       "url": "https://www.coingecko.com/en/coins/movement",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Moderate",
+      "points": 2.08,
+      "confidence": 49,
+      "scoredAt": "2026-12-10T12:12:01Z"
+     }
     }
    ],
    "gaps": "No Movement primary tokenomics page could be opened (the KuCoin article links movementnetwork.xyz/article/movement-foundation-move-token, not fetchable here); vesting terms come from tokenomics.com, cross-checked against DefiLlama pool sizes and circulating supply. 'Ecosystem & Community' (50M a month) is put in community following tokenomics.com; it could equally be ecosystem. Mar-Oct 2026 amounts are schedule-derived; only Jan and Feb 2026 amounts and times are printed by news. Dec 2025 amount conflicts (161.84M vs 164.58M). CoinGecko id 'movement' is from the coingecko.com/hi/coins/movement URL in the desk data, not re-opened.",
@@ -48917,6 +49014,72 @@
      ],
      "gaps": "Found while resolving ME. 111.59% is of released supply (230M). KuCoin gives June 3 and 19.25% of total supply: a date conflict. Labs is counted as team.",
      "fixNote": "Labs allocation (team) has a 6-month cliff from the 9 Dec 2025 TGE with no TGE release (tokenomics.com), so this is its first unlock"
+    },
+    {
+     "date": "2026-12-09",
+     "timeUTC": null,
+     "amountTokens": null,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.325,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 0.675,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com HumidiFi unlocks: 'Unlock Today' 9 Dec 2026, 192.5M WET ($5.8M, 19.3% of supply); Foundation 41.6%, Insiders 32.5%, Community 26.0%; previous 9 Jun 2026",
+       "url": "https://app.tokenomics.com/tokenomics/humidifi/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist HumidiFi (last updated 9 Dec 2026): next unlock now shown as 9 Jun 2027, 256.67M WET (~$7.74M) to Foundation, Labs, Ecosystem, i.e. the 9 Dec 2026 tranche has rolled off its upcoming list",
+       "url": "https://www.tokenomist.ai/humidifi/tokenomics",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinStats / Coin Gabbar December 2026 unlocks (Tokenomist data checked 26 Nov): 9 Dec WET 256.67M, Foundation/Labs/Ecosystem; notes tokenomics.com 192.50M",
+       "url": "https://coinstats.app/news/264c6a34b3aa820927df5f865649292d7c9858f11662b758672513bd03136401_December-2026-Token-Unlocks-Which-Altcoins-Face-Selling-Pressure/",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Crypto Briefing (30 Nov 2026): WET cliff of about 192.5M expected around 3-9 Dec 2026",
+       "url": "https://cryptobriefing.com/solana-december-2026-token-unlocks-trump-pump-wet/",
+       "kind": "news",
+       "confirms": [
+        "amount"
+       ]
+      },
+      {
+       "label": "KuCoin News (2 Dec 2025): ICO 10% unlocked at TGE; Foundation 40% (8% at TGE), Ecosystem 25% (5% at TGE), Lab 25% locked; remainders linear over 24 months",
+       "url": "https://www.kucoin.com/news/flash/humidifi-reveals-wet-tokenomics-10-allocated-for-ico",
+       "kind": "news",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Not enough data",
+      "points": 1.31,
+      "confidence": 62,
+      "scoredAt": "2026-12-10T12:12:01Z"
+     }
     }
    ],
    "gaps": "NEW token. CoinGecko (humidifi) confirms HumidiFi / WET, max 1B. Listing month not checked.",
