@@ -1,137 +1,139 @@
 {
   "date": "2026-12-11",
-  "updated": "2026-12-11T08:02:21Z",
-  "headline": "Bitcoin slid to about $46,700 as Friday's sell-off spread through Asian markets, and the US Senate has yet to vote on the House stopgap ahead of the midnight Friday ET shutdown deadline.",
+  "updated": "2026-12-11T12:10:43Z",
+  "headline": "Bitcoin is close to a record 10th straight weekly loss, Ledger has told Taproot users to move their bitcoin today, and the Senate votes on a stopgap before tonight's shutdown deadline.",
   "market": {
-    "asOf": "Read about 08:05 UTC Fri 11 Dec (15:05 Bangkok) from CoinGecko's home page, which shows no clock time. The 24-hour change is left blank because its direction could not be confirmed this run. Use the live prices on this page for the current level.",
+    "asOf": "From saved copies of CoinGecko's pages (BTC saved 09:39 UTC, ETH 09:14 UTC, SOL 10:36 UTC, Fri 11 Dec), read about 12:05 UTC (19:05 Bangkok). Solana's 24-hour change is left blank because the page showed conflicting figures. Use the live prices on this page for the current level.",
     "btc": {
-      "price": 46276.5,
-      "chg24h": null
+      "price": 46587.51,
+      "chg24h": -2.3
     },
     "eth": {
-      "price": 1430.4,
-      "chg24h": null
+      "price": 1437.78,
+      "chg24h": -1.3
     },
     "sol": {
-      "price": 56.65,
+      "price": 57.21,
       "chg24h": null
     },
-    "fearGreed": "Extreme fear, and the indexes differ: CoinGecko's Fear & Greed index showed 14 out of 100, Extreme Fear (read about 08:05 UTC Fri 11 Dec); CoinDesk reported the Crypto Fear & Greed index at 5 on Thursday; CoinMarketCap's index showed 4 out of 100 (saved copy from 23:50 UTC Thu 10 Dec)."
+    "fearGreed": "Extreme fear, and the indexes differ: CoinGecko's Fear & Greed index showed 14 out of 100, Extreme Fear (saved copy from 21:47 UTC Thu 10 Dec); CoinMarketCap's index showed 4 out of 100 (saved copy from 23:50 UTC Thu 10 Dec); CoinDesk reported the Crypto Fear & Greed index at 5 on Thursday."
   },
   "stories": [
     {
-      "title": "The sell-off spreads to Asia and bitcoin slides to about $46,700",
+      "title": "Bitcoin is close to a record 10th straight weekly loss as the tech sell-off spreads",
       "mood": "bearish",
-      "summary": "Bitcoin fell for a second day as a renewed sell-off in AI and tech stocks hit Asian markets on Friday, on top of the Fed's rate rise and its signal of more increases in 2027.",
+      "summary": "Bitcoin fell again on Friday as a sell-off in AI and tech stocks spread through Asia. A weekly close on Sunday below $46,492 would make it 10 losing weeks in a row, beating the nine-week record from 2022.",
       "points": [
-        "Bitcoin fell more than 4% to just under $46,700; ether was about $1,447 and solana about $58 (CoinDesk, 05:50 UTC Friday).",
-        "Kraken showed bitcoin at $46,860 at 06:46 UTC, with a 24-hour range of $46,353 to $48,848 (CryptoTicker).",
-        "Korea's Kospi fell about 4% to roughly 5,135, triggering a 'sidecar' pause on program trading; Japan's Nikkei fell just over 3% to about 57,900 (CryptoTicker).",
-        "Nasdaq 100 futures were down 0.8% and S&P 500 futures down 0.4% after both indexes fell about 3% on Thursday (CoinDesk).",
-        "Bitcoin long liquidations, bets on rising prices forcibly closed, reached $9.97 billion in Q4 up to 10 Dec, the second-highest quarter since 2020 (The Block)."
+        "CoinDesk (6:02am ET Friday) put bitcoin around $47,000 and down about 46% over the nine-week losing streak; last week's 22% drop was the biggest of the run.",
+        "Bitcoin fell more than 4% to just under $46,700 in Asian trading, with ether about $1,447 (CoinDesk).",
+        "About $404 million of bitcoin futures positions were liquidated (forcibly closed) in 24 hours (TokenPost).",
+        "Korea's Kospi fell about 4%, triggering a 'sidecar' pause on program trading, and Japan's Nikkei fell just over 3% (CryptoTicker).",
+        "On Thursday the S&P 500 fell 2.9% and the Nasdaq 3% (Euronews)."
       ],
       "sources": [
         {
+          "label": "CoinDesk: bitcoin nears record losing streak",
+          "url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto"
+        },
+        {
           "label": "CoinDesk: bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks",
           "url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks"
+        },
+        {
+          "label": "TokenPost: bitcoin futures liquidations and ETF flows",
+          "url": "https://tokenpost.com/news/investing/73226"
         },
         {
           "label": "CryptoTicker: Korea circuit breaker, bitcoin below $47,000",
           "url": "https://cryptoticker.io/en/korea-circuit-breaker-bitcoin-price-below-47000/"
         },
         {
-          "label": "The Block: bitcoin long liquidations near $10 billion in Q4",
-          "url": "https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665"
+          "label": "Euronews: further sell-off in tech stocks",
+          "url": "https://euronews.com/2026/12/11/further-sell-off-in-tech-stocks-as-anxiety-grows-over-the-future-of-ai"
         }
       ]
     },
     {
-      "title": "Shutdown deadline tonight: the Senate has yet to vote on the House stopgap",
-      "mood": "volatile",
-      "summary": "The Senate dropped its push for a bigger year-end package and plans to vote Friday on the simple stopgap the House passed. Funding runs out at midnight Friday ET (noon Saturday in Bangkok).",
+      "title": "Ledger confirms a flaw in its older Bitcoin app and tells Taproot users to move funds today",
+      "mood": "bearish",
+      "summary": "After researcher Robert Clarke reported coins stolen from Taproot (bc1p) addresses, Ledger now says users of older versions of its Bitcoin app should treat the whole account as at risk and move their funds today. Version 2.6.0 of the app fixes it.",
       "points": [
-        "The House passed the stopgap 344-74 on Wednesday 9 Dec; it funds most agencies through 19 March (MPR News).",
-        "Senate Majority Leader John Thune expects final votes on Friday, hours before the deadline, and Democratic leader Chuck Schumer backs the House bill (Federal News Network).",
-        "Talks on the broader package broke down over Pentagon spending and limits on funding for the Iran war (The Bay Area Brief).",
+        "Ledger posted on X on Friday that users should \"treat the whole account as potentially at risk and move your funds today\" (Altcoin Buzz).",
+        "The fix is Bitcoin app version 2.6.0, released 12 November; update the app before moving coins (Decrypt).",
+        "Galaxy Research estimates about 1,211 BTC could be exposed, and 22 addresses holding about 1.1 BTC in total were emptied between 1 and 10 Dec (Decrypt).",
+        "Native SegWit (bc1q), nested SegWit and legacy addresses are said to be unaffected (Decrypt)."
+      ],
+      "sources": [
+        {
+          "label": "Altcoin Buzz: Ledger Taproot flaw warning",
+          "url": "https://altcoinbuzz.io/ledger-bitcoin-taproot-flaw-warning"
+        },
+        {
+          "label": "Decrypt: Ledger users urged to move Taproot bitcoin",
+          "url": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw"
+        },
+        {
+          "label": "CoinDesk: users warned to move funds from older Ledger wallets",
+          "url": "https://www.coindesk.com/tech/2026/12/11/bitcoin-users-warned-to-move-funds-from-older-ledger-wallets-after-reports-of-stolen-coins"
+        }
+      ]
+    },
+    {
+      "title": "Shutdown deadline tonight: the Senate votes on the House stopgap",
+      "mood": "volatile",
+      "summary": "Funding runs out at midnight Friday ET (noon Saturday in Bangkok). Majority Leader John Thune dropped a bigger year-end package and set a vote Friday on the simple stopgap the House already passed.",
+      "points": [
+        "The House passed the stopgap 344-74; it funds the government through 19 March 2027 (Yahoo News/Newsmax).",
+        "Thune's broader package failed a procedural vote 45-50, short of the 60 needed (Yahoo News/Newsmax).",
+        "A shutdown would begin at 12:01am ET Saturday; essential services would continue but federal pay would be delayed (Yahoo News/Newsmax, Al Jazeera).",
         "No Senate vote result had been reported when this edition was written."
       ],
       "sources": [
         {
-          "label": "Federal News Network: Senate poised to pass bill to avoid shutdown",
-          "url": "https://federalnewsnetwork.com/congress/2026/12/senate-poised-to-pass-bill-to-avoid-shutdown-before-midnight-friday-deadline/"
+          "label": "Yahoo News: Thune scuttles megabill, Senate votes Friday",
+          "url": "https://www.yahoo.com/news/politics/articles/thune-scuttles-megabill-senate-votes-210824299.html"
         },
         {
-          "label": "The Bay Area Brief: Senate drops omnibus, will vote on House stopgap Friday",
-          "url": "https://thebayareabrief.com/articles/senate-drops-omnibus-will-vote-house-stopgap-friday-shutdown-deadline-thune-march-19"
+          "label": "Al Jazeera: will the US government shut down?",
+          "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know"
         },
         {
-          "label": "MPR News: House passes short-term funding bill",
-          "url": "https://www.mprnews.org/story/2026/12/09/us-house-passes-a-shortterm-government-funding-bill-to-avoid-shutdown"
-        }
-      ]
-    },
-    {
-      "title": "Bitcoin users told to move coins off Taproot addresses made with older Ledger software",
-      "mood": "bearish",
-      "summary": "Developer Robert Clarke reported coins stolen from Taproot (bc1p) bitcoin addresses while other addresses from the same recovery phrase were untouched, and suspects older Ledger Bitcoin app software. Ledger had not publicly confirmed a flaw, and the losses have not been independently verified.",
-      "points": [
-        "Clarke advises updating the device and the Bitcoin app, moving coins to a fresh address and considering a new recovery phrase (CoinDesk).",
-        "As of Friday morning Ledger had not publicly confirmed the flaw (CoinDesk).",
-        "Galaxy Research estimates about 1,211 BTC could be exposed across 51,855 Taproot addresses, and 22 addresses holding 1.1 BTC have been emptied (Bitbase, citing crypto.news).",
-        "Native SegWit (bc1q) addresses are said to be unaffected, and Galaxy's data cannot show which wallet signed, so the issue may not be limited to Ledger (Bitbase)."
-      ],
-      "sources": [
-        {
-          "label": "CoinDesk: users warned to move funds from older Ledger wallets",
-          "url": "https://www.coindesk.com/tech/2026/12/11/bitcoin-users-warned-to-move-funds-from-older-ledger-wallets-after-reports-of-stolen-coins"
-        },
-        {
-          "label": "Bitbase: Ledger bitcoin wallet flaw could expose over 1,200 BTC, Galaxy warns",
-          "url": "https://www.bitbase.com/news/ledger-bitcoin-wallet-flaw-could-expose-over-1200-btc-galaxy-warns"
+          "label": "MeriTalk: Senate turns to House-passed funding bill",
+          "url": "https://www.meritalk.com/articles/senate-turns-to-house-passed-funding-bill-as-shutdown-deadline-looms/"
         }
       ]
     }
   ],
   "briefs": [
     {
-      "title": "Bitcoin funds: small outflow on Thursday",
-      "summary": "US spot bitcoin funds had a net outflow of $41.05 million on 10 Dec by SoSoValue's count, with BlackRock's IBIT taking in $40.80 million and Fidelity's FBTC losing $41.23 million. Wednesday had about $177 million of inflows.",
-      "url": "https://cryptoticker.io/en/korea-circuit-breaker-bitcoin-price-below-47000/"
+      "title": "Bitcoin funds: small outflow Thursday, still up on the week",
+      "summary": "US spot bitcoin funds had a net outflow of $41.05 million on 10 Dec, ending a three-day inflow streak; the week so far is still about $768 million in net inflows.",
+      "url": "https://tokenpost.com/news/investing/73226"
     },
     {
-      "title": "Goldman Sachs withdraws a bitcoin income fund before launch",
-      "summary": "Goldman Sachs ETF Trust filed on 10 Dec to withdraw its Bitcoin Premium Income ETF filings, saying it has no plans to proceed with the offering at this time. No shares were ever sold.",
-      "url": "https://www.sec.gov/Archives/edgar/data/0001479026/000119312526492748/d58512daw.htm"
+      "title": "FDIC finalises its stablecoin rule for banks",
+      "summary": "FDIC-supervised banks can issue stablecoins through subsidiaries under the GENIUS Act, with $5 million minimum capital and 1:1 reserves. The rule takes effect 18 Jan 2027.",
+      "url": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693"
+    },
+    {
+      "title": "Decade-old ether wallets wake up",
+      "summary": "Three long-dormant addresses (two funded from Poloniex in January 2016, and one from Ethereum's 2015 launch) moved about 90,293 ETH (about $133 million) to new addresses between late Thursday and Friday morning UTC.",
+      "url": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704"
+    },
+    {
+      "title": "SBI's XRP-treasury stake is down about 57%",
+      "summary": "SBI's $195 million stake in Evernorth is worth about $84.2 million after the stock closed at $7.14 on Thursday.",
+      "url": "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689"
+    },
+    {
+      "title": "US inflation: 3.7% in November",
+      "summary": "Consumer prices fell 0.1% on the month and were up 3.7% on the year; core prices rose 0.2% on the month and 2.9% on the year (released 10 Dec).",
+      "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
     },
     {
       "title": "Washington judge: Coinbase staking is not a security",
       "summary": "A Washington state administrative law judge granted Coinbase summary judgment, dismissing the state's cease-and-desist request and a $4 million fine and ending a 3.5-year case.",
       "url": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684"
-    },
-    {
-      "title": "83 crypto firms pledge quantum-security roadmaps",
-      "summary": "The Blockchain Association and 83 firms including Coinbase, Ripple, a16z, Galaxy, Grayscale and OKX pledged to publish post-quantum roadmaps. The Ethereum Foundation targets comprehensive post-quantum security before the end of 2027.",
-      "url": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps"
-    },
-    {
-      "title": "A 15-year-old bitcoin wallet wakes up",
-      "summary": "A wallet holding 568.23 BTC (about $28 million), mined in 2010-11, moved for the first time on Thursday. CryptoQuant says one miner moved about 19,800 BTC over the past week, none of it to exchanges.",
-      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665"
-    },
-    {
-      "title": "Maxine Waters returns to lead House Financial Services Democrats",
-      "summary": "Waters beat Rep. Sean Casten 153-107. She opposed the GENIUS stablecoin law, and The Block expects oversight to take priority over new crypto legislation.",
-      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665"
-    },
-    {
-      "title": "EU proposes a KuCoin ban in new Russia sanctions",
-      "summary": "The EU's proposed 22nd Russia sanctions package includes a transaction ban on KuCoin; it needs unanimous approval from member states. KuCoin called it unfounded and unfair.",
-      "url": "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report"
-    },
-    {
-      "title": "Hong Kong passes crypto tax breaks for funds",
-      "summary": "Hong Kong's legislature extended tax exemptions for private funds and single-family-office vehicles to qualifying crypto profits, backdated to the 2025/26 tax year.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-10-hong-kong-crypto-tax-break-bill-453183"
     }
   ],
   "calendar": [
@@ -146,10 +148,10 @@
     {
       "et": "Fri 11 Dec · 9:40am",
       "bkk": "Fri 11 · 21:40",
-      "event": "Fed speakers: Goolsbee, Waller, Cook",
+      "event": "Fed speaker: Goolsbee",
       "impact": "neutral",
       "key": false,
-      "note": "Goolsbee Q&A at the Chicago Fed's Economic Outlook Symposium, 8:40am Chicago time (Chicago Fed). Waller on payments at 2:00pm ET (Bangkok 02:00 Sat) and Cook on financial stability at 2:15pm ET (Bangkok 02:15 Sat) (Federal Reserve calendar)."
+      "note": "Goolsbee at the Chicago Fed's Economic Outlook Symposium, 8:40am Chicago time (Chicago Fed)."
     },
     {
       "et": "Fri 11 Dec · midnight",
@@ -157,7 +159,7 @@
       "event": "US government funding deadline",
       "impact": "volatile",
       "key": true,
-      "note": "The Senate plans final votes Friday on the House stopgap (passed 344-74, funds most agencies to 19 March) (Federal News Network, MPR News). No result yet when this was written."
+      "note": "The Senate plans a vote Friday on the House stopgap (passed 344-74, funds the government to 19 March 2027); a shutdown would start at 12:01am ET Saturday (Yahoo News/Newsmax). No result yet when this was written."
     },
     {
       "et": "Mon 14 Dec · after close",
@@ -173,15 +175,15 @@
       "event": "US producer prices (PPI, Nov) and Empire State factory survey",
       "impact": "neutral",
       "key": false,
-      "note": "Priors: PPI +0.3% on the month and 6.5% on the year (Markets Unpacked); Empire State 7.8 (Finviz). No consensus published yet."
+      "note": "Priors: PPI +0.3% on the month and 6.5% on the year; Empire State 7.8. No consensus published yet (Finviz)."
     },
     {
-      "et": "Wed 16 Dec · 2:00am",
-      "bkk": "Wed 16 · 14:00",
+      "et": "Wed 16 Dec",
+      "bkk": "Wed 16 Dec",
       "event": "UK inflation (CPI, Nov)",
       "impact": "neutral",
       "key": false,
-      "note": "Prior 3.6% on the year, core 2.8%, the day before the Bank of England decides (LiteFinance)."
+      "note": "Prior 3.6% on the year, core 2.8% (ONS). The day before the Bank of England decides."
     },
     {
       "et": "Wed 16 Dec · 8:30am",
@@ -189,23 +191,23 @@
       "event": "US retail sales (Nov), industrial production, flash PMI",
       "impact": "neutral",
       "key": false,
-      "note": "Retail sales prior +0.2% on the month, no consensus yet (Finviz). Industrial production at 9:15am ET, prior -0.4% (Finviz). S&P Global flash composite PMI at 9:45am ET, forecast 54.9 (FXEmpire)."
+      "note": "Retail sales prior +0.2% on the month, no consensus yet (Finviz). Industrial production at 9:15am ET, prior -0.4% (Finviz). S&P Global flash composite PMI at 9:45am ET, forecast 54.9, prior 53.7 (FXEmpire)."
     },
     {
-      "et": "Thu 17 Dec · 7:00am",
-      "bkk": "Thu 17 · 19:00",
+      "et": "Thu 17 Dec",
+      "bkk": "Thu 17 Dec",
       "event": "Bank of England decision",
       "impact": "volatile",
       "key": true,
-      "note": "Bank Rate is 4.00%. In a Reuters poll, 30 of 56 economists expect a hold and 26 a quarter-point rise (FXStreet). Announced at 12:00 UK time (Thrive in Markets)."
+      "note": "Bank Rate is 4.00%. In a Reuters poll, 30 of 56 economists expect a hold and 26 a quarter-point rise (Investing.com); FXStreet says markets largely expect a rise, so economists and markets differ."
     },
     {
-      "et": "Thu 17 Dec · 8:15am",
-      "bkk": "Thu 17 · 20:15",
+      "et": "Thu 17 Dec",
+      "bkk": "Thu 17 Dec",
       "event": "European Central Bank decision",
       "impact": "volatile",
       "key": true,
-      "note": "All 73 economists in a Reuters poll expect a quarter-point rise in the deposit rate from 2.50% to 2.75% (FXStreet). Press conference 8:45am ET, 20:45 Bangkok (FXNX)."
+      "note": "All 73 economists in a Reuters poll expect a quarter-point rise in the deposit rate to 2.75% (FXStreet)."
     },
     {
       "et": "Thu 17 Dec · 4:15pm",
@@ -217,11 +219,11 @@
     },
     {
       "et": "Thu 17 – Fri 18 Dec",
-      "bkk": "Fri 18 Dec, around midday",
+      "bkk": "Fri 18 Dec",
       "event": "Bank of Japan decision",
       "impact": "volatile",
       "key": true,
-      "note": "Meeting 17-18 Dec; announced around midday Tokyo time, exact time not fixed. All 70 economists in a Reuters poll expect a rise from 1.25% to 1.50% (FXStreet)."
+      "note": "Meeting 17-18 Dec; no announcement time published. All 70 economists in a Reuters poll expect a rise from 1.25% to 1.50% (FXStreet)."
     },
     {
       "et": "Fri 18 Dec · 10:00am",
@@ -229,7 +231,7 @@
       "event": "University of Michigan sentiment (Dec final)",
       "impact": "neutral",
       "key": false,
-      "note": "Forecast 55.7, prior 51.5; inflation expectations forecast 3.5% (Finviz). Friday is also a US triple-witching options expiry (Wisevoter)."
+      "note": "Forecast 55.7, prior 51.5; one-year inflation expectations forecast 3.5% (Finviz). Friday is also a US quadruple-witching options expiry (TradeStation)."
     },
     {
       "et": "Tue 26 – Wed 27 Jan 2027",
@@ -242,9 +244,9 @@
   ],
   "breaking": [],
   "verification": {
-    "checkedAt": "2026-12-11T08:06:31Z",
-    "claimsChecked": 76,
-    "claimsRemoved": 2,
+    "checkedAt": "2026-12-11T12:10:43Z",
+    "claimsChecked": 61,
+    "claimsRemoved": 10,
     "rounds": 2,
     "method": "Independent source check: every claim re-opened at its cited URL"
   }
