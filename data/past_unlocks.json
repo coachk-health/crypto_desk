@@ -6456,6 +6456,63 @@
       "confidence": 70,
       "scoredAt": "2026-11-11T08:14:10Z"
      }
+    },
+    {
+     "date": "2026-12-10",
+     "timeUTC": null,
+     "amountTokens": 136110000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.378,
+      "investors": 0.622,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Babylon docs: BABY tokenomics",
+       "url": "https://docs.babylonlabs.io/guides/overview/babylon_genesis/baby_tokenomics/",
+       "kind": "primary",
+       "confirms": [
+        "date",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist Babylon (next unlock Jan 10 2027, 136.11M BABY)",
+       "url": "https://tokenomist.ai/babylon/fundraising",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CryptoRank token unlock list",
+       "url": "https://cryptorank.io/tr/token-unlock",
+       "kind": "aggregator",
+       "confirms": [
+        "date"
+       ]
+      },
+      {
+       "label": "tokenomics.com Babylon unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/babylon/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Moderate",
+      "points": 2.38,
+      "confidence": 65,
+      "scoredAt": "2026-12-11T16:06:31Z"
+     }
     }
    ],
    "gaps": "Babylon docs, CoinGecko, Tokenomist and tokenomics.com pages were blocked for me this pass; the schedule rests on the desk's earlier verified reading of the docs plus PANews for 10 Oct. Only the 10 Oct 2026 tranche is confirmed by a source I opened. tokenomics.com (per desk record) lists larger monthly rows (e.g. 248.6M for 10 Nov 2026) that add community/foundation linear buckets - those buckets' release pattern is not confirmed, so they are not counted. Staking inflation (continuous) exists but its rate was not confirmed - not listed. listed is null: the TGE/listing month was not confirmed by any source opened (the 36-monthly schedule starting May 2026 after a 1-year lock suggests Apr 2025, unconfirmed).",
@@ -21951,6 +22008,61 @@
       }
      ],
      "gaps": "Found while resolving ME. 19.79% is of released supply (3.78B). Single source."
+    },
+    {
+     "date": "2026-12-10",
+     "timeUTC": null,
+     "amountTokens": 194880000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.214,
+      "investors": 0.107,
+      "community": 0.416,
+      "ecosystem": 0.263,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinGecko HOME page (API id home, website defi.app)",
+       "url": "https://www.coingecko.com/en/coins/home",
+       "kind": "aggregator",
+       "confirms": []
+      },
+      {
+       "label": "DropsTab HOME vesting",
+       "url": "https://dropstab.com/coins/home/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CryptoRank token unlock list",
+       "url": "https://cryptorank.io/tr/token-unlock",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      },
+      {
+       "label": "tokenomics.com Defi App unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/defi-app/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Moderate",
+      "points": 1.82,
+      "confidence": 62,
+      "scoredAt": "2026-12-11T16:06:31Z"
+     }
     }
    ],
    "gaps": "NEW token. CoinGecko id not found (no CoinGecko page in search results; CMC slug 'defi-app'). Max supply and listing month not checked.",
@@ -25724,6 +25836,65 @@
       "points": 4.6,
       "confidence": 67,
       "scoredAt": "2026-11-11T08:14:10Z"
+     }
+    },
+    {
+     "date": "2026-12-10",
+     "timeUTC": null,
+     "amountTokens": 1176602500,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.062,
+      "investors": 0.224,
+      "community": 0,
+      "ecosystem": 0.714,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinGlass JCT vesting (read 10 Dec 2026): next unlock 2026-12-10 (0 days), 1.18B JCT, 2.35% of total supply, ~$1.03M, categories Ecosystem and Foundation; price $0.000876, mcap $9.71M, 24h vol $892.51K, circ 11.12B, total 50B",
+       "url": "https://www.coinglass.com/currencies/JCT/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      },
+      {
+       "label": "DropsTab Janction vesting (read 10 Dec 2026, countdown 0 days): 1.18B JCT = Ecosystem 480.06M, Foundation 360.00M, Investors 263.17M, Advisors 73.40M; Team 288.09M due in 151 days; price $0.000876, mcap $9.74M, circ 11.12B of 50B",
+       "url": "https://dropstab.com/id/coins/janction/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com Janction unlocks (stored copy 10 Dec 2026 01:30 UTC, 'Unlock Today'): 10 Dec 2026, 1,176,602,500 JCT, $1.0M; Community 40.8%, Foundation 30.6%, Private Investors 22.4%, Insiders 6.2%; previous 10 Nov 2026",
+       "url": "https://app.tokenomics.com/tokenomics/janction/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Bitrue blog: 10 Nov 2026 release of 1.2B JCT with the same four-way split; Founder and Team pool (25.01%) still fully locked; no burn/buyback in prior 30 days; vesting runs to May 2030",
+       "url": "https://www.bitrue.com/blog/jct-token-unlock",
+       "kind": "news",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Very high",
+      "points": 5.99,
+      "confidence": 62,
+      "scoredAt": "2026-12-11T16:06:31Z"
      }
     }
    ],
@@ -29765,6 +29936,67 @@
       }
      ],
      "gaps": "Resolved from a candidate. 33.99% is of released supply (506.9M). USD is at the BeInCrypto price on publication (June 8). 'Community & Ecosystem' is mapped to ecosystem. It is not stated whether this was the first contributor cliff."
+    },
+    {
+     "date": "2026-12-10",
+     "timeUTC": null,
+     "amountTokens": 10730000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": null,
+     "sources": [
+      {
+       "label": "DefiLlama Magic Eden unlocks",
+       "url": "https://defillama.com/unlocks/magic-eden",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist Magic Eden (next unlock Jan 10 2027, 10.73M ME)",
+       "url": "https://tokenomist.ai/magic-eden/competitor-analysis",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CryptoRank Magic Eden vesting",
+       "url": "https://cryptorank.io/tr/price/magic-eden/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      },
+      {
+       "label": "CoinGlass ME vesting",
+       "url": "https://www.coinglass.com/currencies/ME/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      },
+      {
+       "label": "tokenomics.com Magic Eden unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/magic-eden/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Moderate",
+      "points": 1,
+      "confidence": 62,
+      "scoredAt": "2026-12-11T16:06:31Z"
+     }
     }
    ],
    "gaps": "CoinGecko id NOT found (no CoinGecko ME page appeared in search; Coinbase lists it as 'spl-me'). Listing month not confirmed: The Block's ME launch article is dated 2024-10-30 (TestME), but the trading start date is not stated.",
@@ -37838,6 +38070,64 @@
       "points": 5.78,
       "confidence": 50,
       "scoredAt": "2026-11-11T08:14:10Z"
+     }
+    },
+    {
+     "date": "2026-12-10",
+     "timeUTC": null,
+     "amountTokens": 37234218954,
+     "amountHow": "from the live page's researched row",
+     "type": "linear-monthly",
+     "recipientsMix": {
+      "team": 0.29,
+      "investors": 0.365,
+      "community": 0.345,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com RAIN unlocks (read 2026-11-24): 10 Dec 2026, 37.2B RAIN, $120.5M, 3.2% of supply; Private Investors 34.8% / Community 34.5% / Insiders 29.0% / Public Investors 1.7%; prior events 10 Sep, 10 Oct, 10 Nov 2026; 10 events remain",
+       "url": "https://app.tokenomics.com/tokenomics/rain/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist RAIN updates (read 2026-11-24): 'no upcoming cliff unlock scheduled'; 30.58% still locked, vesting extends into 2027 (linear)",
+       "url": "https://www.tokenomist.ai/rain/updates",
+       "kind": "aggregator",
+       "confirms": []
+      },
+      {
+       "label": "Blockworks Token Transparency filing (H2 2026): allocations; team/partners/presale lockups then linear vesting, 6-24 months; no unlock calendar; buyback-and-burn of locked refund allocations at $0.0031 (29 Jul 2026)",
+       "url": "https://blockworks.com/token-transparency/filing/rain",
+       "kind": "primary",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "CryptoTicker (Oct 2026): October tranche dated 12 Oct; says no reliable dated next release because schedules conflict",
+       "url": "https://cryptoticker.io/en/rain-unlock-circulating-supply-trading-volume/",
+       "kind": "news",
+       "confirms": []
+      },
+      {
+       "label": "Tokenomist Unlocks Activity in November 2026: RAIN ranked among the only three November unlocks above $300M",
+       "url": "https://tokenomist.ai/research/unlocks-activity-in-november-2026",
+       "kind": "aggregator",
+       "confirms": []
+      }
+     ],
+     "predicted": {
+      "grade": "Very high",
+      "points": 5.79,
+      "confidence": 27,
+      "scoredAt": "2026-12-11T16:06:31Z"
      }
     }
    ],
@@ -54485,6 +54775,73 @@
       "points": 3.35,
       "confidence": 35,
       "scoredAt": "2026-12-09T12:05:31Z"
+     }
+    }
+   ],
+   "harvested": true
+  },
+  {
+   "token": "VELVET",
+   "name": "Velvet",
+   "coingeckoId": "velvet",
+   "events": [
+    {
+     "date": "2026-12-10",
+     "timeUTC": null,
+     "amountTokens": 10400000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.52,
+      "investors": 0.462,
+      "community": 0.018,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "DropsTab Velvet vesting (stored copy 9 Dec 2026 21:38 UTC, 'Unlock Tomorrow'): 10.40M VELVET (~$726K) = Team & Advisors 5.41M, Early Backers 4.81M, Community Round 0.19M; price $0.06984, mcap $33.09M, circ 473.86M of 1B",
+       "url": "https://dropstab.com/coins/velvet/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com Velvet unlocks: 10 Dec 2026, 19.6M VELVET (~$1.4M); Insiders 28.3%, Community 27.3%, Private Investors 25.5%, Foundation 17.9%, Public Investors 1.0%; previous 10 Nov 2026 (4.30% of mcap); circ ~473.86M",
+       "url": "https://app.tokenomics.com/tokenomics/velvet-capital/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com Velvet tokenomics: TGE 10 Jul 2025; Team & Advisors 12-mo cliff + 36-mo linear; Early Backers 12-mo cliff + 30-mo linear ($0.025 entry, FAQ $0.0247, $3.7M raised, FDV $24.7M); Ecosystem & Community, Airdrop & Staking, Growth Fund 42-mo linear; Foundation Treasury shown finished",
+       "url": "https://app.tokenomics.com/tokenomics/velvet-capital",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "KuCoin News (27 Jun 2026): ~10.4M VELVET monthly unlocks on the 10th from 10 Jul 2026 tied to early investor vesting; project-linked wallets moved ~22M and DWF Labs ~6.68M VELVET to exchanges",
+       "url": "https://www.kucoin.com/news/flash/velvet-surges-37-in-a-day-amid-insider-sales-and-upcoming-token-unlocks",
+       "kind": "news",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 4.02,
+      "confidence": 62,
+      "scoredAt": "2026-12-11T16:06:31Z"
      }
     }
    ],
