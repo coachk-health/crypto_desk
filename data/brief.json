@@ -1,11 +1,11 @@
 {
- "made": "2026-12-10 11:33 UTC",
- "day": "2026-12-10",
+ "made": "2026-12-11 06:44 UTC",
+ "day": "2026-12-11",
  "rules": "v5, frozen 25 Nov 2026: only unlocks we can short. Short 25%+ unlocks, or first insider unlocks with open interest down 10%+; skip anything up 30%+ going in. Short the day -7 open, stop 12%, target 35%, out day +14. Short on Binance; if Binance has no perp, on OKX, Bitget, Gate, Hyperliquid or KuCoin (never MEXC), only where the price confirms it's the same token.",
  "shortable": {
-  "checkedAt": "2026-12-10 11:33 UTC",
+  "checkedAt": "2026-12-11 06:44 UTC",
   "counts": {
-   "yes": 66,
+   "yes": 65,
    "no": 7,
    "unknown": 0
   },
@@ -29,9 +29,9 @@
     "token": "ADI",
     "date": "2026-12-09",
     "notes": [
-     "Bitget: different asset: price 347.3 vs ~7.01 (CoinGecko's price)",
-     "Gate: different asset: price 345.6 vs ~7.01 (CoinGecko's price)",
-     "Bybit: different asset: price 340.8 vs ~7.01 (CoinGecko's price)"
+     "Bitget: different asset: price 326.6 vs ~6.96 (CoinGecko's price)",
+     "Gate: different asset: price 336.6 vs ~6.96 (CoinGecko's price)",
+     "Bybit: different asset: price 323.9 vs ~6.96 (CoinGecko's price)"
     ]
    },
    {
@@ -63,7 +63,7 @@
    "coverDate": "2027-01-10",
    "sizePct": 5.6,
    "firstInsider": true,
-   "pumpPct": -25.2,
+   "pumpPct": -20.2,
    "oiChangePct": null,
    "call": "WATCH",
    "why": "open interest not available yet",
@@ -85,7 +85,7 @@
    ],
    "alsoListed": [],
    "venueNotes": [],
-   "daysToEntry": 10
+   "daysToEntry": 9
   },
   {
    "id": "MON|2026-11-24",
@@ -325,8 +325,8 @@
    "pumpPct": null,
    "oiChangePct": null,
    "call": "SKIP",
-   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-10 11:33 UTC; MEXC is never used)",
-   "action": "Skip: can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-10 11:33 UTC; MEXC is never used).",
+   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-11 06:44 UTC; MEXC is never used)",
+   "action": "Skip: can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-11 06:44 UTC; MEXC is never used).",
    "entry": null,
    "stop": null,
    "target": null,
@@ -337,7 +337,7 @@
    "where": [],
    "alsoListed": [],
    "venueNotes": [],
-   "daysToEntry": 10
+   "daysToEntry": 9
   }
  ],
  "record": [
@@ -463,10 +463,10 @@
    "target": 0.023725,
    "calledAt": "2026-12-04T13:36:18Z",
    "result": {
-    "status": "open",
-    "lastClose": 0.03054,
-    "openPct": 16.3,
-    "asOf": "2026-12-08"
+    "status": "closed",
+    "R": -1.02,
+    "exit": "stop",
+    "exitDay": 0
    }
   },
   {

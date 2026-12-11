@@ -1,14 +1,6 @@
 {
- "generatedAt": "2026-12-10T04:23:42Z",
+ "generatedAt": "2026-12-11T06:44:24Z",
  "pumpChecks": {
-  "EVAA": {
-   "id": "evaa-protocol",
-   "rise": 92.5,
-   "to": "2026-11-26",
-   "week": -29.7,
-   "ref": 2.8359,
-   "source": "binance-futures"
-  },
   "ADI": {
    "id": "adi-token",
    "rise": -12.2,
@@ -33,6 +25,14 @@
    "ref": 0.0413775,
    "source": "coingecko"
   },
+  "US": {
+   "id": "talus",
+   "rise": -21.0,
+   "to": "2026-12-04",
+   "week": -1.7,
+   "ref": 0.00317834,
+   "source": "coingecko"
+  },
   "UB": {
    "id": "unibase",
    "rise": -16.7,
@@ -51,86 +51,592 @@
   },
   "MAGMA": {
    "id": "magma-finance",
-   "rise": -12.2,
+   "rise": -12.0,
    "to": "2026-12-09",
-   "week": -8.5,
-   "ref": 0.230976,
+   "week": -8.3,
+   "ref": 0.23148,
    "source": "binance-futures"
   },
   "ERA": {
    "id": "caldera",
-   "rise": -37.6,
+   "rise": -35.6,
    "to": "2026-12-10",
-   "week": -21.0,
-   "ref": 0.0460988,
+   "week": -18.4,
+   "ref": 0.0475976,
    "source": "coingecko"
   },
   "BLESS": {
    "id": "bless-2",
-   "rise": -12.1,
-   "to": "2026-12-10",
-   "week": 14.7,
-   "ref": 0.0167431,
+   "rise": 54.7,
+   "to": "2026-12-11",
+   "week": 15.9,
+   "ref": 0.0154554,
    "source": "binance-futures"
   },
   "H": {
    "id": "humanity",
-   "rise": -73.1,
-   "to": "2026-12-10",
-   "week": -35.7,
-   "ref": 0.00426805,
+   "rise": -70.5,
+   "to": "2026-12-11",
+   "week": -22.9,
+   "ref": 0.00449879,
    "source": "coingecko"
   },
   "COAI": {
    "id": "chainopera-ai",
-   "rise": -8.8,
-   "to": "2026-12-10",
-   "week": -12.3,
-   "ref": 0.161947,
+   "rise": -3.5,
+   "to": "2026-12-11",
+   "week": -5.3,
+   "ref": 0.176887,
    "source": "coingecko"
   },
   "KNTQ": {
    "id": "kinetiq",
-   "rise": -14.2,
-   "to": "2026-12-10",
-   "week": -19.2,
-   "ref": 0.193185,
+   "rise": -23.5,
+   "to": "2026-12-11",
+   "week": -16.6,
+   "ref": 0.173839,
    "source": "coingecko"
   },
   "LIT": {
    "id": "lighter",
    "rise": -32.8,
-   "to": "2026-12-10",
-   "week": -26.0,
-   "ref": 1.99858,
+   "to": "2026-12-11",
+   "week": -21.6,
+   "ref": 1.94139,
    "source": "coingecko"
   }
  },
  "context": {
+  "CYS": {
+   "asOf": "2026-12-11",
+   "resistance": [
+    {
+     "price": 0.1264,
+     "pct": 248.6,
+     "date": "2026-10-24"
+    },
+    {
+     "price": 0.1285,
+     "pct": 254.4,
+     "date": "2026-10-28"
+    }
+   ],
+   "support": [
+    {
+     "price": 0.02675,
+     "pct": -26.2,
+     "date": "2026-12-04"
+    }
+   ],
+   "high": 1.84,
+   "low": 0.02675,
+   "ref": 0.03626,
+   "source": "binance-futures CYSUSDT",
+   "last": {
+    "date": "2026-11-11",
+    "basis": "researched",
+    "source": "binance-futures CYSUSDT",
+    "what": "community ecosystem stream only (Coinlaunch: investor, contributor and foundation pools 0% unlocked)",
+    "kind": "monthly"
+   }
+  },
+  "US": {
+   "asOf": "2026-12-11",
+   "resistance": [
+    {
+     "price": 0.006385,
+     "pct": 150.5,
+     "date": "2026-10-21"
+    },
+    {
+     "price": 0.017097,
+     "pct": 570.7,
+     "date": "2026-09-08"
+    }
+   ],
+   "support": [
+    {
+     "price": 0.001869,
+     "pct": -26.7,
+     "date": "2026-12-04"
+    }
+   ],
+   "high": 0.040265,
+   "low": 0.001869,
+   "ref": 0.002549,
+   "source": "binance-futures USUSDT",
+   "last": {
+    "date": "2026-11-11",
+    "basis": "researched",
+    "source": "binance-futures USUSDT",
+    "what": "foundation and community & ecosystem streams (DropsTab: investors and core contributors 0 unlocked)",
+    "kind": "monthly"
+   }
+  },
+  "UB": {
+   "asOf": "2026-12-11",
+   "resistance": [
+    {
+     "price": 0.10934,
+     "pct": 27.1,
+     "date": "2026-11-27"
+    },
+    {
+     "price": 0.11079,
+     "pct": 28.8,
+     "date": "2026-11-18"
+    }
+   ],
+   "support": [
+    {
+     "price": 0.08009,
+     "pct": -6.9,
+     "date": "2026-12-04"
+    }
+   ],
+   "high": 0.18266,
+   "low": 0.08009,
+   "ref": 0.08605,
+   "source": "binance-futures UBUSDT",
+   "last": {
+    "pre30": -16.2,
+    "pre14": -11.9,
+    "pre7": -4.8,
+    "post7": 1.6,
+    "post14": 0.1,
+    "pumpedInto": false,
+    "after": "flat",
+    "date": "2026-11-12",
+    "basis": "researched",
+    "source": "binance-futures UBUSDT",
+    "what": "community + treasury + team & advisors + ecosystem",
+    "kind": "monthly"
+   }
+  },
+  "PIEVERSE": {
+   "asOf": "2026-12-11",
+   "resistance": [],
+   "support": [
+    {
+     "price": 2.4403,
+     "pct": -43.6,
+     "date": "2026-12-04"
+    },
+    {
+     "price": 1.2509,
+     "pct": -71.1,
+     "date": "2026-10-08"
+    }
+   ],
+   "high": 4.8564,
+   "low": 0.7248,
+   "ref": 4.3258,
+   "source": "binance-futures PIEVERSEUSDT",
+   "last": {
+    "date": "2026-11-14",
+    "basis": "researched",
+    "source": "binance-futures PIEVERSEUSDT",
+    "what": "end of 12-month lockup for team & advisors, investors (start of linear vesting), plus community/foundation pools",
+    "kind": "cliff"
+   }
+  },
+  "MAGMA": {
+   "asOf": "2026-12-11",
+   "resistance": [
+    {
+     "price": 0.27213,
+     "pct": 18.3,
+     "date": "2026-09-18"
+    },
+    {
+     "price": 0.27746,
+     "pct": 20.6,
+     "date": "2026-11-27"
+    }
+   ],
+   "support": [
+    {
+     "price": 0.22481,
+     "pct": -2.2,
+     "date": "2026-11-26"
+    },
+    {
+     "price": 0.22252,
+     "pct": -3.2,
+     "date": "2026-11-09"
+    }
+   ],
+   "high": 0.69404,
+   "low": 0.15322,
+   "ref": 0.22998,
+   "source": "binance-futures MAGMAUSDT",
+   "last": {
+    "pre30": 8.2,
+    "pre14": -42.1,
+    "pre7": 14.5,
+    "post7": -1.4,
+    "post14": -0.3,
+    "pumpedInto": false,
+    "after": "flat",
+    "date": "2026-11-16",
+    "basis": "researched",
+    "source": "binance-futures MAGMAUSDT",
+    "what": "ecosystem reserve",
+    "kind": "monthly"
+   }
+  },
+  "ERA": {
+   "asOf": "2026-12-11",
+   "resistance": [
+    {
+     "price": 0.06055,
+     "pct": 27.7,
+     "date": "2026-09-13"
+    },
+    {
+     "price": 0.06267,
+     "pct": 32.2,
+     "date": "2026-09-08"
+    }
+   ],
+   "support": [
+    {
+     "price": 0.03753,
+     "pct": -20.8,
+     "date": "2026-12-05"
+    }
+   ],
+   "high": 0.10182,
+   "low": 0.03753,
+   "ref": 0.04741,
+   "source": "binance-futures ERAUSDT",
+   "last": {
+    "date": "2026-11-17",
+    "basis": "researched",
+    "source": "binance-futures ERAUSDT",
+    "what": "early backers & investors, core team, treasury/foundation/R&D",
+    "kind": "monthly"
+   }
+  },
+  "BLESS": {
+   "asOf": "2026-12-11",
+   "resistance": [
+    {
+     "price": 0.018789,
+     "pct": 14.0,
+     "date": "2026-11-30"
+    },
+    {
+     "price": 0.01969,
+     "pct": 19.5,
+     "date": "2026-11-16"
+    }
+   ],
+   "support": [
+    {
+     "price": 0.012128,
+     "pct": -26.4,
+     "date": "2026-11-29"
+    },
+    {
+     "price": 0.009699,
+     "pct": -41.1,
+     "date": "2026-12-04"
+    }
+   ],
+   "high": 0.024962,
+   "low": 0.006623,
+   "ref": 0.016475,
+   "source": "binance-futures BLESSUSDT",
+   "last": {
+    "pre30": 105.2,
+    "pre14": 102.1,
+    "pre7": 76.2,
+    "post7": -14.7,
+    "post14": -10.5,
+    "pumpedInto": true,
+    "after": "flat",
+    "date": "2026-11-23",
+    "basis": "researched",
+    "source": "binance-futures BLESSUSDT",
+    "what": "community incentives",
+    "kind": "monthly"
+   }
+  },
+  "H": {
+   "asOf": "2026-12-11",
+   "resistance": [
+    {
+     "price": 0.05926,
+     "pct": 1288.5,
+     "date": "2026-10-28"
+    },
+    {
+     "price": 0.06025,
+     "pct": 1311.7,
+     "date": "2026-10-21"
+    }
+   ],
+   "support": [
+    {
+     "price": 0.003084,
+     "pct": -27.7,
+     "date": "2026-12-04"
+    }
+   ],
+   "high": 0.17017,
+   "low": 0.003084,
+   "ref": 0.004268,
+   "source": "binance-futures HUSDT",
+   "last": {
+    "date": "2026-11-25",
+    "basis": "researched",
+    "source": "binance-futures HUSDT",
+    "what": "early contributors (team), investors, strategic reserve, foundation treasury, ecosystem fund, identity verification rewards",
+    "kind": "monthly"
+   }
+  },
+  "COAI": {
+   "asOf": "2026-12-11",
+   "resistance": [
+    {
+     "price": 0.2688,
+     "pct": 67.6,
+     "date": "2026-10-29"
+    },
+    {
+     "price": 0.2756,
+     "pct": 71.8,
+     "date": "2026-10-23"
+    }
+   ],
+   "support": [
+    {
+     "price": 0.115,
+     "pct": -28.3,
+     "date": "2026-12-04"
+    }
+   ],
+   "high": 0.369,
+   "low": 0.115,
+   "ref": 0.1604,
+   "source": "binance-futures COAIUSDT",
+   "last": {
+    "date": "2026-11-25",
+    "basis": "researched",
+    "source": "binance-futures COAIUSDT",
+    "what": "community, insiders, private investors",
+    "kind": "monthly"
+   }
+  },
+  "KNTQ": {
+   "asOf": "2026-12-11",
+   "resistance": [],
+   "support": [],
+   "high": null,
+   "low": null,
+   "ref": 0.174214,
+   "source": "coingecko",
+   "last": {
+    "pre30": 86.9,
+    "pre14": 50.6,
+    "pre7": 4.0,
+    "post7": -13.0,
+    "post14": -7.6,
+    "pumpedInto": true,
+    "after": "flat",
+    "date": "2026-10-02",
+    "basis": "researched",
+    "source": "coingecko",
+    "what": "community (kPoints holders); unclaimed returns to Kinetiq Foundation",
+    "kind": "community claim"
+   }
+  },
+  "LIT": {
+   "asOf": "2026-12-11",
+   "resistance": [
+    {
+     "price": 3.352,
+     "pct": 69.6,
+     "date": "2026-10-29"
+    },
+    {
+     "price": 3.8078,
+     "pct": 92.6,
+     "date": "2026-08-24"
+    }
+   ],
+   "support": [
+    {
+     "price": 1.75,
+     "pct": -11.5,
+     "date": "2026-12-04"
+    }
+   ],
+   "high": 5.5666,
+   "low": 1.75,
+   "ref": 1.9768,
+   "source": "binance-futures LITUSDT",
+   "last": {
+    "date": null,
+    "note": "no unlock since TGE (2025-12-30)"
+   }
+  },
+  "CARDS": {
+   "asOf": "2026-12-11",
+   "resistance": [],
+   "support": [],
+   "high": null,
+   "low": null,
+   "ref": 0.131046,
+   "source": "coingecko",
+   "last": {
+    "pre30": 34.2,
+    "pre14": -1.8,
+    "pre7": -18.4,
+    "post7": -15.3,
+    "post14": -37.3,
+    "pumpedInto": true,
+    "after": "dumped",
+    "date": "2026-10-29",
+    "basis": "researched",
+    "source": "coingecko",
+    "what": "team, advisors, seed investors (+ community per trackers)",
+    "kind": "monthly"
+   }
+  },
+  "GRVT": {
+   "asOf": "2026-12-11",
+   "resistance": [
+    {
+     "price": 0.1769,
+     "pct": 37.1,
+     "date": "2026-09-07"
+    },
+    {
+     "price": 0.1798,
+     "pct": 39.4,
+     "date": "2026-09-11"
+    }
+   ],
+   "support": [
+    {
+     "price": 0.0872,
+     "pct": -32.4,
+     "date": "2026-12-05"
+    }
+   ],
+   "high": 0.357,
+   "low": 0.0872,
+   "ref": 0.129,
+   "source": "binance-futures GRVTUSDT",
+   "last": {
+    "pre30": 17.0,
+    "pre14": 21.1,
+    "pre7": 4.1,
+    "post7": 11.2,
+    "post14": 1.5,
+    "pumpedInto": false,
+    "after": "flat",
+    "date": "2026-09-30",
+    "basis": "researched",
+    "source": "binance-futures GRVTUSDT",
+    "what": "Community (1 recipient group)",
+    "kind": "airdrop tranche"
+   }
+  },
+  "EVAA": {
+   "asOf": "2026-12-11",
+   "resistance": [
+    {
+     "price": 0.5907,
+     "pct": 33.6,
+     "date": "2026-10-21"
+    },
+    {
+     "price": 0.6997,
+     "pct": 58.2,
+     "date": "2026-10-13"
+    }
+   ],
+   "support": [
+    {
+     "price": 0.4094,
+     "pct": -7.4,
+     "date": "2026-09-16"
+    },
+    {
+     "price": 0.3129,
+     "pct": -29.2,
+     "date": "2026-12-05"
+    }
+   ],
+   "high": 20.82,
+   "low": 0.3129,
+   "ref": 0.4422,
+   "source": "binance-futures EVAAUSDT",
+   "last": {
+    "pre30": 126.8,
+    "pre14": 135.2,
+    "pre7": -52.0,
+    "post7": 481.6,
+    "post14": null,
+    "pumpedInto": true,
+    "after": null,
+    "date": "2026-11-27",
+    "basis": "researched",
+    "source": "binance-futures EVAAUSDT",
+    "what": "treasury allocations and liquidity-provider incentives among the categories (CoinEdition citing Phemex/CMC data)",
+    "kind": "scheduled tranche"
+   }
+  },
+  "ADI": {
+   "asOf": "2026-12-11",
+   "resistance": [],
+   "support": [],
+   "high": null,
+   "low": null,
+   "ref": 6.96197,
+   "source": "coingecko",
+   "last": {
+    "pre30": -5.1,
+    "pre14": -0.3,
+    "pre7": 0.0,
+    "post7": -8.1,
+    "post14": -8.5,
+    "pumpedInto": false,
+    "after": "flat",
+    "date": "2026-11-09",
+    "basis": "researched",
+    "source": "coingecko",
+    "what": "Community Fund + Treasury Reserves (2 recipients)",
+    "kind": "monthly"
+   }
+  },
   "JCT": {
-   "asOf": "2026-12-10",
+   "asOf": "2026-12-11",
    "resistance": [
     {
      "price": 0.001944,
-     "pct": 124.7,
+     "pct": 116.5,
      "date": "2026-09-30"
     },
     {
      "price": 0.002013,
-     "pct": 132.7,
+     "pct": 124.2,
      "date": "2026-09-23"
     }
    ],
    "support": [
     {
      "price": 0.000609,
-     "pct": -29.6,
+     "pct": -32.2,
      "date": "2026-12-05"
     }
    ],
    "high": 0.00916,
    "low": 0.000609,
-   "ref": 0.000865,
+   "ref": 0.000898,
    "source": "binance-futures JCTUSDT",
    "last": {
     "date": "2026-11-10",
@@ -139,40 +645,7 @@
     "what": "community/ecosystem, foundation, private investors, insiders/advisors",
     "kind": "cliff (first post-TGE release, one year after the 10 Nov 2025 TGE)"
    }
-  },
-  "CYS": {
-   "asOf": "2026-12-10",
-   "resistance": [
-    {
-     "price": 0.1264,
-     "pct": 237.2,
-     "date": "2026-10-24"
-    },
-    {
-     "price": 0.1285,
-     "pct": 242.8,
-     "date": "2026-10-28"
-    }
-   ],
-   "support": [
-    {
-     "price": 0.02675,
-     "pct": -28.6,
-     "date": "2026-12-04"
-    }
-   ],
-   "high": 1.84,
-   "low": 0.02675,
-   "ref": 0.03749,
-   "source": "binance-futures CYSUSDT",
-   "last": {
-    "date": "2026-11-11",
-    "basis": "researched",
-    "source": "binance-futures CYSUSDT",
-    "what": "community ecosystem-incentive stream only (investor, contributor and foundation pools show 0% released)",
-    "kind": "monthly"
-   }
   }
  },
- "pumpCheckedAt": "2026-12-10T04:23:42Z"
+ "pumpCheckedAt": "2026-12-11T06:44:24Z"
 }

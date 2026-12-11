@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T04:23:28Z",
+ "generatedAt": "2026-12-11T06:44:12Z",
  "rules": {
   "version": "v5",
   "frozenOn": "2026-11-25",
@@ -71,49 +71,6 @@
  },
  "picks": [
   {
-   "token": "MON",
-   "name": "Monad",
-   "unlockDate": "2026-11-24",
-   "entryDate": "2026-11-17",
-   "coverDate": "2026-12-08",
-   "pctCirculating": 140.3,
-   "firstInsider": true,
-   "setup": "Big unlock",
-   "recipients": "Team ~10.7B (one-year lock ends), early investors ~4.9B (25% of allocation at the one-year cliff), Category Labs treasury ~1.0B (earmarked for future employee compensation).",
-   "confidence": "confirmed",
-   "source": "https://coinranking.com/news/monad-token-unlock-releases-16-6-billion-mon-november-24",
-   "where": [
-    "Binance",
-    "OKX",
-    "Bitget",
-    "Gate",
-    "Hyperliquid",
-    "KuCoin",
-    "Bybit"
-   ],
-   "alsoListed": [],
-   "venueNotes": [],
-   "venue": "binance",
-   "symbol": "MONUSDT",
-   "call": "TAKE",
-   "why": "passes every rule",
-   "entry": 0.01501,
-   "stop": 0.0168112,
-   "target": 0.0097565,
-   "pump": -30.7,
-   "pumpTo": "2026-11-17",
-   "lateCall": true,
-   "practice": {
-    "entries": {},
-    "exits": {
-     "7": 0.00861,
-     "14": 0.00755
-    },
-    "lastClose": 0.00755,
-    "asOf": "2026-12-08"
-   }
-  },
-  {
    "token": "IRYS",
    "name": "Irys",
    "unlockDate": "2026-11-25",
@@ -136,10 +93,11 @@
    "practice": {
     "entries": {},
     "exits": {
-     "7": 0.01422
+     "7": 0.01422,
+     "14": 0.01203
     },
-    "lastClose": 0.01246,
-    "asOf": "2026-12-08"
+    "lastClose": 0.01203,
+    "asOf": "2026-12-09"
    }
   },
   {
@@ -181,8 +139,8 @@
     "exits": {
      "7": 0.005912
     },
-    "lastClose": 0.005188,
-    "asOf": "2026-12-08"
+    "lastClose": 0.005327,
+    "asOf": "2026-12-09"
    }
   },
   {
@@ -224,8 +182,8 @@
      "3": 0.1045,
      "7": 0.1188
     },
-    "lastClose": 0.1247,
-    "asOf": "2026-12-08"
+    "lastClose": 0.129,
+    "asOf": "2026-12-09"
    }
   },
   {
@@ -234,7 +192,7 @@
    "unlockDate": "2026-12-11",
    "entryDate": "2026-12-04",
    "coverDate": "2026-12-25",
-   "pctCirculating": 47.51,
+   "pctCirculating": 47.42,
    "firstInsider": true,
    "setup": "Big unlock",
    "recipients": "End of the 12-month cliff for investors and core contributors (their first tokens), plus community & ecosystem and foundation streams.",
@@ -244,11 +202,14 @@
     "Binance",
     "Bitget",
     "Gate",
-    "KuCoin",
+    "KuCoin"
+   ],
+   "alsoListed": [
     "Bybit"
    ],
-   "alsoListed": [],
-   "venueNotes": [],
+   "venueNotes": [
+    "Bybit: can't confirm it's the same token"
+   ],
    "venue": "binance",
    "symbol": "USUSDT",
    "call": "TAKE",
@@ -286,8 +247,8 @@
    "venue": "okx",
    "tradeLink": "https://www.okx.com/trade-swap/lit-usdt-swap",
    "symbol": "LIT-USDT-SWAP",
-   "pump": -25.2,
-   "pumpTo": "2026-12-09",
+   "pump": -20.2,
+   "pumpTo": "2026-12-10",
    "oiChange": null,
    "oiTo": null,
    "call": "WATCH",
@@ -309,12 +270,12 @@
    "where": [],
    "alsoListed": [],
    "venueNotes": [
-    "Bitget: different asset: price 347.3 vs ~7.07 (CoinGecko's price)",
-    "Gate: different asset: price 345.6 vs ~7.07 (CoinGecko's price)",
-    "Bybit: different asset: price 338.2 vs ~7.07 (CoinGecko's price)"
+    "Bitget: different asset: price 326.6 vs ~6.96 (CoinGecko's price)",
+    "Gate: different asset: price 336.6 vs ~6.96 (CoinGecko's price)",
+    "Bybit: different asset: price 323.9 vs ~6.96 (CoinGecko's price)"
    ],
    "venueCheck": {
-    "at": "2026-12-10 04:23 UTC",
+    "at": "2026-12-11 06:44 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -340,7 +301,7 @@
    "pctCirculating": 18.49,
    "firstInsider": true,
    "setup": "First insider unlock",
-   "recipients": "First tokens for seed/Pre-A investors (~19.68M), contributors (~3.36M) and the foundation (~3.33M) as their 12-month cliffs end, plus the monthly community ecosystem stream (~3.35M). Monthly linear tranches, no catch-up lump.",
+   "recipients": "First tokens for investors (~19.68M), contributors (~3.36M) and the foundation treasury (~3.33M) as their 12-month cliffs end, plus the monthly ecosystem stream. Monthly linear tranches from here on.",
    "confidence": "confirmed",
    "source": "https://app.tokenomics.com/tokenomics/cysic/unlocks",
    "where": [
@@ -372,7 +333,7 @@
    "pctCirculating": 12.17,
    "firstInsider": true,
    "setup": "First insider unlock",
-   "recipients": "Monthly ecosystem-reserve tranche (~10.6M) plus the first monthly slices for contributors (~6.25M) and investors (~6.25M) as their 12-month cliff from the 16 Dec 2025 TGE ends. The insider part starts a 24-month stream, not a lump.",
+   "recipients": "Monthly ecosystem-reserve tranche (~10.6M) plus the first monthly slices for contributors (~6.25M) and investors (~6.25M) as their 12-month cliff from the 16 Dec 2025 TGE ends. The insider part starts a 24-month linear stream, not a lump.",
    "confidence": "confirmed",
    "source": "https://app.tokenomics.com/tokenomics/magma-finance/unlocks",
    "where": [
@@ -395,11 +356,18 @@
    "lateCall": false,
    "practice": {
     "entries": {
-     "-14": 0.2524
+     "-14": 0.2524,
+     "-7": 0.23148
     },
     "exits": {},
-    "lastClose": 0.23148,
-    "asOf": "2026-12-08"
+    "lastClose": 0.22998,
+    "asOf": "2026-12-09",
+    "shadowPartial": {
+     "status": "open",
+     "pct": 0.6,
+     "why": "no target yet",
+     "day": -7
+    }
    }
   },
   {
@@ -418,7 +386,7 @@
    "alsoListed": [],
    "venueNotes": [],
    "venueCheck": {
-    "at": "2026-12-10 04:23 UTC",
+    "at": "2026-12-11 06:44 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -431,7 +399,7 @@
     "unreachable": []
    },
    "call": "SKIP",
-   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-10 04:23 UTC; MEXC is never used)",
+   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-11 06:44 UTC; MEXC is never used)",
    "practice": null
   }
  ],
@@ -893,10 +861,10 @@
    "calledAt": "2026-12-04T13:36:18Z",
    "lateCall": true,
    "result": {
-    "status": "open",
-    "lastClose": 0.03054,
-    "openPct": 16.3,
-    "asOf": "2026-12-08"
+    "status": "closed",
+    "R": -1.02,
+    "exit": "stop",
+    "exitDay": 0
    },
    "practice": {
     "entries": {
@@ -904,13 +872,13 @@
      "-3": 0.02811
     },
     "exits": {},
-    "lastClose": 0.03054,
-    "asOf": "2026-12-08",
+    "lastClose": 0.03563,
+    "asOf": "2026-12-09",
     "shadowPartial": {
-     "status": "open",
-     "pct": 16.3,
-     "why": "no target yet",
-     "day": -1
+     "status": "closed",
+     "pct": -12.6,
+     "why": "stopped",
+     "day": 0
     }
    }
   },
@@ -1023,11 +991,18 @@
    "lateCall": false,
    "practice": {
     "entries": {
-     "-14": 0.2524
+     "-14": 0.2524,
+     "-7": 0.23148
     },
     "exits": {},
-    "lastClose": 0.23148,
-    "asOf": "2026-12-08"
+    "lastClose": 0.22998,
+    "asOf": "2026-12-09",
+    "shadowPartial": {
+     "status": "open",
+     "pct": 0.6,
+     "why": "no target yet",
+     "day": -7
+    }
    }
   }
  ]

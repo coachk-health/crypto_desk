@@ -451,10 +451,10 @@
    "calledAt": "2026-12-04T13:36:18Z",
    "lateCall": true,
    "result": {
-    "status": "open",
-    "lastClose": 0.03054,
-    "openPct": 16.3,
-    "asOf": "2026-12-08"
+    "status": "closed",
+    "R": -1.02,
+    "exit": "stop",
+    "exitDay": 0
    },
    "practice": {
     "entries": {
@@ -462,13 +462,13 @@
      "-3": 0.02811
     },
     "exits": {},
-    "lastClose": 0.03054,
-    "asOf": "2026-12-08",
+    "lastClose": 0.03563,
+    "asOf": "2026-12-09",
     "shadowPartial": {
-     "status": "open",
-     "pct": 16.3,
-     "why": "no target yet",
-     "day": -1
+     "status": "closed",
+     "pct": -12.6,
+     "why": "stopped",
+     "day": 0
     }
    }
   },
@@ -581,11 +581,18 @@
    "lateCall": false,
    "practice": {
     "entries": {
-     "-14": 0.2524
+     "-14": 0.2524,
+     "-7": 0.23148
     },
     "exits": {},
-    "lastClose": 0.23148,
-    "asOf": "2026-12-08"
+    "lastClose": 0.22998,
+    "asOf": "2026-12-09",
+    "shadowPartial": {
+     "status": "open",
+     "pct": 0.6,
+     "why": "no target yet",
+     "day": -7
+    }
    }
   }
  ]
