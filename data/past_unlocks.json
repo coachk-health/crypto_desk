@@ -37794,6 +37794,58 @@
       "confidence": 37,
       "scoredAt": "2026-11-13T08:11:05Z"
      }
+    },
+    {
+     "date": "2026-12-11",
+     "timeUTC": "23:14",
+     "amountTokens": 6875000000,
+     "amountHow": "from the live page's researched row",
+     "type": "linear-monthly",
+     "recipientsMix": {
+      "team": 0.606,
+      "investors": 0.394,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "DefiLlama PUMP unlocks (stored copy 10 Dec 2026 06:55 UTC): next unlock 11 Dec 2026 23:14 UTC, 6.875B PUMP (~$17.21M, 1.96% of circulating) = Team 4.167B, Existing Investors 2.708B",
+       "url": "https://defillama.com/unlocks/pump",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "time",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Crypto Briefing (30 Nov 2026): ~6.88B PUMP to team and existing investors between 11 and 14 Dec 2026, post-cliff linear vesting, $17-18M",
+       "url": "https://cryptobriefing.com/solana-december-2026-token-unlocks-trump-pump-wet/",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "KuCoin News (10 Aug 2026): 6.875B PUMP monthly tranche; team ~4.17B, existing investors ~2.71B",
+       "url": "https://www.kucoin.com/news/flash/pump-fun-faces-pressure-as-6-875b-pump-unlock-approaches",
+       "kind": "news",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 3.11,
+      "confidence": 67,
+      "scoredAt": "2026-12-12T12:06:59Z"
+     }
     }
    ],
    "gaps": "INCOMPLETE: the web-search budget ran out. One event is known only from a Tokenomist digest title, so the date is null. Other PUMP tranches (e.g. monthly vesting after the July 2026 cliff, Aug-Oct 2026) are not researched. coingeckoId (likely 'pump-fun'), supply (likely 1T total) and listed (likely 2025-07) are unverified."
@@ -54842,6 +54894,114 @@
       "points": 4.02,
       "confidence": 62,
       "scoredAt": "2026-12-11T16:06:31Z"
+     }
+    }
+   ],
+   "harvested": true
+  },
+  {
+   "token": "CYS",
+   "name": "Cysic",
+   "coingeckoId": "cysic",
+   "events": [
+    {
+     "date": "2026-12-11",
+     "timeUTC": null,
+     "amountTokens": 29729722,
+     "amountHow": "from the live page's researched row",
+     "type": "linear-monthly",
+     "recipientsMix": {
+      "team": 0.113,
+      "investors": 0.662,
+      "community": 0.113,
+      "ecosystem": 0.112,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Cysic unlocks (stored copy 10 Dec 2026 08:48 UTC): 11 Dec 2026, 29,729,722 CYS, $1.1M, 3.0% of supply, 15.0% of mcap; Private Investors 66.2%, Insiders 11.3%, Community 11.3%, Foundation 11.2%; monthly past events 11 May-11 Nov 2026 at 1.7-1.9% of mcap",
+       "url": "https://app.tokenomics.com/tokenomics/cysic/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Coinlaunch Cysic vesting (stored copy 10 Dec 2026 04:06 UTC): 11 Dec 2026, 26.38M CYS = Investors 19.68M, Contributors 3.36M, Foundation Treasury 3.33M; 1-year cliff then linear; investor/contributor/foundation pools 0% unlocked; only TGE (160.8M community) unlocked so far",
+       "url": "https://coinlaunch.space/projects/cysic-network/vesting/",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Very high",
+      "points": 6.45,
+      "confidence": 62,
+      "scoredAt": "2026-12-12T12:06:59Z"
+     }
+    }
+   ],
+   "harvested": true
+  },
+  {
+   "token": "US",
+   "name": "Talus",
+   "coingeckoId": "talus",
+   "events": [
+    {
+     "date": "2026-12-11",
+     "timeUTC": null,
+     "amountTokens": 1325556500,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.415,
+      "investors": 0.515,
+      "community": 0.038,
+      "ecosystem": 0.032,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Talus unlocks (stored copy 10 Dec 2026 07:15 UTC): 11 Dec 2026, 1,325,556,500 US, $3.4M, 13.3% of supply, 38.5% of mcap; Private Investors 51.5%, Insiders 41.5%, Community 3.8%, Foundation 3.2%; then 195.0M monthly from 11 Jan 2027",
+       "url": "https://app.tokenomics.com/tokenomics/talus-network/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DropsTab Talus vesting (stored copy 10 Dec 2026 03:59 UTC): next unlock 'tomorrow', 1.28B US = Investors 682.65M, Core Contributors 550M, Community & Ecosystem 50M, Foundation 1.39M; investors and core contributors 0 unlocked so far",
+       "url": "https://dropstab.com/id/coins/talus-network/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "KuCoin News (11 Dec 2025): Investors 20.5%, 0% at TGE, 12-month cliff then 24-month linear; Core Contributors 22%, 0% at TGE, 12-month cliff then 36-month linear",
+       "url": "https://www.kucoin.com/news/flash/talus-tokenomics-the-foundation-of-the-autonomous-agent-economy",
+       "kind": "news",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Very high",
+      "points": 7.37,
+      "confidence": 62,
+      "scoredAt": "2026-12-12T12:06:59Z"
      }
     }
    ],
