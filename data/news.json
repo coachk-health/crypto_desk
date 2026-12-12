@@ -1,156 +1,160 @@
 {
   "date": "2026-12-12",
-  "updated": "2026-12-12T08:11:38Z",
-  "headline": "Bitcoin is a little higher on Saturday but still close to a record 10th straight weekly loss, Ledger has widened its wallet-flaw warning to seven more apps, and the US stopgap funding bill is waiting for the President's signature.",
+  "updated": "2026-12-12T12:06:59Z",
+  "headline": "Bitcoin is about 2-3% above the line for a record 10th straight weekly loss ahead of Sunday's weekly close, Ledger says its wallet-flaw fixes are out but affected Taproot users must still move funds, and Solana project Hylo was hit by an exploit put at about $5.19 million.",
   "market": {
-    "asOf": "Read about 08:00-08:10 UTC Sat 12 Dec (15:00-15:10 Bangkok). BTC and ETH from CoinGecko coin pages (saved copies from about 05:37 UTC); SOL price from Coinbase's price page (no time shown; CoinGecko and Coinbase disagreed on SOL's 24h change, so it is not shown); Fear & Greed from a saved copy of CoinGecko's page (21:49 UTC Fri 11 Dec). Use the live prices on this page for the current level.",
+    "asOf": "Read about 11:55-12:05 UTC Sat 12 Dec (18:55-19:05 Bangkok), but the pages were older: BTC from Binance's price page (last updated 09:14 UTC); ETH from Binance's price page (last updated 08:46 UTC); SOL price from CoinGecko (saved copy from 09:09 UTC; CoinGecko showed +1.9% and Binance +0.1% for 24h, so the change is not shown); Fear & Greed from CoinGecko's index page (saved copy from 21:49 UTC Fri 11 Dec). Use the live prices on this page for the current level.",
     "btc": {
-      "price": 47510.27,
-      "chg24h": 1.8
+      "price": 47741.98,
+      "chg24h": 2.58
     },
     "eth": {
-      "price": 1458.15,
-      "chg24h": 0.7
+      "price": 1458.95,
+      "chg24h": 0.85
     },
     "sol": {
-      "price": 57.87,
+      "price": 57.83,
       "chg24h": null
     },
     "fearGreed": "Extreme fear: CoinGecko's Fear & Greed index showed 16 out of 100, Extreme Fear (saved copy from 21:49 UTC Fri 11 Dec), its 28th straight day in Extreme Fear."
   },
   "stories": [
     {
-      "title": "Bitcoin edges up on Saturday but is still close to a record 10th straight weekly loss",
-      "mood": "bearish",
-      "summary": "Bitcoin has fallen nine weeks in a row, tying the 2022 record. A Sunday close below last week's close would make it 10. On Saturday it was around $47,500, up about 2% on the day, after dipping below $46,000 on Friday. US spot bitcoin funds ended the week with outflows on Friday but still took in money over the week as a whole.",
+      "title": "Bitcoin heads into Sunday's weekly close a few percent above the line for a record 10th straight losing week",
+      "mood": "volatile",
+      "summary": "Bitcoin has fallen nine weeks in a row, tying the 2022 record. If this week closes below where it opened, it will be a record 10. On Saturday morning it was around $47,500, a few percent above that line. Which line depends on the price feed: CoinDesk's index uses $46,492, and Coinbase's weekly open was $46,390. US spot bitcoin funds had outflows on Friday but still took in money over the week.",
       "points": [
-        "The line for a 10th red week is last week's close: $46,428.74 on Binance, according to Bitcoin.com News.",
-        "The streak began the week of 5 Oct at $86,530; bitcoin has fallen about 45% since then (Bitcoin.com News). On Friday it fell as low as $45,620 on Bitstamp (Bitcoin.com News).",
-        "CoinGecko showed $47,510.27, up 1.8% in 24 hours, in a copy saved at 05:37 UTC Saturday (12:37 Bangkok).",
-        "US spot bitcoin funds saw $197.2 million go out on Fri 11 Dec: $121.4 million from Fidelity's FBTC and $75.8 million from BlackRock's IBIT (SoSoValue/Farside via Coin Turk). For the week of 7-11 Dec they still took in a net $571.3 million (crypto.news).",
-        "About $397 million of crypto bets were force-closed on Friday, $155 million of them on bitcoin (CoinGlass via Bitcoin.com News)."
+        "Coinbase showed $47,550 at 07:44 UTC Saturday, about 2.5% above its weekly open of $46,390 (CryptoTicker).",
+        "Over the nine-week streak bitcoin has fallen about 46%; last week's 22% drop was the biggest of the run. The 5 Dec low was $40,994 and the October 2025 peak about $126,200 (CoinDesk).",
+        "US spot bitcoin funds lost $197.2 million on Fri 11 Dec ($121.4 million from Fidelity's FBTC, $75.8 million from BlackRock's IBIT) but took in a net $571.3 million for the week (The Coin Republic).",
+        "Glassnode says miner revenue (7-day average) hit a record low of $21.20 per PH/s on 11 Dec (Investing.com)."
       ],
       "sources": [
         {
-          "label": "Bitcoin.com News: 9 red weeks tie the 2022 record",
-          "url": "https://news.bitcoin.com/market-updates/bitcoin-price-taps-48k-after-9-red-weeks-tie-the-2022-record/"
+          "label": "CryptoTicker: nine losing weeks, weekly close",
+          "url": "https://cryptoticker.io/en/bitcoin-nine-losing-weeks-weekly-close-47500/"
         },
         {
-          "label": "Bitcoin.com News: bitcoin drops below $46K",
-          "url": "https://news.bitcoin.com/market-updates/bitcoin-price-drops-below-46k-analysts-warn-another-move-lower"
+          "label": "CoinDesk: bitcoin nears record losing streak",
+          "url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto"
         },
         {
-          "label": "Coin Turk: $197.2M bitcoin fund outflow",
-          "url": "https://en.coin-turk.com/fidelity-and-blackrock-bitcoin-etfs-lead-197-2-million-outflow-sosovalue-data-shows/"
+          "label": "The Coin Republic: crypto funds lose $200M",
+          "url": "https://www.thecoinrepublic.com/2026/12/12/crypto-etfs-lose-200m-as-fidelity-and-blackrock-lead-outflows/"
         },
         {
-          "label": "crypto.news: weekly crypto fund flows",
-          "url": "https://crypto.news/crypto-etf-inflows-bitcoin-ethereum-december-11-2026"
+          "label": "Investing.com: bitcoin rebounds above $47K",
+          "url": "https://uk.investing.com/news/cryptocurrency-news/bitcoin-rebounds-above-47k-as-miner-distress-and-capital-outflows-weigh-5033567"
         }
       ]
     },
     {
-      "title": "Ledger widens its wallet-flaw warning to seven more apps; some Taproot bitcoin users should move funds",
+      "title": "Ledger says its wallet-flaw investigation is closed and fixes are out; affected Taproot users must still move funds",
       "mood": "bearish",
-      "summary": "Ledger says anyone who sent bitcoin from a Taproot (bc1p) address with a Ledger Bitcoin app older than 2.6.0 should move the funds today. It later said the cause was in its software kit's random-number code and that seven other apps were affected too. Ledger says its investigation is complete and fixes are available. Recovery phrases are not affected.",
+      "summary": "Ledger says its technical investigation is complete and fixes are available. Recovery phrases are not affected. Anyone who sent bitcoin from a Taproot (bc1p) address with a Ledger Bitcoin app older than 2.6.0 should still move those funds, because updating the app does not protect signatures already made public on-chain. Seven other apps were affected too. Ledger warns of fake 'update' messages.",
       "points": [
-        "Not at risk: bc1q, 3... and 1... addresses, and Taproot accounts that have only received bitcoin (The Block).",
         "Also affected: the Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi and Solar apps (crypto.news).",
-        "Updated device software: Stax 1.11.2; Flex and Nano S Plus 1.7.2; Nano X 2.8.2 (crypto.news).",
-        "22 Taproot addresses were emptied between 1 and 10 Dec, about 1.1 BTC in total; Galaxy Research puts the most that could be exposed at about 1,211 BTC across about 52,000 addresses (The Block)."
+        "Galaxy raised its count of suspected thefts to 5.67 BTC across 25 withdrawals, from 1.1 BTC; Bitquery counts 1.19 BTC taken from 22 addresses between 1 and 10 Dec (crypto.news).",
+        "Galaxy's estimate of about 1,211 BTC across about 52,000 addresses is the most that could be exposed, not confirmed losses (crypto.news).",
+        "Ledger changed how the app makes Taproot signatures in version 2.6.0, released 12 Nov (Decrypt)."
       ],
       "sources": [
         {
-          "label": "The Block: Ledger urges affected Taproot users to move funds",
-          "url": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711"
+          "label": "crypto.news: Ledger says fix is out, recovery phrases safe",
+          "url": "https://crypto.news/ledger-private-key-vulnerability-fix-recovery-phrases"
         },
         {
-          "label": "crypto.news: flaw affects seven more wallet apps",
-          "url": "https://crypto.news/ledger-security-flaw-seven-crypto-wallet-apps/"
+          "label": "Decrypt: Ledger users urged to move Taproot bitcoin",
+          "url": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw"
         },
         {
-          "label": "Bitcoin.com News: Ledger confirms Taproot bug",
-          "url": "https://news.bitcoin.com/security/ledger-confirms-taproot-bug-urges-users-to-move-bitcoin-now"
+          "label": "The Hacker News: Ledger urges affected users to move funds",
+          "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
         }
       ]
     },
     {
-      "title": "US stopgap funding bill passed; the President is expected to sign it",
-      "mood": "neutral",
-      "summary": "The Senate voted 82-14 on Friday to pass the House's stopgap funding bill, which keeps most of the government funded through 19 March. In the latest reports opened for this edition (Korea Times, updated 06:51 UTC Saturday), President Trump was expected to sign it; the signing itself had not been reported.",
+      "title": "Solana project Hylo hit by an exploit put at about $5.19 million; its hyUSD stablecoin fell to about 84 cents",
+      "mood": "bearish",
+      "summary": "An attacker used flash loans to exploit a gap of about 13% between the live and stored hyloSOL exchange rates and drained 9,863,670 hyUSD from Hylo's Earn Pool. Hylo paused the protocol, and the funds were bridged to Ethereum. Hylo is offering a 10% bounty if 90% of the funds come back within 48 hours; otherwise it plans legal action.",
       "points": [
-        "Senate vote: 82-14 on Fri 11 Dec (Federal News Network). The House passed it 344-74 (Fox News).",
-        "It funds most agencies through 19 March; veterans' affairs, military construction and the legislative branch get full-year funding (Federal News Network).",
-        "Why it matters: it takes a holiday shutdown off the table, but sets up another funding deadline in March."
+        "Net take about $5.19 million, in 11 transactions over about 12 seconds, according to Foresight News (via Gate News); Hylo itself has not given a loss figure (The Defiant).",
+        "The cbBTC, HYPE, ZEC and ONyc vaults were not affected (Gate News).",
+        "hyUSD fell to about 84 cents on Friday evening; Hylo held about $32.8 million in deposits before the attack (The Defiant)."
       ],
       "sources": [
         {
-          "label": "Federal News Network: Senate passes stopgap",
-          "url": "https://federalnewsnetwork.com/government-shutdown/2026/12/senators-are-on-the-clock-as-they-try-to-avert-a-possible-government-shutdown-2/"
+          "label": "Gate News: Hylo exploit, $5.19M",
+          "url": "https://www.gate.com/news/detail/hylo-exploits-rate-differential-to-steal-519m-on-december-12-26227600"
         },
         {
-          "label": "Korea Times: Congress passes funding bill",
-          "url": "https://www.koreatimes.co.kr/world/20261212/us-congress-passes-funding-bill-to-avert-christmas-shutdown"
+          "label": "Bitbase: Hylo Earn Pool exploit and bounty",
+          "url": "https://www.bitbase.com/news/hylo-earn-pool-9-86-million-hyusd-exploit"
         },
         {
-          "label": "Fox News: House and Senate votes",
-          "url": "https://www.foxnews.com/live-news/senate-house-votes-avoid-government-shutdown-midnight-deadline-12-11-26"
+          "label": "The Defiant: hyUSD falls to 84 cents",
+          "url": "https://thedefiant.io/news/hacks/hyusd-falls-to-84-cents-after-hylo-announces-emergency-pause"
         }
       ]
     }
   ],
   "briefs": [
     {
-      "title": "Hylo stablecoin slips after an emergency pause",
-      "summary": "Hylo, a Solana project, made an emergency pause after detecting what it called \"unusual activity\", and its hyUSD stablecoin fell to about 84 cents. One analyst estimates about $5.1 million was taken in a suspected exploit; in that statement Hylo did not confirm an exploit or give a loss figure.",
-      "url": "https://thedefiant.io/news/hacks/hyusd-falls-to-84-cents-after-hylo-announces-emergency-pause"
+      "title": "US stopgap funding bill passed; signing not yet reported",
+      "summary": "The Senate passed the stopgap 82-14 on Friday night after the House passed it 344-74. It keeps the government funded to 19 March 2027. No signing had been reported in the pages opened for this edition.",
+      "url": "https://www.foxnews.com/live-news/senate-house-votes-avoid-government-shutdown-midnight-deadline-12-11-26"
     },
     {
-      "title": "Coinbase wins Washington staking case",
-      "summary": "A Washington state judge ruled on Thursday 10 Dec that Coinbase's staking service is not a security, dismissing a $4 million fine and ending a case that ran about three and a half years.",
-      "url": "https://theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684"
+      "title": "Goldman pulls its bitcoin income fund",
+      "summary": "Goldman Sachs withdrew its Bitcoin Premium Income ETF registration on 10 Dec, a day before it would have taken effect.",
+      "url": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions"
+    },
+    {
+      "title": "Long-term holders sent coins to exchanges",
+      "summary": "About 99,000 BTC (roughly $5 billion) held by long-term holders went to exchanges from 3 to 5 Dec, the most in three days since 2011. Wallets holding under 1 BTC added about 17,400 BTC over two weeks.",
+      "url": "https://spendnode.io/blog/99-000-bitcoin-hit-exchanges-as-etf-investors-pulled-billions"
+    },
+    {
+      "title": "Binance sets up a post-quantum security hub",
+      "summary": "Binance says it will move its cold-wallet reserves to new addresses in batches and commits $10 million or more to post-quantum work. It says users do not need to move their assets.",
+      "url": "https://crypto.news/binance-launches-post-quantum-security-hub-as-crypto-prepares-for-future-threats"
+    },
+    {
+      "title": "Bitcoin's quantum upgrade is still a draft",
+      "summary": "Ten developers posted a draft soft fork. It has no BIP number and no activation date yet.",
+      "url": "https://www.kucoin.com/news/flash/bitcoin-quantum-resistance-debate-intensifies-over-72-hours"
     },
     {
       "title": "TD Cowen cuts its crypto targets",
-      "summary": "The broker cut its end-2027 bitcoin forecast to $104,038 from $159,159 and ether to $2,579 from $3,163, and cut its Strategy (MSTR) target to $180 from $260. These are an analyst's views, not ours.",
-      "url": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733"
+      "summary": "The broker cut its end-2027 bitcoin forecast by 34.6% to $104,038 and its Strategy (MSTR) target to $180 from $260. These are an analyst's views, not ours.",
+      "url": "https://uk.investing.com/news/cryptocurrency-news/bitcoin-rebounds-above-47k-as-miner-distress-and-capital-outflows-weigh-5033567"
     },
     {
-      "title": "Dormant Ethereum whales wake up",
-      "summary": "Three addresses untouched for more than 10 years moved about $133 million of ETH. Who owns them is not known.",
-      "url": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704"
-    },
-    {
-      "title": "How much bitcoin has an exposed public key",
-      "summary": "Glassnode says 6.64 million BTC (33% of supply) had visible public keys as of 10 Dec, down from 33.8%. That matters for the quantum-computing worries weighing on crypto this month.",
-      "url": "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000"
-    },
-    {
-      "title": "BitGo CEO on quantum risk to Satoshi's coins",
-      "summary": "Mike Belshe said that if Satoshi's coins were hacked and sold, bitcoin would recover pretty fast. He suggested a six-month window for moving coins before older, vulnerable transaction types are retired.",
-      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016"
+      "title": "Coinbase wins Washington staking case",
+      "summary": "A Washington administrative law judge ruled that Coinbase's staking service is not a security and set aside a proposed $4 million fine.",
+      "url": "https://dailycoin.com/washington-judge-rules-coinbase-staking-not-a-security-sets-aside-4m-fine/"
     }
   ],
   "calendar": [
     {
-      "et": "Sat 12 Dec – Thu 17 Dec",
-      "bkk": "Sat 12 Dec – Thu 17 Dec",
-      "event": "Token unlocks: ESP, PIEVERSE, YZY, STRK, SEI, ARB, CRO, VANA, GPS, MAGMA, ZK, ERA",
-      "impact": "bearish",
-      "key": false,
-      "note": "ESP later on Saturday 12 Dec (11:00 UTC, 18:00 Bangkok); PIEVERSE and YZY on Monday 14 Dec; STRK and SEI on Tuesday 15 Dec; ARB, CRO, VANA, GPS and MAGMA on Wednesday 16 Dec; ZK and ERA on Thursday 17 Dec. See the unlock table on this page for sizes and confidence. (Dates from this desk's unlock data.)"
-    },
-    {
       "et": "Sun 13 Dec · weekly close",
-      "bkk": "Mon 14 Dec",
+      "bkk": "Mon 14 Dec · 07:00",
       "event": "Bitcoin weekly close: a record 10th straight weekly loss, or not",
       "impact": "volatile",
       "key": true,
-      "note": "Bitcoin.com News gives last week's Binance close as $46,428.74; a Sunday close below last week's close would mark a record 10 straight weekly losses."
+      "note": "The week ends at 00:00 UTC Monday. A close below this week's open would make 10 losing weeks in a row. The line depends on the feed: $46,492 on CoinDesk's index, $46,390 on Coinbase (CryptoTicker)."
+    },
+    {
+      "et": "Mon 14 – Thu 17 Dec",
+      "bkk": "Mon 14 – Thu 17 Dec",
+      "event": "Token unlocks: PIEVERSE, YZY, STRK, SEI, ARB, CRO, VANA, GPS, MAGMA, ZK, ERA",
+      "impact": "bearish",
+      "key": false,
+      "note": "PIEVERSE and YZY on Monday 14 Dec; STRK and SEI on Tuesday 15 Dec; ARB, CRO, VANA, GPS and MAGMA on Wednesday 16 Dec; ZK and ERA on Thursday 17 Dec. See the unlock table on this page for sizes and confidence. (Dates from this desk's unlock data.)"
     },
     {
       "et": "Mon 14 Dec · after close",
-      "bkk": "Tue 15 · 06:00",
+      "bkk": "Tue 15 · 05:00",
       "event": "Oracle earnings (Q2 fiscal 2027)",
       "impact": "volatile",
       "key": false,
@@ -162,7 +166,7 @@
       "event": "US producer prices (PPI, Nov)",
       "impact": "volatile",
       "key": false,
-      "note": "Forecast -0.1% on the month, prior +0.3% (Finviz). Fed's Bowman testifies to the Senate Banking Committee at 10:00am ET. CFTC roundtable on 24/7 trading 1:00-4:00pm ET."
+      "note": "Forecasts differ: -0.1% on the month (Finviz) or -0.2% (FXBrokerTrust); prior +0.3%. Fed's Bowman testifies to the Senate Banking Committee at 10:00am ET (Senate Banking). CFTC roundtable on 24/7 trading 1:00-4:00pm ET (CFTC)."
     },
     {
       "et": "Wed 16 Dec · 8:30am",
@@ -170,7 +174,7 @@
       "event": "US retail sales (Nov), industrial production",
       "impact": "volatile",
       "key": false,
-      "note": "Retail sales forecast 0.0%, prior +0.2% (Forex Fundamentals). Industrial production at 9:15am ET, prior -0.4% (Finviz). UK inflation earlier, at 2:00am ET (14:00 Bangkok): forecast 3.7%, prior 3.6% (Forex Fundamentals)."
+      "note": "Retail sales forecast 0.0%, prior +0.2% (Investinglive). Industrial production at 9:15am ET, prior -0.4% (Finviz). UK inflation earlier, at 2:00am ET (14:00 Bangkok): forecast 3.7%, prior 3.6% (Forex Fundamentals)."
     },
     {
       "et": "Thu 17 Dec · 7:00am",
@@ -181,8 +185,8 @@
       "note": "Bank Rate is 4.00%. A Reuters poll found 30 of 56 economists expect a hold and 26 expect a rise to 4.25% (FXStreet)."
     },
     {
-      "et": "Thu 17 Dec",
-      "bkk": "Thu 17 Dec",
+      "et": "Thu 17 Dec · 8:15am",
+      "bkk": "Thu 17 · 20:15",
       "event": "European Central Bank decision, US jobless claims",
       "impact": "volatile",
       "key": true,
@@ -194,7 +198,7 @@
       "event": "Micron and Nike earnings",
       "impact": "neutral",
       "key": false,
-      "note": "Nike about 4:15pm ET: forecast $0.36 a share on revenue of $11.11 billion (Earnings Whispers)."
+      "note": "Micron call at 2:30pm Mountain, 4:30pm ET (Micron). Nike results at 1:15pm Pacific, 4:15pm ET, call at 5:00pm ET (Nike via Finviz)."
     },
     {
       "et": "Thu 17 – Fri 18 Dec",
@@ -202,15 +206,15 @@
       "event": "Bank of Japan decision",
       "impact": "volatile",
       "key": true,
-      "note": "All 70 economists in a Reuters poll expect a rise to 1.50% (FXStreet)."
+      "note": "All 70 economists in a Reuters poll expect a rise to 1.50% (FXStreet). The announcement time is not published."
     },
     {
-      "et": "Fri 18 Dec · 3:00am",
-      "bkk": "Fri 18 · 15:00",
-      "event": "Bitcoin options expiry, US consumer sentiment",
+      "et": "Fri 18 Dec · 10:00am",
+      "bkk": "Fri 18 · 22:00",
+      "event": "US consumer sentiment; triple witching",
       "impact": "neutral",
       "key": false,
-      "note": "A weekly expiry: about $2.29 billion of bitcoin options open across exchanges, about 64% on Deribit, as of 07:39 UTC Sat 12 Dec (Alert Chart). University of Michigan sentiment (Dec final) at 10:00am ET: forecast 55.7, prior 51.5 (Finviz)."
+      "note": "University of Michigan sentiment (Dec final): forecast 55.7, prior 51.5 (Finviz). Friday is also the last triple witching of 2026 (Finviz)."
     },
     {
       "et": "Tue 26 – Wed 27 Jan 2027",
@@ -223,10 +227,10 @@
   ],
   "breaking": [],
   "verification": {
-    "checkedAt": "2026-12-12T08:11:38Z",
-    "claimsChecked": 111,
-    "claimsRemoved": 15,
-    "rounds": 3,
+    "checkedAt": "2026-12-12T12:06:59Z",
+    "claimsChecked": 72,
+    "claimsRemoved": 5,
+    "rounds": 2,
     "method": "Independent source check: every claim re-opened at its cited URL"
   }
 }
