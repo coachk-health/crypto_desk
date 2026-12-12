@@ -1265,6 +1265,10 @@
     {
      "at": "2026-12-10T04:20:52+00:00",
      "event": "entry: short at 0.0461082 (coingecko)"
+    },
+    {
+     "at": "2026-12-12T06:38:51+00:00",
+     "event": "closed: stop on 2026-12-11 at 0.0518994, -12.69%"
     }
    ],
    "decision": {
@@ -1286,7 +1290,7 @@
     "pumpPct": 30.0,
     "fromSignals": "2026-12-08T13:10:44Z"
    },
-   "status": "open",
+   "status": "closed",
    "ref": 0.0461082,
    "refSource": "coingecko",
    "pump": -37.6,
@@ -1302,13 +1306,14 @@
     "stop": 0.0516412,
     "target": 0.0299703
    },
-   "worstAgainst": 3.23,
-   "mark": {
-    "date": "2026-12-10",
-    "price": 0.04485104,
-    "pnl": 2.6,
-    "r": 0.21
-   }
+   "worstAgainst": 22.79,
+   "exit": {
+    "date": "2026-12-11",
+    "price": 0.0518994,
+    "why": "stop"
+   },
+   "pnl": -12.69,
+   "r": -1.0
   },
   {
    "id": "BLESS-2026-12-23",
@@ -1407,14 +1412,14 @@
    "status": "watching"
   }
  ],
- "updatedAt": "2026-12-11T06:41:55Z",
+ "updatedAt": "2026-12-12T06:38:51Z",
  "summary": {
-  "closed": 5,
+  "closed": 6,
   "won": 2,
   "riskUsd": 100,
-  "rTotal": 1.3,
-  "totalUsd": 130,
-  "open": 1,
+  "rTotal": 0.3,
+  "totalUsd": 30,
+  "open": 0,
   "skipped": 8,
   "watching": 6,
   "byTag": {
@@ -1428,10 +1433,15 @@
     "won": 2,
     "rTotal": 1.3
    },
+   "repeat10to25": {
+    "closed": 1,
+    "won": 0,
+    "rTotal": -1.0
+   },
    "weekDown": {
-    "closed": 2,
+    "closed": 3,
     "won": 1,
-    "rTotal": 1.72
+    "rTotal": 0.72
    },
    "weekFlatUp": {
     "closed": 2,
