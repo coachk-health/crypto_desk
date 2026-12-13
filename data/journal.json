@@ -3,6 +3,18 @@
   "entries": [
     {
       "date": "2026-12-13",
+      "title": "Desk update 18:52: weekly-close watch, Ledger investigation done, quantum migration",
+      "did": "Refreshed market, news and calendar; independent source check in 2 rounds (111 claims checked, 15 removed). Unlock loop skipped (checked at 04:15 UTC); scores refreshed.",
+      "found": "Bitcoin in the high $47,000s just above the $46,390-46,492 line that ends the nine-week streak (ties the 2022 record). Ledger finished its Taproot flaw investigation; Galaxy now counts 25 suspected withdrawals, 5.67 BTC. Hylo still paused, no funds returned. Deribit 18 Dec expiry corrected to about $1.47B; UMich prior corrected to 55.7.",
+      "decided": "Dropped briefs whose sources could not be opened (Bamboo, Coinbase staking ruling, miner hashprice, CFTC brief) and corrected 'record streak' to 'ties the record'.",
+      "files": [
+        "data/news.json",
+        "data/unlocks.json",
+        "data/journal.json"
+      ]
+    },
+    {
+      "date": "2026-12-13",
       "title": "Desk update 14:52: weekly-close watch, Hylo still paused, quantum migration",
       "did": "Full 4-hourly news update (3 stories, 7 briefs, 12 calendar rows; 165 claims checked over 3 independent rounds, 7 removed). Unlock loop skipped: unlock data was checked at 04:15 UTC today.",
       "found": "Same three leads still hold. Bitcoin about $48.4-48.5K on Sunday against a streak line of $46,492 (CoinDesk) or $46,390.51 (Coinbase weekly open). No source confirms whether any Hylo funds were returned; as of 12 Dec Hylo had not restarted or offered compensation, and hyUSD fell as low as $0.31. New calendar detail: Bitcoin options expiry about $1.3B on 18 Dec, about $9.5B on 25 Dec (CryptoTicker). Live price APIs were blocked from the sandbox, so prices came from saved CoinGecko copies.",
