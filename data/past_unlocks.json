@@ -56887,6 +56887,163 @@
     "notes": "The monthly rhythm on the 20th is confirmed: PANews 25.71M on 20 Dec 2025 at 11:00 UTC, and BeInCrypto/Coinotag 25.71M on 20 Sep 2026 with the 13.42/10.63/1.67 split, which fills the missing Sep amount. LayerZero's own blog says the Sep 2025 buyback cut the Strategic Partner monthly unlock from 15M to 12.7M, so 25.71M is a tracker figure that may be about 2.4M too high. The blog also says the repurchased FTX tokens were returned to Strategic Partners, so that 1.67M belongs in investors, not other.",
     "checkedAt": "2026-10-26T11:51:16Z"
    }
+  },
+  {
+   "token": "UB",
+   "name": "Unibase",
+   "coingeckoId": "unibase",
+   "events": [
+    {
+     "date": "2026-12-12",
+     "timeUTC": "00:00",
+     "amountTokens": 312500000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.24,
+      "investors": 0,
+      "community": 0.36,
+      "ecosystem": 0.4,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomist Unibase unlock events (read 12 Dec): 12 Dec 2026, 312.50M UB (5.88% of released), ~$28.12M, to Community, Treasury, Team & Advisors, Ecosystem; says cliff vesting in discrete lumps; circ 2.5B, max 10B",
+       "url": "https://tokenomist.ai/unibase/unlock-events",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinGecko UB page, unlock widget (Tokenomist feed, same source as above; stored copy 10 Dec 04:15 UTC): 12 Dec, 312.5M UB = Community 112.5M, Ecosystem 41.67M, Team & Advisors 75M, Treasury 83.33M",
+       "url": "https://www.coingecko.com/en/coins/unibase",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Bitrue blog: 12 Dec 2026 00:00 UTC per Tokenomist/Unlock Pulse; NAUT 313M (community ~113M, treasury 83.3M, team & advisors 75M); TokenPost/Odaily ~310M; Unlock Pulse describes daily releases",
+       "url": "https://www.bitrue.com/blog/unibase-ub-token-unlock",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "time",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Mitrade copy of BeInCrypto 2nd-week-of-Dec list (Tokenomist data, marked pending verification): 12 Dec, 312.50M UB, $26.74M, community 112.50M / treasury 83.33M / team & advisors 75M / ecosystem 41.67M",
+       "url": "https://www.mitrade.com/insights/news/live-news/article-3-2299204-20261207",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Coinlaunch vesting table: monthly 303.45M UB tranches on the 12th Mar-Nov 2026; no Dec 2026 row; next listed 12 Jan 2027 303.45M (Community 103.45M, Ecosystem 41.67M, Treasury 83.33M, Team & Advisors 75M); team/treasury/ecosystem 6-month cliff with 37.5% released Mar 2026",
+       "url": "https://coinlaunch.space/projects/unibase/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Very high",
+      "points": 7.64,
+      "confidence": 67,
+      "scoredAt": "2026-12-13T00:07:17Z"
+     }
+    }
+   ],
+   "harvested": true
+  },
+  {
+   "token": "ESP",
+   "name": "Espresso",
+   "coingeckoId": "espresso",
+   "events": [
+    {
+     "date": "2026-12-12",
+     "timeUTC": "11:00",
+     "amountTokens": 19850000,
+     "amountHow": "from the live page's researched row",
+     "type": "linear-monthly",
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.623,
+      "ecosystem": 0.377,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomist - Espresso unlock events",
+       "url": "https://tokenomist.ai/espresso/unlock-events",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinGecko Espresso page (Tokenomist widget, not independent)",
+       "url": "https://www.coingecko.com/en/coins/espresso",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com - Espresso vesting",
+       "url": "https://app.tokenomics.com/tokenomics/espresso",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "TechFlow weekly unlock list (Dec 12 ~19:00 BJT)",
+       "url": "https://techflowpost.com/en-US/newsletter/148623/this-week-m-ub-wet-large-token-unlock",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount",
+        "time"
+       ]
+      },
+      {
+       "label": "Bitrue blog (9 Dec 2026)",
+       "url": "https://www.bitrue.com/blog/espresso-price-analysis-token-unlock",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 2.93,
+      "confidence": 67,
+      "scoredAt": "2026-12-13T00:07:17Z"
+     }
+    }
+   ],
+   "harvested": true
   }
  ],
  "dropped": [

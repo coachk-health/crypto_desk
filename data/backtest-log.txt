@@ -1,4 +1,4 @@
-harvested 3 past rows from the live page
+harvested 2 past rows from the live page
 2Z (doublezero): 3 events
   prices: binance-futures 2ZUSDT (CoinGecko differed by a median 0.2%, at most 4.9%)
 ACE (endurance): 12 events
@@ -71,6 +71,8 @@ CRO (crypto-com-chain): 1 events
   prices: coingecko  (CoinGecko differed by a median None%, at most None%)
 CYBER (cyberconnect): 11 events
   prices: binance-futures CYBERUSDT (CoinGecko differed by a median 0.2%, at most 14.5%)
+CYS (cysic): 1 events
+  prices: binance-futures CYSUSDT (CoinGecko differed by a median 0.3%, at most 4.4%)
 DBR (debridge): 2 events
   prices: coingecko  (CoinGecko differed by a median None%, at most None%)
 DMC (delorean): 10 events
@@ -113,8 +115,10 @@ G (g-token): 11 events
   prices: binance-futures GUSDT (CoinGecko differed by a median 0.2%, at most 5.3%)
 GPS (goplus-security): 11 events
   prices: binance-futures GPSUSDT (CoinGecko differed by a median 0.2%, at most 2.7%)
+GRAM (the-open-network): 11 events
+  prices: binance-futures GRAMUSDT (CoinGecko differed by a median 0.1%, at most 2.3%)
 GRASS (grass): 1 events
-  prices: binance-futures GRASSUSDT (CoinGecko differed by a median 0.1%, at most 3.6%)
+  prices: binance-futures GRASSUSDT (CoinGecko differed by a median 0.2%, at most 3.6%)
 GRVT (grvt): 2 events
   prices: binance-futures GRVTUSDT (CoinGecko differed by a median 0.2%, at most 7.7%)
 GUN (gunz): 2 events
@@ -197,6 +201,8 @@ MOCA (mocaverse): 11 events
 MON (monad): 1 events
   prices: binance-futures MONUSDT (CoinGecko differed by a median 0.1%, at most 3.3%)
 MOVE (movement): 13 events
+  rate limited, waiting 30s
+  rate limited, waiting 60s
   prices: binance-futures MOVEUSDT (CoinGecko differed by a median 0.2%, at most 8.1%)
 NEWT (newton-protocol): 1 events
   prices: binance-futures NEWTUSDT (CoinGecko differed by a median 0.2%, at most 59.0%)
@@ -236,6 +242,8 @@ PUFFER (puffer): 12 events
   CoinGecko failed for puffer: HTTP Error 404: Not Found; trying DefiLlama prices
   price data unavailable (no price data for puffer); kept 0 earlier measurements
 PUMP (pump-fun): 2 events
+  rate limited, waiting 30s
+  rate limited, waiting 60s
   prices: binance-futures PUMPUSDT (CoinGecko differed by a median 0.1%, at most 5.8%)
 PYTH (pyth-network): 1 events
   prices: binance-futures PYTHUSDT (CoinGecko differed by a median 0.1%, at most 4.4%)
@@ -295,26 +303,36 @@ TA (trusta-ai): 12 events
   prices: binance-futures TAUSDT (CoinGecko differed by a median 0.3%, at most 3.5%)
 TAC (tac): 11 events
   prices: binance-futures TACUSDT (CoinGecko differed by a median 0.3%, at most 93.4%)
+TAKE (overtake): 12 events
+  prices: binance-futures TAKEUSDT (CoinGecko differed by a median 0.4%, at most 7.1%)
+TON (the-open-network): 1 events
+  prices: binance-spot TONUSDT (CoinGecko differed by a median 0.1%, at most 2.6%)
 TRUMP (official-trump): 1 events
   prices: binance-futures TRUMPUSDT (CoinGecko differed by a median 0.1%, at most 5.4%)
 TURTLE (turtle-4): 2 events
   prices: binance-futures TURTLEUSDT (CoinGecko differed by a median 0.1%, at most 3.4%)
 UDS (undeads-games): 1 events
   prices: coingecko  (CoinGecko differed by a median None%, at most None%)
+US (talus): 1 events
+  prices: binance-futures USUSDT (CoinGecko differed by a median 0.2%, at most 37.5%)
 USUAL (usual): 1 events
   prices: binance-futures USUALUSDT (CoinGecko differed by a median 0.1%, at most 4.4%)
 VANA (vana): 11 events
   prices: binance-futures VANAUSDT (CoinGecko differed by a median 0.1%, at most 6.4%)
+VELVET (velvet): 1 events
+  prices: binance-futures VELVETUSDT (CoinGecko differed by a median 0.3%, at most 2.9%)
 W (wormhole): 24 events
   prices: binance-futures WUSDT (CoinGecko differed by a median 0.1%, at most 4.2%)
 WAL (walrus-2): 1 events
-  prices: binance-futures WALUSDT (CoinGecko differed by a median 0.1%, at most 19.2%)
+  prices: binance-futures WALUSDT (CoinGecko differed by a median 0.2%, at most 19.2%)
 WBT (whitebit): 1 events
   prices: coingecko  (CoinGecko differed by a median None%, at most None%)
 WCT (connect-token-wct): 11 events
   prices: binance-futures WCTUSDT (CoinGecko differed by a median 0.1%, at most 6.9%)
 WET (humidifi): 2 events
   prices: binance-futures WETUSDT (CoinGecko differed by a median 0.2%, at most 1.7%)
+XDC (xdce-crowd-sale): 1 events
+  prices: coingecko  (CoinGecko differed by a median None%, at most None%)
 XION (xion-2): 1 events
   prices: coingecko  (CoinGecko differed by a median None%, at most None%)
 XPL (plasma): 13 events
@@ -339,12 +357,8 @@ ZORA (zora): 12 events
   prices: binance-futures ZORAUSDT (CoinGecko differed by a median 0.1%, at most 3.6%)
 ZRO (layerzero): 11 events
   prices: binance-futures ZROUSDT (CoinGecko differed by a median 0.1%, at most 3.4%)
-TON (the-open-network): 1 events
-  prices: binance-spot TONUSDT (CoinGecko differed by a median 0.1%, at most 2.6%)
-VELVET (velvet): 1 events
-  prices: binance-futures VELVETUSDT (CoinGecko differed by a median 0.3%, at most 2.9%)
-CYS (cysic): 1 events
-  prices: binance-futures CYSUSDT (CoinGecko differed by a median 0.3%, at most 4.4%)
-US (talus): 1 events
-  prices: binance-futures USUSDT (CoinGecko differed by a median 0.2%, at most 37.5%)
-measured 984 events (867 kept from earlier runs), skipped 52
+UB (unibase): 1 events
+  prices: binance-futures UBUSDT (CoinGecko differed by a median 0.2%, at most 2.6%)
+ESP (espresso): 1 events
+  prices: binance-futures ESPUSDT (CoinGecko differed by a median 0.1%, at most 4.0%)
+measured 1003 events (872 kept from earlier runs), skipped 61
