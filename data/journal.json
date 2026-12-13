@@ -3,6 +3,18 @@
   "entries": [
     {
       "date": "2026-12-13",
+      "title": "Desk update 10:52: 16 near unlocks re-checked, SENT added, TRUMP and old XDC date dropped",
+      "did": "Full 4-hourly news update (3 stories, 3 briefs, 12 calendar rows; 182 claims checked over 3 independent rounds, 11 removed). Daily unlock loop: 16 rows researched in 3 batches and re-checked by 3 separate checkers; YZY and KNTQ skipped as can't-short. Searched for new unlocks with a confirmed USDT perp.",
+      "found": "The previous edition's 'weekly close' framing was premature: Bitcoin's weekly candle closes at the end of Sunday UTC, so the streak call is still open (Edaily's 'first weekly gain' piece ran before the close). New candidates with perps: HYPE 6 Jan, HBAR 31 Dec, TRUMP 18 Dec, SENT 22 Dec. HYPE (payouts ~1% of schedule) and HBAR (forecast, past quarters far smaller) look like tracker models; the re-check found TRUMP 18 Dec is only a modelled linear stream. XDC's next unlock is 5 Feb 2027 per Tokenomist and last year's pattern (DefiLlama says 1 Jan). SEI 15 Dec is contradicted between trackers (55.56M vs 111.53M, DefiLlama shows none). Grade changes: ZK Moderate to High, KAITO and LISTA High to Very high.",
+      "decided": "Did not add HYPE or HBAR; removed TRUMP 18 Dec as a phantom; replaced XDC 1 Jan with XDC 5 Feb (date disputed); added SENT 22 Dec (community/ecosystem tranche).",
+      "files": [
+        "data/news.json",
+        "data/unlocks.json",
+        "data/journal.json"
+      ]
+    },
+    {
+      "date": "2026-12-13",
       "title": "Weekly past-unlock research: 14 tokens checked, 5 added (38 unlocks, 2 first insider unlocks)",
       "did": "Researched 12 pending queue tokens plus XDC and GRAM (upcoming but not in the track record) with 2 researchers and 1 independent re-checker, window 13 Dec 2025 to 28 Nov 2026. Merged with scripts/merge_past_research.py; pricing and grades left to the Past unlock track record workflow.",
       "found": "Added BTR (2 unlocks, first investor unlock 27 Feb 2026, stream, re-check partial), MITO (12, first insider 28 Aug 2026, stream, partial; total disputed 19.4M vs ~16.9M), TAKE (12, first investor unlock 25 Feb 2026, stream, confirmed), XDC (1, 5 Feb 2026, not re-checked), GRAM (11 Believers Fund tranches, dates from the 30-day on-chain series; DefiLlama dates them ~2 weeks later; not re-checked). No dated unlock found: CROSS, AIN, NAORIS, XNY (schedule did not load), SKY (continuous), ALL (an index perp, not a token), PLAY (dates only, no amounts; sources disagree on supply). CoinGecko was blocked, so coingeckoId is null for BTR and MITO.",
