@@ -3,6 +3,18 @@
   "entries": [
     {
       "date": "2026-12-13",
+      "title": "Desk update 14:52: weekly-close watch, Hylo still paused, quantum migration",
+      "did": "Full 4-hourly news update (3 stories, 7 briefs, 12 calendar rows; 165 claims checked over 3 independent rounds, 7 removed). Unlock loop skipped: unlock data was checked at 04:15 UTC today.",
+      "found": "Same three leads still hold. Bitcoin about $48.4-48.5K on Sunday against a streak line of $46,492 (CoinDesk) or $46,390.51 (Coinbase weekly open). No source confirms whether any Hylo funds were returned; as of 12 Dec Hylo had not restarted or offered compensation, and hyUSD fell as low as $0.31. New calendar detail: Bitcoin options expiry about $1.3B on 18 Dec, about $9.5B on 25 Dec (CryptoTicker). Live price APIs were blocked from the sandbox, so prices came from saved CoinGecko copies.",
+      "decided": "Dropped the unconfirmed Hylo 'no funds returned' and bounty-deadline time claims, and the ETH/SOL 24h change (each page showed two different figures).",
+      "files": [
+        "data/news.json",
+        "data/unlocks.json",
+        "data/journal.json"
+      ]
+    },
+    {
+      "date": "2026-12-13",
       "title": "Desk update 10:52: 16 near unlocks re-checked, SENT added, TRUMP and old XDC date dropped",
       "did": "Full 4-hourly news update (3 stories, 3 briefs, 12 calendar rows; 182 claims checked over 3 independent rounds, 11 removed). Daily unlock loop: 16 rows researched in 3 batches and re-checked by 3 separate checkers; YZY and KNTQ skipped as can't-short. Searched for new unlocks with a confirmed USDT perp.",
       "found": "The previous edition's 'weekly close' framing was premature: Bitcoin's weekly candle closes at the end of Sunday UTC, so the streak call is still open (Edaily's 'first weekly gain' piece ran before the close). New candidates with perps: HYPE 6 Jan, HBAR 31 Dec, TRUMP 18 Dec, SENT 22 Dec. HYPE (payouts ~1% of schedule) and HBAR (forecast, past quarters far smaller) look like tracker models; the re-check found TRUMP 18 Dec is only a modelled linear stream. XDC's next unlock is 5 Feb 2027 per Tokenomist and last year's pattern (DefiLlama says 1 Jan). SEI 15 Dec is contradicted between trackers (55.56M vs 111.53M, DefiLlama shows none). Grade changes: ZK Moderate to High, KAITO and LISTA High to Very high.",
