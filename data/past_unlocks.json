@@ -9007,6 +9007,106 @@
    "addedAt": "2026-11-17T06:29:11Z"
   },
   {
+   "token": "BTR",
+   "name": "Bitlayer",
+   "coingeckoId": null,
+   "maxSupply": 1000000000,
+   "maxSupplyBasis": "total (stated by Bitlayer; trackers do not label it max)",
+   "listed": "2025-08",
+   "events": [
+    {
+     "date": "2026-02-27",
+     "timeUTC": null,
+     "amountTokens": 2903700,
+     "amountHow": "stated by Bitlayer (actual standard-investor distribution: 150 recipients, 4 batch transactions)",
+     "type": "cliff",
+     "shape": "stream",
+     "firstInsiderUnlock": true,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 1,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Bitlayer: BTR Token Transparency Report v1",
+       "url": "https://blog.bitlayer.org/btr-token-transparency-report-v1/",
+       "kind": "primary",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients",
+        "vesting terms"
+       ]
+      },
+      {
+       "label": "Bitlayer: BTR Tokenomics Update - Vesting Schedule Clarification",
+       "url": "https://blog.bitlayer.org/btr-tokenomics-update-vesting-schedule-clarification/",
+       "kind": "primary",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients",
+        "TGE date 2025-08-27"
+       ]
+      }
+     ],
+     "gaps": "First standard-investor unlock after the 6-month cliff (KOL investors, ~30 wallets, had 30% at TGE and tiny monthly vesting from 2025-11-27: 259,243 BTR total Nov 2025-Jan 2026). Amount is the investor distribution only; trackers also model an Ecosystem Incentive linear release the same day which Bitlayer calls discretionary. Circulating supply not confirmed, so % of circulating not computed. Public schedule had said 27 Mar 2026; Bitlayer says the first unlock was 27 Feb."
+    },
+    {
+     "date": "2026-03-27",
+     "timeUTC": null,
+     "amountTokens": 5628880,
+     "amountHow": "stated by Bitlayer (actual standard-investor distribution: 229 recipients)",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 1,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Bitlayer: BTR Token Transparency Report v1",
+       "url": "https://blog.bitlayer.org/btr-token-transparency-report-v1/",
+       "kind": "primary",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients",
+        "vesting terms"
+       ]
+      },
+      {
+       "label": "Bitlayer: BTR Tokenomics Update - Vesting Schedule Clarification",
+       "url": "https://blog.bitlayer.org/btr-tokenomics-update-vesting-schedule-clarification/",
+       "kind": "primary",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients",
+        "TGE date 2025-08-27"
+       ]
+      }
+     ],
+     "gaps": "Investor distribution only; Ecosystem Incentive release (discretionary) not quantified."
+    }
+   ],
+   "continuous": null,
+   "gaps": "coingeckoId not verified in this run (CoinGecko API and pages were blocked); probable id 'bitlayer' is unconfirmed. 27 Dec 2025 and 27 Jan 2026 left out: only KOL vesting (259,243 BTR across Nov-Jan) is confirmed, below threshold; trackers model Ecosystem Incentive (25% TGE + 48-month linear) and Public Distribution releases then, but Bitlayer describes Ecosystem Incentive as discretionary. Investor vesting length conflicts: Transparency Report says 24-month monthly, Clarification post says 18 months. Team (12%) is locked until 27 Aug 2027. Node Incentive block rewards are continuous. tokenomist.ai, cryptorank.io, dropstab.com and tokenomics.com root pages for Bitlayer could not be opened (fetch blocked).",
+   "verify": {
+    "status": "partial",
+    "notes": "Both Bitlayer posts confirm 2,903,700 BTR to 150 standard investors on 27 Feb 2026 (TGE 27 Aug 2025, 6-month cliff, then monthly), followed by 5,628,880 BTR to 229 recipients on 27 Mar; tokenomics.com (not cited by the researcher) independently gives investors a 6-month cliff + 24-month linear. Unconfirmed: vesting length (24 vs 18 months in Bitlayer's own posts), and tokenomics.com also lists Advisors (7.3%, 6-month cliff, 24-month linear) starting the same day, which no Bitlayer post confirms as distributed. Caveat on 'first': about 30 KOL-round investors had 30% at TGE and monthly vesting from 27 Nov 2025 (259,243 BTR total Nov-Jan, 0.026% of supply), so 27 Feb is the first standard-investor unlock, not literally the first investor tokens.",
+    "checkedAt": "2026-12-13T03:03:30Z"
+   },
+   "addedAt": "2026-12-13T03:03:30Z"
+  },
+  {
    "token": "BTW",
    "name": "Bitway",
    "coingeckoId": "bitway",
@@ -11792,6 +11892,56 @@
     "notes": "Routine tranche dates come from tracker schedules and were not independently re-checked."
    },
    "addedAt": "2026-11-17T06:29:11Z"
+  },
+  {
+   "token": "CYS",
+   "name": "Cysic",
+   "coingeckoId": "cysic",
+   "events": [
+    {
+     "date": "2026-12-11",
+     "timeUTC": null,
+     "amountTokens": 29729722,
+     "amountHow": "from the live page's researched row",
+     "type": "linear-monthly",
+     "recipientsMix": {
+      "team": 0.113,
+      "investors": 0.662,
+      "community": 0.113,
+      "ecosystem": 0.112,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Cysic unlocks (stored copy 10 Dec 2026 08:48 UTC): 11 Dec 2026, 29,729,722 CYS, $1.1M, 3.0% of supply, 15.0% of mcap; Private Investors 66.2%, Insiders 11.3%, Community 11.3%, Foundation 11.2%; monthly past events 11 May-11 Nov 2026 at 1.7-1.9% of mcap",
+       "url": "https://app.tokenomics.com/tokenomics/cysic/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Coinlaunch Cysic vesting (stored copy 10 Dec 2026 04:06 UTC): 11 Dec 2026, 26.38M CYS = Investors 19.68M, Contributors 3.36M, Foundation Treasury 3.33M; 1-year cliff then linear; investor/contributor/foundation pools 0% unlocked; only TGE (160.8M community) unlocked so far",
+       "url": "https://coinlaunch.space/projects/cysic-network/vesting/",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Very high",
+      "points": 6.45,
+      "confidence": 62,
+      "scoredAt": "2026-12-12T12:06:59Z"
+     }
+    }
+   ],
+   "harvested": true
   },
   {
    "token": "DBR",
@@ -19561,6 +19711,58 @@
    "addedAt": "2026-11-17T06:29:11Z"
   },
   {
+   "token": "GF",
+   "name": "GoldFinger",
+   "coingeckoId": null,
+   "events": [
+    {
+     "date": "2026-12-06",
+     "timeUTC": "00:00",
+     "amountTokens": 362360000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": null,
+     "sources": [
+      {
+       "label": "DropsTab GoldFinger (Dec 6, 362.36M GF, 2 rounds)",
+       "url": "https://dropstab.com/coins/gold-finger",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      },
+      {
+       "label": "tokenomics.com GoldFinger unlocks (Dec 6, 587.57M GF, Community 100%)",
+       "url": "https://app.tokenomics.com/tokenomics/goldfinger/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Bitcoin Sistemi weekly schedule (Dec 6 03:00 UTC+3, $6.18M, 1.58% of mcap)",
+       "url": "https://en.bitcoinsistemi.com/watch-out-major-token-unlocks-are-coming-for-15-altcoins-this-week-here-s-the-day-by-day-hour-by-hou-3/",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "time"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Very high",
+      "points": 5,
+      "confidence": 58,
+      "scoredAt": "2026-12-07T08:08:14Z"
+     }
+    }
+   ],
+   "harvested": true
+  },
+  {
    "token": "GPS",
    "name": "GoPlus Security",
    "coingeckoId": "goplus-security",
@@ -20091,6 +20293,671 @@
     "notes": "Routine tranche dates come from tracker schedules and were not independently re-checked."
    },
    "addedAt": "2026-11-17T06:29:11Z"
+  },
+  {
+   "token": "GRAM",
+   "name": "Gram (formerly Toncoin, The Open Network)",
+   "coingeckoId": "the-open-network",
+   "maxSupply": 5057362773,
+   "maxSupplyBasis": "total (Tokenomist shows total = max 5,057,362,773; DefiLlama shows max as unlimited, so uncapped)",
+   "listed": null,
+   "events": [
+    {
+     "date": "2026-01-10",
+     "timeUTC": null,
+     "amountTokens": 36590000,
+     "amountHow": "about 36.59M per period (1.317B over 36 periods; stated by teletype explainer, Tokenomist and Bitrue). Date derived: 30-day periods from the 2025-10-12 start, which reproduces Tonviewer's 2026-10-07 and Tokenomist's 2026-12-06 and 2027-01-05",
+     "type": "linear-monthly",
+     "shape": "lump",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 1
+     },
+     "sources": [
+      {
+       "label": "TON Believers Fund explainer (teletype)",
+       "url": "https://teletype.in/@selfowner/TBF",
+       "kind": "news",
+       "confirms": [
+        "vesting started 2025-10-12",
+        "36 monthly releases",
+        "about 36.59M per month",
+        "1.317B total"
+       ]
+      },
+      {
+       "label": "Tokenomist Gram (prev. Toncoin)",
+       "url": "https://tokenomist.ai/the-open-network",
+       "kind": "aggregator",
+       "confirms": [
+        "36.59M to TON Believers Fund on 2027-01-05",
+        "supply 5,057,362,773"
+       ]
+      },
+      {
+       "label": "Bitrue: GRAM token unlock Dec 6, 2026",
+       "url": "https://www.bitrue.com/blog/gram-token-unlock",
+       "kind": "news",
+       "confirms": [
+        "36.59M on 2026-12-06 00:00 UTC and next on 2027-01-05 (30-day spacing)",
+        "recipient TON Believers Fund",
+        "rename vote 15 Jun 2026"
+       ]
+      },
+      {
+       "label": "DefiLlama TON (GRAM) unlocks",
+       "url": "https://defillama.com/unlocks/ton",
+       "kind": "aggregator",
+       "confirms": [
+        "36.58M TON Believers Fund tranche; DefiLlama's own dates differ (e.g. 2026-12-23)"
+       ]
+      }
+     ],
+     "gaps": "DefiLlama dates the same tranches about two weeks later (2026-02-21, 2026-04-23, 2026-09-22 19:19 UTC, 2026-12-23), reported by KuCoin/AMBCrypto/Cryptopolitan; the 30-day series is used here because it matches the on-chain explorer and the start date. Recipients are Believers Fund depositors (holders who locked their own TON in 2023), bucketed as other. Time of day not published for this date."
+    },
+    {
+     "date": "2026-02-09",
+     "timeUTC": null,
+     "amountTokens": 36590000,
+     "amountHow": "about 36.59M per period (1.317B over 36 periods; stated by teletype explainer, Tokenomist and Bitrue). Date derived: 30-day periods from the 2025-10-12 start, which reproduces Tonviewer's 2026-10-07 and Tokenomist's 2026-12-06 and 2027-01-05",
+     "type": "linear-monthly",
+     "shape": "lump",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 1
+     },
+     "sources": [
+      {
+       "label": "TON Believers Fund explainer (teletype)",
+       "url": "https://teletype.in/@selfowner/TBF",
+       "kind": "news",
+       "confirms": [
+        "vesting started 2025-10-12",
+        "36 monthly releases",
+        "about 36.59M per month",
+        "1.317B total"
+       ]
+      },
+      {
+       "label": "Tokenomist Gram (prev. Toncoin)",
+       "url": "https://tokenomist.ai/the-open-network",
+       "kind": "aggregator",
+       "confirms": [
+        "36.59M to TON Believers Fund on 2027-01-05",
+        "supply 5,057,362,773"
+       ]
+      },
+      {
+       "label": "Bitrue: GRAM token unlock Dec 6, 2026",
+       "url": "https://www.bitrue.com/blog/gram-token-unlock",
+       "kind": "news",
+       "confirms": [
+        "36.59M on 2026-12-06 00:00 UTC and next on 2027-01-05 (30-day spacing)",
+        "recipient TON Believers Fund",
+        "rename vote 15 Jun 2026"
+       ]
+      },
+      {
+       "label": "DefiLlama TON (GRAM) unlocks",
+       "url": "https://defillama.com/unlocks/ton",
+       "kind": "aggregator",
+       "confirms": [
+        "36.58M TON Believers Fund tranche; DefiLlama's own dates differ (e.g. 2026-12-23)"
+       ]
+      }
+     ],
+     "gaps": "DefiLlama dates the same tranches about two weeks later (2026-02-21, 2026-04-23, 2026-09-22 19:19 UTC, 2026-12-23), reported by KuCoin/AMBCrypto/Cryptopolitan; the 30-day series is used here because it matches the on-chain explorer and the start date. Recipients are Believers Fund depositors (holders who locked their own TON in 2023), bucketed as other. Time of day not published for this date."
+    },
+    {
+     "date": "2026-03-11",
+     "timeUTC": null,
+     "amountTokens": 36590000,
+     "amountHow": "about 36.59M per period (1.317B over 36 periods; stated by teletype explainer, Tokenomist and Bitrue). Date derived: 30-day periods from the 2025-10-12 start, which reproduces Tonviewer's 2026-10-07 and Tokenomist's 2026-12-06 and 2027-01-05",
+     "type": "linear-monthly",
+     "shape": "lump",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 1
+     },
+     "sources": [
+      {
+       "label": "TON Believers Fund explainer (teletype)",
+       "url": "https://teletype.in/@selfowner/TBF",
+       "kind": "news",
+       "confirms": [
+        "vesting started 2025-10-12",
+        "36 monthly releases",
+        "about 36.59M per month",
+        "1.317B total"
+       ]
+      },
+      {
+       "label": "Tokenomist Gram (prev. Toncoin)",
+       "url": "https://tokenomist.ai/the-open-network",
+       "kind": "aggregator",
+       "confirms": [
+        "36.59M to TON Believers Fund on 2027-01-05",
+        "supply 5,057,362,773"
+       ]
+      },
+      {
+       "label": "Bitrue: GRAM token unlock Dec 6, 2026",
+       "url": "https://www.bitrue.com/blog/gram-token-unlock",
+       "kind": "news",
+       "confirms": [
+        "36.59M on 2026-12-06 00:00 UTC and next on 2027-01-05 (30-day spacing)",
+        "recipient TON Believers Fund",
+        "rename vote 15 Jun 2026"
+       ]
+      },
+      {
+       "label": "DefiLlama TON (GRAM) unlocks",
+       "url": "https://defillama.com/unlocks/ton",
+       "kind": "aggregator",
+       "confirms": [
+        "36.58M TON Believers Fund tranche; DefiLlama's own dates differ (e.g. 2026-12-23)"
+       ]
+      }
+     ],
+     "gaps": "DefiLlama dates the same tranches about two weeks later (2026-02-21, 2026-04-23, 2026-09-22 19:19 UTC, 2026-12-23), reported by KuCoin/AMBCrypto/Cryptopolitan; the 30-day series is used here because it matches the on-chain explorer and the start date. Recipients are Believers Fund depositors (holders who locked their own TON in 2023), bucketed as other. Time of day not published for this date."
+    },
+    {
+     "date": "2026-04-10",
+     "timeUTC": null,
+     "amountTokens": 36590000,
+     "amountHow": "about 36.59M per period (1.317B over 36 periods; stated by teletype explainer, Tokenomist and Bitrue). Date derived: 30-day periods from the 2025-10-12 start, which reproduces Tonviewer's 2026-10-07 and Tokenomist's 2026-12-06 and 2027-01-05",
+     "type": "linear-monthly",
+     "shape": "lump",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 1
+     },
+     "sources": [
+      {
+       "label": "TON Believers Fund explainer (teletype)",
+       "url": "https://teletype.in/@selfowner/TBF",
+       "kind": "news",
+       "confirms": [
+        "vesting started 2025-10-12",
+        "36 monthly releases",
+        "about 36.59M per month",
+        "1.317B total"
+       ]
+      },
+      {
+       "label": "Tokenomist Gram (prev. Toncoin)",
+       "url": "https://tokenomist.ai/the-open-network",
+       "kind": "aggregator",
+       "confirms": [
+        "36.59M to TON Believers Fund on 2027-01-05",
+        "supply 5,057,362,773"
+       ]
+      },
+      {
+       "label": "Bitrue: GRAM token unlock Dec 6, 2026",
+       "url": "https://www.bitrue.com/blog/gram-token-unlock",
+       "kind": "news",
+       "confirms": [
+        "36.59M on 2026-12-06 00:00 UTC and next on 2027-01-05 (30-day spacing)",
+        "recipient TON Believers Fund",
+        "rename vote 15 Jun 2026"
+       ]
+      },
+      {
+       "label": "DefiLlama TON (GRAM) unlocks",
+       "url": "https://defillama.com/unlocks/ton",
+       "kind": "aggregator",
+       "confirms": [
+        "36.58M TON Believers Fund tranche; DefiLlama's own dates differ (e.g. 2026-12-23)"
+       ]
+      }
+     ],
+     "gaps": "DefiLlama dates the same tranches about two weeks later (2026-02-21, 2026-04-23, 2026-09-22 19:19 UTC, 2026-12-23), reported by KuCoin/AMBCrypto/Cryptopolitan; the 30-day series is used here because it matches the on-chain explorer and the start date. Recipients are Believers Fund depositors (holders who locked their own TON in 2023), bucketed as other. Time of day not published for this date."
+    },
+    {
+     "date": "2026-05-10",
+     "timeUTC": null,
+     "amountTokens": 36590000,
+     "amountHow": "about 36.59M per period (1.317B over 36 periods; stated by teletype explainer, Tokenomist and Bitrue). Date derived: 30-day periods from the 2025-10-12 start, which reproduces Tonviewer's 2026-10-07 and Tokenomist's 2026-12-06 and 2027-01-05",
+     "type": "linear-monthly",
+     "shape": "lump",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 1
+     },
+     "sources": [
+      {
+       "label": "TON Believers Fund explainer (teletype)",
+       "url": "https://teletype.in/@selfowner/TBF",
+       "kind": "news",
+       "confirms": [
+        "vesting started 2025-10-12",
+        "36 monthly releases",
+        "about 36.59M per month",
+        "1.317B total"
+       ]
+      },
+      {
+       "label": "Tokenomist Gram (prev. Toncoin)",
+       "url": "https://tokenomist.ai/the-open-network",
+       "kind": "aggregator",
+       "confirms": [
+        "36.59M to TON Believers Fund on 2027-01-05",
+        "supply 5,057,362,773"
+       ]
+      },
+      {
+       "label": "Bitrue: GRAM token unlock Dec 6, 2026",
+       "url": "https://www.bitrue.com/blog/gram-token-unlock",
+       "kind": "news",
+       "confirms": [
+        "36.59M on 2026-12-06 00:00 UTC and next on 2027-01-05 (30-day spacing)",
+        "recipient TON Believers Fund",
+        "rename vote 15 Jun 2026"
+       ]
+      },
+      {
+       "label": "DefiLlama TON (GRAM) unlocks",
+       "url": "https://defillama.com/unlocks/ton",
+       "kind": "aggregator",
+       "confirms": [
+        "36.58M TON Believers Fund tranche; DefiLlama's own dates differ (e.g. 2026-12-23)"
+       ]
+      }
+     ],
+     "gaps": "DefiLlama dates the same tranches about two weeks later (2026-02-21, 2026-04-23, 2026-09-22 19:19 UTC, 2026-12-23), reported by KuCoin/AMBCrypto/Cryptopolitan; the 30-day series is used here because it matches the on-chain explorer and the start date. Recipients are Believers Fund depositors (holders who locked their own TON in 2023), bucketed as other. Time of day not published for this date."
+    },
+    {
+     "date": "2026-06-09",
+     "timeUTC": null,
+     "amountTokens": 36590000,
+     "amountHow": "about 36.59M per period (1.317B over 36 periods; stated by teletype explainer, Tokenomist and Bitrue). Date derived: 30-day periods from the 2025-10-12 start, which reproduces Tonviewer's 2026-10-07 and Tokenomist's 2026-12-06 and 2027-01-05",
+     "type": "linear-monthly",
+     "shape": "lump",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 1
+     },
+     "sources": [
+      {
+       "label": "TON Believers Fund explainer (teletype)",
+       "url": "https://teletype.in/@selfowner/TBF",
+       "kind": "news",
+       "confirms": [
+        "vesting started 2025-10-12",
+        "36 monthly releases",
+        "about 36.59M per month",
+        "1.317B total"
+       ]
+      },
+      {
+       "label": "Tokenomist Gram (prev. Toncoin)",
+       "url": "https://tokenomist.ai/the-open-network",
+       "kind": "aggregator",
+       "confirms": [
+        "36.59M to TON Believers Fund on 2027-01-05",
+        "supply 5,057,362,773"
+       ]
+      },
+      {
+       "label": "Bitrue: GRAM token unlock Dec 6, 2026",
+       "url": "https://www.bitrue.com/blog/gram-token-unlock",
+       "kind": "news",
+       "confirms": [
+        "36.59M on 2026-12-06 00:00 UTC and next on 2027-01-05 (30-day spacing)",
+        "recipient TON Believers Fund",
+        "rename vote 15 Jun 2026"
+       ]
+      },
+      {
+       "label": "DefiLlama TON (GRAM) unlocks",
+       "url": "https://defillama.com/unlocks/ton",
+       "kind": "aggregator",
+       "confirms": [
+        "36.58M TON Believers Fund tranche; DefiLlama's own dates differ (e.g. 2026-12-23)"
+       ]
+      }
+     ],
+     "gaps": "DefiLlama dates the same tranches about two weeks later (2026-02-21, 2026-04-23, 2026-09-22 19:19 UTC, 2026-12-23), reported by KuCoin/AMBCrypto/Cryptopolitan; the 30-day series is used here because it matches the on-chain explorer and the start date. Recipients are Believers Fund depositors (holders who locked their own TON in 2023), bucketed as other. Time of day not published for this date."
+    },
+    {
+     "date": "2026-07-09",
+     "timeUTC": null,
+     "amountTokens": 36590000,
+     "amountHow": "about 36.59M per period (1.317B over 36 periods; stated by teletype explainer, Tokenomist and Bitrue). Date derived: 30-day periods from the 2025-10-12 start, which reproduces Tonviewer's 2026-10-07 and Tokenomist's 2026-12-06 and 2027-01-05",
+     "type": "linear-monthly",
+     "shape": "lump",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 1
+     },
+     "sources": [
+      {
+       "label": "TON Believers Fund explainer (teletype)",
+       "url": "https://teletype.in/@selfowner/TBF",
+       "kind": "news",
+       "confirms": [
+        "vesting started 2025-10-12",
+        "36 monthly releases",
+        "about 36.59M per month",
+        "1.317B total"
+       ]
+      },
+      {
+       "label": "Tokenomist Gram (prev. Toncoin)",
+       "url": "https://tokenomist.ai/the-open-network",
+       "kind": "aggregator",
+       "confirms": [
+        "36.59M to TON Believers Fund on 2027-01-05",
+        "supply 5,057,362,773"
+       ]
+      },
+      {
+       "label": "Bitrue: GRAM token unlock Dec 6, 2026",
+       "url": "https://www.bitrue.com/blog/gram-token-unlock",
+       "kind": "news",
+       "confirms": [
+        "36.59M on 2026-12-06 00:00 UTC and next on 2027-01-05 (30-day spacing)",
+        "recipient TON Believers Fund",
+        "rename vote 15 Jun 2026"
+       ]
+      },
+      {
+       "label": "DefiLlama TON (GRAM) unlocks",
+       "url": "https://defillama.com/unlocks/ton",
+       "kind": "aggregator",
+       "confirms": [
+        "36.58M TON Believers Fund tranche; DefiLlama's own dates differ (e.g. 2026-12-23)"
+       ]
+      }
+     ],
+     "gaps": "DefiLlama dates the same tranches about two weeks later (2026-02-21, 2026-04-23, 2026-09-22 19:19 UTC, 2026-12-23), reported by KuCoin/AMBCrypto/Cryptopolitan; the 30-day series is used here because it matches the on-chain explorer and the start date. Recipients are Believers Fund depositors (holders who locked their own TON in 2023), bucketed as other. Time of day not published for this date."
+    },
+    {
+     "date": "2026-08-08",
+     "timeUTC": null,
+     "amountTokens": 36590000,
+     "amountHow": "about 36.59M per period (1.317B over 36 periods; stated by teletype explainer, Tokenomist and Bitrue). Date derived: 30-day periods from the 2025-10-12 start, which reproduces Tonviewer's 2026-10-07 and Tokenomist's 2026-12-06 and 2027-01-05",
+     "type": "linear-monthly",
+     "shape": "lump",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 1
+     },
+     "sources": [
+      {
+       "label": "TON Believers Fund explainer (teletype)",
+       "url": "https://teletype.in/@selfowner/TBF",
+       "kind": "news",
+       "confirms": [
+        "vesting started 2025-10-12",
+        "36 monthly releases",
+        "about 36.59M per month",
+        "1.317B total"
+       ]
+      },
+      {
+       "label": "Tokenomist Gram (prev. Toncoin)",
+       "url": "https://tokenomist.ai/the-open-network",
+       "kind": "aggregator",
+       "confirms": [
+        "36.59M to TON Believers Fund on 2027-01-05",
+        "supply 5,057,362,773"
+       ]
+      },
+      {
+       "label": "Bitrue: GRAM token unlock Dec 6, 2026",
+       "url": "https://www.bitrue.com/blog/gram-token-unlock",
+       "kind": "news",
+       "confirms": [
+        "36.59M on 2026-12-06 00:00 UTC and next on 2027-01-05 (30-day spacing)",
+        "recipient TON Believers Fund",
+        "rename vote 15 Jun 2026"
+       ]
+      },
+      {
+       "label": "DefiLlama TON (GRAM) unlocks",
+       "url": "https://defillama.com/unlocks/ton",
+       "kind": "aggregator",
+       "confirms": [
+        "36.58M TON Believers Fund tranche; DefiLlama's own dates differ (e.g. 2026-12-23)"
+       ]
+      }
+     ],
+     "gaps": "DefiLlama dates the same tranches about two weeks later (2026-02-21, 2026-04-23, 2026-09-22 19:19 UTC, 2026-12-23), reported by KuCoin/AMBCrypto/Cryptopolitan; the 30-day series is used here because it matches the on-chain explorer and the start date. Recipients are Believers Fund depositors (holders who locked their own TON in 2023), bucketed as other. Time of day not published for this date."
+    },
+    {
+     "date": "2026-09-07",
+     "timeUTC": null,
+     "amountTokens": 36590000,
+     "amountHow": "about 36.59M per period (1.317B over 36 periods; stated by teletype explainer, Tokenomist and Bitrue). Date derived: 30-day periods from the 2025-10-12 start, which reproduces Tonviewer's 2026-10-07 and Tokenomist's 2026-12-06 and 2027-01-05",
+     "type": "linear-monthly",
+     "shape": "lump",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 1
+     },
+     "sources": [
+      {
+       "label": "TON Believers Fund explainer (teletype)",
+       "url": "https://teletype.in/@selfowner/TBF",
+       "kind": "news",
+       "confirms": [
+        "vesting started 2025-10-12",
+        "36 monthly releases",
+        "about 36.59M per month",
+        "1.317B total"
+       ]
+      },
+      {
+       "label": "Tokenomist Gram (prev. Toncoin)",
+       "url": "https://tokenomist.ai/the-open-network",
+       "kind": "aggregator",
+       "confirms": [
+        "36.59M to TON Believers Fund on 2027-01-05",
+        "supply 5,057,362,773"
+       ]
+      },
+      {
+       "label": "Bitrue: GRAM token unlock Dec 6, 2026",
+       "url": "https://www.bitrue.com/blog/gram-token-unlock",
+       "kind": "news",
+       "confirms": [
+        "36.59M on 2026-12-06 00:00 UTC and next on 2027-01-05 (30-day spacing)",
+        "recipient TON Believers Fund",
+        "rename vote 15 Jun 2026"
+       ]
+      },
+      {
+       "label": "Cryptopolitan: GRAM's $52M unlock",
+       "url": "https://www.cryptopolitan.com/grams-52-million-unlock-lands-full-day-ton/",
+       "kind": "news",
+       "confirms": [
+        "Tonviewer shows the next batch on 2026-10-07",
+        "12 of 36 periods complete as of 22 Sep 2026",
+        "DefiLlama dated it 22 Sep 19:19 UTC instead"
+       ]
+      },
+      {
+       "label": "DefiLlama TON (GRAM) unlocks",
+       "url": "https://defillama.com/unlocks/ton",
+       "kind": "aggregator",
+       "confirms": [
+        "36.58M TON Believers Fund tranche; DefiLlama's own dates differ (e.g. 2026-12-23)"
+       ]
+      }
+     ],
+     "gaps": "Cryptopolitan (22 Sep 2026) says 12 periods were complete and the next was 7 Oct, which fits this date as the 12th. DefiLlama dates the same tranches about two weeks later (2026-02-21, 2026-04-23, 2026-09-22 19:19 UTC, 2026-12-23), reported by KuCoin/AMBCrypto/Cryptopolitan; the 30-day series is used here because it matches the on-chain explorer and the start date. Recipients are Believers Fund depositors (holders who locked their own TON in 2023), bucketed as other. Time of day not published for this date."
+    },
+    {
+     "date": "2026-10-07",
+     "timeUTC": null,
+     "amountTokens": 36590000,
+     "amountHow": "about 36.59M per period (1.317B over 36 periods; stated by teletype explainer, Tokenomist and Bitrue). Date derived: 30-day periods from the 2025-10-12 start, which reproduces Tonviewer's 2026-10-07 and Tokenomist's 2026-12-06 and 2027-01-05",
+     "type": "linear-monthly",
+     "shape": "lump",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 1
+     },
+     "sources": [
+      {
+       "label": "TON Believers Fund explainer (teletype)",
+       "url": "https://teletype.in/@selfowner/TBF",
+       "kind": "news",
+       "confirms": [
+        "vesting started 2025-10-12",
+        "36 monthly releases",
+        "about 36.59M per month",
+        "1.317B total"
+       ]
+      },
+      {
+       "label": "Tokenomist Gram (prev. Toncoin)",
+       "url": "https://tokenomist.ai/the-open-network",
+       "kind": "aggregator",
+       "confirms": [
+        "36.59M to TON Believers Fund on 2027-01-05",
+        "supply 5,057,362,773"
+       ]
+      },
+      {
+       "label": "Bitrue: GRAM token unlock Dec 6, 2026",
+       "url": "https://www.bitrue.com/blog/gram-token-unlock",
+       "kind": "news",
+       "confirms": [
+        "36.59M on 2026-12-06 00:00 UTC and next on 2027-01-05 (30-day spacing)",
+        "recipient TON Believers Fund",
+        "rename vote 15 Jun 2026"
+       ]
+      },
+      {
+       "label": "Cryptopolitan: GRAM's $52M unlock",
+       "url": "https://www.cryptopolitan.com/grams-52-million-unlock-lands-full-day-ton/",
+       "kind": "news",
+       "confirms": [
+        "Tonviewer shows the next batch on 2026-10-07",
+        "12 of 36 periods complete as of 22 Sep 2026",
+        "DefiLlama dated it 22 Sep 19:19 UTC instead"
+       ]
+      },
+      {
+       "label": "DefiLlama TON (GRAM) unlocks",
+       "url": "https://defillama.com/unlocks/ton",
+       "kind": "aggregator",
+       "confirms": [
+        "36.58M TON Believers Fund tranche; DefiLlama's own dates differ (e.g. 2026-12-23)"
+       ]
+      }
+     ],
+     "gaps": "Date confirmed directly: Tonviewer (via Cryptopolitan) shows this batch on 7 Oct. DefiLlama dates the same tranches about two weeks later (2026-02-21, 2026-04-23, 2026-09-22 19:19 UTC, 2026-12-23), reported by KuCoin/AMBCrypto/Cryptopolitan; the 30-day series is used here because it matches the on-chain explorer and the start date. Recipients are Believers Fund depositors (holders who locked their own TON in 2023), bucketed as other. Time of day not published for this date."
+    },
+    {
+     "date": "2026-11-06",
+     "timeUTC": null,
+     "amountTokens": 36590000,
+     "amountHow": "about 36.59M per period (1.317B over 36 periods; stated by teletype explainer, Tokenomist and Bitrue). Date derived: 30-day periods from the 2025-10-12 start, which reproduces Tonviewer's 2026-10-07 and Tokenomist's 2026-12-06 and 2027-01-05",
+     "type": "linear-monthly",
+     "shape": "lump",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 1
+     },
+     "sources": [
+      {
+       "label": "TON Believers Fund explainer (teletype)",
+       "url": "https://teletype.in/@selfowner/TBF",
+       "kind": "news",
+       "confirms": [
+        "vesting started 2025-10-12",
+        "36 monthly releases",
+        "about 36.59M per month",
+        "1.317B total"
+       ]
+      },
+      {
+       "label": "Tokenomist Gram (prev. Toncoin)",
+       "url": "https://tokenomist.ai/the-open-network",
+       "kind": "aggregator",
+       "confirms": [
+        "36.59M to TON Believers Fund on 2027-01-05",
+        "supply 5,057,362,773"
+       ]
+      },
+      {
+       "label": "Bitrue: GRAM token unlock Dec 6, 2026",
+       "url": "https://www.bitrue.com/blog/gram-token-unlock",
+       "kind": "news",
+       "confirms": [
+        "36.59M on 2026-12-06 00:00 UTC and next on 2027-01-05 (30-day spacing)",
+        "recipient TON Believers Fund",
+        "rename vote 15 Jun 2026"
+       ]
+      },
+      {
+       "label": "DefiLlama TON (GRAM) unlocks",
+       "url": "https://defillama.com/unlocks/ton",
+       "kind": "aggregator",
+       "confirms": [
+        "36.58M TON Believers Fund tranche; DefiLlama's own dates differ (e.g. 2026-12-23)"
+       ]
+      }
+     ],
+     "gaps": "DefiLlama dates the same tranches about two weeks later (2026-02-21, 2026-04-23, 2026-09-22 19:19 UTC, 2026-12-23), reported by KuCoin/AMBCrypto/Cryptopolitan; the 30-day series is used here because it matches the on-chain explorer and the start date. Recipients are Believers Fund depositors (holders who locked their own TON in 2023), bucketed as other. Time of day not published for this date."
+    }
+   ],
+   "continuous": null,
+   "gaps": "Unlock dates are disputed between trackers (30-day on-chain series used here vs DefiLlama's later dates); each event's gaps field gives the alternative. The 2025-12-11 tranche falls two days before the window and is excluded. coingeckoId 'the-open-network' taken from the desk's existing files and Tokenomist's slug, not re-checked on CoinGecko (blocked); the id may have changed with the June-July 2026 rename to Gram. Original listing month (as Toncoin) not confirmed by any source opened. Tokenomist's full event table is paywalled.",
+   "verify": {
+    "status": "unchecked",
+    "checkedAt": "2026-12-13T03:03:30Z",
+    "notes": "Routine tranche dates come from tracker schedules and were not independently re-checked."
+   },
+   "addedAt": "2026-12-13T03:03:30Z"
   },
   {
    "token": "GRASS",
@@ -31791,6 +32658,430 @@
     "notes": "Routine tranche dates come from tracker schedules and were not independently re-checked."
    },
    "addedAt": "2026-11-17T06:29:11Z"
+  },
+  {
+   "token": "MITO",
+   "name": "Mitosis",
+   "coingeckoId": null,
+   "maxSupply": 1000000000,
+   "maxSupplyBasis": "max (tokenomics.com, Binance Research)",
+   "listed": "2025-08",
+   "events": [
+    {
+     "date": "2025-12-28",
+     "timeUTC": null,
+     "amountTokens": 11340000,
+     "amountHow": "stated by CoinLaunch (3 rounds; for 2026-01-28 it itemises Ecosystem 6.23M, Foundation 4M, Builder Incentive 1.11M)",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 1,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinLaunch Mitosis vesting (past)",
+       "url": "https://coinlaunch.space/projects/mitosis/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      }
+     ],
+     "gaps": "Single aggregator for the amount. tokenomics.com's terms imply a smaller step (Ecosystem ~5.4M, Foundation ~2.9M, Builder ~0.7M). Ecosystem, Foundation and Builder Incentive all bucketed as ecosystem (tokenomics.com files Ecosystem/Builder under Community). No project doc opened, so monthly-step vs continuous release is unverified."
+    },
+    {
+     "date": "2026-01-28",
+     "timeUTC": null,
+     "amountTokens": 11340000,
+     "amountHow": "stated by CoinLaunch (3 rounds; for 2026-01-28 it itemises Ecosystem 6.23M, Foundation 4M, Builder Incentive 1.11M)",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 1,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinLaunch Mitosis vesting (past)",
+       "url": "https://coinlaunch.space/projects/mitosis/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      }
+     ],
+     "gaps": "Single aggregator for the amount. tokenomics.com's terms imply a smaller step (Ecosystem ~5.4M, Foundation ~2.9M, Builder ~0.7M). Ecosystem, Foundation and Builder Incentive all bucketed as ecosystem (tokenomics.com files Ecosystem/Builder under Community). No project doc opened, so monthly-step vs continuous release is unverified."
+    },
+    {
+     "date": "2026-02-28",
+     "timeUTC": null,
+     "amountTokens": 11340000,
+     "amountHow": "stated by CoinLaunch (3 rounds; for 2026-01-28 it itemises Ecosystem 6.23M, Foundation 4M, Builder Incentive 1.11M)",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 1,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinLaunch Mitosis vesting (past)",
+       "url": "https://coinlaunch.space/projects/mitosis/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      }
+     ],
+     "gaps": "Single aggregator for the amount. tokenomics.com's terms imply a smaller step (Ecosystem ~5.4M, Foundation ~2.9M, Builder ~0.7M). Ecosystem, Foundation and Builder Incentive all bucketed as ecosystem (tokenomics.com files Ecosystem/Builder under Community). No project doc opened, so monthly-step vs continuous release is unverified."
+    },
+    {
+     "date": "2026-03-28",
+     "timeUTC": null,
+     "amountTokens": 11340000,
+     "amountHow": "stated by CoinLaunch (3 rounds; for 2026-01-28 it itemises Ecosystem 6.23M, Foundation 4M, Builder Incentive 1.11M)",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 1,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinLaunch Mitosis vesting (past)",
+       "url": "https://coinlaunch.space/projects/mitosis/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      }
+     ],
+     "gaps": "Single aggregator for the amount. tokenomics.com's terms imply a smaller step (Ecosystem ~5.4M, Foundation ~2.9M, Builder ~0.7M). Ecosystem, Foundation and Builder Incentive all bucketed as ecosystem (tokenomics.com files Ecosystem/Builder under Community). No project doc opened, so monthly-step vs continuous release is unverified."
+    },
+    {
+     "date": "2026-04-28",
+     "timeUTC": null,
+     "amountTokens": 11340000,
+     "amountHow": "stated by CoinLaunch (3 rounds; for 2026-01-28 it itemises Ecosystem 6.23M, Foundation 4M, Builder Incentive 1.11M)",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 1,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinLaunch Mitosis vesting (past)",
+       "url": "https://coinlaunch.space/projects/mitosis/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      }
+     ],
+     "gaps": "Single aggregator for the amount. tokenomics.com's terms imply a smaller step (Ecosystem ~5.4M, Foundation ~2.9M, Builder ~0.7M). Ecosystem, Foundation and Builder Incentive all bucketed as ecosystem (tokenomics.com files Ecosystem/Builder under Community). No project doc opened, so monthly-step vs continuous release is unverified."
+    },
+    {
+     "date": "2026-05-28",
+     "timeUTC": null,
+     "amountTokens": 11340000,
+     "amountHow": "stated by CoinLaunch (3 rounds; for 2026-01-28 it itemises Ecosystem 6.23M, Foundation 4M, Builder Incentive 1.11M)",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 1,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinLaunch Mitosis vesting (past)",
+       "url": "https://coinlaunch.space/projects/mitosis/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      },
+      {
+       "label": "tokenomics.com Mitosis unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/mitosis/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date (28 May-28 Nov 2026 rows, recipient counts)",
+        "vesting terms",
+        "TGE 2025-08-28"
+       ]
+      }
+     ],
+     "gaps": "Single aggregator for the amount. tokenomics.com's terms imply a smaller step (Ecosystem ~5.4M, Foundation ~2.9M, Builder ~0.7M). Ecosystem, Foundation and Builder Incentive all bucketed as ecosystem (tokenomics.com files Ecosystem/Builder under Community). No project doc opened, so monthly-step vs continuous release is unverified."
+    },
+    {
+     "date": "2026-06-28",
+     "timeUTC": null,
+     "amountTokens": 11340000,
+     "amountHow": "stated by CoinLaunch (3 rounds; for 2026-01-28 it itemises Ecosystem 6.23M, Foundation 4M, Builder Incentive 1.11M)",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 1,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinLaunch Mitosis vesting (past)",
+       "url": "https://coinlaunch.space/projects/mitosis/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      },
+      {
+       "label": "tokenomics.com Mitosis unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/mitosis/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date (28 May-28 Nov 2026 rows, recipient counts)",
+        "vesting terms",
+        "TGE 2025-08-28"
+       ]
+      }
+     ],
+     "gaps": "Single aggregator for the amount. tokenomics.com's terms imply a smaller step (Ecosystem ~5.4M, Foundation ~2.9M, Builder ~0.7M). Ecosystem, Foundation and Builder Incentive all bucketed as ecosystem (tokenomics.com files Ecosystem/Builder under Community). No project doc opened, so monthly-step vs continuous release is unverified."
+    },
+    {
+     "date": "2026-07-28",
+     "timeUTC": null,
+     "amountTokens": 11340000,
+     "amountHow": "stated by CoinLaunch (3 rounds; for 2026-01-28 it itemises Ecosystem 6.23M, Foundation 4M, Builder Incentive 1.11M)",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 1,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinLaunch Mitosis vesting (past)",
+       "url": "https://coinlaunch.space/projects/mitosis/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      },
+      {
+       "label": "tokenomics.com Mitosis unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/mitosis/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date (28 May-28 Nov 2026 rows, recipient counts)",
+        "vesting terms",
+        "TGE 2025-08-28"
+       ]
+      }
+     ],
+     "gaps": "Single aggregator for the amount. tokenomics.com's terms imply a smaller step (Ecosystem ~5.4M, Foundation ~2.9M, Builder ~0.7M). Ecosystem, Foundation and Builder Incentive all bucketed as ecosystem (tokenomics.com files Ecosystem/Builder under Community). No project doc opened, so monthly-step vs continuous release is unverified."
+    },
+    {
+     "date": "2026-08-28",
+     "timeUTC": null,
+     "amountTokens": 19400000,
+     "amountHow": "stated by CoinLaunch (6 rounds); recipients derived from vesting terms: Team 150M/36, Investors 87.6M/24, R&D 12M/24 added to the earlier 11.34M",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": true,
+     "recipientsMix": {
+      "team": 0.212,
+      "investors": 0.186,
+      "community": 0,
+      "ecosystem": 0.602,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinLaunch Mitosis vesting (past)",
+       "url": "https://coinlaunch.space/projects/mitosis/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      },
+      {
+       "label": "tokenomics.com Mitosis unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/mitosis/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date (28 May-28 Nov 2026 rows, recipient counts)",
+        "vesting terms",
+        "TGE 2025-08-28"
+       ]
+      }
+     ],
+     "gaps": "First Team and Investor unlock: 12-month cliff from TGE 2025-08-28 ended; linear vesting starts with no lump per tracker terms. Amount disputed: tokenomics.com shows 16.9M for the next step (28 Dec 2026) with Community 35.8% / Insiders 24.0% / Investors 20.7% / Foundation 19.5%. Mix here is derived, not stated."
+    },
+    {
+     "date": "2026-09-28",
+     "timeUTC": null,
+     "amountTokens": 19400000,
+     "amountHow": "stated by CoinLaunch (6 rounds); recipients derived from vesting terms: Team 150M/36, Investors 87.6M/24, R&D 12M/24 added to the earlier 11.34M",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.212,
+      "investors": 0.186,
+      "community": 0,
+      "ecosystem": 0.602,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinLaunch Mitosis vesting (past)",
+       "url": "https://coinlaunch.space/projects/mitosis/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      },
+      {
+       "label": "tokenomics.com Mitosis unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/mitosis/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date (28 May-28 Nov 2026 rows, recipient counts)",
+        "vesting terms",
+        "TGE 2025-08-28"
+       ]
+      }
+     ],
+     "gaps": "Amount disputed: tokenomics.com shows 16.9M for the next step (28 Dec 2026) with Community 35.8% / Insiders 24.0% / Investors 20.7% / Foundation 19.5%. Mix here is derived, not stated."
+    },
+    {
+     "date": "2026-10-28",
+     "timeUTC": null,
+     "amountTokens": 19400000,
+     "amountHow": "stated by CoinLaunch (6 rounds); recipients derived from vesting terms: Team 150M/36, Investors 87.6M/24, R&D 12M/24 added to the earlier 11.34M",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.212,
+      "investors": 0.186,
+      "community": 0,
+      "ecosystem": 0.602,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinLaunch Mitosis vesting (past)",
+       "url": "https://coinlaunch.space/projects/mitosis/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      },
+      {
+       "label": "tokenomics.com Mitosis unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/mitosis/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date (28 May-28 Nov 2026 rows, recipient counts)",
+        "vesting terms",
+        "TGE 2025-08-28"
+       ]
+      }
+     ],
+     "gaps": "Amount disputed: tokenomics.com shows 16.9M for the next step (28 Dec 2026) with Community 35.8% / Insiders 24.0% / Investors 20.7% / Foundation 19.5%. Mix here is derived, not stated."
+    },
+    {
+     "date": "2026-11-28",
+     "timeUTC": null,
+     "amountTokens": 19400000,
+     "amountHow": "stated by CoinLaunch (6 rounds); recipients derived from vesting terms: Team 150M/36, Investors 87.6M/24, R&D 12M/24 added to the earlier 11.34M",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.212,
+      "investors": 0.186,
+      "community": 0,
+      "ecosystem": 0.602,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinLaunch Mitosis vesting (past)",
+       "url": "https://coinlaunch.space/projects/mitosis/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      },
+      {
+       "label": "tokenomics.com Mitosis unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/mitosis/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date (28 May-28 Nov 2026 rows, recipient counts)",
+        "vesting terms",
+        "TGE 2025-08-28"
+       ]
+      }
+     ],
+     "gaps": "Amount disputed: tokenomics.com shows 16.9M for the next step (28 Dec 2026) with Community 35.8% / Insiders 24.0% / Investors 20.7% / Foundation 19.5%. Mix here is derived, not stated."
+    }
+   ],
+   "continuous": null,
+   "gaps": "coingeckoId not verified in this run (CoinGecko blocked); probable id 'mitosis' is unconfirmed. No Mitosis primary vesting doc was opened; all tranches rest on CoinLaunch and tokenomics.com. Binance Research mentions two items about 6 months after listing (around 2026-02-28) that no tracker dates: part of the 10% Genesis Airdrop unlocking for users who chose the delayed option (size unknown), and 15M MITO (1.5%) reserved for later Binance marketing campaigns. Neither is included as an event.",
+   "verify": {
+    "status": "partial",
+    "notes": "Date and shape hold: CoinLaunch steps from 11.34M (3 rounds) to 19.4M (6 rounds) on 28 Aug 2026, tokenomics.com lists a 28 Aug 2026 event, and both plus a Bitrue explainer give Team 1-year cliff + 3-year linear and Investors 1-year cliff + 2-year linear with no cliff-end block. Amount is disputed: CoinLaunch 19.4M vs tokenomics.com about 16.9M per month (it models the Ecosystem/Foundation side smaller), though both agree on the insider part (Team about 4.05M, Investors about 3.50M, i.e. 37 and 25 steps rather than the researcher's 36 and 24). No Mitosis primary document was opened.",
+    "checkedAt": "2026-12-13T03:03:30Z"
+   },
+   "addedAt": "2026-12-13T03:03:30Z"
   },
   {
    "token": "MMT",
@@ -46192,6 +47483,612 @@
    "addedAt": "2026-11-17T06:29:11Z"
   },
   {
+   "token": "TAKE",
+   "name": "OVERTAKE",
+   "coingeckoId": "overtake",
+   "maxSupply": 1000000000,
+   "maxSupplyBasis": "max (tokenomics.com; whitepaper total supply 1B)",
+   "listed": "2025-08",
+   "events": [
+    {
+     "date": "2025-12-25",
+     "timeUTC": null,
+     "amountTokens": 14700000,
+     "amountHow": "derived from whitepaper terms and DropsTab steps: Community Rewards 4.92M + Ecosystem Operation & Liquidity 2.55M + Marketing & Partnership 1.50M + Airdrop 5.73M (63M over 11 months)",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.724,
+      "ecosystem": 0.276,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "OVERTAKE whitepaper: Distribution & Vesting",
+       "url": "https://overtake.gitbook.io/whitepaper/usdtake-tokenomics/distribution-and-vesting",
+       "kind": "primary",
+       "confirms": [
+        "allocations",
+        "cliffs and linear vesting lengths",
+        "total supply 1B"
+       ]
+      },
+      {
+       "label": "DropsTab OVERTAKE vesting",
+       "url": "https://dropstab.com/es/coins/overtake/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "per-allocation monthly step: Community Rewards 4.92M, Ecosystem 2.55M, Marketing 1.50M, Investors 6.00M, Team 4.32M",
+        "19.29M total step",
+        "unlocked-to-date per allocation"
+       ]
+      },
+      {
+       "label": "tokenomics.com OVERTAKE unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/overtake/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "TGE 2025-08-25",
+        "monthly rows on the 25th (May-Nov 2026 with % of market cap)",
+        "19,377,300 TAKE on 2026-12-25"
+       ]
+      }
+     ],
+     "gaps": "Month not shown directly by a source opened; derived. Whitepaper says linear without stating cadence, so monthly-step vs continuous is unverified."
+    },
+    {
+     "date": "2026-01-25",
+     "timeUTC": null,
+     "amountTokens": 14700000,
+     "amountHow": "derived from whitepaper terms and DropsTab steps: Community Rewards 4.92M + Ecosystem Operation & Liquidity 2.55M + Marketing & Partnership 1.50M + Airdrop 5.73M (63M over 11 months)",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.724,
+      "ecosystem": 0.276,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "OVERTAKE whitepaper: Distribution & Vesting",
+       "url": "https://overtake.gitbook.io/whitepaper/usdtake-tokenomics/distribution-and-vesting",
+       "kind": "primary",
+       "confirms": [
+        "allocations",
+        "cliffs and linear vesting lengths",
+        "total supply 1B"
+       ]
+      },
+      {
+       "label": "DropsTab OVERTAKE vesting",
+       "url": "https://dropstab.com/es/coins/overtake/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "per-allocation monthly step: Community Rewards 4.92M, Ecosystem 2.55M, Marketing 1.50M, Investors 6.00M, Team 4.32M",
+        "19.29M total step",
+        "unlocked-to-date per allocation"
+       ]
+      },
+      {
+       "label": "tokenomics.com OVERTAKE unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/overtake/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "TGE 2025-08-25",
+        "monthly rows on the 25th (May-Nov 2026 with % of market cap)",
+        "19,377,300 TAKE on 2026-12-25"
+       ]
+      }
+     ],
+     "gaps": "Month not shown directly by a source opened; derived. Whitepaper says linear without stating cadence, so monthly-step vs continuous is unverified."
+    },
+    {
+     "date": "2026-02-25",
+     "timeUTC": null,
+     "amountTokens": 20700000,
+     "amountHow": "derived: the 14.70M above + Investors 6.00M/month (150M, 6-month cliff, 24-month linear; DropsTab shows 60M = 10 steps unlocked by Dec 2026)",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": true,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0.29,
+      "community": 0.514,
+      "ecosystem": 0.196,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "OVERTAKE whitepaper: Distribution & Vesting",
+       "url": "https://overtake.gitbook.io/whitepaper/usdtake-tokenomics/distribution-and-vesting",
+       "kind": "primary",
+       "confirms": [
+        "allocations",
+        "cliffs and linear vesting lengths",
+        "total supply 1B"
+       ]
+      },
+      {
+       "label": "DropsTab OVERTAKE vesting",
+       "url": "https://dropstab.com/es/coins/overtake/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "per-allocation monthly step: Community Rewards 4.92M, Ecosystem 2.55M, Marketing 1.50M, Investors 6.00M, Team 4.32M",
+        "19.29M total step",
+        "unlocked-to-date per allocation"
+       ]
+      },
+      {
+       "label": "tokenomics.com OVERTAKE unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/overtake/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "TGE 2025-08-25",
+        "monthly rows on the 25th (May-Nov 2026 with % of market cap)",
+        "19,377,300 TAKE on 2026-12-25"
+       ]
+      }
+     ],
+     "gaps": "First investor unlock: 6-month cliff from TGE 2025-08-25 ended; vesting starts with no lump per the whitepaper (0% at TGE, linear). Derived amount; Airdrop tail (5.73M/month to Jul 2026) assumes 11 equal steps from Sep 2025."
+    },
+    {
+     "date": "2026-03-25",
+     "timeUTC": null,
+     "amountTokens": 20700000,
+     "amountHow": "derived: the 14.70M above + Investors 6.00M/month (150M, 6-month cliff, 24-month linear; DropsTab shows 60M = 10 steps unlocked by Dec 2026)",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0.29,
+      "community": 0.514,
+      "ecosystem": 0.196,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "OVERTAKE whitepaper: Distribution & Vesting",
+       "url": "https://overtake.gitbook.io/whitepaper/usdtake-tokenomics/distribution-and-vesting",
+       "kind": "primary",
+       "confirms": [
+        "allocations",
+        "cliffs and linear vesting lengths",
+        "total supply 1B"
+       ]
+      },
+      {
+       "label": "DropsTab OVERTAKE vesting",
+       "url": "https://dropstab.com/es/coins/overtake/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "per-allocation monthly step: Community Rewards 4.92M, Ecosystem 2.55M, Marketing 1.50M, Investors 6.00M, Team 4.32M",
+        "19.29M total step",
+        "unlocked-to-date per allocation"
+       ]
+      },
+      {
+       "label": "tokenomics.com OVERTAKE unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/overtake/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "TGE 2025-08-25",
+        "monthly rows on the 25th (May-Nov 2026 with % of market cap)",
+        "19,377,300 TAKE on 2026-12-25"
+       ]
+      }
+     ],
+     "gaps": "Derived amount; Airdrop tail (5.73M/month to Jul 2026) assumes 11 equal steps from Sep 2025."
+    },
+    {
+     "date": "2026-04-25",
+     "timeUTC": null,
+     "amountTokens": 20700000,
+     "amountHow": "derived: the 14.70M above + Investors 6.00M/month (150M, 6-month cliff, 24-month linear; DropsTab shows 60M = 10 steps unlocked by Dec 2026)",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0.29,
+      "community": 0.514,
+      "ecosystem": 0.196,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "OVERTAKE whitepaper: Distribution & Vesting",
+       "url": "https://overtake.gitbook.io/whitepaper/usdtake-tokenomics/distribution-and-vesting",
+       "kind": "primary",
+       "confirms": [
+        "allocations",
+        "cliffs and linear vesting lengths",
+        "total supply 1B"
+       ]
+      },
+      {
+       "label": "DropsTab OVERTAKE vesting",
+       "url": "https://dropstab.com/es/coins/overtake/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "per-allocation monthly step: Community Rewards 4.92M, Ecosystem 2.55M, Marketing 1.50M, Investors 6.00M, Team 4.32M",
+        "19.29M total step",
+        "unlocked-to-date per allocation"
+       ]
+      },
+      {
+       "label": "tokenomics.com OVERTAKE unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/overtake/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "TGE 2025-08-25",
+        "monthly rows on the 25th (May-Nov 2026 with % of market cap)",
+        "19,377,300 TAKE on 2026-12-25"
+       ]
+      }
+     ],
+     "gaps": "Derived amount; Airdrop tail (5.73M/month to Jul 2026) assumes 11 equal steps from Sep 2025."
+    },
+    {
+     "date": "2026-05-25",
+     "timeUTC": null,
+     "amountTokens": 20700000,
+     "amountHow": "derived: the 14.70M above + Investors 6.00M/month (150M, 6-month cliff, 24-month linear; DropsTab shows 60M = 10 steps unlocked by Dec 2026); consistent with tokenomics.com's % of market cap for this row",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0.29,
+      "community": 0.514,
+      "ecosystem": 0.196,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "OVERTAKE whitepaper: Distribution & Vesting",
+       "url": "https://overtake.gitbook.io/whitepaper/usdtake-tokenomics/distribution-and-vesting",
+       "kind": "primary",
+       "confirms": [
+        "allocations",
+        "cliffs and linear vesting lengths",
+        "total supply 1B"
+       ]
+      },
+      {
+       "label": "DropsTab OVERTAKE vesting",
+       "url": "https://dropstab.com/es/coins/overtake/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "per-allocation monthly step: Community Rewards 4.92M, Ecosystem 2.55M, Marketing 1.50M, Investors 6.00M, Team 4.32M",
+        "19.29M total step",
+        "unlocked-to-date per allocation"
+       ]
+      },
+      {
+       "label": "tokenomics.com OVERTAKE unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/overtake/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "TGE 2025-08-25",
+        "monthly rows on the 25th (May-Nov 2026 with % of market cap)",
+        "19,377,300 TAKE on 2026-12-25"
+       ]
+      }
+     ],
+     "gaps": "Derived amount; Airdrop tail (5.73M/month to Jul 2026) assumes 11 equal steps from Sep 2025."
+    },
+    {
+     "date": "2026-06-25",
+     "timeUTC": null,
+     "amountTokens": 20700000,
+     "amountHow": "derived: the 14.70M above + Investors 6.00M/month (150M, 6-month cliff, 24-month linear; DropsTab shows 60M = 10 steps unlocked by Dec 2026); consistent with tokenomics.com's % of market cap for this row",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0.29,
+      "community": 0.514,
+      "ecosystem": 0.196,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "OVERTAKE whitepaper: Distribution & Vesting",
+       "url": "https://overtake.gitbook.io/whitepaper/usdtake-tokenomics/distribution-and-vesting",
+       "kind": "primary",
+       "confirms": [
+        "allocations",
+        "cliffs and linear vesting lengths",
+        "total supply 1B"
+       ]
+      },
+      {
+       "label": "DropsTab OVERTAKE vesting",
+       "url": "https://dropstab.com/es/coins/overtake/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "per-allocation monthly step: Community Rewards 4.92M, Ecosystem 2.55M, Marketing 1.50M, Investors 6.00M, Team 4.32M",
+        "19.29M total step",
+        "unlocked-to-date per allocation"
+       ]
+      },
+      {
+       "label": "tokenomics.com OVERTAKE unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/overtake/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "TGE 2025-08-25",
+        "monthly rows on the 25th (May-Nov 2026 with % of market cap)",
+        "19,377,300 TAKE on 2026-12-25"
+       ]
+      }
+     ],
+     "gaps": "Derived amount; Airdrop tail (5.73M/month to Jul 2026) assumes 11 equal steps from Sep 2025."
+    },
+    {
+     "date": "2026-07-25",
+     "timeUTC": null,
+     "amountTokens": 20700000,
+     "amountHow": "derived: the 14.70M above + Investors 6.00M/month (150M, 6-month cliff, 24-month linear; DropsTab shows 60M = 10 steps unlocked by Dec 2026); consistent with tokenomics.com's % of market cap for this row",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0.29,
+      "community": 0.514,
+      "ecosystem": 0.196,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "OVERTAKE whitepaper: Distribution & Vesting",
+       "url": "https://overtake.gitbook.io/whitepaper/usdtake-tokenomics/distribution-and-vesting",
+       "kind": "primary",
+       "confirms": [
+        "allocations",
+        "cliffs and linear vesting lengths",
+        "total supply 1B"
+       ]
+      },
+      {
+       "label": "DropsTab OVERTAKE vesting",
+       "url": "https://dropstab.com/es/coins/overtake/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "per-allocation monthly step: Community Rewards 4.92M, Ecosystem 2.55M, Marketing 1.50M, Investors 6.00M, Team 4.32M",
+        "19.29M total step",
+        "unlocked-to-date per allocation"
+       ]
+      },
+      {
+       "label": "tokenomics.com OVERTAKE unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/overtake/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "TGE 2025-08-25",
+        "monthly rows on the 25th (May-Nov 2026 with % of market cap)",
+        "19,377,300 TAKE on 2026-12-25"
+       ]
+      }
+     ],
+     "gaps": "Derived amount; Airdrop tail (5.73M/month to Jul 2026) assumes 11 equal steps from Sep 2025."
+    },
+    {
+     "date": "2026-08-25",
+     "timeUTC": null,
+     "amountTokens": 19290000,
+     "amountHow": "DropsTab's stated monthly step (19.29M: Community Rewards 4.92M, Investors 6.00M, Team 4.32M, Ecosystem 2.55M, Marketing 1.50M), applied to this month; tokenomics.com gives 19,377,300 for the following step",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.224,
+      "investors": 0.311,
+      "community": 0.255,
+      "ecosystem": 0.21,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "OVERTAKE whitepaper: Distribution & Vesting",
+       "url": "https://overtake.gitbook.io/whitepaper/usdtake-tokenomics/distribution-and-vesting",
+       "kind": "primary",
+       "confirms": [
+        "allocations",
+        "cliffs and linear vesting lengths",
+        "total supply 1B"
+       ]
+      },
+      {
+       "label": "DropsTab OVERTAKE vesting",
+       "url": "https://dropstab.com/es/coins/overtake/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "per-allocation monthly step: Community Rewards 4.92M, Ecosystem 2.55M, Marketing 1.50M, Investors 6.00M, Team 4.32M",
+        "19.29M total step",
+        "unlocked-to-date per allocation"
+       ]
+      },
+      {
+       "label": "tokenomics.com OVERTAKE unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/overtake/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "TGE 2025-08-25",
+        "monthly rows on the 25th (May-Nov 2026 with % of market cap)",
+        "19,377,300 TAKE on 2026-12-25"
+       ]
+      }
+     ],
+     "gaps": "First Core Contributors (team) unlock after the 12-month cliff; investors had started in Feb, so this is not the first insider unlock. tokenomics.com recipient split for 25 Dec 2026 is Community 46.7% / Private Investors 31.0% / Insiders 22.3% (it counts Ecosystem and Marketing as Community)."
+    },
+    {
+     "date": "2026-09-25",
+     "timeUTC": null,
+     "amountTokens": 19290000,
+     "amountHow": "DropsTab's stated monthly step (19.29M: Community Rewards 4.92M, Investors 6.00M, Team 4.32M, Ecosystem 2.55M, Marketing 1.50M), applied to this month; tokenomics.com gives 19,377,300 for the following step",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.224,
+      "investors": 0.311,
+      "community": 0.255,
+      "ecosystem": 0.21,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "OVERTAKE whitepaper: Distribution & Vesting",
+       "url": "https://overtake.gitbook.io/whitepaper/usdtake-tokenomics/distribution-and-vesting",
+       "kind": "primary",
+       "confirms": [
+        "allocations",
+        "cliffs and linear vesting lengths",
+        "total supply 1B"
+       ]
+      },
+      {
+       "label": "DropsTab OVERTAKE vesting",
+       "url": "https://dropstab.com/es/coins/overtake/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "per-allocation monthly step: Community Rewards 4.92M, Ecosystem 2.55M, Marketing 1.50M, Investors 6.00M, Team 4.32M",
+        "19.29M total step",
+        "unlocked-to-date per allocation"
+       ]
+      },
+      {
+       "label": "tokenomics.com OVERTAKE unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/overtake/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "TGE 2025-08-25",
+        "monthly rows on the 25th (May-Nov 2026 with % of market cap)",
+        "19,377,300 TAKE on 2026-12-25"
+       ]
+      }
+     ],
+     "gaps": "tokenomics.com recipient split for 25 Dec 2026 is Community 46.7% / Private Investors 31.0% / Insiders 22.3% (it counts Ecosystem and Marketing as Community)."
+    },
+    {
+     "date": "2026-10-25",
+     "timeUTC": null,
+     "amountTokens": 19290000,
+     "amountHow": "DropsTab's stated monthly step (19.29M: Community Rewards 4.92M, Investors 6.00M, Team 4.32M, Ecosystem 2.55M, Marketing 1.50M), applied to this month; tokenomics.com gives 19,377,300 for the following step",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.224,
+      "investors": 0.311,
+      "community": 0.255,
+      "ecosystem": 0.21,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "OVERTAKE whitepaper: Distribution & Vesting",
+       "url": "https://overtake.gitbook.io/whitepaper/usdtake-tokenomics/distribution-and-vesting",
+       "kind": "primary",
+       "confirms": [
+        "allocations",
+        "cliffs and linear vesting lengths",
+        "total supply 1B"
+       ]
+      },
+      {
+       "label": "DropsTab OVERTAKE vesting",
+       "url": "https://dropstab.com/es/coins/overtake/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "per-allocation monthly step: Community Rewards 4.92M, Ecosystem 2.55M, Marketing 1.50M, Investors 6.00M, Team 4.32M",
+        "19.29M total step",
+        "unlocked-to-date per allocation"
+       ]
+      },
+      {
+       "label": "tokenomics.com OVERTAKE unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/overtake/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "TGE 2025-08-25",
+        "monthly rows on the 25th (May-Nov 2026 with % of market cap)",
+        "19,377,300 TAKE on 2026-12-25"
+       ]
+      }
+     ],
+     "gaps": "tokenomics.com recipient split for 25 Dec 2026 is Community 46.7% / Private Investors 31.0% / Insiders 22.3% (it counts Ecosystem and Marketing as Community)."
+    },
+    {
+     "date": "2026-11-25",
+     "timeUTC": null,
+     "amountTokens": 19290000,
+     "amountHow": "DropsTab's stated monthly step (19.29M: Community Rewards 4.92M, Investors 6.00M, Team 4.32M, Ecosystem 2.55M, Marketing 1.50M), applied to this month; tokenomics.com gives 19,377,300 for the following step",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.224,
+      "investors": 0.311,
+      "community": 0.255,
+      "ecosystem": 0.21,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "OVERTAKE whitepaper: Distribution & Vesting",
+       "url": "https://overtake.gitbook.io/whitepaper/usdtake-tokenomics/distribution-and-vesting",
+       "kind": "primary",
+       "confirms": [
+        "allocations",
+        "cliffs and linear vesting lengths",
+        "total supply 1B"
+       ]
+      },
+      {
+       "label": "DropsTab OVERTAKE vesting",
+       "url": "https://dropstab.com/es/coins/overtake/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "per-allocation monthly step: Community Rewards 4.92M, Ecosystem 2.55M, Marketing 1.50M, Investors 6.00M, Team 4.32M",
+        "19.29M total step",
+        "unlocked-to-date per allocation"
+       ]
+      },
+      {
+       "label": "tokenomics.com OVERTAKE unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/overtake/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "TGE 2025-08-25",
+        "monthly rows on the 25th (May-Nov 2026 with % of market cap)",
+        "19,377,300 TAKE on 2026-12-25"
+       ]
+      }
+     ],
+     "gaps": "tokenomics.com recipient split for 25 Dec 2026 is Community 46.7% / Private Investors 31.0% / Insiders 22.3% (it counts Ecosystem and Marketing as Community)."
+    }
+   ],
+   "continuous": null,
+   "gaps": "coingeckoId 'overtake' is the slug of the CoinGecko page opened (data.coingecko.com/en/coins/overtake); the page did not display the API ID field, and the API was blocked. Past-month token amounts are not printed by any tracker opened; they are rebuilt from the whitepaper terms plus DropsTab per-allocation steps and cross-checked against tokenomics.com's % of market cap for May-Nov 2026. Kaito Airdrop (0.5%) vesting terms unknown.",
+   "verify": {
+    "status": "confirmed",
+    "notes": "Whitepaper gives Investors 0% at TGE, 6-month cliff, 24-month linear (TGE 25 Aug 2025 per tokenomics.com), so the first investor unlock is 25 Feb 2026; DropsTab shows Investors at 60.00M = exactly 10 steps of 6.00M (Feb-Nov 2026) and tokenomics.com's 25 Dec 2026 split independently gives Investors 6.0M and Team 4.32M per month. The 20.7M total for 25 Feb is rebuilt from those steps (no tracker prints the past amount) and the recipient split checks out; Team did not start until 25 Aug 2026.",
+    "checkedAt": "2026-12-13T03:03:30Z"
+   },
+   "addedAt": "2026-12-13T03:03:30Z"
+  },
+  {
    "token": "TIA",
    "name": "Celestia",
    "coingeckoId": "celestia",
@@ -46199,6 +48096,107 @@
    "listed": "2023-10",
    "events": [],
    "gaps": "No discrete unlock events found in the window. No source could be opened in this run (search budget ran out); everything rests on sources the desk's earlier pass opened. Early-backer end date (~Oct 2025) is from the docs' 'year 1 to year 2' schedule as summarised by the earlier pass, not re-read. The TIA the Foundation bought from Polychain in Jul 2025 was to be reassigned to new investors on a rolling unlock (The Block: https://www.theblock.co/post/364155/polychain-sells-remaining-62-5-million-tia-stake-to-celestia-foundation-amid-criticism-of-staking-reward-sales); its unlock dates are not public, so any discrete release from it is unknown. Staking inflation is not counted."
+  },
+  {
+   "token": "TON",
+   "name": "Gram (prev. Toncoin)",
+   "coingeckoId": "the-open-network",
+   "events": [
+    {
+     "date": "2026-12-06",
+     "timeUTC": null,
+     "amountTokens": 36590000,
+     "amountHow": "from the live page's researched row",
+     "type": "linear-monthly",
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 1.0
+     },
+     "sources": [
+      {
+       "label": "Tokenomist TON overview (read 1 Dec 2026): next unlock 6 Dec 2026 to TON Believers Fund; no amount or time; circ 2.856B, total 5.057B",
+       "url": "https://tokenomist.ai/the-open-network",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Coinmonks (Medium) TON tokenomics: from 12 Oct 2025 about 37M TON added every 30 days over 36 installments",
+       "url": "https://medium.com/coinmonks/ton-tokenomics-an-overview-1d63413b1ebc",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "edgeX news (22 Sep 2026): 36.58M GRAM Believers Fund unlock, 12 of 36 periods done; Tonviewer lists next ~37M batch on 7 Oct; DeFiLlama and Tonviewer dates do not reconcile",
+       "url": "https://pro.edgex.exchange/en-US/news/article/gram-cliff-unlock-toncoin-52-million",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Bitget Academy: deposits accepted until 23 Oct 2023; locked 2 years; distribution over 3 years starting 12 Oct 2025",
+       "url": "https://web3.bitget.com/en/academy/ton-believers-fund",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "recipients"
+       ]
+      },
+      {
+       "label": "TokenWorth unlock calendar (read 1 Dec): TON Believers Fund 36.6M (~$35.5M) on 24 Dec (calendar-month model; date not used)",
+       "url": "https://tokenworth.org/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Teletype TBF explainer: ~36.59M TON per month for 36 releases from 12 Oct 2025",
+       "url": "https://teletype.in/@selfowner/TBF",
+       "kind": "news",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "KuCoin insight (22 Sep 2026): 36.58M tokens unlocked at 19:19 UTC to the TON Believers Fund; next 7 Oct",
+       "url": "https://www.kucoin.com/news/insight/TON/6ab2d5d374fd460007c4d3cf",
+       "kind": "news",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinGecko Gram page (read 1 Dec): ~$1.14, mcap $3.256B, 24h vol $154.4M, circ ~2.9B, FDV basis 5.283B",
+       "url": "https://www.coingecko.com/en/coins/gram",
+       "kind": "aggregator",
+       "confirms": []
+      }
+     ],
+     "predicted": {
+      "grade": "Moderate",
+      "points": 2.0,
+      "confidence": 57,
+      "scoredAt": "2026-12-07T08:08:14Z"
+     }
+    }
+   ],
+   "harvested": true
   },
   {
    "token": "TREE",
@@ -46504,6 +48502,64 @@
     "notes": "BeInCrypto confirms 21.94M on 22 Apr 2026 with the stated five-pool split, and the Tokenomist digest has the same date and recipients (BeInCrypto uses Tokenomist data, so not fully independent). The vesting rhythm was not established: MEXC shows a separate 2.15M UDS release on 23 Dec 2025, so this is not a simple monthly or one-off pattern.",
     "checkedAt": "2026-10-26T11:51:16Z"
    }
+  },
+  {
+   "token": "US",
+   "name": "Talus",
+   "coingeckoId": "talus",
+   "events": [
+    {
+     "date": "2026-12-11",
+     "timeUTC": null,
+     "amountTokens": 1325556500,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.415,
+      "investors": 0.515,
+      "community": 0.038,
+      "ecosystem": 0.032,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Talus unlocks (stored copy 10 Dec 2026 07:15 UTC): 11 Dec 2026, 1,325,556,500 US, $3.4M, 13.3% of supply, 38.5% of mcap; Private Investors 51.5%, Insiders 41.5%, Community 3.8%, Foundation 3.2%; then 195.0M monthly from 11 Jan 2027",
+       "url": "https://app.tokenomics.com/tokenomics/talus-network/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DropsTab Talus vesting (stored copy 10 Dec 2026 03:59 UTC): next unlock 'tomorrow', 1.28B US = Investors 682.65M, Core Contributors 550M, Community & Ecosystem 50M, Foundation 1.39M; investors and core contributors 0 unlocked so far",
+       "url": "https://dropstab.com/id/coins/talus-network/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "KuCoin News (11 Dec 2025): Investors 20.5%, 0% at TGE, 12-month cliff then 24-month linear; Core Contributors 22%, 0% at TGE, 12-month cliff then 36-month linear",
+       "url": "https://www.kucoin.com/news/flash/talus-tokenomics-the-foundation-of-the-autonomous-agent-economy",
+       "kind": "news",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Very high",
+      "points": 7.37,
+      "confidence": 62,
+      "scoredAt": "2026-12-12T12:06:59Z"
+     }
+    }
+   ],
+   "harvested": true
   },
   {
    "token": "USUAL",
@@ -47149,6 +49205,73 @@
     "checkedAt": "2026-11-17T06:29:11Z"
    },
    "addedAt": "2026-11-17T06:29:11Z"
+  },
+  {
+   "token": "VELVET",
+   "name": "Velvet",
+   "coingeckoId": "velvet",
+   "events": [
+    {
+     "date": "2026-12-10",
+     "timeUTC": null,
+     "amountTokens": 10400000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.52,
+      "investors": 0.462,
+      "community": 0.018,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "DropsTab Velvet vesting (stored copy 9 Dec 2026 21:38 UTC, 'Unlock Tomorrow'): 10.40M VELVET (~$726K) = Team & Advisors 5.41M, Early Backers 4.81M, Community Round 0.19M; price $0.06984, mcap $33.09M, circ 473.86M of 1B",
+       "url": "https://dropstab.com/coins/velvet/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com Velvet unlocks: 10 Dec 2026, 19.6M VELVET (~$1.4M); Insiders 28.3%, Community 27.3%, Private Investors 25.5%, Foundation 17.9%, Public Investors 1.0%; previous 10 Nov 2026 (4.30% of mcap); circ ~473.86M",
+       "url": "https://app.tokenomics.com/tokenomics/velvet-capital/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com Velvet tokenomics: TGE 10 Jul 2025; Team & Advisors 12-mo cliff + 36-mo linear; Early Backers 12-mo cliff + 30-mo linear ($0.025 entry, FAQ $0.0247, $3.7M raised, FDV $24.7M); Ecosystem & Community, Airdrop & Staking, Growth Fund 42-mo linear; Foundation Treasury shown finished",
+       "url": "https://app.tokenomics.com/tokenomics/velvet-capital",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "KuCoin News (27 Jun 2026): ~10.4M VELVET monthly unlocks on the 10th from 10 Jul 2026 tied to early investor vesting; project-linked wallets moved ~22M and DWF Labs ~6.68M VELVET to exchanges",
+       "url": "https://www.kucoin.com/news/flash/velvet-surges-37-in-a-day-amid-insider-sales-and-upcoming-token-unlocks",
+       "kind": "news",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 4.02,
+      "confidence": 62,
+      "scoredAt": "2026-12-11T16:06:31Z"
+     }
+    }
+   ],
+   "harvested": true
   },
   {
    "token": "W",
@@ -49439,6 +51562,154 @@
    "listed": "2023-07",
    "events": [],
    "gaps": "No discrete unlock events: the whole schedule is continuous daily, so WLD should be excluded from event analysis. The World blog post itself (world.org/blog/foundational-topics/tokenomics-milestone-wld-unlock-rate-to-decrease-by-43-in-july) was not opened; its figures come via The Block and KuCoin/TechFlow. The 24 Jul 2026 rate cut is a schedule change, not an unlock event. Total supply is 10B; up to 1.5%/yr inflation after 15 years was not checked in this run, so 'max' follows CoinGecko."
+  },
+  {
+   "token": "WPAY",
+   "name": "Wirex Pay",
+   "coingeckoId": null,
+   "events": [
+    {
+     "date": "2026-12-08",
+     "timeUTC": null,
+     "amountTokens": 169883000,
+     "amountHow": "from the live page's researched row",
+     "type": "linear-monthly",
+     "recipientsMix": {
+      "team": 0.327,
+      "investors": 0,
+      "community": 0.3224,
+      "ecosystem": 0.3016,
+      "other": 0.049
+     },
+     "sources": [
+      {
+       "label": "Wirex blog 'Unveiling WPAY tokenomics': 10B supply; Team 20% (12-mo cliff, 36-mo linear daily); Treasury 38.14% (10% TGE, 67-mo linear daily); Node rewards 20% (2-mo cliff, 60-mo linear daily); veWPAY 12.86% (6-mo cliff, 60-mo); Liquidity 4% (50% TGE, 7-mo cliff, 24-mo); Airdrop 5%; no investor bucket",
+       "url": "https://www.wirexapp.com/post/unveiling-wpay-tokenomics-earning-potential-and-community-driven-growth",
+       "kind": "primary",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Rootdata Wirex Pay: WPAY launched 8 Oct 2024; 169.9M WPAY released 7 Aug, split Foundation 35.1% / Insiders 32.7% / Community 32.2%; no funding rounds listed",
+       "url": "https://www.rootdata.com/projects/detail/Wirex%20Pay?k=MTQyMTE%3D",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinMarketCap WPAY (ES page, read 2026-11-24): $0.9386, mcap $545.69M on self-reported circ 581.4M, 24h vol $2.85M, max 10B",
+       "url": "https://coinmarketcap.com/es/currencies/wpay/",
+       "kind": "aggregator",
+       "confirms": []
+      },
+      {
+       "label": "PR Newswire (10 Jul 2024): 20% of supply for node operators; no investors named; incubated by Wirex",
+       "url": "https://prnewswire.com/news-releases/wirex-pay-reveals-wpay-tokenomics-ahead-of-mainnet-launch-and-node-sale-302193526.html",
+       "kind": "primary",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 3.35,
+      "confidence": 35,
+      "scoredAt": "2026-12-09T12:05:31Z"
+     }
+    }
+   ],
+   "harvested": true
+  },
+  {
+   "token": "XDC",
+   "name": "XDC Network",
+   "coingeckoId": "xdce-crowd-sale",
+   "maxSupply": 25141000000,
+   "maxSupplyBasis": "max as shown by DefiLlama (25.141B, rounded); validator rewards keep minting, so treat as approximate",
+   "listed": null,
+   "events": [
+    {
+     "date": "2026-02-05",
+     "timeUTC": "00:00",
+     "amountTokens": 841180000,
+     "amountHow": "stated by KuCoin News (about 841.18M XDC, ~$29.3M); the same 841.18M split appears on DefiLlama for the next annual unlock",
+     "type": "cliff",
+     "shape": "lump",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.524,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 0.476,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "KuCoin News: XDC token unlock, $29M scheduled",
+       "url": "https://www.kucoin.com/news/articles/xdc-network-xdc-token-unlock-29m-worth-of-tokens-scheduled-for-release",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "time about 08:00 UTC+8",
+        "amount"
+       ]
+      },
+      {
+       "label": "KuCoin News: XDC Network unlocks 841M tokens",
+       "url": "https://www.kucoin.com/news/articles/xdc-network-unlocks-841m-tokens-a-deep-dive-into-the-long-term-impact-of-supply-changes-on-xdc-price-trends",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients (about 441M founders/team/advisors, 400M Ecosystem Development)"
+       ]
+      },
+      {
+       "label": "DefiLlama XDC Network unlocks",
+       "url": "https://defillama.com/unlocks/xdc-network",
+       "kind": "aggregator",
+       "confirms": [
+        "same 841.18M size and split (Founders and Team 441.18M, Ecosystem Development 400M) for the next unlock"
+       ]
+      },
+      {
+       "label": "Mitrade/Cryptopolitan: XDC leads unlocks, week of 3 Feb 2025",
+       "url": "https://www.mitrade.com/insights/news/live-news/article-3-616839-20250204",
+       "kind": "news",
+       "confirms": [
+        "same 841.18M unlock a year earlier, so not the first"
+       ]
+      }
+     ],
+     "gaps": "Time is 'about 8:00 AM UTC+8' per KuCoin, i.e. about 00:00 UTC. No primary XDC vesting doc opened. DefiLlama dates the next one 1 Jan 2027 10:07 UTC, which does not fit a 5 Feb annual date, so tracker dates for this series are not fully consistent."
+    }
+   ],
+   "continuous": {
+    "type": "continuous",
+    "description": "Validator/staking rewards: 250 XDC minted per 900-block epoch (DefiLlama note).",
+    "sources": [
+     {
+      "label": "DefiLlama XDC Network unlocks",
+      "url": "https://defillama.com/unlocks/xdc-network",
+      "kind": "aggregator",
+      "confirms": [
+       "epoch reward"
+      ]
+     }
+    ]
+   },
+   "gaps": "coingeckoId 'xdce-crowd-sale' taken from the desk's existing research files, not re-checked on CoinGecko (blocked). Listing month not confirmed by any source opened. Only one unlock in the window (5 Feb 2026).",
+   "verify": {
+    "status": "unchecked",
+    "checkedAt": "2026-12-13T03:03:30Z",
+    "notes": "Routine tranche dates come from tracker schedules and were not independently re-checked."
+   },
+   "addedAt": "2026-12-13T03:03:30Z"
   },
   {
    "token": "XION",
@@ -54616,396 +56887,6 @@
     "notes": "The monthly rhythm on the 20th is confirmed: PANews 25.71M on 20 Dec 2025 at 11:00 UTC, and BeInCrypto/Coinotag 25.71M on 20 Sep 2026 with the 13.42/10.63/1.67 split, which fills the missing Sep amount. LayerZero's own blog says the Sep 2025 buyback cut the Strategic Partner monthly unlock from 15M to 12.7M, so 25.71M is a tracker figure that may be about 2.4M too high. The blog also says the repurchased FTX tokens were returned to Strategic Partners, so that 1.67M belongs in investors, not other.",
     "checkedAt": "2026-10-26T11:51:16Z"
    }
-  },
-  {
-   "token": "GF",
-   "name": "GoldFinger",
-   "coingeckoId": null,
-   "events": [
-    {
-     "date": "2026-12-06",
-     "timeUTC": "00:00",
-     "amountTokens": 362360000,
-     "amountHow": "from the live page's researched row",
-     "type": "cliff",
-     "recipientsMix": null,
-     "sources": [
-      {
-       "label": "DropsTab GoldFinger (Dec 6, 362.36M GF, 2 rounds)",
-       "url": "https://dropstab.com/coins/gold-finger",
-       "kind": "aggregator",
-       "confirms": [
-        "date",
-        "amount"
-       ]
-      },
-      {
-       "label": "tokenomics.com GoldFinger unlocks (Dec 6, 587.57M GF, Community 100%)",
-       "url": "https://app.tokenomics.com/tokenomics/goldfinger/unlocks",
-       "kind": "aggregator",
-       "confirms": [
-        "date",
-        "amount",
-        "recipients"
-       ]
-      },
-      {
-       "label": "Bitcoin Sistemi weekly schedule (Dec 6 03:00 UTC+3, $6.18M, 1.58% of mcap)",
-       "url": "https://en.bitcoinsistemi.com/watch-out-major-token-unlocks-are-coming-for-15-altcoins-this-week-here-s-the-day-by-day-hour-by-hou-3/",
-       "kind": "news",
-       "confirms": [
-        "date",
-        "time"
-       ]
-      }
-     ],
-     "predicted": {
-      "grade": "Very high",
-      "points": 5,
-      "confidence": 58,
-      "scoredAt": "2026-12-07T08:08:14Z"
-     }
-    }
-   ],
-   "harvested": true
-  },
-  {
-   "token": "TON",
-   "name": "Gram (prev. Toncoin)",
-   "coingeckoId": "the-open-network",
-   "events": [
-    {
-     "date": "2026-12-06",
-     "timeUTC": null,
-     "amountTokens": 36590000,
-     "amountHow": "from the live page's researched row",
-     "type": "linear-monthly",
-     "recipientsMix": {
-      "team": 0,
-      "investors": 0,
-      "community": 0,
-      "ecosystem": 0,
-      "other": 1.0
-     },
-     "sources": [
-      {
-       "label": "Tokenomist TON overview (read 1 Dec 2026): next unlock 6 Dec 2026 to TON Believers Fund; no amount or time; circ 2.856B, total 5.057B",
-       "url": "https://tokenomist.ai/the-open-network",
-       "kind": "aggregator",
-       "confirms": [
-        "date",
-        "recipients"
-       ]
-      },
-      {
-       "label": "Coinmonks (Medium) TON tokenomics: from 12 Oct 2025 about 37M TON added every 30 days over 36 installments",
-       "url": "https://medium.com/coinmonks/ton-tokenomics-an-overview-1d63413b1ebc",
-       "kind": "news",
-       "confirms": [
-        "date",
-        "amount",
-        "recipients"
-       ]
-      },
-      {
-       "label": "edgeX news (22 Sep 2026): 36.58M GRAM Believers Fund unlock, 12 of 36 periods done; Tonviewer lists next ~37M batch on 7 Oct; DeFiLlama and Tonviewer dates do not reconcile",
-       "url": "https://pro.edgex.exchange/en-US/news/article/gram-cliff-unlock-toncoin-52-million",
-       "kind": "news",
-       "confirms": [
-        "date",
-        "amount",
-        "recipients"
-       ]
-      },
-      {
-       "label": "Bitget Academy: deposits accepted until 23 Oct 2023; locked 2 years; distribution over 3 years starting 12 Oct 2025",
-       "url": "https://web3.bitget.com/en/academy/ton-believers-fund",
-       "kind": "news",
-       "confirms": [
-        "date",
-        "recipients"
-       ]
-      },
-      {
-       "label": "TokenWorth unlock calendar (read 1 Dec): TON Believers Fund 36.6M (~$35.5M) on 24 Dec (calendar-month model; date not used)",
-       "url": "https://tokenworth.org/unlocks",
-       "kind": "aggregator",
-       "confirms": [
-        "amount",
-        "recipients"
-       ]
-      },
-      {
-       "label": "Teletype TBF explainer: ~36.59M TON per month for 36 releases from 12 Oct 2025",
-       "url": "https://teletype.in/@selfowner/TBF",
-       "kind": "news",
-       "confirms": [
-        "amount",
-        "recipients"
-       ]
-      },
-      {
-       "label": "KuCoin insight (22 Sep 2026): 36.58M tokens unlocked at 19:19 UTC to the TON Believers Fund; next 7 Oct",
-       "url": "https://www.kucoin.com/news/insight/TON/6ab2d5d374fd460007c4d3cf",
-       "kind": "news",
-       "confirms": [
-        "amount",
-        "recipients"
-       ]
-      },
-      {
-       "label": "CoinGecko Gram page (read 1 Dec): ~$1.14, mcap $3.256B, 24h vol $154.4M, circ ~2.9B, FDV basis 5.283B",
-       "url": "https://www.coingecko.com/en/coins/gram",
-       "kind": "aggregator",
-       "confirms": []
-      }
-     ],
-     "predicted": {
-      "grade": "Moderate",
-      "points": 2.0,
-      "confidence": 57,
-      "scoredAt": "2026-12-07T08:08:14Z"
-     }
-    }
-   ],
-   "harvested": true
-  },
-  {
-   "token": "WPAY",
-   "name": "Wirex Pay",
-   "coingeckoId": null,
-   "events": [
-    {
-     "date": "2026-12-08",
-     "timeUTC": null,
-     "amountTokens": 169883000,
-     "amountHow": "from the live page's researched row",
-     "type": "linear-monthly",
-     "recipientsMix": {
-      "team": 0.327,
-      "investors": 0,
-      "community": 0.3224,
-      "ecosystem": 0.3016,
-      "other": 0.049
-     },
-     "sources": [
-      {
-       "label": "Wirex blog 'Unveiling WPAY tokenomics': 10B supply; Team 20% (12-mo cliff, 36-mo linear daily); Treasury 38.14% (10% TGE, 67-mo linear daily); Node rewards 20% (2-mo cliff, 60-mo linear daily); veWPAY 12.86% (6-mo cliff, 60-mo); Liquidity 4% (50% TGE, 7-mo cliff, 24-mo); Airdrop 5%; no investor bucket",
-       "url": "https://www.wirexapp.com/post/unveiling-wpay-tokenomics-earning-potential-and-community-driven-growth",
-       "kind": "primary",
-       "confirms": [
-        "amount",
-        "recipients"
-       ]
-      },
-      {
-       "label": "Rootdata Wirex Pay: WPAY launched 8 Oct 2024; 169.9M WPAY released 7 Aug, split Foundation 35.1% / Insiders 32.7% / Community 32.2%; no funding rounds listed",
-       "url": "https://www.rootdata.com/projects/detail/Wirex%20Pay?k=MTQyMTE%3D",
-       "kind": "aggregator",
-       "confirms": [
-        "amount",
-        "recipients"
-       ]
-      },
-      {
-       "label": "CoinMarketCap WPAY (ES page, read 2026-11-24): $0.9386, mcap $545.69M on self-reported circ 581.4M, 24h vol $2.85M, max 10B",
-       "url": "https://coinmarketcap.com/es/currencies/wpay/",
-       "kind": "aggregator",
-       "confirms": []
-      },
-      {
-       "label": "PR Newswire (10 Jul 2024): 20% of supply for node operators; no investors named; incubated by Wirex",
-       "url": "https://prnewswire.com/news-releases/wirex-pay-reveals-wpay-tokenomics-ahead-of-mainnet-launch-and-node-sale-302193526.html",
-       "kind": "primary",
-       "confirms": [
-        "recipients"
-       ]
-      }
-     ],
-     "predicted": {
-      "grade": "High",
-      "points": 3.35,
-      "confidence": 35,
-      "scoredAt": "2026-12-09T12:05:31Z"
-     }
-    }
-   ],
-   "harvested": true
-  },
-  {
-   "token": "VELVET",
-   "name": "Velvet",
-   "coingeckoId": "velvet",
-   "events": [
-    {
-     "date": "2026-12-10",
-     "timeUTC": null,
-     "amountTokens": 10400000,
-     "amountHow": "from the live page's researched row",
-     "type": "cliff",
-     "recipientsMix": {
-      "team": 0.52,
-      "investors": 0.462,
-      "community": 0.018,
-      "ecosystem": 0,
-      "other": 0
-     },
-     "sources": [
-      {
-       "label": "DropsTab Velvet vesting (stored copy 9 Dec 2026 21:38 UTC, 'Unlock Tomorrow'): 10.40M VELVET (~$726K) = Team & Advisors 5.41M, Early Backers 4.81M, Community Round 0.19M; price $0.06984, mcap $33.09M, circ 473.86M of 1B",
-       "url": "https://dropstab.com/coins/velvet/vesting",
-       "kind": "aggregator",
-       "confirms": [
-        "date",
-        "amount",
-        "recipients"
-       ]
-      },
-      {
-       "label": "tokenomics.com Velvet unlocks: 10 Dec 2026, 19.6M VELVET (~$1.4M); Insiders 28.3%, Community 27.3%, Private Investors 25.5%, Foundation 17.9%, Public Investors 1.0%; previous 10 Nov 2026 (4.30% of mcap); circ ~473.86M",
-       "url": "https://app.tokenomics.com/tokenomics/velvet-capital/unlocks",
-       "kind": "aggregator",
-       "confirms": [
-        "date",
-        "amount",
-        "recipients"
-       ]
-      },
-      {
-       "label": "tokenomics.com Velvet tokenomics: TGE 10 Jul 2025; Team & Advisors 12-mo cliff + 36-mo linear; Early Backers 12-mo cliff + 30-mo linear ($0.025 entry, FAQ $0.0247, $3.7M raised, FDV $24.7M); Ecosystem & Community, Airdrop & Staking, Growth Fund 42-mo linear; Foundation Treasury shown finished",
-       "url": "https://app.tokenomics.com/tokenomics/velvet-capital",
-       "kind": "aggregator",
-       "confirms": [
-        "recipients"
-       ]
-      },
-      {
-       "label": "KuCoin News (27 Jun 2026): ~10.4M VELVET monthly unlocks on the 10th from 10 Jul 2026 tied to early investor vesting; project-linked wallets moved ~22M and DWF Labs ~6.68M VELVET to exchanges",
-       "url": "https://www.kucoin.com/news/flash/velvet-surges-37-in-a-day-amid-insider-sales-and-upcoming-token-unlocks",
-       "kind": "news",
-       "confirms": [
-        "amount",
-        "recipients"
-       ]
-      }
-     ],
-     "predicted": {
-      "grade": "High",
-      "points": 4.02,
-      "confidence": 62,
-      "scoredAt": "2026-12-11T16:06:31Z"
-     }
-    }
-   ],
-   "harvested": true
-  },
-  {
-   "token": "CYS",
-   "name": "Cysic",
-   "coingeckoId": "cysic",
-   "events": [
-    {
-     "date": "2026-12-11",
-     "timeUTC": null,
-     "amountTokens": 29729722,
-     "amountHow": "from the live page's researched row",
-     "type": "linear-monthly",
-     "recipientsMix": {
-      "team": 0.113,
-      "investors": 0.662,
-      "community": 0.113,
-      "ecosystem": 0.112,
-      "other": 0
-     },
-     "sources": [
-      {
-       "label": "tokenomics.com Cysic unlocks (stored copy 10 Dec 2026 08:48 UTC): 11 Dec 2026, 29,729,722 CYS, $1.1M, 3.0% of supply, 15.0% of mcap; Private Investors 66.2%, Insiders 11.3%, Community 11.3%, Foundation 11.2%; monthly past events 11 May-11 Nov 2026 at 1.7-1.9% of mcap",
-       "url": "https://app.tokenomics.com/tokenomics/cysic/unlocks",
-       "kind": "aggregator",
-       "confirms": [
-        "date",
-        "amount",
-        "recipients"
-       ]
-      },
-      {
-       "label": "Coinlaunch Cysic vesting (stored copy 10 Dec 2026 04:06 UTC): 11 Dec 2026, 26.38M CYS = Investors 19.68M, Contributors 3.36M, Foundation Treasury 3.33M; 1-year cliff then linear; investor/contributor/foundation pools 0% unlocked; only TGE (160.8M community) unlocked so far",
-       "url": "https://coinlaunch.space/projects/cysic-network/vesting/",
-       "kind": "aggregator",
-       "confirms": [
-        "date",
-        "amount",
-        "recipients"
-       ]
-      }
-     ],
-     "predicted": {
-      "grade": "Very high",
-      "points": 6.45,
-      "confidence": 62,
-      "scoredAt": "2026-12-12T12:06:59Z"
-     }
-    }
-   ],
-   "harvested": true
-  },
-  {
-   "token": "US",
-   "name": "Talus",
-   "coingeckoId": "talus",
-   "events": [
-    {
-     "date": "2026-12-11",
-     "timeUTC": null,
-     "amountTokens": 1325556500,
-     "amountHow": "from the live page's researched row",
-     "type": "cliff",
-     "recipientsMix": {
-      "team": 0.415,
-      "investors": 0.515,
-      "community": 0.038,
-      "ecosystem": 0.032,
-      "other": 0
-     },
-     "sources": [
-      {
-       "label": "tokenomics.com Talus unlocks (stored copy 10 Dec 2026 07:15 UTC): 11 Dec 2026, 1,325,556,500 US, $3.4M, 13.3% of supply, 38.5% of mcap; Private Investors 51.5%, Insiders 41.5%, Community 3.8%, Foundation 3.2%; then 195.0M monthly from 11 Jan 2027",
-       "url": "https://app.tokenomics.com/tokenomics/talus-network/unlocks",
-       "kind": "aggregator",
-       "confirms": [
-        "date",
-        "amount",
-        "recipients"
-       ]
-      },
-      {
-       "label": "DropsTab Talus vesting (stored copy 10 Dec 2026 03:59 UTC): next unlock 'tomorrow', 1.28B US = Investors 682.65M, Core Contributors 550M, Community & Ecosystem 50M, Foundation 1.39M; investors and core contributors 0 unlocked so far",
-       "url": "https://dropstab.com/id/coins/talus-network/vesting",
-       "kind": "aggregator",
-       "confirms": [
-        "date",
-        "amount",
-        "recipients"
-       ]
-      },
-      {
-       "label": "KuCoin News (11 Dec 2025): Investors 20.5%, 0% at TGE, 12-month cliff then 24-month linear; Core Contributors 22%, 0% at TGE, 12-month cliff then 36-month linear",
-       "url": "https://www.kucoin.com/news/flash/talus-tokenomics-the-foundation-of-the-autonomous-agent-economy",
-       "kind": "news",
-       "confirms": [
-        "recipients"
-       ]
-      }
-     ],
-     "predicted": {
-      "grade": "Very high",
-      "points": 7.37,
-      "confidence": 62,
-      "scoredAt": "2026-12-12T12:06:59Z"
-     }
-    }
-   ],
-   "harvested": true
   }
  ],
  "dropped": [

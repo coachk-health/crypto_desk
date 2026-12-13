@@ -771,40 +771,60 @@
    "why": "No dated unlock could be confirmed. No tracker with dated events was readable: CoinMarketCap's unlock section shows no data, coinlaunch.space vesting pages failed to load, and no Tokenomics.com/Tokenomist/DropsTab page for MEET48 turned up. From the terms above, two vesting STARTS fall in the window if the terms are right, both streams rather than lumps and neither confirmed by a dated source: abo"
   },
   "CROSS": {
-   "status": "pending"
+   "status": "no_events",
+   "checkedAt": "2026-12-13T03:03:30Z",
+   "why": "No dated unlock found. No vesting terms or schedule in any source opened (MEXC, yellow.com, CMC AI, OneKey, press release give none; yellow.com says locked allocations exist without terms). DropsTab vesting page for the right coin (dropstab.com/coins/cross-2/vesting) and cryptorank/tokenomist/tokenomics.com guesses were blocked (URL not approved). dropstab.com/coins/cros is a different token (Cros"
   },
   "AIN": {
-   "status": "pending"
+   "status": "no_events",
+   "checkedAt": "2026-12-13T03:03:30Z",
+   "why": "No dated unlock found. Tokenomist lists allocations only (Partners & Creators 28%, Treasury 20%, Community 15%, Marketing 11%, Team 10.4%, Private Sales 9.9%, Liquidity 3%, Advisors 2.6%, Token Swap 0.1%), says 'no upcoming cliff unlock scheduled' and 'unlock schedule ended in 2025' while also showing 99% locked; its event table is paywalled. Phemex says team/partner vesting is tied to performance"
   },
   "VELVET": {
    "status": "pending"
   },
   "PLAY": {
-   "status": "pending"
+   "status": "no_events",
+   "checkedAt": "2026-12-13T03:03:30Z",
+   "why": "Dates only, from one aggregator (tokenomics.com); no amounts, no recipient split. Sources disagree on basics: supply 4B vs 5B, and Kraken's allocation (Ecosystem 50%, Team 15%, Marketing 15%, Strategic 10%, Seed 7%, Advisors 3%) differs from tokenomics.com's (Ecosystem 37.5%, Team 18.75%, Seed 12.5%, Marketing 10.46%, Strategic 8.75%, Airdrop 8.29%, Advisors 3.75%). CoinGecko shows 373.5M circulat"
   },
   "NAORIS": {
-   "status": "pending"
+   "status": "no_events",
+   "checkedAt": "2026-12-13T03:03:30Z",
+   "why": "No dated unlock found. TGE 2025-07-31 12:00 UTC, initial circulating 599,260,000 (press release). Bitrue (pre-TGE, Apr 2025) gives allocations (Community 34%, Core Contributors 20%, Early Backers 16.23%, Ecosystem & R&D 13%, Foundation Treasury 11.77%, Liquidity 5%) and mentions a '12-month unlock' for team/early backers/ecosystem and a 5-year plan to 2030, with no dates or amounts; if that 12-mon"
   },
   "ALL": {
-   "status": "pending"
+   "status": "no_events",
+   "checkedAt": "2026-12-13T03:03:30Z",
+   "why": "ALLUSDT is Binance's composite index perpetual (weighted basket of USDT perps, excluding BTC and ETH), not a token, so it has no supply or unlocks. Launch reported as 'August 6' (year not stated on the page)."
   },
   "XNY": {
-   "status": "pending"
+   "status": "no_events",
+   "checkedAt": "2026-12-13T03:03:30Z",
+   "why": "No dated unlock inside the window could be confirmed. CryptoRank shows the NEXT unlock on 2026-12-23: 197.52M XNY (1.98% of supply) across 6 rounds, and partial unlocks already in Team (2.00 of 18%), Investors (4.86 of 12.5%), Advisors (0.39 of 3.5%), Node Incentives (1.67 of 10%), Protocol Development (1.08 of 6.5%), Ecosystem Incentives (5.31 of 24.5%), so earlier tranches (probably monthly on t"
   },
   "BTR": {
-   "status": "pending"
+   "status": "added",
+   "checkedAt": "2026-12-13T03:03:30Z",
+   "events": 2
   },
   "MITO": {
-   "status": "pending"
+   "status": "added",
+   "checkedAt": "2026-12-13T03:03:30Z",
+   "events": 12
   },
   "ARIA": {
    "status": "pending"
   },
   "TAKE": {
-   "status": "pending"
+   "status": "added",
+   "checkedAt": "2026-12-13T03:03:30Z",
+   "events": 12
   },
   "SKY": {
-   "status": "pending"
+   "status": "no_events",
+   "checkedAt": "2026-12-13T03:03:30Z",
+   "why": "No dated unlock in the window: Tokenomist and DefiLlama both list none and show the token as fully unlocked. Tokenomist's event table is paywalled, so a small past item cannot be fully ruled out. coingeckoId not verified in this run (CoinGecko blocked); probable id 'sky' is unconfirmed."
   },
   "XPIN": {
    "status": "pending"
@@ -1095,6 +1115,16 @@
    "status": "no_events",
    "checkedAt": "2026-12-06T03:05:06Z",
    "why": "Dates are solid (Tokenomics.com lists each as a past unlock) but every amount is null: Tokenomics.com implies about 437.6M GF/month for Community Incentives, DropsTab 212.4M/month (linear over 120 months), and the project docs only say the rest is 'released gradually over ten years'. Whether release is in monthly steps or continuous is not stated by the project. TGE itself (6 Mar 2026, 17.5B GF) i"
+  },
+  "XDC": {
+   "status": "added",
+   "checkedAt": "2026-12-13T03:03:30Z",
+   "events": 1
+  },
+  "GRAM": {
+   "status": "added",
+   "checkedAt": "2026-12-13T03:03:30Z",
+   "events": 11
   }
  },
  "note": "Binance USDT-perpetual tokens to check for dated unlocks. status: pending (not researched yet), added (in the track record), no_events (researched: no dated unlock in the window)."

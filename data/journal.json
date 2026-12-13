@@ -3,6 +3,18 @@
   "entries": [
     {
       "date": "2026-12-13",
+      "title": "Weekly past-unlock research: 14 tokens checked, 5 added (38 unlocks, 2 first insider unlocks)",
+      "did": "Researched 12 pending queue tokens plus XDC and GRAM (upcoming but not in the track record) with 2 researchers and 1 independent re-checker, window 13 Dec 2025 to 28 Nov 2026. Merged with scripts/merge_past_research.py; pricing and grades left to the Past unlock track record workflow.",
+      "found": "Added BTR (2 unlocks, first investor unlock 27 Feb 2026, stream, re-check partial), MITO (12, first insider 28 Aug 2026, stream, partial; total disputed 19.4M vs ~16.9M), TAKE (12, first investor unlock 25 Feb 2026, stream, confirmed), XDC (1, 5 Feb 2026, not re-checked), GRAM (11 Believers Fund tranches, dates from the 30-day on-chain series; DefiLlama dates them ~2 weeks later; not re-checked). No dated unlock found: CROSS, AIN, NAORIS, XNY (schedule did not load), SKY (continuous), ALL (an index perp, not a token), PLAY (dates only, no amounts; sources disagree on supply). CoinGecko was blocked, so coingeckoId is null for BTR and MITO.",
+      "decided": "VELVET (11 unlocks researched, first insider 10 Jul 2026, stream) and ARIA (12, first insider 21 Aug 2026, 17M investor lump inferred) were NOT merged: both are already in the track record from the daily harvest and the merge script leaves existing tokens alone, so they stay pending in the queue (EVAA and US are in the same position). BTR's eight tranches without a confirmed amount were left out. Queue: 87 pending.",
+      "files": [
+        "data/past_unlocks.json",
+        "data/past_queue.json",
+        "data/journal.json"
+      ]
+    },
+    {
+      "date": "2026-12-13",
       "title": "06:52 desk update: same three leads into the Sunday weekly close; Ledger flaw reached seven more apps",
       "did": "Full 4-hourly refresh (unlock loop skipped: unlocks checked at 04:17 UTC 12 Dec, under 24h). News: market, 3 stories, 7 briefs, 12-row calendar; independent source check over 2 rounds (98 claims checked, 4 removed or narrowed). Re-scored and verified (0 problems).",
       "found": "Live price APIs blocked; CoinGecko saved copies: BTC $47,795 (+2.8%, 20:20 UTC copy), ETH $1,473 (+2.7%), SOL $57.05 (24h change contradictory, left blank). Fear & Greed: CoinMarketCap 4, alternative.me 7. No major crypto story after ~22:00 UTC Sat. Ledger: Galaxy estimates ~1,211 BTC exposed; fix now covers Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi, Solar apps. Deribit BTC expiry Fri 18 Dec ~$1.47B; ~$10B on 25 Dec (crypto.news). PCE Wed 23 Dec.",
