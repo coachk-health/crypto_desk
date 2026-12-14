@@ -1,11 +1,11 @@
 {
- "made": "2026-12-13 10:16 UTC",
- "day": "2026-12-13",
+ "made": "2026-12-14 04:30 UTC",
+ "day": "2026-12-14",
  "rules": "v5, frozen 25 Nov 2026: only unlocks we can short. Short 25%+ unlocks, or first insider unlocks with open interest down 10%+; skip anything up 30%+ going in. Short the day -7 open, stop 12%, target 35%, out day +14. Short on Binance; if Binance has no perp, on OKX, Bitget, Gate, Hyperliquid or KuCoin (never MEXC), only where the price confirms it's the same token.",
  "shortable": {
-  "checkedAt": "2026-12-13 10:16 UTC",
+  "checkedAt": "2026-12-14 04:30 UTC",
   "counts": {
-   "yes": 67,
+   "yes": 65,
    "no": 7,
    "unknown": 0
   },
@@ -29,9 +29,9 @@
     "token": "ADI",
     "date": "2026-12-09",
     "notes": [
-     "Bitget: different asset: price 338.9 vs ~6.95 (CoinGecko's price)",
-     "Gate: different asset: price 340.5 vs ~6.95 (CoinGecko's price)",
-     "Bybit: different asset: price 340 vs ~6.95 (CoinGecko's price)"
+     "Bitget: different asset: price 339.9 vs ~7.02 (CoinGecko's price)",
+     "Gate: different asset: price 342 vs ~7.02 (CoinGecko's price)",
+     "Bybit: different asset: price 338.5 vs ~7.02 (CoinGecko's price)"
     ]
    },
    {
@@ -53,21 +53,21 @@
  },
  "setups": [
   {
-   "id": "LIT|2026-12-27",
+   "id": "LIT|2026-12-30",
    "section": "coming",
    "token": "LIT",
    "name": "Lighter",
    "setup": "First insider unlock",
-   "unlockDate": "2026-12-27",
-   "entryDate": "2026-12-20",
-   "coverDate": "2027-01-10",
+   "unlockDate": "2026-12-30",
+   "entryDate": "2026-12-23",
+   "coverDate": "2027-01-13",
    "sizePct": 5.6,
    "firstInsider": true,
-   "pumpPct": -24.3,
+   "pumpPct": -30.7,
    "oiChangePct": null,
    "call": "WATCH",
    "why": "open interest not available yet",
-   "action": "Decided at the 20 Dec open. Needs: price not up 30%+ since 30 days before the unlock; open interest down 10%+ in the week before entry. Now: open interest not available yet.",
+   "action": "Decided at the 23 Dec open. Needs: price not up 30%+ since 30 days before the unlock; open interest down 10%+ in the week before entry. Now: open interest not available yet.",
    "entry": null,
    "stop": null,
    "target": null,
@@ -85,7 +85,7 @@
    ],
    "alsoListed": [],
    "venueNotes": [],
-   "daysToEntry": 7
+   "daysToEntry": 9
   },
   {
    "id": "MON|2026-11-24",
@@ -325,8 +325,8 @@
    "pumpPct": null,
    "oiChangePct": null,
    "call": "SKIP",
-   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-13 10:16 UTC; MEXC is never used)",
-   "action": "Skip: can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-13 10:16 UTC; MEXC is never used).",
+   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-14 04:31 UTC; MEXC is never used)",
+   "action": "Skip: can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-14 04:31 UTC; MEXC is never used).",
    "entry": null,
    "stop": null,
    "target": null,
@@ -337,7 +337,7 @@
    "where": [],
    "alsoListed": [],
    "venueNotes": [],
-   "daysToEntry": 7
+   "daysToEntry": 6
   }
  ],
  "record": [

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T05:19:14Z",
+ "generatedAt": "2026-12-14T04:31:04Z",
  "pumpChecks": {
   "ADI": {
    "id": "adi-token",
@@ -25,72 +25,112 @@
    "ref": 0.0413775,
    "source": "coingecko"
   },
+  "US": {
+   "id": "talus",
+   "rise": -21.0,
+   "to": "2026-12-04",
+   "week": -1.7,
+   "ref": 0.00317834,
+   "source": "coingecko"
+  },
+  "UB": {
+   "id": "unibase",
+   "rise": -16.7,
+   "to": "2026-12-05",
+   "week": -19.1,
+   "ref": 0.08766,
+   "source": "binance-futures"
+  },
+  "PIEVERSE": {
+   "id": "pieverse",
+   "rise": 111.6,
+   "to": "2026-12-07",
+   "week": -9.5,
+   "ref": 3.46248,
+   "source": "coingecko"
+  },
+  "MAGMA": {
+   "id": "magma-finance",
+   "rise": -12.0,
+   "to": "2026-12-09",
+   "week": -8.3,
+   "ref": 0.23148,
+   "source": "binance-futures"
+  },
+  "ERA": {
+   "id": "caldera",
+   "rise": -35.6,
+   "to": "2026-12-10",
+   "week": -18.4,
+   "ref": 0.0475976,
+   "source": "coingecko"
+  },
   "BLESS": {
    "id": "bless-2",
-   "rise": 14.9,
-   "to": "2026-12-13",
-   "week": 3.8,
-   "ref": 0.0140162,
+   "rise": -7.1,
+   "to": "2026-12-14",
+   "week": -11.5,
+   "ref": 0.0128092,
    "source": "binance-futures"
   },
   "H": {
    "id": "humanity",
-   "rise": -69.9,
-   "to": "2026-12-13",
-   "week": 26.2,
-   "ref": 0.00471216,
+   "rise": -57.4,
+   "to": "2026-12-14",
+   "week": 10.7,
+   "ref": 0.00469087,
    "source": "coingecko"
   },
   "COAI": {
    "id": "chainopera-ai",
-   "rise": 1.0,
-   "to": "2026-12-13",
-   "week": 35.2,
-   "ref": 0.185571,
+   "rise": 3.8,
+   "to": "2026-12-14",
+   "week": 28.3,
+   "ref": 0.176716,
    "source": "coingecko"
   },
   "KNTQ": {
    "id": "kinetiq",
-   "rise": -20.7,
-   "to": "2026-12-13",
-   "week": -8.7,
-   "ref": 0.176679,
+   "rise": -10.0,
+   "to": "2026-12-14",
+   "week": -17.5,
+   "ref": 0.171829,
    "source": "coingecko"
   },
   "LIT": {
    "id": "lighter",
-   "rise": -24.3,
-   "to": "2026-12-13",
-   "week": -0.2,
-   "ref": 2.08597,
+   "rise": -10.1,
+   "to": "2026-12-14",
+   "week": 2.5,
+   "ref": 2.11471,
    "source": "coingecko"
   }
  },
  "context": {
   "PIEVERSE": {
-   "asOf": "2026-12-13",
+   "asOf": "2026-12-14",
    "resistance": [
     {
      "price": 4.8564,
-     "pct": 5.6,
+     "pct": 13.4,
      "date": "2026-12-07"
     }
    ],
    "support": [
     {
      "price": 2.4403,
-     "pct": -46.9,
+     "pct": -43.0,
      "date": "2026-12-04"
     },
     {
      "price": 1.2509,
-     "pct": -72.8,
+     "pct": -70.8,
      "date": "2026-10-08"
     }
    ],
-   "high": 4.8564,
-   "low": 0.7933,
-   "ref": 4.5978,
+   "high": 4.9,
+   "low": 0.8038,
+   "ref": 4.2811,
    "source": "binance-futures PIEVERSEUSDT",
    "last": {
     "date": "2026-11-14",
@@ -101,34 +141,34 @@
    }
   },
   "MAGMA": {
-   "asOf": "2026-12-13",
+   "asOf": "2026-12-14",
    "resistance": [
     {
      "price": 0.27213,
-     "pct": 27.2,
+     "pct": 31.7,
      "date": "2026-09-18"
     },
     {
      "price": 0.27746,
-     "pct": 29.7,
+     "pct": 34.3,
      "date": "2026-11-27"
     }
    ],
    "support": [
     {
-     "price": 0.20977,
-     "pct": -2.0,
-     "date": "2026-11-17"
+     "price": 0.20216,
+     "pct": -2.2,
+     "date": "2026-11-21"
     },
     {
-     "price": 0.20974,
-     "pct": -2.0,
-     "date": "2026-09-04"
+     "price": 0.202,
+     "pct": -2.3,
+     "date": "2026-12-04"
     }
    ],
    "high": 0.69404,
    "low": 0.15322,
-   "ref": 0.21397,
+   "ref": 0.20665,
    "source": "binance-futures MAGMAUSDT",
    "last": {
     "pre30": 8.2,
@@ -141,34 +181,34 @@
     "date": "2026-11-16",
     "basis": "researched",
     "source": "binance-futures MAGMAUSDT",
-    "what": "ecosystem reserve",
+    "what": "Ecosystem Reserve",
     "kind": "monthly"
    }
   },
   "ERA": {
-   "asOf": "2026-12-13",
+   "asOf": "2026-12-14",
    "resistance": [
     {
      "price": 0.06055,
-     "pct": 28.3,
+     "pct": 33.8,
      "date": "2026-09-13"
     },
     {
      "price": 0.06267,
-     "pct": 32.8,
+     "pct": 38.5,
      "date": "2026-09-08"
     }
    ],
    "support": [
     {
      "price": 0.03753,
-     "pct": -20.5,
+     "pct": -17.1,
      "date": "2026-12-05"
     }
    ],
    "high": 0.10182,
    "low": 0.03753,
-   "ref": 0.04718,
+   "ref": 0.04526,
    "source": "binance-futures ERAUSDT",
    "last": {
     "date": "2026-11-17",
@@ -179,34 +219,34 @@
    }
   },
   "BLESS": {
-   "asOf": "2026-12-13",
+   "asOf": "2026-12-14",
    "resistance": [
     {
-     "price": 0.014597,
-     "pct": 4.0,
-     "date": "2026-10-29"
+     "price": 0.013432,
+     "pct": 2.9,
+     "date": "2026-08-31"
     },
     {
-     "price": 0.018789,
-     "pct": 33.9,
-     "date": "2026-11-30"
+     "price": 0.014597,
+     "pct": 11.9,
+     "date": "2026-10-29"
     }
    ],
    "support": [
     {
      "price": 0.012128,
-     "pct": -13.6,
+     "pct": -7.1,
      "date": "2026-11-29"
     },
     {
      "price": 0.009699,
-     "pct": -30.9,
+     "pct": -25.7,
      "date": "2026-12-04"
     }
    ],
    "high": 0.024962,
    "low": 0.006623,
-   "ref": 0.014034,
+   "ref": 0.013049,
    "source": "binance-futures BLESSUSDT",
    "last": {
     "pre30": 105.2,
@@ -224,29 +264,29 @@
    }
   },
   "H": {
-   "asOf": "2026-12-13",
+   "asOf": "2026-12-14",
    "resistance": [
     {
      "price": 0.006393,
-     "pct": 39.7,
+     "pct": 38.2,
      "date": "2026-12-08"
     },
     {
      "price": 0.05926,
-     "pct": 1195.0,
+     "pct": 1181.0,
      "date": "2026-10-28"
     }
    ],
    "support": [
     {
      "price": 0.003084,
-     "pct": -32.6,
+     "pct": -33.3,
      "date": "2026-12-04"
     }
    ],
    "high": 0.17017,
    "low": 0.003084,
-   "ref": 0.004576,
+   "ref": 0.004626,
    "source": "binance-futures HUSDT",
    "last": {
     "date": "2026-11-25",
@@ -257,45 +297,45 @@
    }
   },
   "COAI": {
-   "asOf": "2026-12-13",
+   "asOf": "2026-12-14",
    "resistance": [
     {
      "price": 0.2688,
-     "pct": 51.4,
+     "pct": 45.1,
      "date": "2026-10-29"
     },
     {
      "price": 0.2756,
-     "pct": 55.3,
+     "pct": 48.8,
      "date": "2026-10-23"
     }
    ],
    "support": [
     {
      "price": 0.115,
-     "pct": -35.2,
+     "pct": -37.9,
      "date": "2026-12-04"
     }
    ],
    "high": 0.369,
    "low": 0.115,
-   "ref": 0.1775,
+   "ref": 0.1852,
    "source": "binance-futures COAIUSDT",
    "last": {
     "date": "2026-11-25",
     "basis": "researched",
     "source": "binance-futures COAIUSDT",
-    "what": "community, insiders, private investors",
+    "what": "community, insiders, private investors (tokenomics.com: 3 recipients)",
     "kind": "monthly"
    }
   },
   "KNTQ": {
-   "asOf": "2026-12-13",
+   "asOf": "2026-12-14",
    "resistance": [],
    "support": [],
    "high": null,
    "low": null,
-   "ref": 0.176667,
+   "ref": 0.171706,
    "source": "coingecko",
    "last": {
     "pre30": 86.9,
@@ -313,82 +353,64 @@
    }
   },
   "LIT": {
-   "asOf": "2026-12-13",
+   "asOf": "2026-12-14",
    "resistance": [
     {
      "price": 3.352,
-     "pct": 78.8,
+     "pct": 68.8,
      "date": "2026-10-29"
     },
     {
      "price": 3.8078,
-     "pct": 103.1,
+     "pct": 91.8,
      "date": "2026-08-24"
     }
    ],
    "support": [
     {
+     "price": 1.7537,
+     "pct": -11.7,
+     "date": "2026-12-09"
+    },
+    {
      "price": 1.75,
-     "pct": -6.6,
+     "pct": -11.9,
      "date": "2026-12-04"
     }
    ],
    "high": 5.5666,
    "low": 1.75,
-   "ref": 1.8744,
+   "ref": 1.9854,
    "source": "binance-futures LITUSDT",
    "last": {
     "date": null,
     "note": "no unlock since TGE (2025-12-30)"
    }
   },
-  "CARDS": {
-   "asOf": "2026-12-13",
-   "resistance": [],
-   "support": [],
-   "high": null,
-   "low": null,
-   "ref": 0.134776,
-   "source": "coingecko",
-   "last": {
-    "pre30": 34.2,
-    "pre14": -1.8,
-    "pre7": -18.4,
-    "post7": -15.3,
-    "post14": -37.3,
-    "pumpedInto": true,
-    "after": "dumped",
-    "date": "2026-10-29",
-    "basis": "researched",
-    "source": "coingecko",
-    "what": "team, advisors, seed investors (+ community per trackers)",
-    "kind": "monthly"
-   }
-  },
   "GRVT": {
-   "asOf": "2026-12-13",
+   "asOf": "2026-12-14",
    "resistance": [
     {
      "price": 0.1332,
-     "pct": 2.7,
+     "pct": 7.8,
      "date": "2026-12-08"
     },
     {
      "price": 0.1769,
-     "pct": 36.4,
+     "pct": 43.1,
      "date": "2026-09-07"
     }
    ],
    "support": [
     {
      "price": 0.0872,
-     "pct": -32.8,
+     "pct": -29.4,
      "date": "2026-12-05"
     }
    ],
    "high": 0.3435,
    "low": 0.0872,
-   "ref": 0.1297,
+   "ref": 0.1236,
    "source": "binance-futures GRVTUSDT",
    "last": {
     "pre30": 17.0,
@@ -406,34 +428,34 @@
    }
   },
   "EVAA": {
-   "asOf": "2026-12-13",
+   "asOf": "2026-12-14",
    "resistance": [
     {
      "price": 0.7857,
-     "pct": 7.3,
+     "pct": 6.1,
      "date": "2026-09-27"
     },
     {
      "price": 0.8249,
-     "pct": 12.6,
+     "pct": 11.4,
      "date": "2026-08-28"
     }
    ],
    "support": [
     {
      "price": 0.6363,
-     "pct": -13.1,
+     "pct": -14.1,
      "date": "2026-10-08"
     },
     {
      "price": 0.6351,
-     "pct": -13.3,
+     "pct": -14.2,
      "date": "2026-09-29"
     }
    ],
    "high": 20.82,
    "low": 0.3129,
-   "ref": 0.7324,
+   "ref": 0.7406,
    "source": "binance-futures EVAAUSDT",
    "last": {
     "pre30": 126.8,
@@ -451,12 +473,12 @@
    }
   },
   "ADI": {
-   "asOf": "2026-12-13",
+   "asOf": "2026-12-14",
    "resistance": [],
    "support": [],
    "high": null,
    "low": null,
-   "ref": 6.9495,
+   "ref": 7.01847,
    "source": "coingecko",
    "last": {
     "pre30": -5.1,
@@ -474,29 +496,29 @@
    }
   },
   "JCT": {
-   "asOf": "2026-12-13",
+   "asOf": "2026-12-14",
    "resistance": [
     {
      "price": 0.001944,
-     "pct": 117.7,
+     "pct": 114.6,
      "date": "2026-09-30"
     },
     {
      "price": 0.002013,
-     "pct": 125.4,
+     "pct": 122.2,
      "date": "2026-09-23"
     }
    ],
    "support": [
     {
      "price": 0.000609,
-     "pct": -31.8,
+     "pct": -32.8,
      "date": "2026-12-05"
     }
    ],
    "high": 0.00916,
    "low": 0.000609,
-   "ref": 0.000893,
+   "ref": 0.000906,
    "source": "binance-futures JCTUSDT",
    "last": {
     "date": "2026-11-10",
@@ -507,29 +529,29 @@
    }
   },
   "CYS": {
-   "asOf": "2026-12-13",
+   "asOf": "2026-12-14",
    "resistance": [
     {
      "price": 0.1264,
-     "pct": 238.7,
+     "pct": 246.4,
      "date": "2026-10-24"
     },
     {
      "price": 0.1285,
-     "pct": 244.3,
+     "pct": 252.2,
      "date": "2026-10-28"
     }
    ],
    "support": [
     {
      "price": 0.02675,
-     "pct": -28.3,
+     "pct": -26.7,
      "date": "2026-12-04"
     }
    ],
-   "high": 1.84,
+   "high": 1.025,
    "low": 0.02675,
-   "ref": 0.03732,
+   "ref": 0.03649,
    "source": "binance-futures CYSUSDT",
    "last": {
     "date": "2026-11-11",
@@ -540,29 +562,29 @@
    }
   },
   "US": {
-   "asOf": "2026-12-13",
+   "asOf": "2026-12-14",
    "resistance": [
     {
-     "price": 0.006385,
-     "pct": 176.3,
-     "date": "2026-10-21"
+     "price": 0.002726,
+     "pct": 24.4,
+     "date": "2026-12-09"
     },
     {
-     "price": 0.017097,
-     "pct": 639.8,
-     "date": "2026-09-08"
+     "price": 0.006385,
+     "pct": 191.4,
+     "date": "2026-10-21"
     }
    ],
    "support": [
     {
      "price": 0.001869,
-     "pct": -19.1,
+     "pct": -14.7,
      "date": "2026-12-04"
     }
    ],
    "high": 0.040265,
    "low": 0.001869,
-   "ref": 0.002311,
+   "ref": 0.002191,
    "source": "binance-futures USUSDT",
    "last": {
     "date": "2026-11-11",
@@ -573,29 +595,23 @@
    }
   },
   "UB": {
-   "asOf": "2026-12-13",
+   "asOf": "2026-12-14",
    "resistance": [
     {
      "price": 0.09186,
-     "pct": 4.1,
+     "pct": 25.3,
      "date": "2026-12-08"
     },
     {
      "price": 0.10934,
-     "pct": 24.0,
+     "pct": 49.2,
      "date": "2026-11-27"
     }
    ],
-   "support": [
-    {
-     "price": 0.08009,
-     "pct": -9.2,
-     "date": "2026-12-04"
-    }
-   ],
+   "support": [],
    "high": 0.18266,
-   "low": 0.08009,
-   "ref": 0.0882,
+   "low": 0.06709,
+   "ref": 0.07329,
    "source": "binance-futures UBUSDT",
    "last": {
     "pre30": -16.2,
@@ -613,5 +629,5 @@
    }
   }
  },
- "pumpCheckedAt": "2026-12-13T05:19:14Z"
+ "pumpCheckedAt": "2026-12-14T04:31:04Z"
 }

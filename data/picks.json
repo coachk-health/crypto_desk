@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T05:19:07Z",
+ "generatedAt": "2026-12-14T04:30:54Z",
  "rules": {
   "version": "v5",
   "frozenOn": "2026-11-25",
@@ -109,8 +109,8 @@
      "3": 0.1045,
      "7": 0.1188
     },
-    "lastClose": 0.1297,
-    "asOf": "2026-12-11"
+    "lastClose": 0.1236,
+    "asOf": "2026-12-12"
    }
   },
   {
@@ -149,9 +149,9 @@
   {
    "token": "LIT",
    "name": "Lighter",
-   "unlockDate": "2026-12-27",
-   "entryDate": "2026-12-20",
-   "coverDate": "2027-01-10",
+   "unlockDate": "2026-12-30",
+   "entryDate": "2026-12-23",
+   "coverDate": "2027-01-13",
    "pctCirculating": 5.56,
    "firstInsider": true,
    "setup": "First insider unlock",
@@ -171,8 +171,8 @@
    "venue": "okx",
    "tradeLink": "https://www.okx.com/trade-swap/lit-usdt-swap",
    "symbol": "LIT-USDT-SWAP",
-   "pump": -24.3,
-   "pumpTo": "2026-12-12",
+   "pump": -30.7,
+   "pumpTo": "2026-12-13",
    "oiChange": null,
    "oiTo": null,
    "call": "WATCH",
@@ -194,12 +194,12 @@
    "where": [],
    "alsoListed": [],
    "venueNotes": [
-    "Bitget: different asset: price 338.9 vs ~6.95 (CoinGecko's price)",
-    "Gate: different asset: price 340.5 vs ~6.95 (CoinGecko's price)",
-    "Bybit: different asset: price 339.3 vs ~6.95 (CoinGecko's price)"
+    "Bitget: different asset: price 339.9 vs ~7.02 (CoinGecko's price)",
+    "Gate: different asset: price 342 vs ~7.02 (CoinGecko's price)",
+    "Bybit: different asset: price 338.5 vs ~7.02 (CoinGecko's price)"
    ],
    "venueCheck": {
-    "at": "2026-12-13 05:19 UTC",
+    "at": "2026-12-14 04:30 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -257,15 +257,26 @@
    "pctCirculating": 12.17,
    "firstInsider": true,
    "setup": "First insider unlock",
-   "recipients": "Monthly Ecosystem Reserve tranche (~10.6M) plus the first monthly slices for Contributors (~6.25M) and Investors (~6.25M) as their 12-month cliff from the 16 Dec 2025 TGE ends. The insider part starts a 24-month linear stream, not a lump.",
-   "confidence": "disputed",
+   "recipients": "Monthly Ecosystem Reserve tranche (~10.6M) plus the first monthly slices for Contributors (~6.25M) and Investors (~6.25M) as their 12-month cliff from the 16 Dec 2025 TGE ends; insiders then vest over 24 months, no lump.",
+   "confidence": "confirmed",
    "source": "https://app.tokenomics.com/tokenomics/magma-finance/unlocks",
-   "call": "SKIP",
-   "why": "open interest +7% (needs to fall 10%+)",
+   "where": [
+    "Binance",
+    "Bitget",
+    "Gate",
+    "KuCoin",
+    "Bybit"
+   ],
+   "alsoListed": [],
+   "venueNotes": [],
+   "venue": "binance",
+   "symbol": "MAGMAUSDT",
    "pump": -12.1,
    "pumpTo": "2026-12-07",
    "oiChange": 6.6,
    "oiTo": "2026-12-07",
+   "call": "SKIP",
+   "why": "open interest +7% (needs to fall 10%+)",
    "lateCall": false,
    "practice": {
     "entries": {
@@ -273,13 +284,13 @@
      "-7": 0.23148
     },
     "exits": {},
-    "lastClose": 0.21397,
-    "asOf": "2026-12-11",
+    "lastClose": 0.20665,
+    "asOf": "2026-12-12",
     "shadowPartial": {
      "status": "open",
-     "pct": 7.6,
+     "pct": 10.7,
      "why": "no target yet",
-     "day": -5
+     "day": -4
     }
    }
   },
@@ -299,7 +310,7 @@
    "alsoListed": [],
    "venueNotes": [],
    "venueCheck": {
-    "at": "2026-12-13 05:19 UTC",
+    "at": "2026-12-14 04:30 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -312,7 +323,7 @@
     "unreachable": []
    },
    "call": "SKIP",
-   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-13 05:19 UTC; MEXC is never used)",
+   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-14 04:30 UTC; MEXC is never used)",
    "practice": null
   }
  ],
@@ -908,13 +919,13 @@
      "-7": 0.23148
     },
     "exits": {},
-    "lastClose": 0.21397,
-    "asOf": "2026-12-11",
+    "lastClose": 0.20665,
+    "asOf": "2026-12-12",
     "shadowPartial": {
      "status": "open",
-     "pct": 7.6,
+     "pct": 10.7,
      "why": "no target yet",
-     "day": -5
+     "day": -4
     }
    }
   }
