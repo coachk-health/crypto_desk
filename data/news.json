@@ -1,246 +1,255 @@
 {
- "date": "2026-12-14",
- "updated": "2026-12-14T04:10:56Z",
- "headline": "Bitcoin ended its nine-week losing streak with a green weekly close, tying the 2022 record instead of breaking it, while quantum-security worries keep old coins on the move.",
- "market": {
-  "asOf": "Read by this desk at about 03:56-03:58 UTC Mon 14 Dec (10:56-10:58 Bangkok): BTC from Binance.US's price page, ETH from CoinMarketCap, SOL from the CoinGecko homepage (which showed no up/down sign for its 24h change, so none is given). Use the live prices on this page for the current level.",
-  "btc": {
-   "price": 47469.86,
-   "chg24h": -1.01
+  "date": "2026-12-14",
+  "updated": "2026-12-14T08:12:17Z",
+  "headline": "Bitcoin's first green week in ten was followed by a Monday dip toward $47,000, with fear still extreme ahead of US inflation data and three central-bank decisions this week.",
+  "market": {
+    "asOf": "BTC about $47,200 on Coinbase at 04:50 UTC Mon 14 Dec (CryptoTicker); ETH from CoinGecko and SOL from CoinMarketCap, read about 08:00-08:20 UTC (15:00-15:20 Bangkok). 24h changes are given only where a source showed them clearly. Use the live prices on this page for the current level.",
+    "btc": {
+      "price": 47200,
+      "chg24h": null
+    },
+    "eth": {
+      "price": 1485.42,
+      "chg24h": -0.1
+    },
+    "sol": {
+      "price": 57.76,
+      "chg24h": null
+    },
+    "fearGreed": "Extreme fear: CoinGecko's Fear and Greed Index read 12 out of 100 (copy from 22:28 UTC Sun 13 Dec). CryptoTicker reported a Fear and Greed reading of 6 out of 100 on Monday morning."
   },
-  "eth": {
-   "price": 1472.04,
-   "chg24h": -0.04
-  },
-  "sol": {
-   "price": 57.75,
-   "chg24h": null
-  },
-  "fearGreed": "Extreme fear on both indexes: CoinGecko's Fear and Greed Index read 12 out of 100 (about 03:56 UTC Mon 14 Dec); Alternative.me's Crypto Fear and Greed Index read 7 (saved copy from 19:59 UTC Sun 13 Dec)."
- },
- "stories": [
-  {
-   "title": "Bitcoin's nine-week losing streak is over: first green weekly close since early October",
-   "mood": "volatile",
-   "summary": "Bitcoin's weekly candle closed above the week's opening price, so the run of losing weeks stops at nine. That ties the 2022 record rather than setting a new one. Sources caution that if the bounce is mostly traders buying back bets against bitcoin, it is unlikely to last. Bitcoin is still less than half its October 2025 record of about $126,000 (Cointelegraph).",
-   "points": [
-    "Bitcoin closed the week at $47,587 against a weekly open of $46,409, up 2.54% (Gotrade News).",
-    "It is the first green weekly close since the week ending 4 October (Gotrade News).",
-    "Across the nine weeks bitcoin lost about 46%; the 2022 nine-week streak cost about 37% (Bloomingbit).",
-    "US spot bitcoin ETFs took in $571M last week (Motley Fool), after a record $6.2B outflow in November (Bloomingbit).",
-    "Short liquidations and futures funding rates turning toward positive helped the bounce (Motley Fool)."
-   ],
-   "sources": [
+  "stories": [
     {
-     "label": "Gotrade News: bitcoin's nine-week losing streak ends",
-     "url": "https://heygotrade.com/en/news/bitcoin-crash-nine-week-losing-streak-ends"
+      "title": "Bitcoin's first green week in ten, then a Monday slip toward $47,000",
+      "mood": "volatile",
+      "summary": "Bitcoin closed last week higher, ending a nine-week losing streak that tied the 2022 record. In Asian trading on Monday it gave back some of that, and the mood is still extreme fear. US bitcoin ETFs took in money over the week but saw outflows on Friday. This week brings US producer-price data and rate decisions from the European Central Bank, Bank of England and Bank of Japan.",
+      "points": [
+        "Bitcoin closed the week at $47,587 against a weekly open of $46,409, its first green week since the week ending 4 October, after a 46% drop over the nine weeks (Cointelegraph).",
+        "The only other nine-week losing streak, in 2022, was followed by a further 40% fall in under two weeks (Cointelegraph).",
+        "Monday morning: about $47,200 on Coinbase at 04:50 UTC (CryptoTicker); about $55M of bitcoin bets were liquidated in 24 hours, about $40M of them bets on a rise (TokenPost).",
+        "US spot bitcoin ETFs took in a net $571M in the week to 11 Dec (CryptoSlate), but lost $197.2M on Friday alone (The Coin Republic).",
+        "The Fed raised rates a quarter point to 4.00-4.25% on 9 Dec (Federal Reserve)."
+      ],
+      "sources": [
+        {
+          "label": "Cointelegraph: bitcoin snaps nine-week losing streak",
+          "url": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain"
+        },
+        {
+          "label": "CryptoTicker: losing streak ends, bitcoin at $47,200",
+          "url": "https://cryptoticker.io/en/losing-streak-ends-bitcoin-price-47200/"
+        },
+        {
+          "label": "TokenPost: bitcoin market update, 14 Dec",
+          "url": "https://www.tokenpost.com/news/investing/74473"
+        },
+        {
+          "label": "CryptoSlate: US spot bitcoin ETFs took in $571M this week",
+          "url": "https://cryptoslate.com/us-spot-bitcoin-etfs-took-in-571-million-this-week-fidelity-alone-drew-606-million/"
+        },
+        {
+          "label": "The Coin Republic: crypto ETFs lose $200M on Friday",
+          "url": "https://www.thecoinrepublic.com/2026/12/12/crypto-etfs-lose-200m-as-fidelity-and-blackrock-lead-outflows/"
+        }
+      ]
     },
     {
-     "label": "Bloomingbit: weekly close",
-     "url": "https://en.bloomingbit.io/feed/news/126503"
+      "title": "Quantum fears: billions of bitcoin move out of exposed addresses as developers push for a fast upgrade",
+      "mood": "volatile",
+      "summary": "After a US security agency warning, holders are moving coins out of address types that future quantum computers could attack, and only a small share is heading to exchanges. Well-known Bitcoin developers are now openly pushing to change Bitcoin's signature system soon. There is no public evidence bitcoin's cryptography has been broken.",
+      "points": [
+        "Chainalysis: more than $30B of bitcoin left quantum-vulnerable addresses in one week, cutting the vulnerable share of supply from 35.9% to 33% (FinScans).",
+        "About $1B of bitcoin dormant for 10+ years moved to safer addresses; about 3% of it reached exchanges (Crypto Briefing).",
+        "Developer Tim Ruffing called moving off Bitcoin's current signature curve its top priority; Matt Corallo is pushing for a February upgrade (Cointelegraph).",
+        "Corallo says about 18M BTC could migrate by end-2027; others doubt even half can move in a year (Yahoo Finance)."
+      ],
+      "sources": [
+        {
+          "label": "FinScans: holders move $30B from quantum-vulnerable addresses",
+          "url": "https://finscans.com/news/2026/12/14/bitcoin-holders-move-30b-from-quantum-vulnerable-addresses"
+        },
+        {
+          "label": "Crypto Briefing: dormant bitcoin moves to quantum-safer addresses",
+          "url": "https://cryptobriefing.com/dormant-bitcoin-moves-quantum-safer-addresses/"
+        },
+        {
+          "label": "Cointelegraph: OG bitcoin devs back urgent fork",
+          "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest"
+        },
+        {
+          "label": "Yahoo Finance: Matt Corallo on migrating 18 million BTC",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/matt-corallo-says-18-million-080734144.html"
+        }
+      ]
     },
     {
-     "label": "Motley Fool: crypto market today, 13 Dec",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/13/crypto-market-today-dec-13-bitcoin-hovers-near-usd48-000-as-historic-10-week-losing-streak-looms/"
-    },
-    {
-     "label": "CoinDesk: bitcoin closes in on snapping nine-week slide",
-     "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide"
-    },
-    {
-     "label": "Cointelegraph: what happened in crypto, 12 Dec",
-     "url": "https://cointelegraph.com/news/what-happened-in-crypto-today"
+      "title": "Strategy: Saylor hints at another buy, but most new cash still goes to its preferred stock",
+      "mood": "neutral",
+      "summary": "Michael Saylor hinted on Sunday at another weekly bitcoin purchase. Most of the money Strategy raises lately goes to buying back its STRC preferred shares rather than bitcoin.",
+      "points": [
+        "Latest filing (7 Dec): bought 500 BTC for $24.1M; total holdings 853,000 BTC at an average cost of $75,409 (SEC).",
+        "Since 1 Oct: $2.02B on STRC buybacks versus $378.3M on bitcoin (KuCoin News).",
+        "STRC closed Friday at $91.96, below its $100 par value (KuCoin News).",
+        "$600.6M of room was left under its preferred-stock repurchase program (SEC)."
+      ],
+      "sources": [
+        {
+          "label": "SEC: Strategy 8-K, 7 Dec",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526488929/mstr-20261207.htm"
+        },
+        {
+          "label": "KuCoin News: Saylor hints at another purchase as STRC buybacks top $2B",
+          "url": "https://www.kucoin.com/news/flash/saylor-hints-at-another-bitcoin-purchase-as-strc-buybacks-top-2-billion"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "title": "Strategy: Saylor hints at another bitcoin buy, but most new cash is going to defend its preferred stock",
-   "mood": "neutral",
-   "summary": "Michael Saylor posted his purchase-tracker chart on Sunday with the caption \"Dots don't panic\", which usually comes before a Monday filing. The Block reports that most money Strategy raises lately goes to buying back its STRC preferred shares, not to buying bitcoin.",
-   "points": [
-    "Strategy holds 853,000 BTC bought at an average of $75,409 each (The Block).",
-    "In the week to 6 Dec it raised $319.7M from selling MSTR shares: $292.7M went to STRC buybacks and $24.1M bought 500 BTC (The Block).",
-    "Since 1 Oct: $2.02B spent on STRC buybacks versus $378.3M on bitcoin (The Block).",
-    "STRC traded at $91.96, below its $100 par value (The Block)."
-   ],
-   "sources": [
+  ],
+  "briefs": [
     {
-     "label": "The Block: Saylor hints at another buy as STRC buybacks top $2B",
-     "url": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068"
+      "title": "Conflux still not fully back",
+      "summary": "Conflux's network stalled around 22:30 UTC on 12 Dec and an emergency v3.2.0 hard fork followed on 13 Dec. As of 14 Dec Upbit, Bithumb, Coinone and Kraken transfers stayed suspended and the cause had not been found.",
+      "url": "https://www.cryptotimes.io/2026/12/14/conflux-releases-emergency-hard-fork-cfx-deposits-stay-frozen-on-upbit-and-bithumb/"
     },
     {
-     "label": "The Crypto Basic: what happened in crypto on 13 Dec",
-     "url": "https://thecryptobasic.com/2026/12/13/tcb-daily-edition-what-happened-in-crypto-on-december-13-2026/"
+      "title": "FT: sanctioned Russian firm moved $10B+ through Tether",
+      "summary": "169 wallets tied to A7, a Russian payments firm, took in $10.8B of USDT; Tether froze 6 of them, The Block reports citing the FT.",
+      "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059"
+    },
+    {
+      "title": "Ethereum staking exit queue near 1.5M ETH",
+      "summary": "About 1.495M ETH was waiting to leave staking on 13 Dec, with a wait of about 27 days; the entry queue was 444,182 ETH.",
+      "url": "https://www.kucoin.com/news/flash/ethereum-staking-exit-queue-surpasses-1-495m-eth-worth-2-2b"
+    },
+    {
+      "title": "Christmas Day options expiry is the big one",
+      "summary": "About $8.6B of Deribit options expire on 25 Dec at 08:00 UTC, the largest Deribit expiry Andra Markets has tracked (CryptoSlate, 6 Dec).",
+      "url": "https://cryptoslate.com/bitcoins-8-6-billion-christmas-options-expiry-carries-a-downside-premium/"
+    },
+    {
+      "title": "Solana DeFi protocol Hylo exploited",
+      "summary": "A flash-loan attack caused about $9.86M in losses from Hylo's hyUSD earn pool; Hylo offered a 10% bounty for the return of the funds.",
+      "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit"
+    },
+    {
+      "title": "Ledger: fixes out, compensation undecided",
+      "summary": "Ledger has shipped fixes for a wallet flaw but has not said how many users lost funds or announced compensation; users who signed more than once from one address are told to move funds to a new account.",
+      "url": "https://www.tokenpost.com/news/technology/74210"
+    },
+    {
+      "title": "Australian app Bamboo freezes withdrawals",
+      "summary": "About A$28.3M of customer funds is frozen after a service provider collapsed; administrators are in charge and the first creditors' meeting is 22 Dec.",
+      "url": "https://www.bitpredict.io/crypto-news/2026-12-13"
+    },
+    {
+      "title": "Goldman withdraws bitcoin income ETF filing",
+      "summary": "Goldman Sachs pulled its Bitcoin Premium Income ETF in a 10 Dec SEC filing, a day before it was due to take effect.",
+      "url": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions"
     }
-   ]
-  },
-  {
-   "title": "Quantum fears: about $1B of long-dormant bitcoin moves to safer addresses",
-   "mood": "volatile",
-   "summary": "Old bitcoin that had not moved in over 10 years is being shifted to address types seen as safer against future quantum computers, and only a small share is going to exchanges. A leading Bitcoin cryptographer says changing Bitcoin's signature scheme has to be the top priority. There is no public evidence that bitcoin's cryptography has been broken.",
-   "points": [
-    "Nearly $1B of bitcoin dormant for 10+ years moved to quantum-safer addresses; about 3% of traced flows went to exchanges (Cryptobriefing).",
-    "Chainalysis: more than $30B of BTC left quantum-vulnerable addresses in the week after an NSA advisory, cutting the vulnerable share of supply from 35.9% to 33% (Cryptobriefing).",
-    "Cryptographer Tim Ruffing said moving to new signature cryptography \"has to be Bitcoin's top priority\" (The Block).",
-    "Coinbase set a January deadline for bitcoin quantum-security upgrades (Cointelegraph).",
-    "CoinDesk: no public evidence bitcoin's cryptography has been compromised."
-   ],
-   "sources": [
+  ],
+  "calendar": [
     {
-     "label": "Cryptobriefing: dormant bitcoin moves to quantum-safer addresses",
-     "url": "https://cryptobriefing.com/dormant-bitcoin-moves-quantum-safer-addresses/"
+      "et": "Mon 14 Dec · 8:30am",
+      "bkk": "Mon 14 · 20:30",
+      "event": "White House hearing on Fed Governor Lisa Cook; Fed's Musalem speaks; Canada inflation",
+      "impact": "volatile",
+      "key": false,
+      "note": "The Cook hearing goes ahead on Monday although Cook declined to take part; no time published (Bloomberg Government). Musalem at 8:30am (Finviz). Canada CPI forecast 2.6% a year, prior 3.1% (Forex Fundamentals)."
     },
     {
-     "label": "The Block: new signature cryptography has to be Bitcoin's top priority",
-     "url": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046"
+      "et": "Mon 14 – Mon 21 Dec",
+      "bkk": "Mon 14 – Mon 21 Dec",
+      "event": "Token unlocks: PIEVERSE, YZY, STRK, SEI, ARB, CRO, VANA, GPS, MAGMA, ZK, ERA, ZRO, KAITO, BR, LISTA, AKE",
+      "impact": "bearish",
+      "key": false,
+      "note": "PIEVERSE and YZY on Mon 14 Dec; STRK and SEI on Tue 15; ARB, CRO, VANA, GPS and MAGMA on Wed 16; ZK and ERA on Thu 17; ZRO, KAITO, BR and LISTA on Sun 20; AKE on Mon 21. See the unlock table on this page for sizes, dates and confidence. (Dates from this desk's unlock data.)"
     },
     {
-     "label": "Cointelegraph: what happened in crypto, 12 Dec",
-     "url": "https://cointelegraph.com/news/what-happened-in-crypto-today"
+      "et": "Mon 14 Dec · after close",
+      "bkk": "Tue 15 · early morning",
+      "event": "Oracle earnings (Q2 fiscal 2027)",
+      "impact": "volatile",
+      "key": false,
+      "note": "Oracle lists its conference call at 4:00pm CT (5:00pm ET); Defense World lists 4:00pm ET. Forecasts: $1.89 a share on $21.33 billion revenue (Defense World) or $1.89 on $21.30 billion (FMP)."
     },
     {
-     "label": "CoinDesk: bitcoin closes in on snapping nine-week slide",
-     "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide"
+      "et": "Tue 15 Dec · 8:30am",
+      "bkk": "Tue 15 · 20:30",
+      "event": "US producer prices (PPI, Nov); Senate hearing with Fed's Bowman; CFTC 24/7 trading roundtable",
+      "impact": "volatile",
+      "key": true,
+      "note": "PPI forecast -0.1% on the month (Finviz) or -0.2% (crypto.news), prior +0.3%; core forecast +0.2%, prior +0.3% (Finviz). Empire State survey forecast 10.3, prior 7.8 (Finviz). Bowman and other bank regulators testify to the Senate Banking Committee at 10:00am (Senate Banking). CFTC roundtable on 24/7 trading 1:00-4:00pm (CFTC). NY Fed's Williams at 1:15pm (Finviz)."
+    },
+    {
+      "et": "Wed 16 Dec · 8:30am",
+      "bkk": "Wed 16 · 20:30",
+      "event": "US retail sales (Nov), industrial production",
+      "impact": "volatile",
+      "key": false,
+      "note": "Retail sales forecast 0.0%, prior +0.2%. Industrial production at 9:15am: forecast +0.1%, prior -0.4% (Finviz). UK inflation earlier, at 2:00am ET (14:00 Bangkok): forecast 3.7%, prior 3.6% (Forex Fundamentals)."
+    },
+    {
+      "et": "Thu 17 Dec",
+      "bkk": "Thu 17 Dec",
+      "event": "Bank of England and European Central Bank decisions; US jobless claims",
+      "impact": "volatile",
+      "key": true,
+      "note": "BoE (Bank Rate 4.00%): a Reuters poll had 30 of 56 economists expecting a hold and 26 a hike (FXStreet). ECB: a quarter-point rise in the 2.50% deposit rate to 2.75% is in line with consensus (Action Forex). US jobless claims at 8:30am ET: forecast 190,000, prior 193,000; Philly Fed forecast 11.8, prior 6.3 (Finviz). Commerce Secretary Lutnick testifies to the Senate Banking Committee (crypto.news)."
+    },
+    {
+      "et": "Thu 17 Dec · after close",
+      "bkk": "Fri 18 · early morning",
+      "event": "Micron and Nike earnings",
+      "impact": "neutral",
+      "key": false,
+      "note": "Micron call at 4:30pm ET (Micron via Finviz). Nike results about 1:15pm PT, call at 2:00pm PT (Nike via Finviz); forecast $0.39 a share on $11.15 billion revenue (Defense World)."
+    },
+    {
+      "et": "Thu 17 Dec · about 10:00pm",
+      "bkk": "Fri 18 · about 10:00",
+      "event": "Bank of Japan decision",
+      "impact": "volatile",
+      "key": true,
+      "note": "Two-day meeting 17-18 Dec; Forex Fundamentals lists the decision at 03:00 UTC on 18 Dec. Rate 1.25%; all 70 economists in a Reuters poll expect a rise to 1.50% (investingLive)."
+    },
+    {
+      "et": "Fri 18 Dec · 10:00am",
+      "bkk": "Fri 18 · 22:00",
+      "event": "Triple witching; US consumer sentiment (final December)",
+      "impact": "neutral",
+      "key": false,
+      "note": "Final 'triple witching' expiry of 2026 (Finviz). The University of Michigan's preliminary December reading was 55.7 (investingLive); Finviz lists 55.7 as the forecast for the final reading."
+    },
+    {
+      "et": "Wed 23 Dec · 8:30am",
+      "bkk": "Wed 23 · 20:30",
+      "event": "US PCE inflation (Nov)",
+      "impact": "volatile",
+      "key": false,
+      "note": "BEA's personal income and outlays report for November. October: PCE prices +0.3% on the month, 3.8% on the year; core 3.3% on the year (BEA)."
+    },
+    {
+      "et": "Fri 25 Dec · 3:00am",
+      "bkk": "Fri 25 · 15:00",
+      "event": "Christmas Day quarterly crypto options expiry (Deribit)",
+      "impact": "volatile",
+      "key": false,
+      "note": "About $8.6B of Deribit options expire at 08:00 UTC (CryptoSlate, 6 Dec)."
+    },
+    {
+      "et": "Tue 26 – Wed 27 Jan 2027",
+      "bkk": "27-28 Jan 2027",
+      "event": "Next Fed decision",
+      "impact": "volatile",
+      "key": false,
+      "note": "Meeting 26-27 Jan (Federal Reserve). The 9 December meeting raised the target range by a quarter point to 4.00-4.25%, by a 12-0 vote (Federal Reserve)."
     }
-   ]
+  ],
+  "breaking": [],
+  "verification": {
+    "checkedAt": "2026-12-14T08:12:17Z",
+    "claimsChecked": 102,
+    "claimsRemoved": 9,
+    "rounds": 2,
+    "method": "Independent source check: every claim re-opened at its cited URL"
   }
- ],
- "briefs": [
-  {
-   "title": "Ledger: loss claims open, compensation still undecided",
-   "summary": "Ledger opened case-by-case reviews for users who think they lost funds through the wallet flaw, but has given no compensation terms or timeline. Fixes are out; users who signed several transactions from one address are told to update and move funds to a new account.",
-   "url": "https://www.tokenpost.com/news/technology/74210"
-  },
-  {
-   "title": "Conflux still stalled late Sunday",
-   "summary": "Conflux's main network stopped producing blocks about 22:30 UTC on 12 Dec. At 22:04 UTC on 13 Dec it was still stalled after a mandatory v3.2.0 emergency upgrade; Upbit, Bithumb and Coinone deposits and withdrawals stayed suspended.",
-   "url": "https://blockchainreporter.net/conflux-emergency-hard-fork-64-bit-nonce/"
-  },
-  {
-   "title": "FT: sanctioned Russian firm moved $10B+ through Tether",
-   "summary": "Wallets tied to A7, a Russian state-backed payments firm, received $10.8B in USDT in a cash-for-stablecoin scheme; Tether froze 6 of 169 wallets, The Block reports citing the FT.",
-   "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059"
-  },
-  {
-   "title": "Ethereum staking exit queue eases slightly",
-   "summary": "About 1.44M ETH was waiting to leave staking late Sunday, down 35,020 ETH from Saturday, with an exit wait of about 25 days.",
-   "url": "https://thecryptobasic.com/2026/12/13/tcb-daily-edition-what-happened-in-crypto-on-december-13-2026/"
-  },
-  {
-   "title": "Christmas Day options expiry is the big one",
-   "summary": "About $8.6B of Deribit options expire on 25 Dec at 08:00 UTC, the largest Deribit expiry Andra Markets has tracked (CryptoSlate, 6 Dec).",
-   "url": "https://cryptoslate.com/bitcoins-8-6-billion-christmas-options-expiry-carries-a-downside-premium/"
-  },
-  {
-   "title": "Solana DeFi protocol Hylo exploited",
-   "summary": "A flash-loan attack took about $5.2M from Hylo and knocked its hyUSD stablecoin off its peg; the protocol paused and offered the attacker a bounty.",
-   "url": "https://www.bitpredict.io/crypto-news/2026-12-13"
-  }
- ],
- "calendar": [
-  {
-   "et": "Mon 14 Dec · 8:30am",
-   "bkk": "Mon 14 · 20:30",
-   "event": "White House hearing on Fed Governor Lisa Cook; Fed's Musalem speaks; Canada inflation",
-   "impact": "volatile",
-   "key": false,
-   "note": "The Cook hearing goes ahead on Monday although Cook has declined to take part; no time published (Bloomberg Government). Musalem speaks at 8:30am ET (Finviz). Comments on the CFTC's proposed Regulation CTX and Regulation CAM close 14 Dec (Digital Policy Alert)."
-  },
-  {
-   "et": "Mon 14 – Thu 17 Dec",
-   "bkk": "Mon 14 – Thu 17 Dec",
-   "event": "Token unlocks: PIEVERSE, YZY, STRK, SEI, ARB, CRO, VANA, GPS, MAGMA, ZK, ERA",
-   "impact": "bearish",
-   "key": false,
-   "note": "PIEVERSE and YZY on Monday 14 Dec; STRK and SEI on Tuesday 15 Dec; ARB, CRO, VANA, GPS and MAGMA on Wednesday 16 Dec; ZK and ERA on Thursday 17 Dec. Some trackers disagree on dates (ARB 15 or 16 Dec). See the unlock table on this page for sizes and confidence. (Dates from this desk's unlock data.)"
-  },
-  {
-   "et": "Mon 14 Dec · 4:05pm",
-   "bkk": "Tue 15 · 04:05",
-   "event": "Oracle earnings (Q2 fiscal 2027)",
-   "impact": "volatile",
-   "key": false,
-   "note": "Results after the US close (Thrive lists 21:05 UTC). Forecasts: $1.88 a share on $21.31 billion revenue (Finviz) or $1.89 on $21.30 billion (FMP)."
-  },
-  {
-   "et": "Tue 15 Dec · 8:30am",
-   "bkk": "Tue 15 · 20:30",
-   "event": "US producer prices (PPI, Nov); Senate hearing with Fed's Bowman; CFTC 24/7 trading roundtable",
-   "impact": "volatile",
-   "key": false,
-   "note": "PPI forecast -0.1% on the month (Finviz) or -0.2% (Thrive), prior +0.3%; core forecast +0.2%, prior +0.3%. Empire State survey forecast 10.3, prior 7.8 (Finviz). Bowman and other bank regulators testify to the Senate Banking Committee at 10:00am ET (Senate Banking). CFTC roundtable on 24/7 trading 1:00-4:00pm ET (CFTC). NY Fed's Williams at 1:15pm ET (Finviz)."
-  },
-  {
-   "et": "Wed 16 Dec · 8:30am",
-   "bkk": "Wed 16 · 20:30",
-   "event": "US retail sales (Nov), industrial production",
-   "impact": "volatile",
-   "key": false,
-   "note": "Retail sales forecast 0.0%, prior +0.2%. Industrial production at 9:15am ET: forecast +0.1%, prior -0.4% (Finviz). UK inflation earlier, at 2:00am ET (14:00 Bangkok): forecast 3.7% (Thrive)."
-  },
-  {
-   "et": "Thu 17 Dec · 7:00am",
-   "bkk": "Thu 17 · 19:00",
-   "event": "Bank of England and European Central Bank decisions",
-   "impact": "volatile",
-   "key": true,
-   "note": "BoE (Bank Rate 4.00%) at 7:00am ET: a Reuters poll split 30 for a hold and 26 for a hike, while Forex Fundamentals lists a consensus of 4.25%. ECB at 8:15am ET: all 73 economists in a Reuters poll expect the deposit rate to rise from 2.50% to 2.75% (FXStreet). US jobless claims at 8:30am ET: forecast 190,000, prior 193,000; housing starts forecast 1.255M (Finviz)."
-  },
-  {
-   "et": "Thu 17 Dec · after close",
-   "bkk": "Fri 18 · early morning",
-   "event": "Micron and Nike earnings",
-   "impact": "neutral",
-   "key": false,
-   "note": "Micron reports Thu 17 Dec after the close (Motley Fool); one Finviz preview says Wednesday. Forecast $38.28 a share on $62.04 billion revenue (Finviz). Nike's results at 1:15pm PT, call at 2:00pm PT (Nike via Finviz)."
-  },
-  {
-   "et": "Thu 17 – Fri 18 Dec",
-   "bkk": "Fri 18 Dec",
-   "event": "Bank of Japan decision",
-   "impact": "volatile",
-   "key": true,
-   "note": "Statement on Fri 18 Dec; the BoJ lists the time as undecided. Rate 1.25%; 61 of 71 economists in a Reuters poll expect a rise to 1.50% (Admiral Markets)."
-  },
-  {
-   "et": "Fri 18 Dec",
-   "bkk": "Fri 18 Dec",
-   "event": "Weekly crypto options expiry; triple witching; US consumer sentiment",
-   "impact": "neutral",
-   "key": false,
-   "note": "About $1.47 billion of Deribit bitcoin options expire at 08:00 UTC, in a 12 Dec snapshot (DipProfit). Final 'triple witching' expiry of 2026 (Finviz). University of Michigan final December sentiment at 10:00am ET: forecast 55.7, prior 51.5 (Finviz)."
-  },
-  {
-   "et": "Wed 23 Dec · 8:30am",
-   "bkk": "Wed 23 · 20:30",
-   "event": "US PCE inflation (Nov)",
-   "impact": "volatile",
-   "key": false,
-   "note": "BEA's personal income and outlays report for November is due at 8:30am ET (BEA)."
-  },
-  {
-   "et": "Fri 25 Dec · 3:00am",
-   "bkk": "Fri 25 · 15:00",
-   "event": "Christmas Day quarterly crypto options expiry (Deribit)",
-   "impact": "volatile",
-   "key": true,
-   "note": "About $8.6B of Deribit options expire at 08:00 UTC (CryptoSlate, 6 Dec); a 12 Dec snapshot put bitcoin open interest at about $9.8-10.1B (The Currency Analytics)."
-  },
-  {
-   "et": "Tue 26 – Wed 27 Jan 2027",
-   "bkk": "27-28 Jan 2027",
-   "event": "Next Fed decision",
-   "impact": "volatile",
-   "key": false,
-   "note": "Meeting 26-27 Jan (Federal Reserve). The 9 December meeting raised the target range by a quarter point to 4.00-4.25%, by a 12-0 vote (Federal Reserve)."
-  }
- ],
- "breaking": [],
- "verification": {
-  "checkedAt": "2026-12-14T04:10:56Z",
-  "claimsChecked": 120,
-  "claimsRemoved": 6,
-  "rounds": 2,
-  "method": "Independent source check: every claim re-opened at its cited URL"
- }
 }
