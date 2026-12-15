@@ -37566,6 +37566,82 @@
       "confidence": 67,
       "scoredAt": "2026-11-15T08:10:41Z"
      }
+    },
+    {
+     "date": "2026-12-14",
+     "timeUTC": null,
+     "amountTokens": 36190000,
+     "amountHow": "from the live page's researched row",
+     "type": "linear-monthly",
+     "recipientsMix": {
+      "team": 0.23,
+      "investors": 0.23,
+      "community": 0.18,
+      "ecosystem": 0.36,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinGecko PIEVERSE page, unlock widget (Tokenomist feed), stored 13 Dec 17:27 UTC: 14 Dec ('17 hours away'), 36.19M = Team & Advisors 8.33M, Investors 8.33M, Foundation Reserve 8.33M, Community Growth 6.56M, Ecosystem & Marketing 4.63M",
+       "url": "https://www.coingecko.com/en/coins/pieverse",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist PIEVERSE: 14 Dec 2026, ~36.19M (same feed as CoinGecko widget; counted as one source)",
+       "url": "https://tokenomist.ai/pieverse",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      },
+      {
+       "label": "tokenomics.com PIEVERSE unlocks (stored 13 Dec 06:42 UTC): 14 Dec 2026, 33,411,329; Community 33.5%, Insiders 24.9%, Private Investors 24.9%, Foundation 16.6%; previous 14 Nov 2026",
+       "url": "https://app.tokenomics.com/tokenomics/pieverse/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "KuCoin/PANews (8 Nov 2025): 1B supply; team & advisors 20% and investors 15% under 12-month lock then linear release",
+       "url": "https://www.kucoin.com/news/flash/pieverse-reveals-native-token-pieverse-economic-model-with-1-billion-supply",
+       "kind": "news",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "Coinranking (10 Nov 2026): insider lockup ended 14 Nov 2026, linear vesting began; project has not published monthly release sizes",
+       "url": "https://coinranking.com/news/pieverse-insider-token-lockup-ends-november-14-starting-linear",
+       "kind": "news",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinStats: whitepaper gives no cliff/month counts; model implies team over 24 months and investors over 18 months, ~8.3M each per month",
+       "url": "https://coinstats.app/news/950ba2ca267f04f74bca422ffcb1b4bbb283e1b822faa18c83915e04f5e62de4_Pieverse-November-14-Vesting-Official-Lockup-vs-Estimates/",
+       "kind": "news",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Very high",
+      "points": 7.19,
+      "confidence": 62,
+      "scoredAt": "2026-12-15T20:07:10Z"
+     }
     }
    ],
    "gaps": "No events listed. TGE was 14 Nov 2025; team, advisors and investors are locked 12 months, so the first insider unlock (14 Nov 2026, ~33.41M per tokenomics.com) is outside the window. tokenomics.com treats community growth (~6.56M), ecosystem & marketing (~4.63M) and foundation reserve (~5.56M) as ongoing monthly pools, which would make ~16.75M (~5-6% of circulating) monthly releases in Dec 2025 - Oct 2026 events. But no source opened this run (or recorded by the desk) gives those pools' start dates or cliffs, or confirms any in-window month, so none are listed. Needs a follow-up pass."
@@ -53305,6 +53381,57 @@
       "points": 7.0,
       "confidence": 49,
       "scoredAt": "2026-11-15T08:10:41Z"
+     }
+    },
+    {
+     "date": "2026-12-14",
+     "timeUTC": null,
+     "amountTokens": 29170000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": null,
+     "sources": [
+      {
+       "label": "Tokenomist YZY tokenomics (read 2026-11-24, stale view): next unlock 14 Nov 2026 to Yeezy Investments LLC Vesting 1; allocations Vesting 1 30%, Vesting 2 20%, Vesting 3 20%, public 20%, liquidity 10%; schedule into 2027",
+       "url": "https://tokenomist.ai/yzy/tokenomics",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinGecko YZY unlock widget (Tokenomist feed): weekly unlock of three tranches 12.5M + 8.33M + 8.33M (= 29.17M) to Yeezy Investments LLC; date not shown",
+       "url": "https://coingecko.com/en/coins/yzy",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Bitrue: 16 Aug 2026 cliff 120.83M and 15 Sep 2026 ~29.17M, both 03:00 UTC; monthly unlocks through Jul 2027 averaging ~$8.5M; no wallet movements observed",
+       "url": "https://www.bitrue.com/blog/yzy-token-unlock-date-amount-price-impact",
+       "kind": "news",
+       "confirms": [
+        "amount",
+        "time",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CryptoTicker: Yeezy Investments LLC holds 70% via three vesting tranches; 16 Aug 2026 release ~120.8M",
+       "url": "https://cryptoticker.io/en/yzy-token-unlock-vesting-schedule/",
+       "kind": "news",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Very high",
+      "points": 5,
+      "confidence": 22,
+      "scoredAt": "2026-12-15T20:07:10Z"
      }
     }
    ],
