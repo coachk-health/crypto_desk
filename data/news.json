@@ -1,131 +1,122 @@
 {
   "date": "2026-12-15",
-  "updated": "2026-12-15T00:10:36Z",
-  "headline": "Bitcoin fell to $45,000 after Wall Street's close on Monday, its lowest since 6 December, as tech stocks slid and traders braced for US producer prices on Tuesday.",
+  "updated": "2026-12-15T04:20:05Z",
+  "headline": "Bitcoin kept sliding in Asian trading on Tuesday to about $45,400, with ether below $1,400, as traders braced for US producer prices and three central bank decisions this week.",
   "market": {
-    "asOf": "BTC from CoinGecko, read for this edition late on Mon 14 Dec UTC (the page shows no time); ETH from a CoinGecko page copy of 21:27 UTC and SOL from one of 22:10 UTC. Use the live prices on this page for the current level.",
+    "asOf": "BTC from Binance's price page (updated 03:23 UTC Tue 15 Dec); ETH from an Investing.com report early on Tue 15 Dec; SOL from CoinMarketCap's live data read about 04:15 UTC 15 Dec. Use the live prices on this page for the current level.",
     "btc": {
-      "price": 45741.52,
-      "chg24h": -3.9
+      "price": 45389.5,
+      "chg24h": -4.28
     },
     "eth": {
-      "price": 1421.08,
-      "chg24h": -3.8
+      "price": 1378.3,
+      "chg24h": -6.4
     },
     "sol": {
-      "price": 56.52,
-      "chg24h": -1.8
+      "price": 54.9,
+      "chg24h": -4.89
     },
-    "fearGreed": "Extreme fear: the alternative.me Crypto Fear & Greed Index read 6 out of 100 for 14 Dec (7 the day before)."
+    "fearGreed": "Extreme fear: CoinMarketCap's Fear & Greed index read 5 out of 100 early on 15 Dec; CoinGecko's read 7 late on 14 Dec (12 the day before)."
   },
   "stories": [
     {
-      "title": "Bitcoin falls to $45,000 after Wall Street's close as tech stocks slide",
+      "title": "Bitcoin keeps sliding in Asian trading to about $45,400; ether drops below $1,400",
       "mood": "bearish",
-      "summary": "Bitcoin dropped to $45,000 on Monday evening US time, its lowest level since 6 December, after US stocks fell more than 1%. Traders who had bet on higher prices were forced out of positions, and the market mood is at extreme fear ahead of US producer price data on Tuesday.",
+      "summary": "Bitcoin did not bounce after Monday's drop to $45,000 and kept edging lower in Asian trading on Tuesday. Ether fell harder, to about $1,378. Traders who had bet on higher prices were forced out of their positions, and Asian stocks fell to a near three-week low on worries about AI spending.",
       "points": [
-        "Bitcoin fell to $45,000 at 5:48pm ET Monday (22:48 UTC), its lowest level since 6 Dec; it is down about 24% so far in December and about 64% below its $126,296 record (Bitcoin Magazine).",
-        "In the hour to 5:37pm ET, $22.47M of bets on higher prices were force-closed on Binance, Bybit and OKX, against $290K of bets on lower prices (Bitcoin Magazine).",
-        "The S&P 500 fell 1.15% and the Nasdaq 1.18% on Monday; the VIX volatility index closed at 24.91 (cryptoticker).",
-        "CME FedWatch put the chance of a quarter-point Fed rate rise in January at 85% (CoinDesk).",
-        "US spot bitcoin ETFs took in $570.9M last week (Cointelegraph)."
+        "Bitcoin traded at $45,383.50, down 4.8%, and ether at $1,378.30, down 6.4%, at 02:52 GMT Tuesday (Investing.com).",
+        "Bitcoin hit $45,000 at 5:48pm ET Monday, its lowest since 6 Dec; it is down about 24% so far in December (Bitcoin Magazine).",
+        "$269M of positions were force-closed in 4 hours, $253M of them bets on higher prices (KuCoin News, citing CoinGlass data).",
+        "MSCI's Asia ex-Japan index fell 1.4% to its lowest since 25 Nov and South Korea's Kospi fell 2.4% (Business Standard).",
+        "CME FedWatch put the chance of a quarter-point Fed rate rise on 27 Jan at 82.7% on Monday, up from 80.4% on Friday (MarketSpeaker)."
       ],
       "sources": [
+        {
+          "label": "Investing.com",
+          "url": "https://za.investing.com/news/cryptocurrency-news/bitcoin-sinks-to-455k-as-ai-rate-jitters-subdue-crypto-appetite-4628137"
+        },
         {
           "label": "Bitcoin Magazine",
           "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-to-45000"
         },
         {
-          "label": "TokenPost",
-          "url": "https://tokenpost.com/news/investing/74934"
+          "label": "KuCoin News",
+          "url": "https://www.kucoin.com/news/flash/global-crypto-liquidations-reach-269m-in-4-hours-long-positions-dominate"
         },
         {
-          "label": "cryptoticker",
-          "url": "https://cryptoticker.io/en/crypto-news-vix-25-wall-street-sell-off-bitcoin/"
+          "label": "Business Standard",
+          "url": "https://www.business-standard.com/amp/markets/news/asian-stocks-near-3-week-low-as-oracle-results-fail-to-ease-ai-concerns-126121500119_1.html"
         },
         {
-          "label": "CoinDesk live updates",
-          "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak"
-        },
+          "label": "MarketSpeaker",
+          "url": "https://marketspeaker.com/briefs/dollar-dxy-january-fed-hike-odds-82-percent/"
+        }
+      ]
+    },
+    {
+      "title": "Strategy buys only 500 bitcoin and spends most of its new cash buying back preferred shares",
+      "mood": "neutral",
+      "summary": "Strategy, the biggest company holder of bitcoin, said in a filing on Monday that it bought 500 BTC last week. It raised $364.9M by selling shares but spent most of it, $307.2M, buying back its STRC preferred shares rather than more bitcoin.",
+      "points": [
+        "It bought 500 BTC for $23.8M, an average of $47,590 each, between 7 and 13 Dec (SEC filing).",
+        "It now holds 853,500 BTC, bought for $64.35B in total at an average of $75,392 each (SEC filing).",
+        "It sold 5,548,373 common shares for $364.9M and bought back 3,341,810 STRC preferred shares for $307.2M (SEC filing).",
+        "It raised its buyback limit for preferred shares from $4.0B to $5.0B and holds a $3.68B cash reserve for dividends (SEC filing)."
+      ],
+      "sources": [
+        {
+          "label": "Strategy 8-K (SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526495265/mstr-20261214.htm"
+        }
+      ]
+    },
+    {
+      "title": "24 states sue the CFTC to block its new prediction-market rule",
+      "mood": "bearish",
+      "summary": "A group of 24 state attorneys general sued the US derivatives regulator on Monday to stop a rule that would allow sports event contracts on prediction markets. The same day, New York City Council members threatened Polymarket with a subpoena at a heated hearing.",
+      "points": [
+        "The suit was co-led by New York Attorney General Letitia James and filed in Ohio federal court against the CFTC and its chairman Michael Selig (Cointelegraph).",
+        "The CFTC approved the rule on 4 Dec and it takes effect on 8 Feb 2027 (Cointelegraph).",
+        "The states argue sports bets are not swaps the CFTC can regulate, and that Selig, the only sitting commissioner, could not approve the rule alone (Cointelegraph).",
+        "At a five-hour NYC Council hearing, Polymarket and Gemini confirmed they accept credit-card deposits from users aged 18 to 20 (The Block)."
+      ],
+      "sources": [
         {
           "label": "Cointelegraph",
-          "url": "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains"
-        }
-      ]
-    },
-    {
-      "title": "Oracle beats forecasts after the close, a test for the bruised AI trade",
-      "mood": "volatile",
-      "summary": "Oracle reported quarterly results above Wall Street forecasts after Monday's close, driven by its cloud business, and its shares rose after hours. The AI and tech selloff has been weighing on crypto, so traders watch big AI names closely; Oracle's order backlog shrank and its heavy spending kept cash flow deeply negative.",
-      "points": [
-        "Adjusted earnings per share were $2.04 against $1.89 expected; revenue was about $22.09B against about $21.32B expected, up 38% (Benzinga).",
-        "Cloud revenue rose 80% to $14.3B, and cloud infrastructure revenue rose 146% to $10B (Benzinga).",
-        "Its backlog of contracted work (RPO) fell to $638B from $664B in August (StockAnalysis).",
-        "Capital spending was $30.8B in the quarter and free cash flow was -$24.4B (StockAnalysis).",
-        "Shares were up 2.81% after hours at $101.37 (Benzinga)."
-      ],
-      "sources": [
-        {
-          "label": "Benzinga",
-          "url": "https://www.benzinga.com/markets/earnings/26/12/64145572/oracle-tops-q2-estimates-as-cloud-revenue-jumps-80"
+          "url": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule"
         },
         {
-          "label": "StockAnalysis",
-          "url": "https://stockanalysis.com/news/orcl-q2-fy2027-earnings-beat/"
-        },
-        {
-          "label": "investingLive",
-          "url": "https://investinglive.com/stocks/four-things-oracle-s-results-tell-markets-about-a-bruised-ai-trade/"
-        }
-      ]
-    },
-    {
-      "title": "Lisa Cook removal hearing: the White House panel's recommendation goes to Trump next",
-      "mood": "volatile",
-      "summary": "A three-person White House panel held a closed-door hearing on Monday on whether there is cause to remove Fed Governor Lisa Cook over mortgage-fraud allegations, which she denies. Her legal team said she would not attend. The panel is expected to send a written recommendation to President Trump.",
-      "points": [
-        "The panel is Kevin Hassett, Labor Secretary Keith Sonderling and EEOC Chair Andrea Lucas; it met behind closed doors (ABC News).",
-        "Next, a transcript goes to Cook and then a written recommendation goes to Trump; a Supreme Court ruling in June requires notice and a chance to respond before any removal 'for cause' (ABC News).",
-        "Firing a Fed governor would test the central bank's independence while it is raising interest rates (ABC News)."
-      ],
-      "sources": [
-        {
-          "label": "ABC News",
-          "url": "https://abcnews.com/Politics/white-house-holds-hearing-fed-governor-lisa-cook/story?id=138906359"
+          "label": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371"
         }
       ]
     }
   ],
   "briefs": [
     {
-      "title": "Coinbase plans up to 4 hours of downtime on 19 Dec",
-      "summary": "Coinbase says trading, transfers and its API will be paused for up to 4 hours on Sat 19 Dec, about 7-11am PT, for a system upgrade.",
-      "url": "https://cryptobriefing.com/coinbase-exchange-december-19-system-upgrade"
+      "title": "Oracle beats forecasts, but AI worries weigh on Asian stocks",
+      "summary": "Oracle's quarterly revenue rose 38% to $22.1B and cloud revenue 80% to $14.3B; its backlog of contracted work (RPO) was up $115B from a year earlier at $638B.",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526495937/orcl-ex99_1.htm"
     },
     {
-      "title": "OCC opens stablecoin issuer applications",
-      "summary": "The US national bank regulator is taking applications from stablecoin issuers ahead of the GENIUS Act's 18 Jan 2027 start; it has 120 days to decide each one.",
-      "url": "https://crypto.news/occ-opens-genius-act-stablecoin-licensing"
+      "title": "Fed's Kashkari: 'no actual use case for crypto'",
+      "summary": "Minneapolis Fed President Neel Kashkari said on CBS's Face the Nation that he sees no actual use case for crypto.",
+      "url": "https://www.theblock.co/news/regulation/2026-12-14-minneapolis-fed-neel-kashkari-no-use-case-crypto-ai-bubble-455323"
+    },
+    {
+      "title": "Lisa Cook panel: no criminal investigation",
+      "summary": "The White House panel weighing Fed Governor Lisa Cook's removal confirmed there is no active Justice Department criminal investigation of her; no recommendation has been reported.",
+      "url": "https://www.cbsnews.com/news/lisa-cook-trump-created-committee-no-active-criminal-investigation-federal-reserve/"
+    },
+    {
+      "title": "Strike CEO rejects freezing Satoshi's coins over quantum risk",
+      "summary": "Jack Mallers pushed back on proposals to make quantum-vulnerable bitcoin unspendable, saying 'We do not confiscate people's property.'",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-14-jack-mallers-pushes-back-against-freezing-satoshi-bitcoin-we-do-not-confiscate-peoples-property-455324"
     },
     {
       "title": "Record year for crypto theft, says TRM Labs",
       "summary": "TRM Labs counts nearly $9 billion stolen in crypto hacks in 2026, up 210% from 2025, with $7.41 billion linked to North Korea.",
       "url": "https://www.trmlabs.com/resources/blog/a-record-year-for-crypto-hacks-with-nearly-usd-9-billion-stolen"
-    },
-    {
-      "title": "Tether froze $3.7 billion of USDT this year",
-      "summary": "Tether says it froze $3.7 billion of USDT linked to illicit activity in 2026, across more than 3,800 wallets.",
-      "url": "https://theblock.co/news/regulation/2026-12-14-tether-froze-3800-wallets-2026-7-2-billion-usdt-455309"
-    },
-    {
-      "title": "Kraken launches bitcoin-backed USDC loans",
-      "summary": "Kraken's new 'Onchain Borrow' lets users borrow USDC against bitcoin at 6.5% through the Aave-based Tydro protocol; not offered in New York or Maine.",
-      "url": "https://www.theblock.co/news/business/2026-12-14-crypto-exchange-kraken-onchain-borrow-usdc-loans-bitcoin-455241"
-    },
-    {
-      "title": "Coinbase adds perpetual futures on 7 US stocks",
-      "summary": "Coinbase lists USDC-settled perpetual futures on 7 US stocks, including CrowdStrike, Qualcomm and Cloudflare, from 16 Dec 12:00 UTC.",
-      "url": "https://cryptobriefing.com/coinbase-stock-perpetual-futures-seven-stocks"
     }
   ],
   "calendar": [
@@ -135,7 +126,7 @@
       "event": "US producer prices (PPI, Nov) and Empire State survey; Fed's Bowman at the Senate; CFTC 24/7 trading roundtable",
       "impact": "volatile",
       "key": true,
-      "note": "PPI forecast -0.2% on the month, prior +0.3%; core forecast +0.2%, prior +0.3%. Empire State forecast 10.0, prior 7.8 (TD Economics). Bowman and the heads of the OCC, FDIC and NCUA testify to the Senate Banking Committee at 10:00am (Senate Banking). CFTC roundtable on 24/7 trading 1:00-4:00pm (CFTC)."
+      "note": "PPI forecast -0.2% on the month, prior +0.3%; core forecast +0.2%, prior +0.3% (TD Economics, investingLive). Empire State forecast 10.0, prior 7.8 (TD Economics). Bowman and the heads of the OCC, FDIC and NCUA testify to the Senate Banking Committee at 10:00am (Senate Banking). CFTC roundtable on 24/7 trading 1:00-4:00pm (CFTC)."
     },
     {
       "et": "Tue 15 – Tue 22 Dec",
@@ -148,10 +139,10 @@
     {
       "et": "Wed 16 Dec · 8:30am",
       "bkk": "Wed 16 · 20:30",
-      "event": "US retail sales (Nov); industrial production at 9:15am",
+      "event": "US retail sales (Nov); industrial production at 9:15am; S&P Global flash PMIs at 9:45am",
       "impact": "volatile",
       "key": false,
-      "note": "Retail sales forecast 0.0% on the month, prior +0.2%; industrial production forecast +0.1%, prior -0.4% (TD Economics)."
+      "note": "Retail sales forecast 0.0% on the month, prior +0.2% (TD Economics, investingLive); industrial production forecast +0.1%, prior -0.4% (TD Economics). Flash PMI priors: composite 53.7, manufacturing 53.8, services 53.8 (TD Economics)."
     },
     {
       "et": "Thu 17 Dec · 7:00am",
@@ -159,7 +150,7 @@
       "event": "Bank of England decision",
       "impact": "volatile",
       "key": true,
-      "note": "Forecasts differ: investingLive expects a rise from 4.00% to 4.25%; Newsquawk says forecasters are split between a quarter-point rise and a hold."
+      "note": "Forecasts differ: TD Economics and investingLive expect a rise from 4.00% to 4.25%; Newsquawk says forecasters are evenly split between a rise and a hold."
     },
     {
       "et": "Thu 17 Dec · 8:15am",
@@ -167,7 +158,7 @@
       "event": "European Central Bank decision; US jobless claims and housing starts at 8:30am",
       "impact": "volatile",
       "key": true,
-      "note": "A quarter-point ECB rise is expected (investingLive, Newsquawk). Jobless claims prior 193,000; housing starts forecast 1.26 million, prior 1.309 million (TD Economics)."
+      "note": "A quarter-point ECB rise is expected: TD Economics and investingLive quote the main rate rising from 2.65% to 2.90%, Newsquawk quotes the deposit rate rising to 2.75%. Jobless claims prior 193,000; housing starts forecast 1.26 million, prior 1.309 million (TD Economics)."
     },
     {
       "et": "Thu 17 Dec · after close",
@@ -175,7 +166,7 @@
       "event": "Micron and Nike earnings",
       "impact": "volatile",
       "key": false,
-      "note": "Micron forecast: earnings per share $38.28, revenue $61.83B (Newsquawk). Nike forecast: $0.39 per share, revenue $11.15B (Newsquawk)."
+      "note": "Micron says it reports fiscal first-quarter results on 17 Dec after the close (Micron via Finviz); one preview (Earnings Whispers via Finviz) refers to 'Wednesday's numbers'. Micron earnings-per-share forecast $38.28, revenue $62.04B (Finviz). Nike earnings-per-share forecasts range from $0.34 (Zacks) to $0.38 (Arincen), revenue about $11.1B (IG)."
     },
     {
       "et": "Thu 17 Dec · overnight",
@@ -183,23 +174,23 @@
       "event": "Bank of Japan decision",
       "impact": "volatile",
       "key": true,
-      "note": "Meeting 17-18 Dec; all 70 economists in a Reuters poll expect a rise from 1.25% to 1.50% (investingLive). Exact announcement time not fixed."
+      "note": "Meeting 17-18 Dec; a rise from 1.25% to 1.50% is expected, and all 70 economists in a Reuters poll expect it (Newsquawk). Exact announcement time not fixed."
     },
     {
       "et": "Fri 18 Dec",
       "bkk": "Fri 18 Dec",
-      "event": "Quad witching options expiry; University of Michigan sentiment (final Dec) at 10:00am",
+      "event": "Triple witching options expiry; University of Michigan sentiment (final Dec)",
       "impact": "volatile",
       "key": false,
-      "note": "The final quarterly stock options expiry of 2026 (finviz)."
+      "note": "The final triple-witching expiration of 2026 (finviz). The preliminary December sentiment reading was 55.7 (investingLive)."
     },
     {
       "et": "Wed 23 Dec · 8:30am",
       "bkk": "Wed 23 · 20:30",
-      "event": "US GDP, third quarter (third estimate); personal income and spending with PCE inflation (Nov)",
+      "event": "US GDP, third quarter (third estimate)",
       "impact": "volatile",
       "key": false,
-      "note": "The second estimate put third-quarter growth at 4.3% (BEA)."
+      "note": "The second estimate put third-quarter growth at 4.3%; BEA lists the next release for 23 Dec at 8:30am (BEA)."
     },
     {
       "et": "Fri 25 Dec · 3:00am",
@@ -207,7 +198,7 @@
       "event": "Christmas Day quarterly crypto options expiry (Deribit)",
       "impact": "volatile",
       "key": false,
-      "note": "About $9.85 billion of bitcoin options, 205,048 BTC, measured 12 Dec (CoinAlertNews). Expiry at 08:00 UTC."
+      "note": "About $9.5 billion of bitcoin options, 204,273 BTC, measured 11 Dec (cryptoticker); Phemex counted $9.1 billion on 6 Dec. Expiry at 08:00 UTC."
     },
     {
       "et": "Tue 26 – Wed 27 Jan 2027",
@@ -220,10 +211,10 @@
   ],
   "breaking": [],
   "verification": {
-    "checkedAt": "2026-12-15T00:10:36Z",
-    "claimsChecked": 126,
-    "claimsRemoved": 22,
-    "rounds": 2,
+    "checkedAt": "2026-12-15T04:20:05Z",
+    "claimsChecked": 135,
+    "claimsRemoved": 9,
+    "rounds": 3,
     "method": "Independent source check: every claim re-opened at its cited URL"
   }
 }

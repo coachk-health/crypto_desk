@@ -3,6 +3,18 @@
   "entries": [
     {
       "date": "2026-12-15",
+      "title": "Desk update 10:52: bitcoin slides to about $45,400 in Asia; Strategy buys 500 BTC; 24 states sue the CFTC; unlock loop re-checked 22 rows",
+      "did": "Refreshed market, news and calendar; independent source check in 3 rounds (135 claim checks, 9 claims removed, 4 corrected). Unlock loop: 20 rows researched (all 16 in the next 7 days, plus NEWT, H, SUI, XDC) and 2 new rows added (ENA 5 Jan, M 12 Jan, perps confirmed); all 22 independently re-checked (7 confirmed, 12 partial, 3 contradicted). 1 skipped as can't-short (KNTQ 27 Dec). Scores refreshed.",
+      "found": "BTC $45,389.5 (-4.28%, Binance 03:23 UTC); ETH $1,378.30 (-6.4%, Investing.com); $269M liquidated in 4h, mostly longs. Strategy 8-K: 500 BTC, $307.2M of $364.9M raised went to STRC buybacks; holds 853,500 BTC. 24 state AGs sued the CFTC over its prediction-market rule. GDP third estimate is 23 Dec (BEA); previous edition's PCE-on-23-Dec and BEA-disagreement claims were not supported. Unlocks: SEI and VANA size contradicted between trackers; M date disputed (Tokenomist 12 Jan vs DefiLlama ~1-2 Jan); NEWT amount corrected to 17.37M (Newton docs); BR amount 4.92M seed-only (Tokenomist). New-unlock scan rejected STABLE (relocked to Dec 2027), IRYS (postponed to Nov 2027), XDC 1 Jan (date not supported), HBAR (unconfirmed), CONX (passed, under $5M).",
+      "decided": "New lead: Asia-session slide; Strategy 8-K and the CFTC lawsuit are stories 2 and 3; Oracle and Cook moved to briefs. Dropped Coinbase downtime, Coinbase stock perps and OCC briefs (checker could not open sources), Tether and Kraken briefs. Calendar: Micron date shown with the source disagreement, PCE removed from 23 Dec row, 'quad witching' corrected to 'triple witching', ECB rate quotes from both sources. Impact grade changes: CRO High->Moderate, ZK High->Moderate, KAITO Very high->High, BR High->Moderate, AKE Very high->High, NEWT Very high->Moderate, XDC Very high->High; new ENA Moderate, M Very high (confidence 30).",
+      "files": [
+        "data/news.json",
+        "data/unlocks.json",
+        "data/journal.json"
+      ]
+    },
+    {
+      "date": "2026-12-15",
       "title": "Desk update 06:52: bitcoin falls to $45,000 after Wall Street's close; Oracle beats; Cook recommendation goes to Trump next",
       "did": "Refreshed market, news and calendar; independent source check in 2 rounds (126 claim checks, 22 claims removed). Unlock loop skipped (unlocks checked at 04:09 UTC 14 Dec, under 24h); scores refreshed.",
       "found": "BTC fell to $45,000 at 5:48pm ET Mon, lowest since 6 Dec (Bitcoin Magazine); CoinGecko BTC $45,741.52, -3.9%. Fear & Greed (alternative.me) 6 for 14 Dec. Oracle beat on EPS ($2.04 vs $1.89) and revenue; backlog fell to $638B. Nov PCE is due 23 Dec with Q3 GDP, not 18 Dec. Sources blocked for the checker this run: sec.gov, Just the News, Click2Houston, The Block (Trezor), Fed December events page.",
