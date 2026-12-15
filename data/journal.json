@@ -3,6 +3,18 @@
   "entries": [
     {
       "date": "2026-12-15",
+      "title": "Desk update 14:52: bitcoin falls to about $44,000, lowest since 6 Dec; liquidations top $660M",
+      "did": "Refreshed market, news and calendar; independent source check in 2 rounds (144 claim checks, 34 claims removed, mostly because cited pages could not be opened this run). Unlock loop skipped (checked 04:08 UTC today); scores refreshed.",
+      "found": "BTC touched $43,680 (Bitcoin.com); over $660M liquidated in 24h, about $575M of it longs (CoinGlass via CryptoPotato, BeInCrypto); Kospi -4.3%. Strategy holds 853,500 BTC worth about $39.9B vs $64.4B cost (The Block). BEA confirms Nov PCE and Q3 GDP third estimate both on 23 Dec 8:30am ET. NY Fed's Williams speaks 1:15pm ET today after PPI at 8:30am. Kashkari brief and NYC Council detail dropped (pages could not be opened).",
+      "decided": "Swapped CFTC lawsuit sourcing to Securities.io and Strategy sourcing to CoinMarketCap Academy and The Block; removed claims that rested only on unreachable pages.",
+      "files": [
+        "data/news.json",
+        "data/unlocks.json",
+        "data/journal.json"
+      ]
+    },
+    {
+      "date": "2026-12-15",
       "title": "Desk update 10:52: bitcoin slides to about $45,400 in Asia; Strategy buys 500 BTC; 24 states sue the CFTC; unlock loop re-checked 22 rows",
       "did": "Refreshed market, news and calendar; independent source check in 3 rounds (135 claim checks, 9 claims removed, 4 corrected). Unlock loop: 20 rows researched (all 16 in the next 7 days, plus NEWT, H, SUI, XDC) and 2 new rows added (ENA 5 Jan, M 12 Jan, perps confirmed); all 22 independently re-checked (7 confirmed, 12 partial, 3 contradicted). 1 skipped as can't-short (KNTQ 27 Dec). Scores refreshed.",
       "found": "BTC $45,389.5 (-4.28%, Binance 03:23 UTC); ETH $1,378.30 (-6.4%, Investing.com); $269M liquidated in 4h, mostly longs. Strategy 8-K: 500 BTC, $307.2M of $364.9M raised went to STRC buybacks; holds 853,500 BTC. 24 state AGs sued the CFTC over its prediction-market rule. GDP third estimate is 23 Dec (BEA); previous edition's PCE-on-23-Dec and BEA-disagreement claims were not supported. Unlocks: SEI and VANA size contradicted between trackers; M date disputed (Tokenomist 12 Jan vs DefiLlama ~1-2 Jan); NEWT amount corrected to 17.37M (Newton docs); BR amount 4.92M seed-only (Tokenomist). New-unlock scan rejected STABLE (relocked to Dec 2027), IRYS (postponed to Nov 2027), XDC 1 Jan (date not supported), HBAR (unconfirmed), CONX (passed, under $5M).",
