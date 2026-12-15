@@ -1,154 +1,136 @@
 {
-  "date": "2026-12-15",
-  "updated": "2026-12-15T16:07:18Z",
-  "headline": "Bitcoin was about $44,800 on Tuesday, down 5% in a day, as core US wholesale prices rose faster than expected, and Ledger told some users to move their bitcoin after a wallet flaw.",
+  "date": "2026-12-16",
+  "updated": "2026-12-15T20:07:10Z",
+  "headline": "Bitcoin bounced back to about $45,500 on Tuesday after dipping to about $43,670, but a hotter core wholesale-price report raised the odds of a January Fed rate hike and money kept leaving bitcoin funds.",
   "market": {
-    "asOf": "BTC and ETH from CoinGecko, SOL from CoinMarketCap, read about 15:55-16:00 UTC 15 Dec. Use the live prices on this page for the current level.",
+    "asOf": "BTC from Coinbase, ETH and SOL from CoinGecko, read about 20:00 UTC 15 Dec (some pages were cached copies up to about 1.5 hours old). Use the live prices on this page for the current level.",
     "btc": {
-      "price": 44820.23,
-      "chg24h": -4.9
+      "price": 45622.16,
+      "chg24h": -2.35
     },
     "eth": {
-      "price": 1382.04,
-      "chg24h": -5.5
+      "price": 1406.41,
+      "chg24h": -2.6
     },
     "sol": {
-      "price": 55.45,
-      "chg24h": -3.99
+      "price": 55.9,
+      "chg24h": -1.8
     },
     "fearGreed": "Extreme fear: CoinMarketCap's Fear & Greed index read 5 out of 100 early on 15 Dec; CoinGecko's read 7 late on 14 Dec, saying the market has been in extreme fear for 31 days in a row."
   },
   "stories": [
     {
-      "title": "Hotter core wholesale inflation and a strong dollar pull bitcoin back toward $44,800",
+      "title": "Hotter core wholesale prices raise the odds of a January Fed rate hike; bitcoin bounces off its low",
       "mood": "bearish",
-      "summary": "US producer prices fell 0.1% in November, but prices excluding food and energy rose twice as fast as economists expected. Bitcoin was at $45,600 shortly after the data, then fell back to about $44,800 while early gains in US stocks faded. The US dollar index rose above 106 for the first time since March 2025.",
+      "summary": "Core US producer prices rose twice as fast as expected in November, and traders now see a Fed rate rise in January as likely. Bitcoin fell to about $43,670 early Tuesday, then climbed back to near $45,500. Money is still leaving US spot bitcoin funds, and a strong dollar adds pressure.",
       "points": [
-        "November producer prices fell 0.1% on the month and rose 5.7% on the year (US Bureau of Labor Statistics).",
-        "Core producer prices rose 0.4% on the month, against a forecast of 0.2% (CoinDesk).",
-        "Bitcoin fell as low as about $43,670 overnight and was near $44,800 at 10:36am ET, down 5% over 24 hours (CoinDesk).",
-        "About $742 million of leveraged futures bets were force-closed over 24 hours (CoinDesk).",
-        "The US dollar index rose above 106 for the first time since March 2025 (CoinDesk)."
+        "Core producer prices rose 0.4% against 0.2% expected, which raised the odds of a January Fed hike to 85% (TheStreet).",
+        "New York Fed President John Williams signalled that the Fed is likely to keep raising interest rates through 2027 (KuCoin News).",
+        "Bitcoin rose more than $1,800 from Tuesday's low of about $43,670 to near $45,500 (CryptoBasic).",
+        "Trackers counted $646 million and $729 million of leveraged bets force-closed, close to 90% of them bets on higher prices; the US dollar index is near 106, a 52-week high (FinanceFeeds).",
+        "US spot bitcoin funds lost $527 million over the last three trading days, including $289 million on Monday (crypto.news)."
       ],
       "sources": [
         {
-          "label": "US Bureau of Labor Statistics",
-          "url": "https://www.bls.gov/ppi/"
-        },
-        {
-          "label": "CoinDesk (live)",
-          "url": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain"
-        },
-        {
-          "label": "CoinDesk",
-          "url": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news"
-        }
-      ]
-    },
-    {
-      "title": "Ledger says a randomness bug leaked private-key information on some wallets and tells affected users to move funds",
-      "mood": "bearish",
-      "summary": "Ledger published a post-mortem on Tuesday. A flaw in its random-number function meant every signature leaked a small amount of information about the private key on some apps, including Bitcoin Taproot addresses. Recovery phrases were not affected, but updating alone does not protect addresses that have already signed: users need to move funds to fresh addresses.",
-      "points": [
-        "Affected: Bitcoin Taproot addresses plus the Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi and Solar apps (The Block).",
-        "Ledger found about 1 BTC in transactions consistent with possible exploitation (The Block).",
-        "Bitquery found 521 Taproot wallets that may have been drained of about 8 BTC between 1 and 12 Dec, but could not confirm all were unauthorized (The Block).",
-        "Ledger's fix is Bitcoin app 2.6.0, but updating alone does not protect an account that has already signed (The Hacker News).",
-        "Separately, Trezor confirmed a data leak at a shipping partner affecting 114,133 customers' contact details; recovery phrases and PINs were not affected (KuCoin News)."
-      ],
-      "sources": [
-        {
-          "label": "The Block",
-          "url": "https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465"
-        },
-        {
-          "label": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
+          "label": "TheStreet",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-15"
         },
         {
           "label": "KuCoin News",
-          "url": "https://www.kucoin.com/news/flash/bitcoin-drops-below-45-000-amid-wall-street-sell-off-and-trezor-data-leak"
+          "url": "https://kucoin.com/news/flash/fed-s-williams-signals-more-rate-hikes-through-2027"
+        },
+        {
+          "label": "CryptoBasic",
+          "url": "https://thecryptobasic.com/2026/12/15/tcb-daily-edition-what-happened-in-crypto-on-december-15-2026/"
+        },
+        {
+          "label": "FinanceFeeds",
+          "url": "https://financefeeds.com/bitcoin-price-45800-tuesday-rebounds-from-43655-low-after-ppi-bull-51000-bear-41000/"
+        },
+        {
+          "label": "crypto.news",
+          "url": "https://crypto.news/bitcoin-price-analysis-btc-risks-39000-drop"
         }
       ]
     },
     {
-      "title": "Strategy admits it 'did over-issue' its STRC preferred stock as its shares hit a multi-year low",
-      "mood": "bearish",
-      "summary": "The biggest corporate holder of bitcoin says it sold too much of its STRC preferred stock when markets were enthusiastic. It is now spending billions buying those shares back, and its bitcoin buying has slowed sharply. That removes a big source of demand for bitcoin.",
+      "title": "Wall Street moves onto crypto rails: SEC staff clear a tokenized WisdomTree fund, and Coinbase launches US stock perps",
+      "mood": "neutral",
+      "summary": "SEC staff said they would not take action against a WisdomTree fund that would offer both normal shares and blockchain-token shares with the same rights. Separately, Coinbase began offering US traders perpetual futures on 57 US stocks and funds. Perps are futures with no end date that let traders use leverage.",
       "points": [
-        "'Yes, we did over-issue STRC when the markets were a bit enthusiastic,' said Strategy's head of investor relations (CoinDesk).",
-        "Strategy has bought back 38.1 million STRC shares for $3.71 billion since May (CoinDesk).",
-        "Its stock hit a multi-year low of $57.37, down 63% this year (CoinDesk).",
-        "It bought only 500 BTC last week, at an average $47,590 each, and now holds 853,500 BTC (CoinGabbar)."
+        "SEC staff said they 'would not recommend enforcement action against WisdomTree' over its tokenized 500-company fund (Crypto Times).",
+        "The SEC said the letter is its staff's view and 'is not formal Commission approval' (Crypto Times).",
+        "Coinbase's new perps cover 55 stocks and two ETFs, including JPMorgan, Visa, Tesla, Nvidia, SPY and QQQ (The Block).",
+        "About 50 more stock perps were self-certified with the CFTC on 11 Dec, and the SEC has until 31 Dec to act (The Block)."
       ],
       "sources": [
+        {
+          "label": "Crypto Times",
+          "url": "https://www.cryptotimes.io/2026/12/15/sec-staff-issues-no-action-letter-for-wisdomtrees-proposed-tokenized-etf/"
+        },
+        {
+          "label": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631"
+        }
+      ]
+    },
+    {
+      "title": "Stress at crypto companies: Strategy hits a new low after admitting it over-issued STRC, and Gemini says it may sell bitcoin to repay investors",
+      "mood": "bearish",
+      "summary": "Strategy, which holds 853,500 bitcoin, hit a new 52-week low a day after admitting it sold too much of its STRC preferred stock. Gemini's shares hit a record low after a filing for a $50 million retail yield product said it could sell bitcoin to repay investors.",
+      "points": [
+        "Strategy's stock was $57.41 at 10:45am ET Tuesday after a new 52-week low of $56.59; STRC traded at $91.97, below its $100 face value (Bitcoin Magazine).",
+        "Strategy holds 853,500 BTC at an average cost of $75,392 per coin (Bitcoin Magazine).",
+        "'Yes, we did over-issue STRC,' said Strategy's head of investor relations (CoinDesk).",
+        "Gemini could repay its proposed $50 million notes from 'the sale of unencumbered digital assets, such as bitcoin'; its stock hit $1.08, down nearly 98% from its peak (CoinDesk).",
+        "Gemini had $51.2 million of unpledged crypto and $194.1 million in cash at 30 Sept (CoinDesk)."
+      ],
+      "sources": [
+        {
+          "label": "Bitcoin Magazine",
+          "url": "https://bitcoinmagazine.com/news/strategy-mstr-admits-it-over-issued-strc"
+        },
         {
           "label": "CoinDesk",
           "url": "https://www.coindesk.com/markets/2026/12/15/saylor-s-strategy-acknowledges-mistakes-we-did-over-issue-strc"
         },
         {
-          "label": "CoinGabbar",
-          "url": "https://www.coingabbar.com/en/crypto-news-dec-15-market-dip-security-and-regulation-updates"
+          "label": "CoinDesk",
+          "url": "https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product"
         }
       ]
     }
   ],
   "briefs": [
     {
-      "title": "Bitcoin funds lost $289 million on Monday",
-      "summary": "US spot bitcoin ETFs had $288.9M of net outflows on Monday after $197.2M on Friday; Tuesday's figures come after the US close.",
-      "url": "https://financefeeds.com/bitcoin-price-45800-tuesday-rebounds-from-43655-low-after-ppi-bull-51000-bear-41000/"
+      "title": "Warren grills OCC chief over World Liberty charter",
+      "summary": "At the Senate Banking hearing, Sen. Warren said the conditional trust charter for a World Liberty Financial affiliate 'would have been flatly denied by any previous administration'; Comptroller Gould said he was 'not aware of any issues'.",
+      "url": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-warren-previews-next-year-grilling-trump-banking-chief-over-world-liberty"
     },
     {
-      "title": "Ether stakers queue up to leave",
-      "summary": "About 1.45M ETH is waiting to exit staking against 336,825 ETH waiting to enter, an estimated 26-day wait to exit.",
-      "url": "https://www.theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432"
+      "title": "2026 is a record year for crypto hacks",
+      "summary": "CertiK counts $9.62B lost in 2026, up 149% from 2025; the Binance hacker sold another 26,487 ETH (about $38M) in 24 hours.",
+      "url": "https://crypto.news/crypto-hack-losses-binance-hacker-ethereum-selloff"
     },
     {
-      "title": "Bank of England finalizes stablecoin rules",
-      "summary": "Its final framework keeps a £40B cap per systemic sterling stablecoin and requires at least 30% of reserves held at the Bank.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499"
+      "title": "Big bitcoin buy orders sit lower down",
+      "summary": "Glassnode sees more than $250M of bitcoin bids between $38,000 and $41,000 on Binance and Coinbase.",
+      "url": "https://thecryptobasic.com/2026/12/15/tcb-daily-edition-what-happened-in-crypto-on-december-15-2026/"
     },
     {
-      "title": "OCC chief calls stablecoin rule 'a watershed moment'",
-      "summary": "Comptroller Gould's written testimony to the Senate Banking Committee on 15 Dec describes the OCC's GENIUS Act rule that way.",
-      "url": "https://www.banking.senate.gov/wp-content/uploads/meetings/9e8c4f55-36d4-4f48-9a08-bd9cef04c533/Gould-Testimony-12-15-26_4b3ad2cc-3aa9-4825-bd81-a9228433cf69.pdf"
-    },
-    {
-      "title": "Dymension exploited for about $379,000",
-      "summary": "About $379K in USDC, USDT and WETH was drained starting around 18:13 UTC on 14 Dec; DYM and staking were not affected.",
-      "url": "https://www.coingabbar.com/en/crypto-news-dec-15-market-dip-security-and-regulation-updates"
-    },
-    {
-      "title": "Strive raises its SATA preferred dividend to 13.5%",
-      "summary": "Up from 13.25%, with SATA trading at $67.50 against $100 par.",
-      "url": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain"
+      "title": "Chainlink puts NYSE data on-chain",
+      "summary": "Three NYSE data feeds went live, covering over $30 trillion of US stocks and ETFs.",
+      "url": "https://thecryptobasic.com/2026/12/15/tcb-daily-edition-what-happened-in-crypto-on-december-15-2026/"
     }
   ],
   "calendar": [
     {
-      "et": "Tue 15 Dec · 8:30am",
-      "bkk": "Tue 15 · 20:30",
-      "event": "US producer prices (PPI, Nov) and Empire State survey: released",
-      "impact": "volatile",
-      "key": false,
-      "note": "Actual: PPI -0.1% on the month (forecast -0.2%) and 5.7% on the year (forecast 5.9%); core +0.4% on the month (forecast +0.2%) (Trading Economics). Empire State 15.9, forecast 10.0, prior 7.8 (investingLive)."
-    },
-    {
-      "et": "Tue 15 Dec · 1:00pm",
-      "bkk": "Wed 16 · 01:00",
-      "event": "CFTC roundtable on 24/7 trading, 1-4pm ET",
-      "impact": "neutral",
-      "key": false,
-      "note": "Livestreamed on CFTC.gov (CFTC)."
-    },
-    {
       "et": "Wed 16 Dec · 8:30am",
       "bkk": "Wed 16 · 20:30",
-      "event": "US retail sales (Nov); industrial production 9:15am; S&P Global flash PMIs 9:45am",
+      "event": "US retail sales (Nov); Fed's Bowman speaks 9:00am; industrial production 9:15am; S&P Global flash PMIs 9:45am",
       "impact": "volatile",
       "key": true,
-      "note": "Retail sales forecast 0.0% on the month, prior +0.2%; excluding autos forecast -0.1%, prior +0.6%; industrial production forecast +0.1% (Investing.com). Flash PMI priors: manufacturing 53.8, services 53.8 (TalkMarkets)."
+      "note": "Retail sales forecast 0.0% on the month, prior +0.2%; excluding autos forecast -0.1%, prior +0.6% (heygotrade, investingLive). Industrial production forecast +0.1%, prior -0.4%. Flash PMI forecasts: manufacturing 54.0, services 54.4 (Investing.com); priors 53.8 and 53.8. Bowman speaks at the Yale CEO Summit (Federal Reserve)."
     },
     {
       "et": "Wed 16 – Tue 22 Dec",
@@ -159,20 +141,20 @@
       "note": "ARB, CRO, VANA, GPS and MAGMA on Wed 16; ZK and ERA on Thu 17; ZRO, KAITO, BR and LISTA on Sun 20; AKE on Mon 21; ID and SENT on Tue 22. See the unlock table on this page for sizes, dates and confidence. (Dates from this desk's unlock data.)"
     },
     {
-      "et": "Thu 17 Dec · 7:00am",
-      "bkk": "Thu 17 · 19:00",
+      "et": "Thu 17 Dec",
+      "bkk": "Thu 17 Dec",
       "event": "Bank of England decision",
       "impact": "volatile",
       "key": true,
-      "note": "In a Reuters poll 34 of 60 economists expect a rise to 4.25% from 4.00%, and markets price more than an 80% chance of a rise (Investing.com)."
+      "note": "A close call. In a Reuters poll 26 of 56 economists expect a rise to 4.25% and 30 expect a hold at 4.00% (FXStreet), while futures priced about a 71% chance of a rise early this week."
     },
     {
-      "et": "Thu 17 Dec · 8:15am",
-      "bkk": "Thu 17 · 20:15",
-      "event": "European Central Bank decision; US jobless claims, housing starts and Philly Fed at 8:30am",
+      "et": "Thu 17 Dec · 8:30am",
+      "bkk": "Thu 17 · 20:30",
+      "event": "European Central Bank decision (time not confirmed); US jobless claims and Philly Fed at 8:30am",
       "impact": "volatile",
       "key": true,
-      "note": "All 73 economists in a Reuters poll expect a rate rise, taking the deposit rate to 2.75% (FXStreet). Jobless claims forecast 195,000, prior 193,000; housing starts forecast 1.26 million; Philly Fed forecast 11.8, prior 6.3 (Investing.com)."
+      "note": "All 73 economists in a Reuters poll expect a rate rise, taking the deposit rate to 2.75% from 2.50% (FXStreet). Jobless claims forecast 195,000, prior 193,000; Philly Fed forecast 11.8, prior 6.3 (Investing.com)."
     },
     {
       "et": "Thu 17 Dec · after close",
@@ -188,15 +170,15 @@
       "event": "Bank of Japan decision",
       "impact": "volatile",
       "key": true,
-      "note": "All 70 economists in a Reuters poll expect a rise to 1.5% at the 17-18 Dec meeting (investingLive). The release time on Friday in Tokyo is not fixed."
+      "note": "All 70 economists in a Reuters poll expect a rise to 1.5% from 1.25% (Newsquawk). No release time was given."
     },
     {
-      "et": "Fri 18 Dec",
-      "bkk": "Fri 18 Dec",
-      "event": "Quarterly options expiry ('quadruple witching'); University of Michigan sentiment 10:00am",
+      "et": "Fri 18 Dec · 10:00am",
+      "bkk": "Fri 18 · 22:00",
+      "event": "Quarterly 'triple witching' options expiry; University of Michigan sentiment",
       "impact": "volatile",
       "key": false,
-      "note": "Michigan sentiment forecast 55.8, prior 55.7 (TalkMarkets)."
+      "note": "Michigan sentiment forecast 55.7 in most previews (55.8 in TalkMarkets), prior 55.7."
     },
     {
       "et": "Wed 23 Dec · 8:30am",
@@ -204,7 +186,7 @@
       "event": "US GDP, third quarter (third estimate) and November PCE inflation",
       "impact": "volatile",
       "key": false,
-      "note": "Both scheduled for 23 Dec at 8:30am (FedRateCalc release calendar)."
+      "note": "Both scheduled for 23 Dec at 8:30am (BEA). The second estimate put third-quarter growth at 4.3% a year."
     },
     {
       "et": "Fri 25 Dec · 3:00am",
@@ -212,7 +194,7 @@
       "event": "Christmas Day quarterly crypto options expiry (Deribit)",
       "impact": "volatile",
       "key": false,
-      "note": "Deribit settles at 08:00 UTC on Christmas Day; about $10 billion of bitcoin options open interest, max pain $64,000 (KuCoin News, 13 Dec)."
+      "note": "Bitcoin options with $9.84 billion of open interest settle on Deribit, max pain $64,000 (cryptonews.net); CoinGlass counts about $12.7 billion across Deribit, OKX, Binance and Bybit (Bitcoinist)."
     },
     {
       "et": "Tue 26 – Wed 27 Jan 2027",
@@ -225,10 +207,10 @@
   ],
   "breaking": [],
   "verification": {
-    "checkedAt": "2026-12-15T16:07:18Z",
-    "claimsChecked": 113,
-    "claimsRemoved": 7,
-    "rounds": 3,
+    "checkedAt": "2026-12-15T20:07:10Z",
+    "claimsChecked": 104,
+    "claimsRemoved": 13,
+    "rounds": 2,
     "method": "Independent source check: every claim re-opened at its cited URL"
   }
 }
