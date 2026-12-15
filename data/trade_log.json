@@ -1328,8 +1328,32 @@
     "big"
    ],
    "setup": "B",
-   "history": [],
-   "status": "watching"
+   "history": [
+    {
+     "at": "2026-12-15T10:54:39+00:00",
+     "event": "check day: called"
+    }
+   ],
+   "decision": {
+    "confidence": 62,
+    "pctCirculating": 19.09,
+    "investorsShare": 0.44,
+    "firstInsiderUnlock": false,
+    "usdM": 6.67,
+    "amount": "511.29M BLESS (DropsTab); tokenomics.com 512.3M; CoinLaunch 351.35M",
+    "frozenAt": "2026-12-15T10:54:39+00:00"
+   },
+   "plan": {
+    "stop": 12,
+    "target": 35,
+    "cover": 14,
+    "zone": 1.0,
+    "rr": 2.92,
+    "riskPct": 12.66,
+    "pumpPct": 30.0,
+    "fromSignals": "2026-12-14T17:14:19Z"
+   },
+   "status": "called"
   },
   {
    "id": "COAI-2026-12-25",
@@ -1412,7 +1436,7 @@
    "status": "watching"
   }
  ],
- "updatedAt": "2026-12-14T04:29:09Z",
+ "updatedAt": "2026-12-15T10:54:39Z",
  "summary": {
   "closed": 6,
   "won": 2,
@@ -1421,7 +1445,7 @@
   "totalUsd": 30,
   "open": 0,
   "skipped": 8,
-  "watching": 6,
+  "watching": 5,
   "byTag": {
    "strong": {
     "closed": 2,

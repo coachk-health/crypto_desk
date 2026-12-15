@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T04:30:54Z",
+ "generatedAt": "2026-12-15T10:56:20Z",
  "rules": {
   "version": "v5",
   "frozenOn": "2026-11-25",
@@ -107,10 +107,11 @@
     "exits": {
      "1": 0.1078,
      "3": 0.1045,
-     "7": 0.1188
+     "7": 0.1188,
+     "14": 0.1223
     },
-    "lastClose": 0.1236,
-    "asOf": "2026-12-12"
+    "lastClose": 0.1223,
+    "asOf": "2026-12-14"
    }
   },
   {
@@ -171,8 +172,8 @@
    "venue": "okx",
    "tradeLink": "https://www.okx.com/trade-swap/lit-usdt-swap",
    "symbol": "LIT-USDT-SWAP",
-   "pump": -30.7,
-   "pumpTo": "2026-12-13",
+   "pump": -27.2,
+   "pumpTo": "2026-12-14",
    "oiChange": null,
    "oiTo": null,
    "call": "WATCH",
@@ -194,12 +195,12 @@
    "where": [],
    "alsoListed": [],
    "venueNotes": [
-    "Bitget: different asset: price 339.9 vs ~7.02 (CoinGecko's price)",
-    "Gate: different asset: price 342 vs ~7.02 (CoinGecko's price)",
-    "Bybit: different asset: price 338.5 vs ~7.02 (CoinGecko's price)"
+    "Bitget: different asset: price 328.1 vs ~6.99 (CoinGecko's price)",
+    "Gate: different asset: price 330.2 vs ~6.99 (CoinGecko's price)",
+    "Bybit: different asset: price 328.8 vs ~6.99 (CoinGecko's price)"
    ],
    "venueCheck": {
-    "at": "2026-12-14 04:30 UTC",
+    "at": "2026-12-15 10:56 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -257,7 +258,7 @@
    "pctCirculating": 12.17,
    "firstInsider": true,
    "setup": "First insider unlock",
-   "recipients": "Monthly Ecosystem Reserve tranche (~10.6M) plus the first monthly slices for Contributors (~6.25M) and Investors (~6.25M) as their 12-month cliff from the 16 Dec 2025 TGE ends; insiders then vest over 24 months, no lump.",
+   "recipients": "Monthly Ecosystem Reserve tranche (~10.6M) plus the first monthly slices for Contributors (~6.25M) and Investors (~6.25M) as their 12-month cliff from the 16 Dec 2025 TGE ends; insiders then vest monthly over 24 months (stream, no lump).",
    "confidence": "confirmed",
    "source": "https://app.tokenomics.com/tokenomics/magma-finance/unlocks",
    "where": [
@@ -281,16 +282,17 @@
    "practice": {
     "entries": {
      "-14": 0.2524,
-     "-7": 0.23148
+     "-7": 0.23148,
+     "-3": 0.20658
     },
     "exits": {},
-    "lastClose": 0.20665,
-    "asOf": "2026-12-12",
+    "lastClose": 0.19684,
+    "asOf": "2026-12-14",
     "shadowPartial": {
      "status": "open",
-     "pct": 10.7,
+     "pct": 15.0,
      "why": "no target yet",
-     "day": -4
+     "day": -2
     }
    }
   },
@@ -310,7 +312,7 @@
    "alsoListed": [],
    "venueNotes": [],
    "venueCheck": {
-    "at": "2026-12-14 04:30 UTC",
+    "at": "2026-12-15 10:56 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -323,7 +325,7 @@
     "unreachable": []
    },
    "call": "SKIP",
-   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-14 04:30 UTC; MEXC is never used)",
+   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-15 10:56 UTC; MEXC is never used)",
    "practice": null
   }
  ],
@@ -916,16 +918,17 @@
    "practice": {
     "entries": {
      "-14": 0.2524,
-     "-7": 0.23148
+     "-7": 0.23148,
+     "-3": 0.20658
     },
     "exits": {},
-    "lastClose": 0.20665,
-    "asOf": "2026-12-12",
+    "lastClose": 0.19684,
+    "asOf": "2026-12-14",
     "shadowPartial": {
      "status": "open",
-     "pct": 10.7,
+     "pct": 15.0,
      "why": "no target yet",
-     "day": -4
+     "day": -2
     }
    }
   }
