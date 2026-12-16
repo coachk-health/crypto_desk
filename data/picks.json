@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T10:56:20Z",
+ "generatedAt": "2026-12-16T06:42:39Z",
  "rules": {
   "version": "v5",
   "frozenOn": "2026-11-25",
@@ -172,8 +172,8 @@
    "venue": "okx",
    "tradeLink": "https://www.okx.com/trade-swap/lit-usdt-swap",
    "symbol": "LIT-USDT-SWAP",
-   "pump": -27.2,
-   "pumpTo": "2026-12-14",
+   "pump": -30.5,
+   "pumpTo": "2026-12-15",
    "oiChange": null,
    "oiTo": null,
    "call": "WATCH",
@@ -195,12 +195,12 @@
    "where": [],
    "alsoListed": [],
    "venueNotes": [
-    "Bitget: different asset: price 328.1 vs ~6.99 (CoinGecko's price)",
-    "Gate: different asset: price 330.2 vs ~6.99 (CoinGecko's price)",
-    "Bybit: different asset: price 328.8 vs ~6.99 (CoinGecko's price)"
+    "Bitget: different asset: price 322.4 vs ~6.91 (CoinGecko's price)",
+    "Gate: different asset: price 326.3 vs ~6.91 (CoinGecko's price)",
+    "Bybit: different asset: price 327.7 vs ~6.91 (CoinGecko's price)"
    ],
    "venueCheck": {
-    "at": "2026-12-15 10:56 UTC",
+    "at": "2026-12-16 06:42 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -255,12 +255,12 @@
    "unlockDate": "2026-12-16",
    "entryDate": "2026-12-09",
    "coverDate": "2026-12-30",
-   "pctCirculating": 12.17,
+   "pctCirculating": 11.9,
    "firstInsider": true,
    "setup": "First insider unlock",
-   "recipients": "Monthly Ecosystem Reserve tranche (~10.6M) plus the first monthly slices for Contributors (~6.25M) and Investors (~6.25M) as their 12-month cliff from the 16 Dec 2025 TGE ends; insiders then vest monthly over 24 months (stream, no lump).",
+   "recipients": "Monthly Ecosystem Reserve tranche plus, per tokenomics.com's schedule, the first monthly slices for Contributors and Investors as their 12-month cliff ends; then 24 months of monthly vesting (no catch-up lump stated).",
    "confidence": "confirmed",
-   "source": "https://app.tokenomics.com/tokenomics/magma-finance/unlocks",
+   "source": "https://cryptorank.io/price/magma-finance/vesting",
    "where": [
     "Binance",
     "Bitget",
@@ -312,7 +312,7 @@
    "alsoListed": [],
    "venueNotes": [],
    "venueCheck": {
-    "at": "2026-12-15 10:56 UTC",
+    "at": "2026-12-16 06:42 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -325,7 +325,7 @@
     "unreachable": []
    },
    "call": "SKIP",
-   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-15 10:56 UTC; MEXC is never used)",
+   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-16 06:42 UTC; MEXC is never used)",
    "practice": null
   }
  ],
