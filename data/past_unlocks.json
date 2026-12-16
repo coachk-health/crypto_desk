@@ -42110,6 +42110,60 @@
       "confidence": 62,
       "scoredAt": "2026-11-17T00:07:41Z"
      }
+    },
+    {
+     "date": "2026-12-15",
+     "timeUTC": null,
+     "amountTokens": 55560000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": null,
+     "sources": [
+      {
+       "label": "CoinGecko SEI page, Tokenomist-fed unlock widget (stored 14 Dec 12:06 UTC): 15 Dec, 55.56M SEI (~$1.66M) to Team, 0.60% of total supply",
+       "url": "https://coingecko.com/coins/sei-network",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com SEI unlocks: 15 Dec 2026, 111,527,778 SEI; Private Investors 49.8% / Insiders 37.9% / Community 12.3%; monthly on the 15th since at least May 2026",
+       "url": "https://app.tokenomics.com/tokenomics/sei/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenradar SEI tokenomics (modelled estimates): Dec 15-31 2026 Private Sale ~31.1M + Team ~23.6M; Jan 2027 ~56.6M + ~43M; i.e. a continuous stream, not a monthly lump",
+       "url": "https://tokenradar.ai/tokens/sei-network/tokenomics",
+       "kind": "aggregator",
+       "confirms": []
+      },
+      {
+       "label": "DefiLlama SEI unlocks (stored 14 Dec): no 15 Dec event; next listed 12 Jan 2027 22.08M (staking rewards + strategic allocation)",
+       "url": "https://defillama.com/unlocks/sei",
+       "kind": "aggregator",
+       "confirms": []
+      },
+      {
+       "label": "BeInCrypto (15 Dec 2025): prior-year 15 Dec tranche 55.56M SEI, all to team (supports the Tokenomist pattern only)",
+       "url": "https://beincrypto.com/crypto-token-unlocks-in-the-third-week-of-december",
+       "kind": "news",
+       "confirms": []
+      }
+     ],
+     "predicted": {
+      "grade": "Low",
+      "points": 0,
+      "confidence": 30,
+      "scoredAt": "2026-12-16T12:12:20Z"
+     }
     }
    ],
    "gaps": "No events listed. SEI appears to have monthly unlocks around the 13th-15th, but no source opened this run confirms any in-window tranche, and the aggregators read for the desk on 21-26 Oct 2026 disagree on amount, date and recipients (Nov 2026 example: 111.53M to investors/insiders/community per tokenomics.com on the 15th; 55.56M to Team per the CoinGecko/Tokenomist widget on the 15th; 22.08M staking rewards + strategic on the 13th 00:52 UTC per DefiLlama). Official Sei vesting docs could not be opened. This run's web-search budget ran out before SEI-specific sources could be found, and tokenomics.com/Tokenomist/DefiLlama SEI pages were not on the fetch allowlist. Needs a follow-up pass. Listed month 2023-08 from earlier desk notes (CoinGecko), not re-checked."
@@ -45703,6 +45757,66 @@
       "points": 2.02,
       "confidence": 85,
       "scoredAt": "2026-11-17T00:07:41Z"
+     }
+    },
+    {
+     "date": "2026-12-15",
+     "timeUTC": null,
+     "amountTokens": 127000000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.524,
+      "investors": 0.476,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Blockworks token transparency filing (Starknet): investors + early contributors 3.821B STRK; up to 127M per month on the 15th from 15 Apr 2025 to 15 Mar 2027 (figures are maximums)",
+       "url": "https://blockworks.com/token-transparency/filing/starknet",
+       "kind": "primary",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "The Block (Feb 2024): revised schedule, 64M monthly from 15 Apr 2024, rising to 127M after 15 Mar 2025 until 15 Mar 2027",
+       "url": "https://www.theblock.co/amp/post/278714/starkware-opts-to-gradually-release-strk-token-following-user-feedback",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      },
+      {
+       "label": "CoinStats (as of 6 Nov 2026, citing Tokenomist): 127M STRK on the 15th of each month to early contributors and investors, through 15 Mar 2027; December is one of four remaining tranches",
+       "url": "https://coinstats.app/news/73db637485e7687c404d58bfc067c5a6877f239009c1555541c867263479ede4_Starknet-STRK-the-November-15-unlock-weighs-seven-times-more-than-Octobers/",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinLaunch STRK vesting: monthly 127.06M on the 15th (past through 15 Nov 2026); split Early Contributors 66.63M / Investors 60.42M",
+       "url": "https://coinlaunch.space/vi/projects/starknet/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 2.52,
+      "confidence": 85,
+      "scoredAt": "2026-12-16T12:12:20Z"
      }
     }
    ],
