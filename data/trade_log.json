@@ -1332,6 +1332,10 @@
     {
      "at": "2026-12-15T10:54:39+00:00",
      "event": "check day: called"
+    },
+    {
+     "at": "2026-12-17T18:31:42+00:00",
+     "event": "entry: short at 0.010232 (binance-futures BLESSUSDT)"
     }
    ],
    "decision": {
@@ -1353,7 +1357,29 @@
     "pumpPct": 30.0,
     "fromSignals": "2026-12-14T17:14:19Z"
    },
-   "status": "called"
+   "status": "open",
+   "ref": 0.010232,
+   "refSource": "binance-futures BLESSUSDT",
+   "pump": -36.7,
+   "weekMove": -35.3,
+   "tags": [
+    "size10",
+    "weekDown",
+    "repeat10to25"
+   ],
+   "levels": {
+    "zoneLow": 0.010232,
+    "zoneHigh": 0.0103343,
+    "stop": 0.0114598,
+    "target": 0.0066508
+   },
+   "mark": {
+    "date": "2026-12-16",
+    "price": 0.00909,
+    "pnl": 11.03,
+    "r": 0.87
+   },
+   "worstAgainst": 1.63
   },
   {
    "id": "COAI-2026-12-25",
@@ -1516,14 +1542,14 @@
    "status": "watching"
   }
  ],
- "updatedAt": "2026-12-17T07:26:30Z",
+ "updatedAt": "2026-12-17T18:31:42Z",
  "summary": {
   "closed": 6,
   "won": 2,
   "riskUsd": 100,
   "rTotal": 0.3,
   "totalUsd": 30,
-  "open": 0,
+  "open": 1,
   "skipped": 8,
   "watching": 5,
   "byTag": {

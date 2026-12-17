@@ -1,12 +1,12 @@
 {
- "made": "2026-12-17 07:28 UTC",
- "day": "2026-12-17",
+ "made": "2026-12-17 18:32 UTC",
+ "day": "2026-12-18",
  "rules": "v5, frozen 25 Nov 2026: only unlocks we can short. Short 25%+ unlocks, or first insider unlocks with open interest down 10%+; skip anything up 30%+ going in. Short the day -7 open, stop 12%, target 35%, out day +14. Short on Binance; if Binance has no perp, on OKX, Bitget, Gate, Hyperliquid or KuCoin (never MEXC), only where the price confirms it's the same token.",
  "shortable": {
-  "checkedAt": "2026-12-17 07:28 UTC",
+  "checkedAt": "2026-12-17 18:32 UTC",
   "counts": {
-   "yes": 63,
-   "no": 7,
+   "yes": 62,
+   "no": 8,
    "unknown": 0
   },
   "no": [
@@ -31,7 +31,7 @@
     "notes": [
      "Bitget: different asset: price 339.1 vs ~6.93 (CoinGecko's price)",
      "Gate: different asset: price 341.1 vs ~6.93 (CoinGecko's price)",
-     "Bybit: different asset: price 344.8 vs ~6.93 (CoinGecko's price)"
+     "Bybit: different asset: price 359.1 vs ~6.93 (CoinGecko's price)"
     ]
    },
    {
@@ -42,6 +42,11 @@
    {
     "token": "YZY",
     "date": "2026-12-14",
+    "notes": []
+   },
+   {
+    "token": "SOSO",
+    "date": "2026-12-24",
     "notes": []
    },
    {
@@ -85,7 +90,7 @@
    ],
    "alsoListed": [],
    "venueNotes": [],
-   "daysToEntry": 6
+   "daysToEntry": 5
   },
   {
    "id": "MON|2026-11-24",
@@ -325,8 +330,8 @@
    "pumpPct": null,
    "oiChangePct": null,
    "call": "SKIP",
-   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-17 07:28 UTC; MEXC is never used)",
-   "action": "Skip: can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-17 07:28 UTC; MEXC is never used).",
+   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-17 18:33 UTC; MEXC is never used)",
+   "action": "Skip: can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-17 18:33 UTC; MEXC is never used).",
    "entry": null,
    "stop": null,
    "target": null,
@@ -337,7 +342,7 @@
    "where": [],
    "alsoListed": [],
    "venueNotes": [],
-   "daysToEntry": 3
+   "daysToEntry": 2
   }
  ],
  "record": [
