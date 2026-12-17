@@ -4683,6 +4683,64 @@
       "confidence": 90,
       "scoredAt": "2026-11-17T00:07:41Z"
      }
+    },
+    {
+     "date": "2026-12-16",
+     "timeUTC": null,
+     "amountTokens": 92650000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.606,
+      "investors": 0.394,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinGecko Arbitrum (Tokenomist unlock widget)",
+       "url": "https://www.coingecko.com/coins/arbitrum",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CryptoDaily: 92.65M ARB unlock each month",
+       "url": "https://cryptodaily.co.uk/2026/12/92-65-million-arb-unlock-each-month-as-arbitrum-supply-grows-25-in-a-single-year",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      },
+      {
+       "label": "Bitrue: ARB Nov 16 unlock outlook",
+       "url": "https://www.bitrue.com/blog/arbitrum-price-outlook-november-token-unlock",
+       "kind": "news",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "edgeX/COINOTAG: Nov 16 2026 92.65M ARB unlocked",
+       "url": "https://pro.edgex.exchange/en-US/news/article/arbitrum-unlocks-92-65-million-arb-tokens",
+       "kind": "news",
+       "confirms": [
+        "amount"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 2.61,
+      "confidence": 62,
+      "scoredAt": "2026-12-17T04:23:42Z"
+     }
     }
    ],
    "gaps": "Day of month: Tokenomist-fed round-ups use the 16th (13:00 UTC where stated); the desk's earlier pass saw DefiLlama on the 15th at 00:29 UTC, and the primary docs define months as a year's seconds / 12 from 16 Mar 2024, so the exact second can drift. DefiLlama could not be opened in this run. May and Jun 2026 have no source printing the date. Some feeds (459099, blockeden, Tokenomist) describe a DAO-treasury flow or a 96M/123.53M total; the primary docs give no DAO-treasury unlock schedule. Web search budget ran out mid-run, so per-month round-ups for May, Jun and Sep could not be searched for.",
@@ -11365,6 +11423,64 @@
       "points": 3.0,
       "confidence": 62,
       "scoredAt": "2026-11-17T00:07:41Z"
+     }
+    },
+    {
+     "date": "2026-12-16",
+     "timeUTC": null,
+     "amountTokens": 1167000000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 1.0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinGecko Cronos (Tokenomist unlock widget)",
+       "url": "https://www.coingecko.com/en/coins/cronos",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Cronos blog: The New Golden Age for Cronos",
+       "url": "https://blog.cronos.org/p/the-new-golden-age-for-cronos",
+       "kind": "primary",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "CryptoTicker: 1.167B CRO released a month",
+       "url": "https://cryptoticker.io/en/cronos-cro-burn-reserve-supply/",
+       "kind": "news",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "BeInCrypto: token unlocks third week of Nov 2026",
+       "url": "https://beincrypto.com/token-unlocks-third-week-of-november-2026/",
+       "kind": "news",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 3.5,
+      "confidence": 54,
+      "scoredAt": "2026-12-17T04:23:42Z"
      }
     }
    ],
@@ -20283,6 +20399,69 @@
       }
      ],
      "gaps": "Shown as a past unlock on tokenomics.com (2 recipients); amount not stated for this date."
+    },
+    {
+     "date": "2026-12-16",
+     "timeUTC": null,
+     "amountTokens": 169320000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.509,
+      "investors": 0.491,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinGlass GPS vesting",
+       "url": "https://www.coinglass.com/currencies/GPS/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DropsTab GPS vesting",
+       "url": "https://dropstab.com/es/coins/goplus/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "RootData GoPlus Security",
+       "url": "https://www.rootdata.com/Projects/detail/GoPlus%20Security?k=MzgxNw%3D%3D",
+       "kind": "aggregator",
+       "confirms": [
+        "date"
+       ]
+      },
+      {
+       "label": "GoPlus blog: $GPS Tokenomics",
+       "url": "https://blog.gopluslabs.io/2025/01/02/financing/$GPS Tokenomics/",
+       "kind": "primary",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinGecko GoPlus (Tokenomist widget)",
+       "url": "https://www.coingecko.com/en/coins/goplus-security",
+       "kind": "aggregator",
+       "confirms": []
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 3.51,
+      "confidence": 67,
+      "scoredAt": "2026-12-17T04:23:42Z"
+     }
     }
    ],
    "continuous": null,
@@ -49385,6 +49564,73 @@
       }
      ],
      "gaps": null
+    },
+    {
+     "date": "2026-12-16",
+     "timeUTC": "11:37",
+     "amountTokens": 2163773,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.213,
+      "investors": 0.213,
+      "community": 0.365,
+      "ecosystem": 0.209,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "DropsTab VANA vesting",
+       "url": "https://dropstab.com/coins/vana/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com VANA unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/vana/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinGlass VANA vesting",
+       "url": "https://www.coinglass.com/currencies/VANA/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      },
+      {
+       "label": "CoinLaunch VANA past unlocks (monthly on the 16th)",
+       "url": "https://coinlaunch.space/projects/vana-ai/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "Bitrue: VANA Nov 2026 unlock",
+       "url": "https://www.bitrue.com/blog/vana-token-unlock",
+       "kind": "news",
+       "confirms": [
+        "time",
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Very high",
+      "points": 4.9,
+      "confidence": 67,
+      "scoredAt": "2026-12-17T04:23:42Z"
+     }
     }
    ],
    "continuous": null,
@@ -57281,6 +57527,67 @@
       "points": 2.93,
       "confidence": 67,
       "scoredAt": "2026-12-13T00:07:17Z"
+     }
+    }
+   ],
+   "harvested": true
+  },
+  {
+   "token": "MAGMA",
+   "name": "Magma Finance",
+   "coingeckoId": "magma-finance",
+   "events": [
+    {
+     "date": "2026-12-16",
+     "timeUTC": null,
+     "amountTokens": 22620000,
+     "amountHow": "from the live page's researched row",
+     "type": "linear-monthly",
+     "recipientsMix": {
+      "team": 0.265,
+      "investors": 0.265,
+      "community": 0,
+      "ecosystem": 0.47,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CryptoRank MAGMA vesting",
+       "url": "https://cryptorank.io/price/magma-finance/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      },
+      {
+       "label": "tokenomics.com Magma Finance",
+       "url": "https://app.tokenomics.com/tokenomics/magma-finance",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "ICO Drops Magma Finance",
+       "url": "https://icodrops.com/magma-finance/",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist Magma Finance unlock events",
+       "url": "https://tokenomist.ai/magma-finance/unlock-events",
+       "kind": "aggregator",
+       "confirms": []
+      }
+     ],
+     "predicted": {
+      "grade": "Very high",
+      "points": 6.56,
+      "confidence": 37,
+      "scoredAt": "2026-12-17T04:23:42Z"
      }
     }
    ],

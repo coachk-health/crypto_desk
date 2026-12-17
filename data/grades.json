@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T13:47:58Z",
+ "generatedAt": "2026-12-17T10:12:44Z",
  "plan": {
   "stop": 12,
   "target": 35,
@@ -28,25 +28,25 @@
    "label": "25%+ of supply",
    "plain": "The unlock adds a quarter or more to the tokens already trading.",
    "with": {
-    "n": 25,
-    "tokens": 25,
-    "win": 60,
-    "meanR": 0.76,
-    "totalR": 19.1,
-    "medianR": 0.93
+    "n": 24,
+    "tokens": 24,
+    "win": 62,
+    "meanR": 0.84,
+    "totalR": 20.2,
+    "medianR": 0.96
    },
    "without": {
-    "n": 838,
-    "tokens": 108,
+    "n": 839,
+    "tokens": 109,
     "win": 38,
     "meanR": -0.04,
-    "totalR": -32.4,
+    "totalR": -33.5,
     "medianR": -1.0
    },
-   "lift": 0.8,
+   "lift": 0.88,
    "halves": [
     1.12,
-    0.6
+    0.71
    ],
    "status": "confirmed"
   },
@@ -74,6 +74,33 @@
    "halves": [
     0.54,
     0.31
+   ],
+   "status": "confirmed"
+  },
+  {
+   "key": "liquid",
+   "label": "1+ day of volume",
+   "plain": "The unlock is worth at least one full day of trading volume.",
+   "with": {
+    "n": 27,
+    "tokens": 22,
+    "win": 48,
+    "meanR": 0.26,
+    "totalR": 7.2,
+    "medianR": -0.14
+   },
+   "without": {
+    "n": 836,
+    "tokens": 118,
+    "win": 39,
+    "meanR": -0.02,
+    "totalR": -20.5,
+    "medianR": -1.0
+   },
+   "lift": 0.28,
+   "halves": [
+    0.61,
+    0.18
    ],
    "status": "confirmed"
   },
@@ -109,25 +136,25 @@
    "label": "10%+ of supply",
    "plain": "The unlock adds 10% or more to the tokens already trading.",
    "with": {
-    "n": 108,
-    "tokens": 51,
-    "win": 44,
-    "meanR": 0.18,
-    "totalR": 19.1,
+    "n": 106,
+    "tokens": 50,
+    "win": 45,
+    "meanR": 0.2,
+    "totalR": 21.2,
     "medianR": -1.0
    },
    "without": {
-    "n": 755,
-    "tokens": 99,
+    "n": 757,
+    "tokens": 100,
     "win": 38,
-    "meanR": -0.04,
-    "totalR": -32.4,
+    "meanR": -0.05,
+    "totalR": -34.5,
     "medianR": -1.0
    },
-   "lift": 0.22,
+   "lift": 0.25,
    "halves": [
     0.0,
-    0.42
+    0.47
    ],
    "status": "watching"
   },
@@ -157,33 +184,6 @@
     0.37
    ],
    "status": "watching"
-  },
-  {
-   "key": "liquid",
-   "label": "1+ day of volume",
-   "plain": "The unlock is worth at least one full day of trading volume.",
-   "with": {
-    "n": 29,
-    "tokens": 23,
-    "win": 45,
-    "meanR": 0.18,
-    "totalR": 5.1,
-    "medianR": -0.35
-   },
-   "without": {
-    "n": 834,
-    "tokens": 117,
-    "win": 39,
-    "meanR": -0.02,
-    "totalR": -18.4,
-    "medianR": -1.0
-   },
-   "lift": 0.2,
-   "halves": [
-    0.61,
-    0.06
-   ],
-   "status": "confirmed"
   },
   {
    "key": "inProfit",
@@ -298,24 +298,24 @@
    "label": "Already falling",
    "plain": "The price fell over the 3 weeks before entry.",
    "with": {
-    "n": 609,
+    "n": 605,
     "tokens": 119,
     "win": 39,
-    "meanR": -0.02,
-    "totalR": -12.7,
+    "meanR": -0.03,
+    "totalR": -18.7,
     "medianR": -1.0
    },
    "without": {
-    "n": 250,
+    "n": 249,
     "tokens": 88,
     "win": 39,
-    "meanR": -0.0,
-    "totalR": -0.4,
+    "meanR": -0.01,
+    "totalR": -3.1,
     "medianR": -1.0
    },
    "lift": -0.02,
    "halves": [
-    0.09,
+    0.1,
     -0.12
    ],
    "status": "hurts"
@@ -325,25 +325,25 @@
    "label": "Under 30% circulating",
    "plain": "Less than 30% of the max supply is trading, so a lot more is still to come.",
    "with": {
-    "n": 340,
-    "tokens": 70,
+    "n": 337,
+    "tokens": 69,
     "win": 36,
     "meanR": -0.08,
-    "totalR": -26.6,
+    "totalR": -25.3,
     "medianR": -1.0
    },
    "without": {
-    "n": 492,
+    "n": 488,
     "tokens": 71,
     "win": 41,
-    "meanR": 0.01,
-    "totalR": 3.8,
+    "meanR": -0.01,
+    "totalR": -3.0,
     "medianR": -1.0
    },
-   "lift": -0.09,
+   "lift": -0.07,
    "halves": [
-    -0.09,
-    -0.08
+    -0.07,
+    -0.07
    ],
    "status": "hurts"
   }
@@ -376,17 +376,17 @@
     "medianR": 0.81
    },
    "without": {
-    "n": 84,
+    "n": 83,
     "tokens": 61,
     "win": 31,
-    "meanR": -0.17,
-    "totalR": -14.7,
+    "meanR": -0.16,
+    "totalR": -13.7,
     "medianR": -1.0
    },
-   "lift": 0.88,
+   "lift": 0.87,
    "halves": [
     0.77,
-    1.01
+    0.99
    ],
    "status": "confirmed"
   },
@@ -395,25 +395,25 @@
    "label": "25%+ of supply",
    "plain": "The unlock adds a quarter or more to the tokens already trading.",
    "with": {
-    "n": 25,
-    "tokens": 25,
-    "win": 60,
-    "meanR": 0.76,
-    "totalR": 19.1,
-    "medianR": 0.93
+    "n": 24,
+    "tokens": 24,
+    "win": 62,
+    "meanR": 0.84,
+    "totalR": 20.2,
+    "medianR": 0.96
    },
    "without": {
     "n": 120,
-    "tokens": 68,
+    "tokens": 69,
     "win": 42,
     "meanR": 0.08,
     "totalR": 9.3,
     "medianR": -1.0
    },
-   "lift": 0.68,
+   "lift": 0.76,
    "halves": [
     0.98,
-    0.51
+    0.62
    ],
    "status": "confirmed"
   },
@@ -422,11 +422,11 @@
    "label": "Already falling",
    "plain": "The price fell over the 3 weeks before entry.",
    "with": {
-    "n": 101,
+    "n": 99,
     "tokens": 69,
-    "win": 48,
-    "meanR": 0.3,
-    "totalR": 30.2,
+    "win": 47,
+    "meanR": 0.29,
+    "totalR": 28.5,
     "medianR": -0.56
    },
    "without": {
@@ -437,10 +437,37 @@
     "totalR": -2.6,
     "medianR": -1.0
    },
-   "lift": 0.36,
+   "lift": 0.35,
    "halves": [
-    0.53,
-    0.21
+    0.48,
+    0.23
+   ],
+   "status": "confirmed"
+  },
+  {
+   "key": "big",
+   "label": "10%+ of supply",
+   "plain": "The unlock adds 10% or more to the tokens already trading.",
+   "with": {
+    "n": 55,
+    "tokens": 45,
+    "win": 51,
+    "meanR": 0.4,
+    "totalR": 22.2,
+    "medianR": 0.03
+   },
+   "without": {
+    "n": 89,
+    "tokens": 53,
+    "win": 42,
+    "meanR": 0.08,
+    "totalR": 7.2,
+    "medianR": -1.0
+   },
+   "lift": 0.32,
+   "halves": [
+    0.17,
+    0.48
    ],
    "status": "confirmed"
   },
@@ -457,44 +484,17 @@
     "medianR": 0.26
    },
    "without": {
-    "n": 87,
+    "n": 86,
     "tokens": 52,
-    "win": 40,
-    "meanR": 0.07,
-    "totalR": 6.0,
+    "win": 41,
+    "meanR": 0.08,
+    "totalR": 7.0,
     "medianR": -1.0
    },
-   "lift": 0.32,
+   "lift": 0.31,
    "halves": [
     0.39,
-    0.25
-   ],
-   "status": "confirmed"
-  },
-  {
-   "key": "big",
-   "label": "10%+ of supply",
-   "plain": "The unlock adds 10% or more to the tokens already trading.",
-   "with": {
-    "n": 57,
-    "tokens": 46,
-    "win": 49,
-    "meanR": 0.35,
-    "totalR": 20.1,
-    "medianR": -0.14
-   },
-   "without": {
-    "n": 88,
-    "tokens": 52,
-    "win": 42,
-    "meanR": 0.09,
-    "totalR": 8.3,
-    "medianR": -1.0
-   },
-   "lift": 0.26,
-   "halves": [
-    0.17,
-    0.36
+    0.22
    ],
    "status": "confirmed"
   },
@@ -511,17 +511,44 @@
     "medianR": -0.64
    },
    "without": {
-    "n": 94,
+    "n": 93,
     "tokens": 59,
     "win": 43,
-    "meanR": 0.16,
-    "totalR": 14.9,
+    "meanR": 0.17,
+    "totalR": 15.9,
     "medianR": -1.0
    },
-   "lift": 0.1,
+   "lift": 0.09,
    "halves": [
     0.3,
-    -0.07
+    -0.1
+   ],
+   "status": "watching"
+  },
+  {
+   "key": "liquid",
+   "label": "1+ day of volume",
+   "plain": "The unlock is worth at least one full day of trading volume.",
+   "with": {
+    "n": 27,
+    "tokens": 22,
+    "win": 48,
+    "meanR": 0.26,
+    "totalR": 7.2,
+    "medianR": -0.14
+   },
+   "without": {
+    "n": 117,
+    "tokens": 75,
+    "win": 44,
+    "meanR": 0.19,
+    "totalR": 22.3,
+    "medianR": -1.0
+   },
+   "lift": 0.07,
+   "halves": [
+    0.39,
+    -0.03
    ],
    "status": "watching"
   },
@@ -538,46 +565,19 @@
     "medianR": -1.0
    },
    "without": {
-    "n": 58,
+    "n": 57,
     "tokens": 33,
-    "win": 41,
-    "meanR": 0.16,
-    "totalR": 9.3,
+    "win": 42,
+    "meanR": 0.18,
+    "totalR": 10.4,
     "medianR": -1.0
    },
-   "lift": 0.06,
+   "lift": 0.04,
    "halves": [
     0.07,
-    0.08
+    0.03
    ],
    "status": "watching"
-  },
-  {
-   "key": "liquid",
-   "label": "1+ day of volume",
-   "plain": "The unlock is worth at least one full day of trading volume.",
-   "with": {
-    "n": 29,
-    "tokens": 23,
-    "win": 45,
-    "meanR": 0.18,
-    "totalR": 5.1,
-    "medianR": -0.35
-   },
-   "without": {
-    "n": 116,
-    "tokens": 74,
-    "win": 45,
-    "meanR": 0.2,
-    "totalR": 23.3,
-    "medianR": -1.0
-   },
-   "lift": -0.02,
-   "halves": [
-    0.39,
-    -0.16
-   ],
-   "status": "hurts"
   },
   {
    "key": "inProfit",
@@ -592,17 +592,44 @@
     "medianR": -1.0
    },
    "without": {
-    "n": 106,
+    "n": 105,
     "tokens": 78,
-    "win": 46,
-    "meanR": 0.21,
-    "totalR": 21.9,
-    "medianR": -0.82
+    "win": 47,
+    "meanR": 0.22,
+    "totalR": 22.9,
+    "medianR": -0.64
    },
-   "lift": -0.04,
+   "lift": -0.05,
    "halves": [
     -0.14,
-    0.05
+    0.03
+   ],
+   "status": "hurts"
+  },
+  {
+   "key": "thinFloat",
+   "label": "Under 30% circulating",
+   "plain": "Less than 30% of the max supply is trading, so a lot more is still to come.",
+   "with": {
+    "n": 84,
+    "tokens": 51,
+    "win": 42,
+    "meanR": 0.09,
+    "totalR": 7.9,
+    "medianR": -1.0
+   },
+   "without": {
+    "n": 48,
+    "tokens": 36,
+    "win": 48,
+    "meanR": 0.2,
+    "totalR": 9.5,
+    "medianR": -0.46
+   },
+   "lift": -0.11,
+   "halves": [
+    0.32,
+    -0.44
    ],
    "status": "hurts"
   },
@@ -619,44 +646,17 @@
     "medianR": -1.0
    },
    "without": {
-    "n": 94,
+    "n": 93,
     "tokens": 57,
     "win": 45,
-    "meanR": 0.24,
-    "totalR": 22.8,
+    "meanR": 0.26,
+    "totalR": 23.8,
     "medianR": -1.0
    },
-   "lift": -0.13,
+   "lift": -0.15,
    "halves": [
     -0.21,
-    -0.05
-   ],
-   "status": "hurts"
-  },
-  {
-   "key": "thinFloat",
-   "label": "Under 30% circulating",
-   "plain": "Less than 30% of the max supply is trading, so a lot more is still to come.",
-   "with": {
-    "n": 87,
-    "tokens": 52,
-    "win": 41,
-    "meanR": 0.08,
-    "totalR": 6.6,
-    "medianR": -1.0
-   },
-   "without": {
-    "n": 49,
-    "tokens": 36,
-    "win": 49,
-    "meanR": 0.25,
-    "totalR": 12.2,
-    "medianR": -0.35
-   },
-   "lift": -0.17,
-   "halves": [
-    0.14,
-    -0.44
+    -0.08
    ],
    "status": "hurts"
   },
@@ -665,11 +665,11 @@
    "label": "Waited 12+ months",
    "plain": "The token has been trading for a year or more, so insiders have waited out a cliff.",
    "with": {
-    "n": 99,
+    "n": 98,
     "tokens": 69,
-    "win": 42,
-    "meanR": 0.08,
-    "totalR": 8.4,
+    "win": 43,
+    "meanR": 0.1,
+    "totalR": 9.4,
     "medianR": -1.0
    },
    "without": {
@@ -680,10 +680,10 @@
     "totalR": 11.6,
     "medianR": -0.76
    },
-   "lift": -0.26,
+   "lift": -0.24,
    "halves": [
     0.09,
-    -1.21
+    -1.19
    ],
    "status": "hurts"
   }
@@ -695,19 +695,19 @@
  },
  "ladder": {
   "AAA": {
-   "n": 92,
+   "n": 90,
    "tokens": 74,
    "win": 53,
-   "meanR": 0.46,
-   "totalR": 42.2,
+   "meanR": 0.45,
+   "totalR": 40.5,
    "medianR": 0.49
   },
   "AA": {
-   "n": 39,
-   "tokens": 31,
-   "win": 36,
-   "meanR": -0.13,
-   "totalR": -4.9,
+   "n": 40,
+   "tokens": 32,
+   "win": 38,
+   "meanR": -0.05,
+   "totalR": -2.2,
    "medianR": -1.0
   },
   "A": {
@@ -719,11 +719,11 @@
    "medianR": -1.01
   },
   "none": {
-   "n": 718,
+   "n": 719,
    "tokens": 86,
    "win": 38,
    "meanR": -0.06,
-   "totalR": -41.7,
+   "totalR": -42.7,
    "medianR": -1.0
   }
  },
@@ -731,35 +731,35 @@
  "walkForward": {
   "ladder": {
    "AAA": {
-    "n": 47,
+    "n": 50,
     "tokens": 44,
-    "win": 60,
+    "win": 58,
     "meanR": 0.6,
-    "totalR": 28.0,
-    "medianR": 0.81
+    "totalR": 29.8,
+    "medianR": 0.72
    },
    "AA": {
-    "n": 76,
-    "tokens": 57,
-    "win": 36,
-    "meanR": -0.05,
-    "totalR": -3.7,
+    "n": 87,
+    "tokens": 61,
+    "win": 33,
+    "meanR": -0.17,
+    "totalR": -14.8,
     "medianR": -1.0
    },
    "A": {
-    "n": 193,
+    "n": 177,
     "tokens": 70,
-    "win": 38,
-    "meanR": -0.04,
-    "totalR": -7.6,
+    "win": 40,
+    "meanR": 0.02,
+    "totalR": 3.7,
     "medianR": -1.0
    },
    "none": {
-    "n": 434,
-    "tokens": 87,
+    "n": 436,
+    "tokens": 88,
     "win": 36,
-    "meanR": -0.09,
-    "totalR": -40.1,
+    "meanR": -0.1,
+    "totalR": -42.1,
     "medianR": -1.0
    }
   },
@@ -877,6 +877,7 @@
      "first",
      "big",
      "liquid",
+     "falling",
      "vbig"
     ],
     "trades": 76
@@ -918,13 +919,13 @@
     "edges": [
      "first",
      "cliff",
+     "liquid",
      "inProfit",
      "vbig"
     ],
     "boosters": [
      "first",
      "big",
-     "liquid",
      "falling",
      "vbig",
      "weekDown"
@@ -936,38 +937,10 @@
  },
  "upcoming": [
   {
-   "token": "MAGMA",
-   "name": "Magma Finance",
-   "date": "2026-12-16",
-   "usdM": 4.78,
-   "entry": "2026-12-09",
-   "grade": "AAA",
-   "edgeCount": 4,
-   "has": [
-    "first",
-    "inProfit",
-    "big",
-    "falling",
-    "weekDown"
-   ],
-   "missing": [
-    "cliff",
-    "vbig"
-   ],
-   "unknown": [
-    "liquid"
-   ],
-   "pumped": false,
-   "momentum": -12.0,
-   "vsLaunch": 42.9,
-   "priceAsOf": "2026-12-09",
-   "confidenceScore": 37
-  },
-  {
    "token": "BLESS",
    "name": "Bless Network",
    "date": "2026-12-23",
-   "usdM": 5.19,
+   "usdM": 4.59,
    "entry": "2026-12-16",
    "grade": "AAA",
    "edgeCount": 3,
@@ -989,13 +962,13 @@
    "momentum": -36.7,
    "vsLaunch": -76.7,
    "priceAsOf": "2026-12-16",
-   "confidenceScore": 62
+   "confidenceScore": 49
   },
   {
    "token": "NEWT",
    "name": "Newton Protocol",
    "date": "2026-12-24",
-   "usdM": 0.46,
+   "usdM": 0.5,
    "entry": "2026-12-17",
    "grade": "AAA",
    "edgeCount": 2,
@@ -1014,10 +987,38 @@
     "liquid"
    ],
    "pumped": false,
-   "momentum": -18.4,
-   "vsLaunch": -81.8,
-   "priceAsOf": "2026-12-16",
+   "momentum": -21.7,
+   "vsLaunch": -81.9,
+   "priceAsOf": "2026-12-17",
    "confidenceScore": 67
+  },
+  {
+   "token": "UB",
+   "name": "Unibase",
+   "date": "2027-01-12",
+   "usdM": 22.7,
+   "entry": "2027-01-05",
+   "grade": "AAA",
+   "edgeCount": 3,
+   "has": [
+    "cliff",
+    "inProfit",
+    "big",
+    "falling",
+    "weekDown"
+   ],
+   "missing": [
+    "first",
+    "vbig"
+   ],
+   "unknown": [
+    "liquid"
+   ],
+   "pumped": false,
+   "momentum": -29.7,
+   "vsLaunch": 327.8,
+   "priceAsOf": "2026-12-17",
+   "confidenceScore": 62
   },
   {
    "token": "KNTQ",
@@ -1071,8 +1072,8 @@
    ],
    "pumped": false,
    "momentum": null,
-   "vsLaunch": 264.2,
-   "priceAsOf": "2026-12-16",
+   "vsLaunch": 290.4,
+   "priceAsOf": "2026-12-17",
    "confidenceScore": 62
   },
   {
@@ -1099,8 +1100,8 @@
    ],
    "pumped": false,
    "momentum": null,
-   "vsLaunch": 16296.4,
-   "priceAsOf": "2026-12-16",
+   "vsLaunch": 16760.1,
+   "priceAsOf": "2026-12-17",
    "confidenceScore": 62
   },
   {
@@ -1128,14 +1129,14 @@
    "pumped": false,
    "momentum": null,
    "vsLaunch": -97.9,
-   "priceAsOf": "2026-12-16",
+   "priceAsOf": "2026-12-17",
    "confidenceScore": 67
   },
   {
    "token": "M",
    "name": "MemeCore",
    "date": "2027-01-12",
-   "usdM": 32.72,
+   "usdM": 28.24,
    "entry": "2027-01-05",
    "grade": "AA",
    "edgeCount": 1,
@@ -1155,8 +1156,8 @@
    ],
    "pumped": false,
    "momentum": null,
-   "vsLaunch": 225.8,
-   "priceAsOf": "2026-12-16",
+   "vsLaunch": 213.0,
+   "priceAsOf": "2026-12-17",
    "confidenceScore": 49
   },
   {
@@ -1185,7 +1186,7 @@
    "momentum": null,
    "vsLaunch": 58.0,
    "priceAsOf": "2026-12-13",
-   "confidenceScore": 62
+   "confidenceScore": 67
   },
   {
    "token": "LISTA",
@@ -1213,13 +1214,13 @@
    "momentum": 12.9,
    "vsLaunch": -88.2,
    "priceAsOf": "2026-12-13",
-   "confidenceScore": 62
+   "confidenceScore": 67
   },
   {
    "token": "PUMP",
    "name": "Pump.fun",
    "date": "2027-01-11",
-   "usdM": 16.1,
+   "usdM": 15.85,
    "entry": "2027-01-04",
    "grade": "A",
    "edgeCount": 0,
@@ -1239,27 +1240,27 @@
    ],
    "pumped": false,
    "momentum": null,
-   "vsLaunch": -97.6,
-   "priceAsOf": "2026-12-16",
+   "vsLaunch": -97.5,
+   "priceAsOf": "2026-12-17",
    "confidenceScore": 54
   },
   {
-   "token": "VANA",
-   "name": "Vana",
-   "date": "2026-12-16",
-   "usdM": 1.33,
-   "entry": "2026-12-09",
+   "token": "ERA",
+   "name": "Caldera",
+   "date": "2026-12-17",
+   "usdM": 1.08,
+   "entry": "2026-12-10",
    "grade": null,
    "edgeCount": 0,
    "has": [
+    "big",
     "weekDown"
    ],
    "missing": [
     "first",
     "cliff",
     "inProfit",
-    "vbig",
-    "big"
+    "vbig"
    ],
    "unknown": [
     "liquid",
@@ -1267,91 +1268,8 @@
    ],
    "pumped": false,
    "momentum": null,
-   "vsLaunch": -97.6,
-   "priceAsOf": "2026-12-09",
-   "confidenceScore": 67
-  },
-  {
-   "token": "ARB",
-   "name": "Arbitrum",
-   "date": "2026-12-16",
-   "usdM": 9.12,
-   "entry": "2026-12-09",
-   "grade": null,
-   "edgeCount": 0,
-   "has": [
-    "weekDown"
-   ],
-   "missing": [
-    "first",
-    "cliff",
-    "inProfit",
-    "vbig",
-    "big"
-   ],
-   "unknown": [
-    "liquid",
-    "falling"
-   ],
-   "pumped": false,
-   "momentum": null,
-   "vsLaunch": -92.3,
-   "priceAsOf": "2026-12-09",
-   "confidenceScore": 62
-  },
-  {
-   "token": "CRO",
-   "name": "Cronos",
-   "date": "2026-12-16",
-   "usdM": 39.0,
-   "entry": "2026-12-09",
-   "grade": null,
-   "edgeCount": 0,
-   "has": [],
-   "missing": [
-    "first",
-    "cliff",
-    "vbig",
-    "big"
-   ],
-   "unknown": [
-    "liquid",
-    "inProfit",
-    "falling",
-    "weekDown"
-   ],
-   "pumped": false,
-   "momentum": null,
-   "vsLaunch": null,
-   "priceAsOf": null,
-   "confidenceScore": 54
-  },
-  {
-   "token": "GPS",
-   "name": "GoPlus Security",
-   "date": "2026-12-16",
-   "usdM": 1.14,
-   "entry": "2026-12-09",
-   "grade": null,
-   "edgeCount": 0,
-   "has": [
-    "weekDown"
-   ],
-   "missing": [
-    "first",
-    "cliff",
-    "inProfit",
-    "vbig",
-    "big"
-   ],
-   "unknown": [
-    "liquid",
-    "falling"
-   ],
-   "pumped": false,
-   "momentum": null,
-   "vsLaunch": -95.0,
-   "priceAsOf": "2026-12-09",
+   "vsLaunch": -94.4,
+   "priceAsOf": "2026-12-10",
    "confidenceScore": 67
   },
   {
@@ -1382,38 +1300,10 @@
    "confidenceScore": 62
   },
   {
-   "token": "ERA",
-   "name": "Caldera",
-   "date": "2026-12-17",
-   "usdM": 1.07,
-   "entry": "2026-12-10",
-   "grade": null,
-   "edgeCount": 0,
-   "has": [
-    "big",
-    "weekDown"
-   ],
-   "missing": [
-    "first",
-    "cliff",
-    "inProfit",
-    "vbig"
-   ],
-   "unknown": [
-    "liquid",
-    "falling"
-   ],
-   "pumped": false,
-   "momentum": null,
-   "vsLaunch": -94.4,
-   "priceAsOf": "2026-12-10",
-   "confidenceScore": 62
-  },
-  {
    "token": "ZRO",
    "name": "LayerZero",
    "date": "2026-12-20",
-   "usdM": 14.23,
+   "usdM": 14.2,
    "entry": "2026-12-13",
    "grade": null,
    "edgeCount": 0,
@@ -1434,13 +1324,13 @@
    "momentum": null,
    "vsLaunch": -81.9,
    "priceAsOf": "2026-12-13",
-   "confidenceScore": 72
+   "confidenceScore": 67
   },
   {
    "token": "KAITO",
    "name": "Kaito",
    "date": "2026-12-20",
-   "usdM": 1.86,
+   "usdM": 1.78,
    "entry": "2026-12-13",
    "grade": null,
    "edgeCount": 0,
@@ -1461,13 +1351,13 @@
    "momentum": null,
    "vsLaunch": -92.5,
    "priceAsOf": "2026-12-13",
-   "confidenceScore": 49
+   "confidenceScore": 62
   },
   {
    "token": "AKE",
    "name": "Akedo",
    "date": "2026-12-21",
-   "usdM": 1.0,
+   "usdM": 0.96,
    "entry": "2026-12-14",
    "grade": null,
    "edgeCount": 0,
@@ -1521,7 +1411,7 @@
    "token": "SENT",
    "name": "Sentient",
    "date": "2026-12-22",
-   "usdM": 7.14,
+   "usdM": 7.3,
    "entry": "2026-12-15",
    "grade": null,
    "edgeCount": 0,
@@ -1548,7 +1438,7 @@
    "token": "SOON",
    "name": "SOON (SOO Network)",
    "date": "2026-12-23",
-   "usdM": 3.02,
+   "usdM": 3.06,
    "entry": "2026-12-16",
    "grade": null,
    "edgeCount": 0,
@@ -1575,7 +1465,7 @@
    "token": "MON",
    "name": "Monad",
    "date": "2026-12-24",
-   "usdM": 3.68,
+   "usdM": 3.53,
    "entry": "2026-12-17",
    "grade": null,
    "edgeCount": 0,
@@ -1594,15 +1484,15 @@
    ],
    "pumped": false,
    "momentum": null,
-   "vsLaunch": -94.4,
-   "priceAsOf": "2026-12-16",
+   "vsLaunch": -94.5,
+   "priceAsOf": "2026-12-17",
    "confidenceScore": 70
   },
   {
    "token": "SOSO",
    "name": "SoSoValue",
    "date": "2026-12-24",
-   "usdM": 6.38,
+   "usdM": 6.19,
    "entry": "2026-12-17",
    "grade": null,
    "edgeCount": 0,
@@ -1633,14 +1523,15 @@
    "entry": "2026-12-18",
    "grade": null,
    "edgeCount": 0,
-   "has": [],
+   "has": [
+    "weekDown"
+   ],
    "missing": [
     "first",
     "cliff",
     "inProfit",
     "vbig",
-    "big",
-    "weekDown"
+    "big"
    ],
    "unknown": [
     "liquid",
@@ -1648,8 +1539,8 @@
    ],
    "pumped": false,
    "momentum": null,
-   "vsLaunch": -94.4,
-   "priceAsOf": "2026-12-16",
+   "vsLaunch": -94.5,
+   "priceAsOf": "2026-12-17",
    "confidenceScore": 85
   },
   {
@@ -1661,14 +1552,14 @@
    "grade": null,
    "edgeCount": 0,
    "has": [
-    "big",
-    "weekDown"
+    "big"
    ],
    "missing": [
     "first",
     "cliff",
     "inProfit",
-    "vbig"
+    "vbig",
+    "weekDown"
    ],
    "unknown": [
     "liquid",
@@ -1676,8 +1567,8 @@
    ],
    "pumped": false,
    "momentum": null,
-   "vsLaunch": -87.7,
-   "priceAsOf": "2026-12-16",
+   "vsLaunch": -87.9,
+   "priceAsOf": "2026-12-17",
    "confidenceScore": 70
   },
   {
@@ -1704,8 +1595,8 @@
    ],
    "pumped": false,
    "momentum": null,
-   "vsLaunch": -67.0,
-   "priceAsOf": "2026-12-16",
+   "vsLaunch": -66.7,
+   "priceAsOf": "2026-12-17",
    "confidenceScore": 62
   },
   {
@@ -1732,8 +1623,8 @@
    ],
    "pumped": false,
    "momentum": null,
-   "vsLaunch": -96.1,
-   "priceAsOf": "2026-12-16",
+   "vsLaunch": -96.2,
+   "priceAsOf": "2026-12-17",
    "confidenceScore": 65
   },
   {
@@ -1760,8 +1651,8 @@
    ],
    "pumped": false,
    "momentum": null,
-   "vsLaunch": -91.9,
-   "priceAsOf": "2026-12-16",
+   "vsLaunch": -91.0,
+   "priceAsOf": "2026-12-17",
    "confidenceScore": 62
   },
   {
@@ -1788,15 +1679,15 @@
    ],
    "pumped": false,
    "momentum": null,
-   "vsLaunch": -89.5,
-   "priceAsOf": "2026-12-16",
+   "vsLaunch": -89.9,
+   "priceAsOf": "2026-12-17",
    "confidenceScore": 67
   },
   {
    "token": "SUI",
    "name": "Sui",
    "date": "2027-01-01",
-   "usdM": 6.92,
+   "usdM": 6.62,
    "entry": "2026-12-25",
    "grade": null,
    "edgeCount": 0,
@@ -1816,9 +1707,9 @@
    ],
    "pumped": false,
    "momentum": null,
-   "vsLaunch": -62.2,
-   "priceAsOf": "2026-12-16",
-   "confidenceScore": 46
+   "vsLaunch": -62.4,
+   "priceAsOf": "2026-12-17",
+   "confidenceScore": 50
   },
   {
    "token": "EIGEN",
@@ -1845,7 +1736,7 @@
    "pumped": false,
    "momentum": null,
    "vsLaunch": -98.4,
-   "priceAsOf": "2026-12-16",
+   "priceAsOf": "2026-12-17",
    "confidenceScore": 67
   },
   {
@@ -1856,15 +1747,14 @@
    "entry": "2026-12-29",
    "grade": null,
    "edgeCount": 0,
-   "has": [
-    "weekDown"
-   ],
+   "has": [],
    "missing": [
     "first",
     "cliff",
     "inProfit",
     "vbig",
-    "big"
+    "big",
+    "weekDown"
    ],
    "unknown": [
     "liquid",
@@ -1872,8 +1762,8 @@
    ],
    "pumped": false,
    "momentum": null,
-   "vsLaunch": -84.4,
-   "priceAsOf": "2026-12-16",
+   "vsLaunch": -83.5,
+   "priceAsOf": "2026-12-17",
    "confidenceScore": 67
   },
   {
@@ -1899,9 +1789,9 @@
     "liquid"
    ],
    "pumped": false,
-   "momentum": -28.5,
-   "vsLaunch": -56.3,
-   "priceAsOf": "2026-12-16",
+   "momentum": -25.9,
+   "vsLaunch": -54.1,
+   "priceAsOf": "2026-12-17",
    "confidenceScore": 62
   },
   {
@@ -1928,9 +1818,63 @@
    ],
    "pumped": false,
    "momentum": null,
-   "vsLaunch": -97.9,
-   "priceAsOf": "2026-12-16",
+   "vsLaunch": -98.1,
+   "priceAsOf": "2026-12-17",
    "confidenceScore": 85
+  },
+  {
+   "token": "CRO",
+   "name": "Cronos",
+   "date": "2027-01-16",
+   "usdM": 39.3,
+   "entry": "2027-01-09",
+   "grade": null,
+   "edgeCount": 0,
+   "has": [],
+   "missing": [
+    "first",
+    "cliff",
+    "vbig",
+    "big"
+   ],
+   "unknown": [
+    "liquid",
+    "inProfit",
+    "falling",
+    "weekDown"
+   ],
+   "pumped": false,
+   "momentum": null,
+   "vsLaunch": null,
+   "priceAsOf": null,
+   "confidenceScore": 49
+  },
+  {
+   "token": "ARB",
+   "name": "Arbitrum",
+   "date": "2027-01-16",
+   "usdM": 9.35,
+   "entry": "2027-01-09",
+   "grade": null,
+   "edgeCount": 0,
+   "has": [],
+   "missing": [
+    "first",
+    "cliff",
+    "inProfit",
+    "vbig",
+    "big",
+    "weekDown"
+   ],
+   "unknown": [
+    "liquid",
+    "falling"
+   ],
+   "pumped": false,
+   "momentum": null,
+   "vsLaunch": -92.5,
+   "priceAsOf": "2026-12-17",
+   "confidenceScore": 62
   }
  ],
  "recentAAA": [
@@ -1991,13 +1935,6 @@
    "vsLaunch": -84.9
   },
   {
-   "token": "TA",
-   "unlockDate": "2026-10-21",
-   "r": -1.02,
-   "why": "stop",
-   "vsLaunch": -62.0
-  },
-  {
    "token": "SAPIEN",
    "unlockDate": "2026-10-20",
    "r": 1.96,
@@ -2017,6 +1954,13 @@
    "r": 0.92,
    "why": "time",
    "vsLaunch": -89.8
+  },
+  {
+   "token": "HYPE",
+   "unlockDate": "2026-10-06",
+   "r": 0.68,
+   "why": "time",
+   "vsLaunch": 174.6
   }
  ],
  "history": [
@@ -3223,6 +3167,36 @@
     "AA": -0.05,
     "A": -0.04,
     "none": -0.09
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "trades": 863,
+   "confirmed": [
+    "first",
+    "cliff",
+    "liquid",
+    "inProfit",
+    "vbig"
+   ],
+   "boosters": [
+    "first",
+    "big",
+    "falling",
+    "vbig",
+    "weekDown"
+   ],
+   "meanR": {
+    "AAA": 0.45,
+    "AA": -0.05,
+    "A": -0.63,
+    "none": -0.06
+   },
+   "wfMeanR": {
+    "AAA": 0.6,
+    "AA": -0.17,
+    "A": 0.02,
+    "none": -0.1
    }
   }
  ],
