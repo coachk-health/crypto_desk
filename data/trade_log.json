@@ -1368,8 +1368,32 @@
     "big"
    ],
    "setup": "B",
-   "history": [],
-   "status": "watching"
+   "history": [
+    {
+     "at": "2026-12-17T07:26:30+00:00",
+     "event": "check day: called"
+    }
+   ],
+   "decision": {
+    "confidence": 62,
+    "pctCirculating": 10.4,
+    "investorsShare": 0.226,
+    "firstInsiderUnlock": false,
+    "usdM": 3.48,
+    "amount": "19.55M COAI (Tokenomist/CoinGecko; tokenomics.com 19,537,438; DropsTab 19.26M)",
+    "frozenAt": "2026-12-17T07:26:30+00:00"
+   },
+   "plan": {
+    "stop": 12,
+    "target": 35,
+    "cover": 14,
+    "zone": 1.0,
+    "rr": 2.92,
+    "riskPct": 12.66,
+    "pumpPct": 30.0,
+    "fromSignals": "2026-12-16T13:47:58Z"
+   },
+   "status": "called"
   },
   {
    "id": "H-2026-12-25",
@@ -1384,8 +1408,32 @@
     "big"
    ],
    "setup": "B",
-   "history": [],
-   "status": "watching"
+   "history": [
+    {
+     "at": "2026-12-17T07:26:30+00:00",
+     "event": "check day: called"
+    }
+   ],
+   "decision": {
+    "confidence": 70,
+    "pctCirculating": 12.34,
+    "investorsShare": 0.209,
+    "firstInsiderUnlock": false,
+    "usdM": 1.26,
+    "amount": "266.47M H (CoinGecko/Tokenomist); CoinLaunch 286.16M H",
+    "frozenAt": "2026-12-17T07:26:30+00:00"
+   },
+   "plan": {
+    "stop": 12,
+    "target": 35,
+    "cover": 14,
+    "zone": 1.0,
+    "rr": 2.92,
+    "riskPct": 12.66,
+    "pumpPct": 30.0,
+    "fromSignals": "2026-12-16T13:47:58Z"
+   },
+   "status": "called"
   },
   {
    "id": "KNTQ-2026-12-27",
@@ -1436,6 +1484,22 @@
    "status": "watching"
   },
   {
+   "id": "UB-2027-01-12",
+   "token": "UB",
+   "name": "Unibase",
+   "coingeckoId": "unibase",
+   "unlockDate": "2027-01-12",
+   "checkDate": "2027-01-04",
+   "entryDate": "2027-01-05",
+   "coverDate": "2027-01-26",
+   "rules": [
+    "big"
+   ],
+   "setup": "B",
+   "history": [],
+   "status": "watching"
+  },
+  {
    "id": "ALLO-2027-05-11",
    "token": "ALLO",
    "name": "Allora",
@@ -1452,7 +1516,7 @@
    "status": "watching"
   }
  ],
- "updatedAt": "2026-12-16T21:50:43Z",
+ "updatedAt": "2026-12-17T07:26:30Z",
  "summary": {
   "closed": 6,
   "won": 2,
@@ -1461,7 +1525,7 @@
   "totalUsd": 30,
   "open": 0,
   "skipped": 8,
-  "watching": 6,
+  "watching": 5,
   "byTag": {
    "strong": {
     "closed": 2,

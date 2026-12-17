@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T21:52:27Z",
+ "generatedAt": "2026-12-17T07:28:12Z",
  "rules": {
   "version": "v5",
   "frozenOn": "2026-11-25",
@@ -71,50 +71,6 @@
  },
  "picks": [
   {
-   "token": "GRVT",
-   "name": "Grvt",
-   "unlockDate": "2026-11-30",
-   "entryDate": "2026-11-23",
-   "coverDate": "2026-12-14",
-   "pctCirculating": 29.99,
-   "firstInsider": false,
-   "setup": "Big unlock",
-   "recipients": "Community airdrop tranche (tokenomics.com: Community 100%). No team, investor or ecosystem tokens in this tranche.",
-   "confidence": "confirmed",
-   "source": "https://app.tokenomics.com/tokenomics/grvt/unlocks",
-   "where": [
-    "Binance",
-    "OKX",
-    "Bitget",
-    "Gate",
-    "KuCoin",
-    "Bybit"
-   ],
-   "alsoListed": [],
-   "venueNotes": [],
-   "venue": "binance",
-   "symbol": "GRVTUSDT",
-   "call": "TAKE",
-   "why": "passes every rule",
-   "entry": 0.1459,
-   "stop": 0.163408,
-   "target": 0.094835,
-   "pump": -33.1,
-   "pumpTo": "2026-11-23",
-   "lateCall": true,
-   "practice": {
-    "entries": {},
-    "exits": {
-     "1": 0.1078,
-     "3": 0.1045,
-     "7": 0.1188,
-     "14": 0.1223
-    },
-    "lastClose": 0.1166,
-    "asOf": "2026-12-15"
-   }
-  },
-  {
    "token": "US",
    "name": "Talus",
    "unlockDate": "2026-12-11",
@@ -172,13 +128,20 @@
    "venue": "okx",
    "tradeLink": "https://www.okx.com/trade-swap/lit-usdt-swap",
    "symbol": "LIT-USDT-SWAP",
-   "pump": -30.5,
-   "pumpTo": "2026-12-15",
+   "pump": -24.7,
+   "pumpTo": "2026-12-16",
    "oiChange": null,
    "oiTo": null,
    "call": "WATCH",
    "why": "open interest not available yet",
-   "practice": null
+   "practice": {
+    "entries": {
+     "-14": 2.1573
+    },
+    "exits": {},
+    "lastClose": 2.3125,
+    "asOf": "2026-12-16"
+   }
   },
   {
    "token": "ADI",
@@ -195,12 +158,12 @@
    "where": [],
    "alsoListed": [],
    "venueNotes": [
-    "Bitget: different asset: price 322.4 vs ~6.94 (CoinGecko's price)",
-    "Gate: different asset: price 326.3 vs ~6.94 (CoinGecko's price)",
-    "Bybit: different asset: price 340.8 vs ~6.94 (CoinGecko's price)"
+    "Bitget: different asset: price 339.1 vs ~6.93 (CoinGecko's price)",
+    "Gate: different asset: price 341.1 vs ~6.93 (CoinGecko's price)",
+    "Bybit: different asset: price 344.8 vs ~6.93 (CoinGecko's price)"
    ],
    "venueCheck": {
-    "at": "2026-12-16 21:52 UTC",
+    "at": "2026-12-17 07:28 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -312,7 +275,7 @@
    "alsoListed": [],
    "venueNotes": [],
    "venueCheck": {
-    "at": "2026-12-16 21:52 UTC",
+    "at": "2026-12-17 07:28 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -325,7 +288,7 @@
     "unreachable": []
    },
    "call": "SKIP",
-   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-16 21:52 UTC; MEXC is never used)",
+   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-17 07:28 UTC; MEXC is never used)",
    "practice": null
   }
  ],
