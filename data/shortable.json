@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-18 06:52 UTC",
+ "generatedAt": "2026-12-18 18:15 UTC",
  "rule": "v5: only unlocks with a USDT perp we can short (Binance, Bybit, OKX, Bitget, Gate, Hyperliquid, KuCoin; never MEXC) are focused on",
  "avoid": {
   "mexc": "FinCEN order of 6 Nov 2026 cut MEXC off from the US financial system over sanctions evasion (fincen.gov/system/files/2026-11/MEXC-Section-9714.pdf)"
  },
  "checked": {
-  "at": "2026-12-18 06:52 UTC",
+  "at": "2026-12-18 18:15 UTC",
   "reached": [
    "Binance (data files)",
    "OKX",
@@ -29,12 +29,13 @@
     "OKX",
     "Bitget",
     "Gate",
-    "KuCoin",
-    "Bybit"
+    "KuCoin"
    ],
-   "notes": [],
+   "notes": [
+    "Bybit: can't confirm it's the same token"
+   ],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:51 UTC"
+   "checkedAt": "2026-12-18 18:14 UTC"
   },
   "LA|2026-12-04": {
    "shortable": "yes",
@@ -47,7 +48,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:51 UTC"
+   "checkedAt": "2026-12-18 18:14 UTC"
   },
   "ENA|2026-12-05": {
    "shortable": "yes",
@@ -61,14 +62,14 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:51 UTC"
+   "checkedAt": "2026-12-18 18:14 UTC"
   },
   "GF|2026-12-06": {
    "shortable": "no",
    "where": [],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:51 UTC"
+   "checkedAt": "2026-12-18 18:14 UTC"
   },
   "HYPE|2026-12-06": {
    "shortable": "yes",
@@ -82,14 +83,14 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:51 UTC"
+   "checkedAt": "2026-12-18 18:14 UTC"
   },
   "TON|2026-12-06": {
    "shortable": "no",
    "where": [],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:51 UTC"
+   "checkedAt": "2026-12-18 18:14 UTC"
   },
   "IN|2026-12-07": {
    "shortable": "yes",
@@ -101,25 +102,25 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:51 UTC"
+   "checkedAt": "2026-12-18 18:14 UTC"
   },
   "WPAY|2026-12-08": {
    "shortable": "no",
    "where": [],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:51 UTC"
+   "checkedAt": "2026-12-18 18:14 UTC"
   },
   "ADI|2026-12-09": {
    "shortable": "no",
    "where": [],
    "notes": [
-    "Bitget: different asset: price 360.2 vs ~6.94 (CoinGecko's price)",
-    "Gate: different asset: price 362 vs ~6.94 (CoinGecko's price)",
-    "Bybit: different asset: price 357.1 vs ~6.94 (CoinGecko's price)"
+    "Bitget: different asset: price 360.2 vs ~6.93 (CoinGecko's price)",
+    "Gate: different asset: price 362 vs ~6.93 (CoinGecko's price)",
+    "Bybit: different asset: price 365 vs ~6.93 (CoinGecko's price)"
    ],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:51 UTC"
+   "checkedAt": "2026-12-18 18:14 UTC"
   },
   "WET|2026-12-09": {
    "shortable": "yes",
@@ -132,7 +133,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:51 UTC"
+   "checkedAt": "2026-12-18 18:14 UTC"
   },
   "MOVE|2026-12-09": {
    "shortable": "yes",
@@ -146,7 +147,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:51 UTC"
+   "checkedAt": "2026-12-18 18:14 UTC"
   },
   "JCT|2026-12-10": {
    "shortable": "yes",
@@ -160,14 +161,14 @@
     "Bybit: can't confirm it's the same token"
    ],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:51 UTC"
+   "checkedAt": "2026-12-18 18:14 UTC"
   },
   "RAIN|2026-12-10": {
    "shortable": "no",
    "where": [],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:51 UTC"
+   "checkedAt": "2026-12-18 18:14 UTC"
   },
   "VELVET|2026-12-10": {
    "shortable": "yes",
@@ -179,7 +180,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:51 UTC"
+   "checkedAt": "2026-12-18 18:14 UTC"
   },
   "BABY|2026-12-10": {
    "shortable": "yes",
@@ -193,7 +194,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:51 UTC"
+   "checkedAt": "2026-12-18 18:14 UTC"
   },
   "HOME|2026-12-10": {
    "shortable": "yes",
@@ -206,7 +207,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:51 UTC"
+   "checkedAt": "2026-12-18 18:14 UTC"
   },
   "ME|2026-12-10": {
    "shortable": "yes",
@@ -220,7 +221,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:51 UTC"
+   "checkedAt": "2026-12-18 18:14 UTC"
   },
   "PUMP|2026-12-11": {
    "shortable": "yes",
@@ -233,7 +234,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:51 UTC"
+   "checkedAt": "2026-12-18 18:14 UTC"
   },
   "CYS|2026-12-11": {
    "shortable": "yes",
@@ -245,7 +246,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:51 UTC"
+   "checkedAt": "2026-12-18 18:14 UTC"
   },
   "US|2026-12-11": {
    "shortable": "yes",
@@ -257,7 +258,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:51 UTC"
+   "checkedAt": "2026-12-18 18:14 UTC"
   },
   "UB|2026-12-12": {
    "shortable": "yes",
@@ -270,7 +271,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:14 UTC"
   },
   "ESP|2026-12-12": {
    "shortable": "yes",
@@ -283,7 +284,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "PIEVERSE|2026-12-14": {
    "shortable": "yes",
@@ -296,14 +297,14 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "YZY|2026-12-14": {
    "shortable": "no",
    "where": [],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "STRK|2026-12-15": {
    "shortable": "yes",
@@ -317,7 +318,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "SEI|2026-12-15": {
    "shortable": "yes",
@@ -331,7 +332,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "VANA|2026-12-16": {
    "shortable": "yes",
@@ -344,7 +345,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "ARB|2026-12-16": {
    "shortable": "yes",
@@ -358,7 +359,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "CRO|2026-12-16": {
    "shortable": "yes",
@@ -371,7 +372,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "GPS|2026-12-16": {
    "shortable": "yes",
@@ -384,7 +385,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "MAGMA|2026-12-16": {
    "shortable": "yes",
@@ -396,7 +397,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "ERA|2026-12-17": {
    "shortable": "yes",
@@ -408,7 +409,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "ZK|2026-12-17": {
    "shortable": "yes",
@@ -422,7 +423,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "BR|2026-12-20": {
    "shortable": "yes",
@@ -434,7 +435,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "ZRO|2026-12-20": {
    "shortable": "yes",
@@ -448,7 +449,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "KAITO|2026-12-20": {
    "shortable": "yes",
@@ -462,7 +463,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "LISTA|2026-12-20": {
    "shortable": "yes",
@@ -473,7 +474,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "AKE|2026-12-21": {
    "shortable": "yes",
@@ -487,7 +488,7 @@
     "Bybit: can't confirm it's the same token"
    ],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "ID|2026-12-22": {
    "shortable": "yes",
@@ -499,7 +500,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "SENT|2026-12-22": {
    "shortable": "yes",
@@ -512,7 +513,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "SOON|2026-12-23": {
    "shortable": "yes",
@@ -525,7 +526,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "BLESS|2026-12-23": {
    "shortable": "yes",
@@ -537,7 +538,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "MON|2026-12-24": {
    "shortable": "yes",
@@ -551,14 +552,14 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "SOSO|2026-12-24": {
    "shortable": "no",
    "where": [],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "NEWT|2026-12-24": {
    "shortable": "yes",
@@ -570,7 +571,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "XPL|2026-12-25": {
    "shortable": "yes",
@@ -584,7 +585,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "H|2026-12-25": {
    "shortable": "yes",
@@ -597,7 +598,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "COAI|2026-12-25": {
    "shortable": "yes",
@@ -610,7 +611,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "IRYS|2026-12-25": {
    "shortable": "yes",
@@ -623,7 +624,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "SAHARA|2026-12-26": {
    "shortable": "yes",
@@ -636,14 +637,14 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "KNTQ|2026-12-27": {
    "shortable": "no",
    "where": [],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "FF|2026-12-29": {
    "shortable": "yes",
@@ -655,7 +656,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "LIT|2026-12-30": {
    "shortable": "yes",
@@ -669,7 +670,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "KMNO|2026-12-30": {
    "shortable": "yes",
@@ -681,7 +682,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "SUI|2027-01-01": {
    "shortable": "yes",
@@ -695,7 +696,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "EIGEN|2027-01-01": {
    "shortable": "yes",
@@ -709,7 +710,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "BTW|2027-01-02": {
    "shortable": "yes",
@@ -722,7 +723,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "ENA|2027-01-05": {
    "shortable": "yes",
@@ -736,7 +737,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "GRAM|2027-01-05": {
    "shortable": "yes",
@@ -750,7 +751,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "LINEA|2027-01-10": {
    "shortable": "yes",
@@ -765,7 +766,7 @@
     "Bybit: can't confirm it's the same token"
    ],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "PUMP|2027-01-11": {
    "shortable": "yes",
@@ -778,7 +779,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "M|2027-01-12": {
    "shortable": "yes",
@@ -790,7 +791,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "UB|2027-01-12": {
    "shortable": "yes",
@@ -803,7 +804,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "PIEVERSE|2027-01-14": {
    "shortable": "yes",
@@ -816,7 +817,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "STRK|2027-01-15": {
    "shortable": "yes",
@@ -830,7 +831,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "CRO|2027-01-16": {
    "shortable": "yes",
@@ -843,7 +844,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "ARB|2027-01-16": {
    "shortable": "yes",
@@ -857,7 +858,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "XDC|2027-02-05": {
    "shortable": "yes",
@@ -868,7 +869,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   },
   "ALLO|2027-05-11": {
    "shortable": "yes",
@@ -881,7 +882,7 @@
    ],
    "notes": [],
    "unreachable": [],
-   "checkedAt": "2026-12-18 06:52 UTC"
+   "checkedAt": "2026-12-18 18:15 UTC"
   }
  }
 }

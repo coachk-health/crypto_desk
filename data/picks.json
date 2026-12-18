@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T06:52:57Z",
+ "generatedAt": "2026-12-18T18:15:57Z",
  "rules": {
   "version": "v5",
   "frozenOn": "2026-11-25",
@@ -158,12 +158,12 @@
    "where": [],
    "alsoListed": [],
    "venueNotes": [
-    "Bitget: different asset: price 360.2 vs ~6.94 (CoinGecko's price)",
-    "Gate: different asset: price 362 vs ~6.94 (CoinGecko's price)",
-    "Bybit: different asset: price 357.1 vs ~6.94 (CoinGecko's price)"
+    "Bitget: different asset: price 360.2 vs ~6.93 (CoinGecko's price)",
+    "Gate: different asset: price 362 vs ~6.93 (CoinGecko's price)",
+    "Bybit: different asset: price 365 vs ~6.93 (CoinGecko's price)"
    ],
    "venueCheck": {
-    "at": "2026-12-18 06:52 UTC",
+    "at": "2026-12-18 18:15 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -248,14 +248,16 @@
      "-7": 0.23148,
      "-3": 0.20658
     },
-    "exits": {},
-    "lastClose": 0.20539,
-    "asOf": "2026-12-16",
+    "exits": {
+     "1": 0.20513
+    },
+    "lastClose": 0.20513,
+    "asOf": "2026-12-17",
     "shadowPartial": {
      "status": "open",
-     "pct": 11.3,
+     "pct": 11.4,
      "why": "no target yet",
-     "day": 0
+     "day": 1
     }
    }
   },
@@ -275,7 +277,7 @@
    "alsoListed": [],
    "venueNotes": [],
    "venueCheck": {
-    "at": "2026-12-18 06:52 UTC",
+    "at": "2026-12-18 18:15 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -288,7 +290,7 @@
     "unreachable": []
    },
    "call": "SKIP",
-   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-18 06:52 UTC; MEXC is never used)",
+   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-18 18:15 UTC; MEXC is never used)",
    "practice": null
   }
  ],
@@ -884,14 +886,16 @@
      "-7": 0.23148,
      "-3": 0.20658
     },
-    "exits": {},
-    "lastClose": 0.20539,
-    "asOf": "2026-12-16",
+    "exits": {
+     "1": 0.20513
+    },
+    "lastClose": 0.20513,
+    "asOf": "2026-12-17",
     "shadowPartial": {
      "status": "open",
-     "pct": 11.3,
+     "pct": 11.4,
      "why": "no target yet",
-     "day": 0
+     "day": 1
     }
    }
   }
