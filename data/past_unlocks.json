@@ -16589,6 +16589,66 @@
       }
      ],
      "gaps": "Amount differs across aggregators: 23.3M (TokenRadar) / 23.8M (DropsTab) / 26.4M (Tokenomics.com)."
+    },
+    {
+     "date": "2026-12-17",
+     "timeUTC": "00:00",
+     "amountTokens": 23470000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.22,
+      "investors": 0.477,
+      "community": 0.138,
+      "ecosystem": 0.165,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomist Caldera",
+       "url": "https://tokenomist.ai/caldera",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DropsTab Caldera vesting",
+       "url": "https://dropstab.com/coins/caldera-era/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com Caldera unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/caldera/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "KuCoin flash (13 Dec 2026), weekly unlock list; times in UTC+3. cryptonews.net carries the same article, counted as one",
+       "url": "https://www.kucoin.com/news/flash/major-token-unlocks-scheduled-for-18-altcoins-this-week",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "time"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Very high",
+      "points": 4.97,
+      "confidence": 67,
+      "scoredAt": "2026-12-18T04:22:44Z"
+     }
     }
    ],
    "continuous": null,
@@ -55529,6 +55589,68 @@
       "points": 1.66,
       "confidence": 80,
       "scoredAt": "2026-11-18T08:15:01Z"
+     }
+    },
+    {
+     "date": "2026-12-17",
+     "timeUTC": null,
+     "amountTokens": 173040000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.406,
+      "investors": 0.594,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "DefiLlama zkSync Era unlocks",
+       "url": "https://defillama.com/unlocks/zksync-era",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "time",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinLaunch ZKsync vesting",
+       "url": "https://coinlaunch.space/projects/zksync/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com ZKsync unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/zksync/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "KuCoin flash (13 Dec 2026), weekly unlock list; times in UTC+3. cryptonews.net carries the same article, counted as one",
+       "url": "https://www.kucoin.com/news/flash/major-token-unlocks-scheduled-for-18-altcoins-this-week",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "time"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Moderate",
+      "points": 2.41,
+      "confidence": 62,
+      "scoredAt": "2026-12-18T04:22:44Z"
      }
     }
    ],
