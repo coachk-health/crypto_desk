@@ -1,93 +1,120 @@
 {
   "date": "2026-12-18",
-  "updated": "2026-12-17T20:08:34Z",
-  "headline": "Bitcoin climbed above $46,000 on Thursday as US tech stocks surged; an Ethereum researcher warned of a new attack on crypto's signature maths, and Japan's central bank decides overnight.",
+  "updated": "2026-12-18T00:01:51Z",
+  "headline": "Bitcoin held around $45,000 and ether rose about 9% after Wall Street's big chip-led rally; Japan's inflation hit a one-year high and the Bank of Japan is expected to raise rates on Friday.",
   "market": {
-    "asOf": "Bitcoin and ether from CoinDesk's 2:04pm ET (19:04 UTC) 17 Dec update; solana from CoinMarketCap, read about 20:05 UTC 17 Dec. Use the live prices on this page for the current level.",
+    "asOf": "From CoinGecko's homepage table, which shows no timestamp; we read it at about 23:55 UTC Thu 17 Dec (06:55 Fri Bangkok). Use the live prices on this page for the current level.",
     "btc": {
-      "price": 46105,
-      "chg24h": 6.3
+      "price": 45218,
+      "chg24h": 4.0
     },
     "eth": {
-      "price": 1483,
-      "chg24h": 10.6
+      "price": 1452.62,
+      "chg24h": 9.2
     },
     "sol": {
-      "price": 57.71,
-      "chg24h": 7.47
+      "price": 56.58,
+      "chg24h": 6.3
     },
-    "fearGreed": "Extreme fear on every index we checked, but the latest readings we could open are from before Thursday's rally and they differ: alternative.me read 6 (20:02 UTC 16 Dec), CoinMarketCap's index 5 (00:50 UTC 17 Dec), CoinGecko's 9 (23:03 UTC 16 Dec); Invezz reported 8 on 17 Dec."
+    "fearGreed": "Extreme fear on every index we checked, but they differ: CoinGecko's index 14 (read about 23:55 UTC 17 Dec, 34 days in a row of extreme fear), alternative.me 8 (17 Dec reading), CoinMarketCap's index 5 (00:50 UTC 17 Dec)."
   },
   "stories": [
     {
-      "title": "Bitcoin tops $46,000 as US tech stocks surge; crypto company shares jump about 10%",
+      "title": "Crypto rises as the S&P 500 has its second-best day of 2026; ether up about 9%, Micron slips after hours",
       "mood": "volatile",
-      "summary": "Bitcoin rose about 6% in a day and reached a high near $46,444 on Thursday afternoon, carried by a broad rally in US stocks led by Nvidia. Big US bitcoin funds were still seeing withdrawals as of Wednesday, so the bounce came from a wider risk-on mood rather than new fund buying.",
+      "summary": "US stocks closed sharply higher on Thursday, led by chipmakers, and crypto rose with them, with ether leading. After the close, memory-chip maker Micron beat forecasts but its shares fell in late trading. Big US bitcoin funds had seen five straight days of withdrawals through Wednesday; Thursday's figure is not out yet.",
       "points": [
-        "Bitcoin reached $46,444.44 at 1:15pm ET Thursday, about 5% above Wednesday evening's $43,982 (Bitcoin Magazine).",
-        "At 2:04pm ET bitcoin was $46,105, up 6.3% in 24 hours, and ether $1,483, up 10.6%; the Nasdaq was up 4% and Nvidia 11.5% (CoinDesk).",
-        "Crypto shares rose: Strategy (MSTR) up 10% and Coinbase 6.8% at 2:04pm ET; Galaxy was up 14% earlier in the day (CoinDesk).",
-        "US spot bitcoin funds had net outflows of $281.6 million on Wed 16 Dec, the fifth straight day, about $1.06 billion since 10 Dec (Invezz, citing Farside)."
+        "The S&P 500 closed up 3.19% at 7,196.60 and the Nasdaq up 4.14%; Nvidia rose 11.75% to $137.77 (The Company Chronicle).",
+        "At 22:55 UTC Thursday bitcoin was $45,735 (up 3.99%), ether $1,474.51 (up 8.52%) and solana $57.33 (up 5.86%) (Business Upturn).",
+        "Micron reported revenue of $63.61 billion against $62.16 billion expected, but its shares fell 4.3% in early after-hours trade (StockAnalysis).",
+        "US spot bitcoin funds had net outflows of $281.6 million on Wed 16 Dec; Thursday's row was still blank when we checked (Farside)."
       ],
       "sources": [
         {
-          "label": "Bitcoin Magazine",
-          "url": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000"
+          "label": "The Company Chronicle",
+          "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
         },
         {
-          "label": "CoinDesk",
-          "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
+          "label": "Business Upturn",
+          "url": "https://businessupturn.com/usa/money/cryptocurrency/crypto-markets-surge-broadly-on-thursday-evening-as-ethereum-leads-with-8-52-gain/"
         },
         {
-          "label": "Invezz",
-          "url": "https://invezz.com/news/2026/12/17/bitcoin-price-today-rebounds-highest-since-tuesday-despite-etf-outflows/"
+          "label": "StockAnalysis (Micron)",
+          "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
+        },
+        {
+          "label": "Farside",
+          "url": "https://farside.co.uk/btc/"
         }
       ]
     },
     {
-      "title": "Ethereum researcher warns of an unpublished attack on crypto's signature maths; Binance sets out wallet-security upgrades",
+      "title": "Japan's core inflation hits a one-year high; Bank of Japan expected to raise rates on Friday",
       "mood": "volatile",
-      "summary": "Justin Drake said a team of Ethereum Foundation researchers found a new attack on elliptic curve cryptography and is assessing it before going public. Separately, Binance on Thursday set out a plan to reduce quantum-computing risk by moving its cold-wallet coins to safer addresses.",
+      "summary": "Japan's November inflation figures, out at 23:30 UTC Thursday, matched forecasts. The Bank of Japan decides on Friday and economists widely expect a quarter-point rise. Japan has long been a cheap place to borrow, so its rate moves can ripple through global markets, crypto included.",
       "points": [
-        "Drake said seven Ethereum Foundation researchers found an attack \"much more devastating\" than research published earlier this week, and urged large institutions holding over $1 billion of other people's money to move funds \"relatively soon\" (The Block).",
-        "He told Tornado Cash users to exit \"very rapidly\", while saying there is no reason to panic (The Block).",
-        "Binance plans infrastructure upgrades by end of January and to move cold-wallet BTC and other top coins to single-use addresses by end of Q1; it committed at least $10 million to help projects migrate (The Block).",
-        "Binance said users may see large on-chain transfers between its cold wallets during the migration (The Block)."
+        "Core inflation (excluding fresh food) was 2.6% a year, as expected, up from 2.2% in October (investingLive).",
+        "Headline inflation was 2.5%, up from 2.3% (MLQ).",
+        "All 70 economists in a Reuters poll expect the rate to rise from 1.25% to 1.50% (investingLive).",
+        "There is no fixed announcement time; Governor Ueda's press conference is at 06:30 GMT (13:30 Bangkok) (investingLive)."
       ],
       "sources": [
         {
-          "label": "The Block (Drake)",
-          "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
+          "label": "investingLive (calendar)",
+          "url": "https://investinglive.com/central-banks/economic-calendar-in-asia-december-18-2026-bank-of-japan-rate-hike-expected/"
         },
         {
-          "label": "The Block (Binance)",
-          "url": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008"
+          "label": "MLQ",
+          "url": "https://mlq.ai/news/japan-november-core-cpi-climbs-to-26-as-bank-of-japan-weighs-15-policy-rate/"
+        },
+        {
+          "label": "investingLive (poll)",
+          "url": "https://investinglive.com/central-banks/all-70-economists-expect-a-boj-hike-this-month-but-dovish-board-picks-could-slow-2027/"
         }
       ]
     },
     {
-      "title": "Crypto theft hit a record $10 billion in 2026, Chainalysis says",
-      "mood": "bearish",
-      "summary": "Hackers stole a record $10 billion in crypto this year, according to blockchain analysis firm Chainalysis, reported by Reuters. October's Binance heist accounts for most of it, and hackers suspected of links to North Korea took most of the known stolen value.",
+      "title": "Circle may have to move about $31 billion of USDC reserves under a new US stablecoin rule",
+      "mood": "neutral",
+      "summary": "A new federal rule limits how much of a stablecoin issuer's reserves can sit with any single counterparty. TheStreet reports that most of USDC's reserves are in one BlackRock fund, so Circle may need to move a large share elsewhere before the rule takes effect in January.",
       "points": [
-        "Chainalysis put 2026 theft at a record $10 billion and said that likely understates the total (Reuters).",
-        "October's $6.3 billion Binance heist is the largest ever (Reuters).",
-        "Suspected North Korean state-linked hackers took 86% of known stolen value; the US blames North Korea for the Binance attack, which Pyongyang denies (Reuters).",
-        "TRM Labs puts 2026 theft at nearly $9 billion (Reuters)."
+        "The OCC's final rule under the GENIUS Act sets a 40% single-counterparty limit, with exceptions, and takes effect 18 Jan 2027 (White & Case).",
+        "USDC reserves were $70.53 billion on 30 Oct, with $58.97 billion (83.6%) in BlackRock's Circle Reserve Fund (TheStreet via Yahoo Finance).",
+        "That leaves roughly $31 billion that may need to move; the exact figure may differ because the report covers both US and European USDC (TheStreet via Yahoo Finance).",
+        "At least 5% of reserves must be cash available on demand (TheStreet via Yahoo Finance)."
       ],
       "sources": [
         {
-          "label": "Reuters via Investing.com",
-          "url": "https://www.investing.com/news/forex-news/crypto-thefts-double-to-10-billion-in-2026-after-record-binance-heist-researchers-say-5092916"
+          "label": "TheStreet via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/circle-may-pull-31-billion-232745190.html"
+        },
+        {
+          "label": "White & Case",
+          "url": "https://www.whitecase.com/insight-alert/occ-finalizes-regulations-implementing-genius-act"
         }
       ]
     }
   ],
   "briefs": [
     {
-      "title": "Strategy moved 26,967 BTC from its wallets",
-      "summary": "About $1.18 billion of bitcoin moved on Wednesday to an unknown destination; its next weekly filing is due Monday. Moving coins is not the same as selling.",
-      "url": "https://beincrypto.com/strategy-moves-bitcoin-26-billion-loss/"
+      "title": "No new detail yet on the Ethereum Foundation's cryptography warning",
+      "summary": "The attack Justin Drake described has not been released for independent review. His advice stands: Tornado Cash users should withdraw within days, and individuals holding under about $10 million need not act now.",
+      "url": "https://news.bitcoin.com/featured/ethereums-justin-drake-warns-much-more-devastating-cryptographic-attack/"
+    },
+    {
+      "title": "SEC staff say some DeFi lending is not a securities deal",
+      "summary": "A 16 Dec staff statement said certain permissionless DeFi lending involving non-security crypto is not a securities transaction. It is not a binding rule.",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/crypto-market-today-dec-17-crypto-rebounds-as-sec-clarifies-defi-lending-rules/"
+    },
+    {
+      "title": "Robinhood applies for a national trust bank charter",
+      "summary": "Robinhood National Trust Bank would hold crypto for customers but take no deposits and make no loans; custody would not be FDIC-insured.",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/robinhood-applies-us-federal-bank-094537469.html"
+    },
+    {
+      "title": "Crypto company shares jumped on Thursday",
+      "summary": "At 2:04pm ET Strategy was up 10%, Circle 8.8% and Coinbase 6.8%; Galaxy had been up 14% earlier.",
+      "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
     },
     {
       "title": "Miner CleanSpark sold 7,442 BTC",
@@ -95,68 +122,40 @@
       "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
     },
     {
-      "title": "Bank of England held, ECB raised; Bank of Japan decides Friday",
-      "summary": "The Bank of England held at 4% in a 5-4 vote and the ECB raised by 0.25 points. The Bank of Japan decides on Friday.",
-      "url": "https://invezz.com/news/2026/12/17/bitcoin-price-today-rebounds-highest-since-tuesday-despite-etf-outflows/"
+      "title": "US jobless claims fell to 181,000",
+      "summary": "Weekly claims came in below the 195,000 expected; continuing claims were 1.683 million.",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-17/cyberattacks-cloud-decline-us-weekly-jobless-claims-back-more-57-year"
     },
     {
-      "title": "Micron reports after Thursday's close",
-      "summary": "Analysts expect revenue of about $62.2 billion and adjusted earnings of about $38.30 a share; results could sway tech stocks, which crypto is tracking closely.",
-      "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
-    },
-    {
-      "title": "KuCoin Global responds to a proposed EU transaction ban",
-      "summary": "The EU's draft Russia sanctions would bar EU transactions with KuCoin's global operator; KuCoin says it was not heard and reserves all its legal rights.",
-      "url": "https://www.kucoin.com/announcement/pk-kucoin-global-statement-on-the-proposed-eu-transaction-ban"
-    },
-    {
-      "title": "Kraken's parent launches tokens backed by private company shares",
-      "summary": "Payward's xPO tokens are backed 1:1 by private company shares; the first three offerings are expected in January 2027.",
-      "url": "https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937"
-    },
-    {
-      "title": "SEC proposes custody rules for crypto at brokers",
-      "summary": "The proposal would let one registered broker-dealer hold stocks, tokenized securities and non-security crypto together.",
-      "url": "https://www.mofo.com/resources/insights/261215-sec-proposes-broker-dealer-custody"
-    },
-    {
-      "title": "Bullish gets all approvals for its $4.2 billion Equiniti deal",
-      "summary": "Closing is expected on 6 Jan 2027.",
-      "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
+      "title": "Nike missed forecasts",
+      "summary": "Revenue fell 11% to $11.02 billion against $11.10 billion expected; shares fell 2.2% after hours.",
+      "url": "https://stockanalysis.com/news/nke-q2-fy2027-earnings-miss/"
     }
   ],
   "calendar": [
-    {
-      "et": "Thu 17 Dec · after the close (Nike about 4:15pm)",
-      "bkk": "Fri 18 · from about 04:15",
-      "event": "Nike and Micron earnings",
-      "impact": "volatile",
-      "key": false,
-      "note": "Micron reports after the close, call at 4:30pm ET; revenue consensus $61.83 billion, EPS $38.29 (TipRanks via Gotrade). Nike results about 4:15pm ET, call 5:00pm ET; consensus EPS $0.36, revenue $11.12 billion (Earnings Whispers via Finviz)."
-    },
-    {
-      "et": "Thu 17 Dec · 6:30pm",
-      "bkk": "Fri 18 · 06:30",
-      "event": "Japan inflation (November)",
-      "impact": "neutral",
-      "key": false,
-      "note": "Core inflation forecast 2.6% (Reuters poll), prior 2.2%."
-    },
     {
       "et": "Thu 17 Dec · about 10:00pm; press conference 1:30am Fri",
       "bkk": "Fri 18 · about 10:00; press conference 13:30",
       "event": "Bank of Japan rate decision",
       "impact": "volatile",
       "key": true,
-      "note": "Rate now 1.25%; all 70 economists in a Reuters poll expect a rise to 1.50%. No fixed release time; about noon Tokyo is typical (Stockhub)."
+      "note": "Rate now 1.25%; all 70 economists in a Reuters poll expect a rise to 1.50% (investingLive). No fixed release time. Japan's November core inflation, out at 23:30 UTC, was 2.6% a year (MLQ)."
     },
     {
-      "et": "Fri 18 Dec",
-      "bkk": "Fri 18 / Sat 19",
-      "event": "Quarterly 'triple witching' options and futures expiry; University of Michigan sentiment (Dec, final)",
+      "et": "Fri 18 Dec · 10:00am",
+      "bkk": "Fri 18 · 22:00",
+      "event": "University of Michigan consumer sentiment (December, final)",
+      "impact": "neutral",
+      "key": false,
+      "note": "Preliminary December reading 55.7; November final 51.5 (Advisor Perspectives)."
+    },
+    {
+      "et": "Fri 18 Dec · 9:30am open to 4:00pm close",
+      "bkk": "Fri 18 · 21:30 to Sat 19 · 04:00",
+      "event": "Quarterly 'quad witching' options and futures expiry",
       "impact": "volatile",
       "key": true,
-      "note": "Quarterly 'triple witching' falls on Friday (Finviz). Preliminary December sentiment was 55.7, up 4.2 points from November (Advisor Perspectives)."
+      "note": "E-mini S&P futures and standard S&P 500 index options settle on Friday's opening prices; stock and ETF options expire with Friday's session (ifyouspent)."
     },
     {
       "et": "Sun 20 – Fri 25 Dec",
@@ -180,7 +179,15 @@
       "event": "US GDP Q3 (third estimate), November PCE inflation and durable goods orders",
       "impact": "volatile",
       "key": true,
-      "note": "Dates from the BEA and Census Bureau. The second estimate put third-quarter growth at 4.3%. October headline PCE inflation was 3.8% a year. New home sales follow at 10:00am ET."
+      "note": "The second estimate put Q3 growth at 4.3%. October PCE inflation was 3.8% a year headline and 3.3% core. Durable goods date confirmed by the Census Bureau; new home sales follow at 10:00am ET."
+    },
+    {
+      "et": "Thu 24 Dec · 8:30am",
+      "bkk": "Thu 24 · 20:30",
+      "event": "US weekly jobless claims",
+      "impact": "neutral",
+      "key": false,
+      "note": "Latest reading 181,000 for the week to 12 Dec (FinanceCalendar)."
     },
     {
       "et": "Thu 24 Dec · 1:00pm",
@@ -191,12 +198,12 @@
       "note": "Stocks close at 1:00pm ET; US markets shut on 25 Dec (NYSE)."
     },
     {
-      "et": "Fri 25 Dec · 3:00am",
-      "bkk": "Fri 25 · 15:00",
-      "event": "Christmas Day bitcoin options expiry (Deribit)",
+      "et": "Fri 25 Dec",
+      "bkk": "Fri 25",
+      "event": "Christmas Day quarterly bitcoin options expiry (Deribit)",
       "impact": "volatile",
       "key": true,
-      "note": "Settles at 08:00 UTC. Deribit bitcoin options expiring were put at about $9.8-10.1 billion on 12 Dec (crypto.news); figures from before the latest moves."
+      "note": "About 205,697 BTC of Deribit options, roughly $9.84 billion, were set to expire as of 13 Dec (BlockchainReporter); $12.39 billion across four exchanges (Bitcoinist). Figures from before the latest price moves."
     },
     {
       "et": "Tue 26 – Wed 27 Jan 2027",
@@ -209,9 +216,9 @@
   ],
   "breaking": [],
   "verification": {
-    "checkedAt": "2026-12-17T20:08:34Z",
-    "claimsChecked": 206,
-    "claimsRemoved": 13,
+    "checkedAt": "2026-12-18T00:06:17Z",
+    "claimsChecked": 128,
+    "claimsRemoved": 6,
     "rounds": 3,
     "method": "Independent source check: every claim re-opened at its cited URL"
   }
