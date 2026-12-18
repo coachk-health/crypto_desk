@@ -1,157 +1,155 @@
 {
   "date": "2026-12-18",
-  "updated": "2026-12-18T04:11:56Z",
-  "headline": "The Bank of Japan raised its interest rate to 1.5%, the highest in 31 years, while bitcoin hovered around $45,000 after Thursday's chip-led rally.",
+  "updated": "2026-12-18T08:01:25Z",
+  "headline": "Bitcoin slipped back under $45,000 as US bitcoin funds saw a sixth straight day of withdrawals, while the Bank of Japan's governor gave no timing for its next rate rise.",
   "market": {
-    "asOf": "From CoinGecko coin pages, which show no timestamp; the copies we read were from about 23:10-23:50 UTC Thu 17 Dec (06:10-06:50 Fri Bangkok). Use the live prices on this page for the current level.",
+    "asOf": "Read from news reports, not a live price page: bitcoin from Cryptoticker (Coinbase price at 06:45 UTC Fri 18 Dec, 13:45 Bangkok), ether from GazeWire (07:00 UTC). No solana price was confirmed this run. Use the live prices on this page for the current level.",
     "btc": {
-      "price": 44679.96,
-      "chg24h": 1.6
+      "price": 44820,
+      "chg24h": null
     },
     "eth": {
-      "price": 1448.96,
-      "chg24h": 6.9
+      "price": 1431,
+      "chg24h": 2.5
     },
-    "sol": {
-      "price": 57.08,
-      "chg24h": 5.0
-    },
-    "fearGreed": "The two indexes we read differ: CoinGecko's index 14, 'extreme fear', 34 days in a row (copy from about 23:05 UTC 17 Dec); CoinMarketCap's index 6 out of 100 (copy from about 01:03 UTC 18 Dec)."
+    "sol": null,
+    "fearGreed": "CoinMarketCap's index read 5 out of 100, 'extreme fear', on Thu 17 Dec (CoinMarketCap)."
   },
   "stories": [
     {
-      "title": "Bank of Japan raises its rate to 1.5%, the highest in 31 years",
-      "mood": "volatile",
-      "summary": "Japan's central bank raised its key interest rate by a quarter point on Friday, as widely expected. Traders are now weighing the decision ahead of Governor Ueda's press conference.",
+      "title": "Bitcoin slips back under $45,000 as US bitcoin funds see a sixth day of withdrawals",
+      "mood": "bearish",
+      "summary": "Thursday's bounce faded overnight and bitcoin traded near $44,800 early Friday. US spot bitcoin funds had money leave for a sixth trading day in a row, though Thursday's outflow was much smaller than Wednesday's. Bets in bitcoin futures remain near a one-year high, which can make moves sharp both ways.",
       "points": [
-        "The rate rose from 1.25% to 1.50% in a 7-2 vote; two board members, Asada and Sato, wanted no change (piQ).",
-        "The new rate takes effect on 21 Dec (piQ).",
-        "It was the bank's third rate rise this year, and it left the door open to more (FXStreet).",
-        "Governor Ueda's press conference is at 06:30 GMT (13:30 Bangkok) (piQ)."
+        "Bitcoin was $44,820 on Coinbase at 06:45 UTC Friday, after an overnight low of $44,257 (Cryptoticker).",
+        "Its 24-hour range was $44,315 to $46,436 (crypto.news).",
+        "US spot bitcoin funds had net outflows of $89.35 million on Thu 17 Dec, the sixth straight day, after $281.6 million on Wednesday; the six days total about $1.15 billion (SoSoValue via KuCoin; crypto.news).",
+        "The Grayscale Bitcoin Mini Trust took in $47.01 million on Thursday, against the overall outflow (KuCoin, citing SoSoValue).",
+        "Bitcoin futures open interest is about 800,000 BTC, near a one-year high (CoinMarketCap)."
       ],
       "sources": [
         {
-          "label": "piQ",
-          "url": "https://piqmarkets.com/story/boj-raises-rates-to-1-5-a-31-year-high-in-7-2-vote"
+          "label": "Cryptoticker",
+          "url": "https://cryptoticker.io/en/etf-outflows-japan-rate-hike-bitcoin-price-44800/"
+        },
+        {
+          "label": "crypto.news",
+          "url": "https://crypto.news/bitcoin-price-etf-outflows-1-15-billion/"
+        },
+        {
+          "label": "KuCoin (SoSoValue data)",
+          "url": "https://www.kucoin.com/news/flash/bitcoin-spot-etfs-record-89-35m-net-outflow-on-december-17-marking-6th-consecutive-day-of-outflows"
+        },
+        {
+          "label": "CoinMarketCap",
+          "url": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-17-2026"
+        }
+      ]
+    },
+    {
+      "title": "Bank of Japan raises its rate to 1.5%; Ueda gives no timing for the next move",
+      "mood": "volatile",
+      "summary": "Japan's central bank raised its key rate by a quarter point to 1.5% on Friday, the highest since 1995. At his press conference Governor Ueda said rates will keep rising but named no pace, and the yen gave back its early gains.",
+      "points": [
+        "The vote was 7-2; board members Asada and Sato wanted no change. The new rate takes effect on Mon 21 Dec (Babypips).",
+        "Ueda said the bank has no set pace for rate rises and will decide at each meeting, and named next spring's wage talks as a key input (Newsquawk; Babypips).",
+        "The yen rose as much as 0.4% to 160.92 per dollar on the decision, then the dollar climbed back above 161 during the press conference (Babypips).",
+        "US stock futures were lower early Friday after a strong Thursday (FXStreet)."
+      ],
+      "sources": [
+        {
+          "label": "Babypips",
+          "url": "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"
+        },
+        {
+          "label": "Newsquawk",
+          "url": "https://www.newsquawk.com/headlines/press-conference-boj-governor-ueda-says-japans-economy-has-recovered-moderately-although-some-weakness-has-been-seen-partly-due-to-the-middle-east-situation"
         },
         {
           "label": "FXStreet",
-          "url": "https://fxstreet.com/news/british-pound-weakens-against-japanese-yen-as-boj-raises-policy-rates-to-15-202612180352"
-        },
-        {
-          "label": "Forex Fundamentals (calendar)",
-          "url": "https://forexfundamentals.com/economic-calendar/boj/2026-12-18"
+          "url": "https://www.fxstreet.com/news/forex-today-japanese-yen-gathers-strength-after-boj-hike-us-dollar-extends-correction-202612180708"
         }
       ]
     },
     {
-      "title": "Crypto bounces with Thursday's chip rally, but big bitcoin funds kept selling",
-      "mood": "volatile",
-      "summary": "A rally in chip and AI stocks on Thursday pulled crypto up, with ether leading. Bitcoin climbed above $46,000 before slipping back. Underneath the bounce, US bitcoin funds have seen steady withdrawals, while traders keep record-sized leveraged bets open, which can make moves sharp in both directions.",
-      "points": [
-        "At CoinDesk's 2:04pm ET Thursday update, bitcoin was about $46,100 (up 6.3% in 24 hours) and ether about $1,483 (up 10.6%); Nvidia was up 11.5% (CoinDesk).",
-        "KuCoin's Friday market report said bitcoin bounced from about $42,600 to a high of $46,300, then fell back to about $45,400 (KuCoin).",
-        "US spot bitcoin funds had net outflows of $281.6 million on Wed 16 Dec, the fifth straight day of withdrawals and $1.06 billion in total since 10 Dec; Thursday's figure was not confirmed when we checked (Invezz, citing Farside).",
-        "Bitcoin futures open interest is at a record of about 800,000 BTC, roughly $36 billion, even though bitcoin is down about 45% this quarter (CoinDesk, citing CoinGlass)."
-      ],
-      "sources": [
-        {
-          "label": "CoinDesk (live updates)",
-          "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
-        },
-        {
-          "label": "KuCoin (daily report)",
-          "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
-        },
-        {
-          "label": "Invezz",
-          "url": "https://invezz.com/news/2026/12/17/bitcoin-price-today-rebounds-highest-since-tuesday-despite-etf-outflows/"
-        },
-        {
-          "label": "CoinDesk (futures)",
-          "url": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters"
-        }
-      ]
-    },
-    {
-      "title": "SEC staff say some DeFi lending is not a securities offering",
+      "title": "Ether outpaces bitcoin, and ether funds see their biggest inflow since early November",
       "mood": "bullish",
-      "summary": "On 16 Dec the SEC's Division of Corporation Finance said that lending crypto tokens that are not securities through permissionless smart-contract pools is not a securities offering, as long as no one can change what lenders earn. It is a statement from SEC staff, and it could make it easier for some DeFi lending to operate in the US without registering.",
+      "summary": "Ether led Thursday's bounce and has passed Tether's USDT again as the second-biggest crypto by market value. US spot ether funds took in money on the same day bitcoin funds lost it, a sign of money moving within crypto even while overall mood sits at extreme fear.",
       "points": [
-        "Pools where an administrator can change rates or collateral rules, or move funds, do not qualify (Cointelegraph).",
-        "Aave's founder called it a \"big win\" (Cointelegraph).",
-        "The Motley Fool linked the guidance to ether's jump on Thursday (Motley Fool)."
+        "Ether climbed 14% from Wednesday's low to $1,488 on Thursday morning (CoinMarketCap).",
+        "Ether was $1,431, up 2.5% in 24 hours, at 07:00 UTC Friday, with a market value of $175 billion against USDT's $171.5 billion (GazeWire, citing CoinGecko).",
+        "US spot ether funds had $49.2 million of net inflows on Thursday, the most since 4 Nov (GazeWire, citing Farside).",
+        "Santiment's measure of ether social-media mood hit its most positive level since July (GazeWire)."
       ],
       "sources": [
         {
-          "label": "Cointelegraph",
-          "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration"
+          "label": "CoinMarketCap",
+          "url": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-17-2026"
         },
         {
-          "label": "Motley Fool",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/crypto-market-today-dec-17-crypto-rebounds-as-sec-clarifies-defi-lending-rules/"
+          "label": "GazeWire",
+          "url": "https://gazewire.com/economy/fintech-and-crypto/ether-reclaims-second-spot-as-bitcoin-dips-below-45k"
+        },
+        {
+          "label": "The Crypto Basic",
+          "url": "https://thecryptobasic.com/2026/12/17/tcb-daily-edition-what-happened-in-crypto-on-december-17-2026"
         }
       ]
     }
   ],
   "briefs": [
     {
-      "title": "Block faces more than $964 million in penalties over money-laundering failures",
-      "summary": "The Justice Department gave Block, operator of Cash App, a three-year deferred-prosecution deal over Bank Secrecy Act failures on 17 Dec.",
-      "url": "https://coinlab.info/en/news/block-cash-app-doj-964m-dec-2026/"
+      "title": "EU bans dealings with KuCoin's global exchange",
+      "summary": "The EU's 22nd Russia sanctions package bans transactions with KuCoin Global; KuCoin told EU users to withdraw before 7 Jan 2027 and says it may challenge the ban in court.",
+      "url": "https://www.trendingtopics.eu/kucoin-eu-ban-sanctions-withdraw-funds/"
     },
     {
-      "title": "Miner CleanSpark sold 7,442 BTC",
-      "summary": "The sale raised about $372 million.",
-      "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
+      "title": "Record stock options expiry today",
+      "summary": "About $7.6 trillion of US index, stock and ETF options expire on Friday, per Citigroup data, which a research firm called a historic record.",
+      "url": "https://longbridge.com/en/news/309108732"
     },
     {
-      "title": "Bullish wins approval for its Equiniti deal",
-      "summary": "The crypto exchange got regulatory approval for its $4.2 billion purchase, expected to close on 6 Jan 2027.",
-      "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
+      "title": "Crypto theft hit a record $10 billion in 2026",
+      "summary": "Chainalysis counted more than 350 attacks; North Korea took nearly $8 billion.",
+      "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis"
     },
     {
-      "title": "Japan's big banks plan a yen stablecoin",
-      "summary": "The three largest banks aim to launch a bank-led yen stablecoin by the end of March 2027, pending approval from Japan's financial regulator.",
-      "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
+      "title": "Old Drift V1 vault drained of about $540,000",
+      "summary": "A bug in the refund logic of Solana exchange Drift's retired V1 let an attacker take about 540,096 USDC of unclaimed refunds owed to former users.",
+      "url": "https://www.cryptotimes.io/2026/12/18/drift-v1-exploit-attacker-drains-540k-usdc-from-dormant-solana-vault/"
     },
     {
-      "title": "Europe split on rates",
-      "summary": "The European Central Bank raised its deposit rate by a quarter point to 2.75%, while the Bank of England held at 4% in a 5-4 vote.",
-      "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
+      "title": "Thursday's bounce wiped out $505.7 million of bets",
+      "summary": "About 95,000 traders were liquidated in 24 hours, mostly people betting on falling prices ($374.3 million of shorts).",
+      "url": "https://thecryptobasic.com/2026/12/17/tcb-daily-edition-what-happened-in-crypto-on-december-17-2026"
     },
     {
-      "title": "Crypto miners jumped on Thursday",
-      "summary": "Cipher Digital rose 17% on a Texas power approval, Galaxy 14% and IREN 10%.",
-      "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
+      "title": "Kraken's parent plans token offerings",
+      "summary": "Payward aims to raise over $1 billion from its first three offerings, expected in January 2027; US investors cannot take part.",
+      "url": "https://thecryptobasic.com/2026/12/17/tcb-daily-edition-what-happened-in-crypto-on-december-17-2026"
     },
     {
-      "title": "A bitcoin valuation gauge turned negative",
-      "summary": "Glassnode's MVRV Z-Score fell below zero, a reading seen in past deep downturns; it does not say what happens next.",
-      "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
-    },
-    {
-      "title": "US jobless claims fell to 181,000",
-      "summary": "Weekly claims came in below the 195,000 expected.",
-      "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
+      "title": "Robinhood applies for a trust bank charter",
+      "summary": "The charter would cover crypto custody; public comments are due 7 Jan.",
+      "url": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-17-2026"
     }
   ],
   "calendar": [
     {
-      "et": "Fri 18 Dec · 1:30am",
-      "bkk": "Fri 18 · 13:30",
-      "event": "Bank of Japan Governor Ueda's press conference",
-      "impact": "volatile",
-      "key": true,
-      "note": "The bank raised its rate to 1.50% from 1.25% at about 03:00 UTC (Forex Fundamentals) in a 7-2 vote (piQ)."
+      "et": "Fri 18 Dec · 10:00am",
+      "bkk": "Fri 18 · 22:00",
+      "event": "University of Michigan consumer sentiment (final, December)",
+      "impact": "neutral",
+      "key": false,
+      "note": "Forecast 55.8, previous reading 55.7 (fxnx)."
     },
     {
-      "et": "Fri 18 Dec · US trading day",
-      "bkk": "Fri 18 night to Sat 19 morning",
-      "event": "Triple-witching expiration, the last of 2026",
+      "et": "Fri 18 Dec · 4:00pm",
+      "bkk": "Sat 19 · 04:00",
+      "event": "Triple-witching options expiry",
       "impact": "volatile",
       "key": true,
-      "note": "Friday 18 Dec brings the final triple-witching expiration of 2026 (Finviz)."
+      "note": "About $7.6 trillion of index, stock and ETF options expire, per Citigroup data (Longbridge)."
     },
     {
       "et": "Sun 20 – Fri 25 Dec",
@@ -167,7 +165,7 @@
       "event": "US consumer confidence (December)",
       "impact": "neutral",
       "key": false,
-      "note": "Prior 103.3 for November, up from 91.9 (Conference Board)."
+      "note": "Prior 103.3 for November (Conference Board)."
     },
     {
       "et": "Wed 23 Dec · 8:30am",
@@ -175,7 +173,15 @@
       "event": "US GDP Q3 (third estimate), November PCE inflation and durable goods orders",
       "impact": "volatile",
       "key": true,
-      "note": "The second estimate put Q3 growth at 4.3%. October PCE inflation was 3.8% a year headline and 3.3% core. New home sales for November are also out on 23 Dec (October: 701,000 a year, HUD)."
+      "note": "Core PCE forecast 0.3% for the month, prior 0.3%; core inflation was previously 3.3% a year, headline PCE previously 3.8%. Durable goods forecast 0.1%, prior 0.2% (Nowflation; BEA)."
+    },
+    {
+      "et": "Wed 23 Dec · 10:00am",
+      "bkk": "Wed 23 · 22:00",
+      "event": "US new home sales (November)",
+      "impact": "neutral",
+      "key": false,
+      "note": "Scheduled by the Census Bureau."
     },
     {
       "et": "Thu 24 Dec · 8:30am",
@@ -183,7 +189,7 @@
       "event": "US weekly jobless claims",
       "impact": "neutral",
       "key": false,
-      "note": "FinanceCalendar lists the usual Thursday release even though most federal offices close on 24 Dec. Latest reading 181,000 in FinanceCalendar's table."
+      "note": "The 17 Dec release showed 181,000 (FinanceCalendar)."
     },
     {
       "et": "Thu 24 Dec · 1:00pm",
@@ -194,12 +200,20 @@
       "note": "Stocks close at 1:00pm ET; US markets are shut on 25 Dec (NYSE)."
     },
     {
-      "et": "Fri 25 Dec",
-      "bkk": "Fri 25",
+      "et": "Fri 25 Dec · 3:00am",
+      "bkk": "Fri 25 · 15:00",
       "event": "Christmas Day bitcoin options expiry (Deribit)",
       "impact": "volatile",
       "key": true,
-      "note": "Roughly $10 billion of Deribit bitcoin options and about $12 billion across exchanges were set to expire, as of 13 Dec (Bitcoin.com News). Figures from before the latest price moves."
+      "note": "About $12.4 billion across exchanges, about $10 billion of it on Deribit, as of 13 Dec (Bitcoinist). Figures from before the latest price moves."
+    },
+    {
+      "et": "Wed 30 Dec · 2:00pm",
+      "bkk": "Thu 31 · 02:00",
+      "event": "Fed minutes of the 8-9 Dec meeting",
+      "impact": "neutral",
+      "key": false,
+      "note": "From the Federal Reserve's December calendar."
     },
     {
       "et": "Tue 26 – Wed 27 Jan 2027",
@@ -207,15 +221,15 @@
       "event": "Next Fed decision",
       "impact": "volatile",
       "key": false,
-      "note": "Meeting 26-27 Jan (Federal Reserve). Minutes of the 8-9 Dec meeting come out Wed 30 Dec at 2:00pm ET (Federal Reserve)."
+      "note": "Meeting 26-27 Jan (Federal Reserve)."
     }
   ],
   "breaking": [],
   "verification": {
-    "checkedAt": "2026-12-18T04:22:44Z",
-    "claimsChecked": 168,
-    "claimsRemoved": 21,
-    "rounds": 3,
+    "checkedAt": "2026-12-18T08:04:22Z",
+    "claimsChecked": 86,
+    "claimsRemoved": 8,
+    "rounds": 2,
     "method": "Independent source check: every claim re-opened at its cited URL"
   }
 }
