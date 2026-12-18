@@ -1316,6 +1316,47 @@
    "r": -1.0
   },
   {
+   "id": "BR-2026-12-20",
+   "token": "BR",
+   "name": "Bedrock",
+   "coingeckoId": "bedrock-token",
+   "unlockDate": "2026-12-20",
+   "checkDate": "2026-12-12",
+   "entryDate": "2026-12-13",
+   "coverDate": "2027-01-03",
+   "rules": [
+    "big"
+   ],
+   "setup": "B",
+   "history": [
+    {
+     "at": "2026-12-18T06:50:26+00:00",
+     "event": "check day: missed (not logged before its entry day, so not counted)"
+    }
+   ],
+   "decision": {
+    "confidence": 67,
+    "pctCirculating": 13.7,
+    "investorsShare": 0.385,
+    "firstInsiderUnlock": false,
+    "usdM": 14.27,
+    "amount": "40.63M BR (Founding Team 25M + Seed 15.63M per DropsTab; disputed, 4.92M to 70.8M across sources)",
+    "frozenAt": "2026-12-18T06:50:26+00:00"
+   },
+   "plan": {
+    "stop": 12,
+    "target": 35,
+    "cover": 14,
+    "zone": 1.0,
+    "rr": 2.92,
+    "riskPct": 12.66,
+    "pumpPct": 30.0,
+    "fromSignals": "2026-12-17T10:12:44Z"
+   },
+   "status": "missed",
+   "skipReason": "not logged before its entry day, so not counted"
+  },
+  {
    "id": "BLESS-2026-12-23",
    "token": "BLESS",
    "name": "Bless Network",
@@ -1398,6 +1439,10 @@
     {
      "at": "2026-12-17T07:26:30+00:00",
      "event": "check day: called"
+    },
+    {
+     "at": "2026-12-18T06:50:26+00:00",
+     "event": "entry: short at 0.175658 (coingecko)"
     }
    ],
    "decision": {
@@ -1419,7 +1464,23 @@
     "pumpPct": 30.0,
     "fromSignals": "2026-12-16T13:47:58Z"
    },
-   "status": "called"
+   "status": "open",
+   "ref": 0.175658,
+   "refSource": "coingecko",
+   "pump": 9.6,
+   "weekMove": 0.4,
+   "tags": [
+    "size10",
+    "weekFlatUp",
+    "repeat10to25"
+   ],
+   "levels": {
+    "zoneLow": 0.175658,
+    "zoneHigh": 0.177415,
+    "stop": 0.196737,
+    "target": 0.114178
+   },
+   "worstAgainst": 0.0
   },
   {
    "id": "H-2026-12-25",
@@ -1438,6 +1499,10 @@
     {
      "at": "2026-12-17T07:26:30+00:00",
      "event": "check day: called"
+    },
+    {
+     "at": "2026-12-18T06:50:26+00:00",
+     "event": "entry: short at 0.00433675 (coingecko)"
     }
    ],
    "decision": {
@@ -1459,7 +1524,23 @@
     "pumpPct": 30.0,
     "fromSignals": "2026-12-16T13:47:58Z"
    },
-   "status": "called"
+   "status": "open",
+   "ref": 0.00433675,
+   "refSource": "coingecko",
+   "pump": -64.0,
+   "weekMove": 2.9,
+   "tags": [
+    "size10",
+    "weekFlatUp",
+    "repeat10to25"
+   ],
+   "levels": {
+    "zoneLow": 0.00433675,
+    "zoneHigh": 0.00438012,
+    "stop": 0.00485716,
+    "target": 0.00281889
+   },
+   "worstAgainst": 0.0
   },
   {
    "id": "KNTQ-2026-12-27",
@@ -1526,6 +1607,22 @@
    "status": "watching"
   },
   {
+   "id": "PIEVERSE-2027-01-14",
+   "token": "PIEVERSE",
+   "name": "Pieverse",
+   "coingeckoId": "pieverse",
+   "unlockDate": "2027-01-14",
+   "checkDate": "2027-01-06",
+   "entryDate": "2027-01-07",
+   "coverDate": "2027-01-28",
+   "rules": [
+    "big"
+   ],
+   "setup": "B",
+   "history": [],
+   "status": "watching"
+  },
+  {
    "id": "ALLO-2027-05-11",
    "token": "ALLO",
    "name": "Allora",
@@ -1542,16 +1639,16 @@
    "status": "watching"
   }
  ],
- "updatedAt": "2026-12-17T18:31:42Z",
+ "updatedAt": "2026-12-18T06:50:26Z",
  "summary": {
   "closed": 6,
   "won": 2,
   "riskUsd": 100,
   "rTotal": 0.3,
   "totalUsd": 30,
-  "open": 1,
+  "open": 3,
   "skipped": 8,
-  "watching": 5,
+  "watching": 6,
   "byTag": {
    "strong": {
     "closed": 2,
