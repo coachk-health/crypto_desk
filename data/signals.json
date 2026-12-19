@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T08:12:27Z",
+ "generatedAt": "2026-12-19T07:56:33Z",
  "playbook": {
   "entry": -7,
   "exit": 7,
@@ -46,28 +46,28 @@
   "totalUsdWithoutBest3": 755
  },
  "summaryNoGuard": {
-  "n": 164,
-  "tokens": 95,
+  "n": 165,
+  "tokens": 96,
   "win": 67,
-  "median": 7.45,
-  "mean": 5.36,
-  "best": 65.73,
+  "median": 7.5,
+  "mean": 5.84,
+  "best": 83.88,
   "worst": -172.83,
-  "profitFactor": 1.9,
-  "totalUsd": 8796,
-  "totalUsdWithoutBest3": 6908
+  "profitFactor": 1.99,
+  "totalUsd": 9635,
+  "totalUsdWithoutBest3": 7511
  },
  "skippedStats": {
-  "n": 14,
-  "tokens": 13,
-  "win": 71,
-  "median": 10.27,
-  "mean": 13.18,
-  "best": 62.79,
+  "n": 15,
+  "tokens": 14,
+  "win": 73,
+  "median": 12.28,
+  "mean": 17.9,
+  "best": 83.88,
   "worst": -40.66,
-  "profitFactor": 3.14,
-  "totalUsd": 1846,
-  "totalUsdWithoutBest3": 190
+  "profitFactor": 4.11,
+  "totalUsd": 2684,
+  "totalUsdWithoutBest3": 620
  },
  "drawdownUsdNoGuard": -2292,
  "drawdownUsd": -2324,
@@ -2513,9 +2513,57 @@
    "date": "2026-11-16",
    "cum": 8796,
    "token": "ADI"
+  },
+  {
+   "date": "2026-12-10",
+   "cum": 9635,
+   "token": "EVAA"
   }
  ],
  "trades": [
+  {
+   "token": "EVAA",
+   "name": "EVAA Protocol",
+   "unlockDate": "2026-12-03",
+   "entryDate": "2026-11-26",
+   "exitDate": "2026-12-10",
+   "rules": [
+    "big"
+   ],
+   "grade": "High",
+   "usdM": 35.879,
+   "pctCirculating": 28.559,
+   "advDays": 0.666,
+   "investorsShare": null,
+   "setup": "B",
+   "firstInsiderUnlock": false,
+   "entryVsUnlockDay": -85.06,
+   "pnl": 83.88,
+   "worstAgainst": 569.34,
+   "held": 14,
+   "pnlStop": -179.0,
+   "stopped": true,
+   "exits": {
+    "0": -569.65,
+    "3": 84.54,
+    "7": 83.88,
+    "14": 81.87
+   },
+   "edgeVsRandom": 77.13,
+   "priceSource": "binance-futures",
+   "live": true,
+   "check": null,
+   "momentum": 92.53,
+   "skipped": true,
+   "plan": {
+    "pnl": -12.69,
+    "why": "stop",
+    "filled": 1.0,
+    "exitDay": -7,
+    "worstAgainst": 16.66,
+    "r": -1.0
+   }
+  },
   {
    "token": "ADI",
    "name": "ADI Chain",
@@ -2544,7 +2592,7 @@
     "7": 7.5,
     "14": 7.76
    },
-   "edgeVsRandom": 9.18,
+   "edgeVsRandom": 9.16,
    "priceSource": "coingecko",
    "live": true,
    "check": null,
@@ -2580,7 +2628,7 @@
     "7": 0.42,
     "14": -10.17
    },
-   "edgeVsRandom": 0.46,
+   "edgeVsRandom": 0.45,
    "priceSource": "binance-futures",
    "live": true,
    "check": null,
@@ -2623,7 +2671,7 @@
     "7": 10.22,
     "14": 19.09
    },
-   "edgeVsRandom": -0.0,
+   "edgeVsRandom": -0.02,
    "priceSource": "binance-futures",
    "live": false,
    "check": "unchecked",
@@ -2666,7 +2714,7 @@
     "7": -26.2,
     "14": 4.83
    },
-   "edgeVsRandom": -30.07,
+   "edgeVsRandom": -30.09,
    "priceSource": "binance-futures",
    "live": true,
    "check": null,
@@ -2709,7 +2757,7 @@
     "7": -3.61,
     "14": 27.95
    },
-   "edgeVsRandom": -5.37,
+   "edgeVsRandom": -5.38,
    "priceSource": "binance-futures",
    "live": false,
    "check": "partial",
@@ -2752,7 +2800,7 @@
     "7": 4.04,
     "14": 10.29
    },
-   "edgeVsRandom": -2.77,
+   "edgeVsRandom": -2.71,
    "priceSource": "binance-futures",
    "live": false,
    "check": "unchecked",
@@ -3399,7 +3447,7 @@
     "7": -2.21,
     "14": 3.76
    },
-   "edgeVsRandom": -8.94,
+   "edgeVsRandom": -9.07,
    "priceSource": "binance-futures",
    "live": false,
    "check": "partial",
@@ -3962,7 +4010,7 @@
     "7": 42.73,
     "14": 37.79
    },
-   "edgeVsRandom": 44.77,
+   "edgeVsRandom": 44.78,
    "priceSource": "binance-futures",
    "live": false,
    "check": "partial",
@@ -5101,7 +5149,7 @@
     "7": 65.73,
     "14": 66.34
    },
-   "edgeVsRandom": 60.13,
+   "edgeVsRandom": 60.02,
    "priceSource": "binance-futures",
    "live": false,
    "check": "partial",
@@ -7505,7 +7553,7 @@
     "7": -5.93,
     "14": -20.31
    },
-   "edgeVsRandom": -8.33,
+   "edgeVsRandom": -8.48,
    "priceSource": "binance-futures",
    "live": false,
    "check": "partial",
