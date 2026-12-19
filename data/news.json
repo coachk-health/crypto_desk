@@ -1,128 +1,125 @@
 {
   "date": "2026-12-19",
-  "updated": "2026-12-19T12:04:56Z",
-  "headline": "Bitcoin pushed back above $47,000 and ether jumped about 10% as traders betting on lower prices were forced out, while Gala Games still hasn't explained its bridge hack and Coinbase says a vendor breach, not a hack of Coinbase, exposed some users' ID data.",
+  "updated": "2026-12-19T16:05:54Z",
+  "headline": "Bitcoin held above $47,000 through Saturday after Friday night's short squeeze, while falling bitcoin and gold prices revive questions about Tether's reserve cushion and a Texas filing shows the Coinbase ID-vendor breach hit 17,382 Texans.",
   "market": {
-    "asOf": "Not live. Read 19 Dec: bitcoin from CoinGecko (copy from about 08:20 UTC), ether from CoinMarketCap (read by the desk at about 12:00 UTC; the page shows no time), solana from CoinMarketCap (copy from about 00:20 UTC, before Saturday morning's move). Use the live prices on this page for the current level.",
+    "asOf": "Not live. Read about 16:00 UTC Sat 19 Dec from CoinGecko coin pages (the pages show no time of their own). Solana's CoinGecko page gave two different 24h changes: 7.7% in its summary and 10.4% in its price table. Use the live prices on this page for the current level.",
     "btc": {
-      "price": 47354.96,
-      "chg24h": 5.8
+      "price": 47272.85,
+      "chg24h": 5.0
     },
     "eth": {
-      "price": 1564.68,
-      "chg24h": 8.64
+      "price": 1563.8,
+      "chg24h": 6.3
     },
     "sol": {
-      "price": 58.03,
-      "chg24h": 2.52
+      "price": 60.32,
+      "chg24h": 7.7
     },
-    "fearGreed": "Extreme fear: CoinMarketCap's Fear and Greed Index at 7 (updated 01:23 UTC Sat 19 Dec, up from 6); alternative.me's Crypto Fear and Greed Index at 10 (reading from Fri 18 Dec, up from 8)."
+    "fearGreed": "Extreme fear: CoinMarketCap's Fear and Greed Index at 7 (updated 01:23 UTC Sat 19 Dec, up from 6 the day before); CoinGecko's own Fear and Greed index at 15, in extreme fear for 35 days in a row."
   },
   "stories": [
     {
-      "title": "Bitcoin squeezes back above $47,000 and ether jumps about 10% as short bets are wiped out",
+      "title": "Bitcoin holds above $47,000 after the short squeeze, but weekly fund outflows and loss-selling linger",
       "mood": "volatile",
-      "summary": "Bitcoin broke through $46,000, a level where buyers had struggled several times, mostly because traders who had bet on lower prices were forced to buy back. US bitcoin funds also took in money on Friday for the first time in seven days. Sentiment is still at extreme fear, and a rally driven by forced buying can fade quickly.",
+      "summary": "Bitcoin kept most of Friday night's jump through Saturday, after traders betting on lower prices were forced to buy back. The bigger picture is weaker: US bitcoin funds still lost about $900 million over the week, and on-chain data shows coins being sold at a loss on average. Sentiment remains at extreme fear.",
       "points": [
-        "Bitcoin rose from $43,817 to $47,279 in about 12 hours after buyers had struggled at $46,000 several times; about $400 million of short bets were wiped out (Bitcoin.com News).",
-        "About $504 million of positions were liquidated over 24 hours, $349 million of them bets on lower prices, per CoinGlass data (CryptoTicker).",
-        "Ether traded at $1,574.87, up 10.2% over 24 hours, at 08:47 UTC; its Kraken high of $1,588.50 was the highest since 4 Dec (CryptoTicker).",
-        "Fri 18 Dec: US spot bitcoin funds took in a net $12.55 million, ending six days of withdrawals (SoSoValue, via CryptoTicker)."
+        "Bitcoin rose 7.4% in 24 hours to $47,322 on Saturday, after reaching $47,437.54 earlier that morning; it was still down 0.97% over seven days and about 46% this year (Bitcoin.com News).",
+        "About $171.6 million of bitcoin shorts and $141.8 million of ether shorts were liquidated, over $313 million combined; ether rose 8.5% to $1,565 (CoinDesk).",
+        "US spot bitcoin funds took in $12.6 million on Friday, ending six days of withdrawals, but lost $902.4 million over the 14-18 Dec week; BlackRock's IBIT led with $433.2 million of redemptions (crypto.news).",
+        "SOPR, a measure of whether coins moved on-chain are sold at a profit or a loss, averaged 0.9515 and has been below 1 for 18 days in a row (Bitcoin.com News).",
+        "Coins sent to exchanges averaged 60,574 BTC a day, up 68.5%; analysts there point to resistance near $48,000 (Bitcoin.com News)."
       ],
       "sources": [
         {
           "label": "Bitcoin.com News",
-          "url": "https://news.bitcoin.com/crypto-news/bitcoin-price-47k-record-fear-streak-ends-shorts-liquidated/"
+          "url": "https://news.bitcoin.com/market-updates/bitcoins-weekend-price-rally-above-47k-masks-mounting-christmas-selling-pressure/"
         },
         {
-          "label": "CryptoTicker (bitcoin)",
-          "url": "https://cryptoticker.io/en/bitcoin-price-tops-47000-as-etf-outflows-end-and-shorts-liquidated/"
+          "label": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
         },
         {
-          "label": "CryptoTicker (ether)",
-          "url": "https://cryptoticker.io/en/ethereum-rally-crypto-news-1574-dollars/"
+          "label": "crypto.news (ETF flows)",
+          "url": "https://crypto.news/crypto-etf-outflows-bitcoin-ethereum-december-18-2026/"
         }
       ]
     },
     {
-      "title": "Gala Games bridge hack: losses put at about $5.8 million, still no explanation from Gala",
+      "title": "Falling bitcoin and gold prices revive questions about Tether's reserve cushion",
       "mood": "bearish",
-      "summary": "An attacker created 3.5 billion GALA tokens through the Gala Games bridge on Friday evening and moved stolen ether into Tornado Cash, a service that hides where money goes. Security firm PeckShield puts total losses at about $5.8 million. By late Saturday morning Gala had still not said what went wrong or whether users will be repaid. It is Gala's second hack in four months.",
+      "summary": "Tether issues USDT, the dollar token most crypto trading runs on. CoinDesk estimates that the drop in bitcoin and gold since 30 September may have wiped out more than $6 billion of Tether's extra reserves if its holdings did not change. Tether says its extra reserves are still above $6 billion and it can add more money if needed. The next official check is its year-end report, usually published in late January.",
       "points": [
-        "3.5 billion GALA were minted in 11 transactions in one block at 18:59:59 UTC on 18 Dec; the bridge was paused at 19:06 UTC (Bitcoin.com News).",
-        "PeckShield puts the combined loss at about $5.8 million; 2,974 ETH, about $4.63 million, went to Tornado Cash (Bitcoin.com News).",
-        "GALA fell about 22% on Binance within the hour and GALA supply on Ethereum rose about 7.5% (Bitcoin.com News).",
-        "As of 11:30 UTC on 19 Dec, Gala had given no public explanation (Bitcoin.com News).",
-        "In August an attacker drained about 2 billion GALA, about $3 million, from GalaChain (CryptoSlate)."
+        "Tether's 30 September report showed $191.5 billion of assets against $183.5 billion of liabilities (CoinDesk).",
+        "It held $8.4 billion of bitcoin and $19.1 billion of gold, and riskier assets have grown to nearly $52 billion from $15 billion (CoinDesk).",
+        "Cash and similar assets are about 73% of reserves, down from 85% at the end of 2023 (CoinDesk).",
+        "Tether says excess reserves stand above $6 billion and a separate portfolio of nearly $20 billion could add capital (CoinDesk).",
+        "USDT's market value is below $172 billion, down from a $190 billion peak in May, after about $12 billion of redemptions since October (CoinDesk)."
       ],
       "sources": [
         {
-          "label": "Bitcoin.com News",
-          "url": "https://news.bitcoin.com/security/gala-games-bridge-exploit-3-5-billion-minted-tornado-cash/"
-        },
-        {
-          "label": "The Crypto Times",
-          "url": "https://www.cryptotimes.io/2026/12/19/gala-token-hit-by-second-gala-games-hack-in-four-months-after-3-5b-tokens-minted/"
-        },
-        {
-          "label": "CryptoSlate (August hack)",
-          "url": "https://cryptoslate.com/hacker-turned-55-days-of-failed-transactions-into-a-3-million-master-key-that-drained-galachain-wallets/"
+          "label": "CoinDesk",
+          "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny"
         }
       ]
     },
     {
-      "title": "Coinbase says it was not hacked after its ID-check vendor exposed some users' data",
-      "mood": "neutral",
-      "summary": "Coinbase says a security incident at Au10tix, the company it used to check customers' IDs, exposed data on a small group of its users. Coinbase says its own systems and customer funds are safe. If you use Coinbase, be extra wary of emails, texts or calls claiming to be from Coinbase: leaked ID data is often used for scams.",
+      "title": "Coinbase ID-vendor breach: a Texas filing shows 17,382 Texans affected",
+      "mood": "bearish",
+      "summary": "A breach at AU10TIX, the company Coinbase used to check customers' IDs, exposed some users' identity data. A filing with the Texas Attorney General gives the first hard number: 17,382 Texas residents. Coinbase has not given a worldwide total and says its own systems and customer funds were not affected. If you use Coinbase, be extra wary of messages that use your real details to look official.",
       "points": [
-        "Coinbase says no Social Security numbers, bank or payment details, or login credentials were accessed (U.Today).",
-        "Affected users have been notified; Coinbase has not said how many (U.Today).",
-        "Coinbase has ended its relationship with Au10tix and moved ID checks to another provider (U.Today).",
-        "The statement answered a post on X claiming Coinbase itself had been hacked (U.Today)."
+        "17,382 Texas residents were affected; the worldwide total has not been disclosed (ETHNews).",
+        "Affected customers can sign up for identity protection until 18 March 2027, with coverage of up to $1 million for qualifying identity-theft losses (ETHNews).",
+        "No Social Security numbers, bank or payment details, or login credentials were accessed, Coinbase says (TrendandTicker).",
+        "The breach was detected on 25 November and Coinbase disclosed it on 18 December; it has dropped AU10TIX (TrendandTicker)."
       ],
       "sources": [
         {
-          "label": "U.Today",
-          "url": "https://u.today/coinbase-dismisses-hack-rumors-as-vendor-breach-leaves-funds-unaffected"
+          "label": "ETHNews",
+          "url": "https://ethnews.com/coinbase-data-breach-affects-over-17000-customers-in-texas"
+        },
+        {
+          "label": "TrendandTicker",
+          "url": "https://trendandticker.com/news/technology/2026-12-19/coinbase-coin-drops-au10tix-identity-vendor-breach"
         }
       ]
     }
   ],
   "briefs": [
     {
-      "title": "KuCoin will challenge new EU sanctions",
-      "summary": "KuCoin says it strongly disagrees with being named in the EU's 22nd Russia sanctions package and plans to take it to the EU Court of Justice; it says only KuCoin Global is covered, not KuCoin EU, and affected EU users should withdraw assets before 7 Jan 2027.",
-      "url": "https://financemagnates.com/cryptocurrency/kucoin-rejects-russia-sanctions-allegations-plans-eu-legal-challenge"
+      "title": "Gala Games still silent on its bridge hack",
+      "summary": "As of Saturday Gala had not explained how an attacker minted 3.5 billion GALA; about $5.8 million in value was involved and 2,974 ETH, about $4.63 million, went to Tornado Cash. An attacker also took about 2 billion GALA in August; no link between the two has been established.",
+      "url": "https://www.gncrypto.news/news/gala-exploit-mints-3-5b-tokens-moves-4-6m-to-tornado-cash/"
     },
     {
-      "title": "Justin Sun vs World Liberty over USD1",
-      "summary": "Justin Sun says holding World Liberty's USD1 stablecoin is unsafe and World Liberty's Zach Witkoff called him a 'serial liar'; USD1 supply is down about 51% in two months to about $2 billion.",
-      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197"
+      "title": "TON lending app EVAA hacked for about $1.21 million",
+      "summary": "EVAA paused all operations after its main pool was drained of about 796,299 USDT and 494,071 TON; it says no admin key was compromised and will announce compensation later.",
+      "url": "https://panews.io/articles/01a28e9c-c4e1-7204-a2e7-7519403b6ddf"
     },
     {
-      "title": "Long-dormant bitcoin wallets move about $92 million",
-      "summary": "Four addresses moved 2,037.79 BTC, about $91.8 million; one had held 500 BTC since May 2011.",
-      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197"
+      "title": "Record $10 billion stolen in crypto this year",
+      "summary": "Chainalysis says thefts topped $10 billion in 2026, more than double 2025's $4.34 billion; North Korea-linked hackers took about $8 billion across 41 attacks.",
+      "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea"
     },
     {
-      "title": "CZ on the North Korean front behind the $6.3 billion Binance hack",
-      "summary": "Binance founder CZ says the hackers behind the fake 'CITA Lab' startup use real headhunting firms on every channel; Binance froze about $3 billion of the stolen stablecoins and will cover losses from its SAFU fund.",
-      "url": "https://www.cryptotimes.io/2026/12/19/binance-founder-cz-points-to-north-koreas-cita-lab-behind-6-3b-hack/"
+      "title": "IRS eases tax withholding on staking rewards for foreign investors",
+      "summary": "IRS Notice 2027-4 lets exchanges pay foreign investors' staking rewards without the standard 30% US withholding until a law on the source of staking rewards takes effect.",
+      "url": "https://news.bitcoin.com/regulation-and-legal/irs-eases-withholding-on-crypto-staking-rewards-for-foreign-investors/"
     },
     {
-      "title": "Bitcoin and Ethereum developers prepare for quantum computers",
-      "summary": "Bitcoin's revised 'Waystone' plan drops the controversial 'Tripwire'; Ethereum's Hegotá upgrade dropped 20 proposals to prioritize quantum-resistant signatures, with a test network targeted for 21 Dec.",
-      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197"
+      "title": "Aave weighs paying off bad debt from April's Kelp hack",
+      "summary": "A proposal would use up to $53 million (up to 39,639 ETH) of Aave's treasury to clear 52,964 WETH of bad debt; it has not been approved.",
+      "url": "https://en.cryptonomist.ch/2026/12/19/aave-treasury-debt-recovery/"
     },
     {
-      "title": "Solana treasury company Forward Industries reports a $548 million loss",
-      "summary": "Forward Industries, which holds about 8.48 million SOL, reported a preliminary annual loss of $548 million and refinanced $177.5 million of borrowing.",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-trades-above-47k-custody-062606052.html"
+      "title": "World Liberty to pay Justin Sun's legal costs as federal case ends",
+      "summary": "World Liberty agreed to pay Sun $36,523 in legal costs, against nearly $264,000 he sought; the federal case is being dismissed and Sun says he refiled in California state court.",
+      "url": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees"
     },
     {
-      "title": "Kalshi teams up with five Native American tribes",
-      "summary": "Kalshi launched a prediction-markets consortium with five tribes: Kalshi runs the exchange, clearing and custody, and the tribes own the consumer brand.",
-      "url": "https://theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187"
+      "title": "VanEck flags quantum risk to old bitcoin",
+      "summary": "About 6.6 million BTC, roughly a third of supply, sits in addresses whose public keys are already visible, which future quantum computers could target.",
+      "url": "https://www.crypto-news-flash.com/bitcoin-price-vaneck-weak-spot/"
     }
   ],
   "calendar": [
@@ -135,12 +132,20 @@
       "note": "ZRO, KAITO, BR and LISTA on Sun 20; AKE on Mon 21; ID and SENT on Tue 22; SOON, BLESS, MET and ANIME on Wed 23; MON, SOSO, NEWT and NIL on Thu 24; XPL, H, COAI and IRYS on Fri 25; SAHARA on Sat 26. See the unlock table on this page for sizes, dates and confidence. (Dates from this desk's unlock data.)"
     },
     {
+      "et": "Sun 20 Dec · 8:15pm",
+      "bkk": "Mon 21 · 08:15",
+      "event": "China loan prime rates",
+      "impact": "neutral",
+      "key": false,
+      "note": "Expected to stay unchanged at 3.00% and 3.50% (Global-View)."
+    },
+    {
       "et": "Tue 22 Dec · 10:00am",
       "bkk": "Tue 22 · 22:00",
       "event": "US consumer confidence (December)",
       "impact": "neutral",
       "key": false,
-      "note": "The Conference Board says its next release is Tue 22 Dec at 10am ET; FinanceCalendar lists Tue 29 Dec. November was 103.3. We found no sourced forecast."
+      "note": "The Conference Board says its next release is Tue 22 Dec at 10am ET (FinanceCalendar lists Tue 29 Dec). Forecast 102.0 (Global-View), BofA 93.0; November was 103.3."
     },
     {
       "et": "Wed 23 Dec · 8:30am",
@@ -148,7 +153,15 @@
       "event": "US November PCE inflation, Q3 GDP (third estimate) and November durable goods",
       "impact": "volatile",
       "key": true,
-      "note": "October PCE inflation was 3.8% a year, core 3.3% (BEA); FXStreet expects core +0.2% on the month and 3.3% a year. GDP second estimate was 4.3% (BEA). Durable goods forecast -0.5% after +0.2% (ActionForex)."
+      "note": "PCE inflation forecast 3.7% a year (October 3.8%), core +0.2% on the month and 3.3% a year (Global-View, FXStreet). GDP expected to stay at 4.3% (Trading Economics). Durable goods forecast -0.5% (Trading Economics)."
+    },
+    {
+      "et": "Wed 23 Dec · 8:30am",
+      "bkk": "Wed 23 · 20:30",
+      "event": "US weekly jobless claims (date unconfirmed)",
+      "impact": "neutral",
+      "key": false,
+      "note": "Federal offices close Thu 24 Dec; FinanceCalendar lists claims on Wed 23 Dec, Trading Economics still lists Thu 24 Dec. Consensus 190,000 (Trading Economics); last week 181,000 (Labor Department)."
     },
     {
       "et": "Wed 23 Dec · 10:00am",
@@ -156,23 +169,7 @@
       "event": "US new home sales (November)",
       "impact": "neutral",
       "key": false,
-      "note": "October was 701,000. Forecasts differ: 655,000 (ActionForex) and 668,000 (Wells Fargo)."
-    },
-    {
-      "et": "Wed 23 Dec",
-      "bkk": "Wed 23",
-      "event": "Bank of Thailand interest rate decision",
-      "impact": "neutral",
-      "key": false,
-      "note": "Rate is 1.00%; a hold is expected (Trading Economics). Time not published."
-    },
-    {
-      "et": "Thu 24 Dec · 8:30am",
-      "bkk": "Thu 24 · 20:30",
-      "event": "US weekly jobless claims",
-      "impact": "neutral",
-      "key": false,
-      "note": "Forecast 190,000 (ActionForex); last week 181,000 (StockAnalysis)."
+      "note": "October was 701,000; forecast 649,000 (Global-View)."
     },
     {
       "et": "Thu 24 Dec · 1:00pm",
@@ -180,7 +177,7 @@
       "event": "US stock market closes early for Christmas Eve",
       "impact": "neutral",
       "key": false,
-      "note": "NYSE closes at 1:00pm ET and is shut all day Fri 25 Dec (NYSE holiday calendar)."
+      "note": "NYSE closes at 1:00pm ET and is shut all day Fri 25 Dec; federal offices are closed Thu 24 Dec by executive order."
     },
     {
       "et": "Fri 25 Dec · 3:00am",
@@ -188,7 +185,7 @@
       "event": "Christmas Day bitcoin and ether options expiry (settles 08:00 UTC)",
       "impact": "volatile",
       "key": true,
-      "note": "About $11.78 billion of bitcoin options and $2.05 billion of ether options as of 18 Dec (ETHNews, citing Basis and Coinglass). Snapshots on 12 Dec put the bitcoin options at $9.8-10.06 billion (BitcoinWorld)."
+      "note": "Open interest of about $12.57 billion in bitcoin options and $2.29 billion in ether options across Deribit, OKX, Bybit and Binance as of 09:53 UTC 19 Dec (Basis). 'Max pain' (the price where most options expire worthless) is $60,000 for bitcoin and $1,700 for ether."
     },
     {
       "et": "Wed 30 Dec · 2:00pm",
@@ -209,9 +206,9 @@
   ],
   "breaking": [],
   "verification": {
-    "checkedAt": "2026-12-19T12:04:56Z",
-    "claimsChecked": 110,
-    "claimsRemoved": 9,
+    "checkedAt": "2026-12-19T16:05:54Z",
+    "claimsChecked": 117,
+    "claimsRemoved": 7,
     "rounds": 2,
     "method": "Independent source check: every claim re-opened at its cited URL"
   }
