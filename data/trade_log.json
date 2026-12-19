@@ -1480,7 +1480,8 @@
     "stop": 0.196737,
     "target": 0.114178
    },
-   "worstAgainst": 0.0
+   "worstAgainst": 0.0,
+   "note": "no price data yet"
   },
   {
    "id": "H-2026-12-25",
@@ -1540,7 +1541,8 @@
     "stop": 0.00485716,
     "target": 0.00281889
    },
-   "worstAgainst": 0.0
+   "worstAgainst": 0.0,
+   "note": "no price data yet"
   },
   {
    "id": "KNTQ-2026-12-27",
@@ -1555,8 +1557,33 @@
     "first"
    ],
    "setup": "B",
-   "history": [],
-   "status": "watching"
+   "history": [
+    {
+     "at": "2026-12-19T06:33:41+00:00",
+     "event": "check day: skipped (unlock data not confirmed (confidence 27))"
+    }
+   ],
+   "decision": {
+    "confidence": 27,
+    "pctCirculating": null,
+    "investorsShare": null,
+    "firstInsiderUnlock": true,
+    "usdM": null,
+    "amount": "Not published. First monthly tranche for core contributors (23.5%) and investors (7.5%) after the 1-year cliff",
+    "frozenAt": "2026-12-19T06:33:41+00:00"
+   },
+   "plan": {
+    "stop": 12,
+    "target": 35,
+    "cover": 14,
+    "zone": 1.0,
+    "rr": 2.92,
+    "riskPct": 12.66,
+    "pumpPct": 30.0,
+    "fromSignals": "2026-12-18T08:12:27Z"
+   },
+   "status": "skipped",
+   "skipReason": "unlock data not confirmed (confidence 27)"
   },
   {
    "id": "LIT-2026-12-30",
@@ -1623,6 +1650,22 @@
    "status": "watching"
   },
   {
+   "id": "ONDO-2027-01-18",
+   "token": "ONDO",
+   "name": "Ondo",
+   "coingeckoId": "ondo-finance",
+   "unlockDate": "2027-01-18",
+   "checkDate": "2027-01-10",
+   "entryDate": "2027-01-11",
+   "coverDate": "2027-02-01",
+   "rules": [
+    "big"
+   ],
+   "setup": "B",
+   "history": [],
+   "status": "watching"
+  },
+  {
    "id": "ALLO-2027-05-11",
    "token": "ALLO",
    "name": "Allora",
@@ -1639,7 +1682,7 @@
    "status": "watching"
   }
  ],
- "updatedAt": "2026-12-18T18:13:26Z",
+ "updatedAt": "2026-12-19T06:33:41Z",
  "summary": {
   "closed": 6,
   "won": 2,
@@ -1647,7 +1690,7 @@
   "rTotal": 0.3,
   "totalUsd": 30,
   "open": 3,
-  "skipped": 8,
+  "skipped": 9,
   "watching": 6,
   "byTag": {
    "strong": {
