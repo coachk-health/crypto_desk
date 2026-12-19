@@ -1,11 +1,11 @@
 {
- "made": "2026-12-18 18:15 UTC",
+ "made": "2026-12-19 02:36 UTC",
  "day": "2026-12-19",
  "rules": "v5, frozen 25 Nov 2026: only unlocks we can short. Short 25%+ unlocks, or first insider unlocks with open interest down 10%+; skip anything up 30%+ going in. Short the day -7 open, stop 12%, target 35%, out day +14. Short on Binance; if Binance has no perp, on OKX, Bitget, Gate, Hyperliquid or KuCoin (never MEXC), only where the price confirms it's the same token.",
  "shortable": {
-  "checkedAt": "2026-12-18 18:15 UTC",
+  "checkedAt": "2026-12-19 02:36 UTC",
   "counts": {
-   "yes": 61,
+   "yes": 59,
    "no": 8,
    "unknown": 0
   },
@@ -29,9 +29,9 @@
     "token": "ADI",
     "date": "2026-12-09",
     "notes": [
-     "Bitget: different asset: price 360.2 vs ~6.93 (CoinGecko's price)",
-     "Gate: different asset: price 362 vs ~6.93 (CoinGecko's price)",
-     "Bybit: different asset: price 365 vs ~6.93 (CoinGecko's price)"
+     "Bitget: different asset: price 366.1 vs ~6.93 (CoinGecko's price)",
+     "Gate: different asset: price 365.7 vs ~6.93 (CoinGecko's price)",
+     "Bybit: different asset: price 366.6 vs ~6.93 (CoinGecko's price)"
     ]
    },
    {
@@ -68,7 +68,7 @@
    "coverDate": "2027-01-13",
    "sizePct": 5.6,
    "firstInsider": true,
-   "pumpPct": -19.3,
+   "pumpPct": -15.6,
    "oiChangePct": null,
    "call": "WATCH",
    "why": "open interest not available yet",
@@ -330,8 +330,8 @@
    "pumpPct": null,
    "oiChangePct": null,
    "call": "SKIP",
-   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-18 18:16 UTC; MEXC is never used)",
-   "action": "Skip: can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-18 18:16 UTC; MEXC is never used).",
+   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-19 02:36 UTC; MEXC is never used)",
+   "action": "Skip: can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-19 02:36 UTC; MEXC is never used).",
    "entry": null,
    "stop": null,
    "target": null,
