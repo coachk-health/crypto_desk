@@ -46,9 +46,10 @@ BEAT (audiera): 1 events
 BERA (berachain-bera): 2 events
   prices: binance-futures BERAUSDT (CoinGecko differed by a median 0.1%, at most 6.0%)
 BGB (bitget-token): 1 events
-  rate limited, waiting 30s
-  rate limited, waiting 60s
   prices: coingecko  (CoinGecko differed by a median None%, at most None%)
+BLESS (bless): 12 events
+  CoinGecko failed for bless: HTTP Error 404: Not Found; trying DefiLlama prices
+  price data unavailable (no price data for bless); kept 0 earlier measurements
 BMT (bubblemaps): 12 events
   prices: binance-futures BMTUSDT (CoinGecko differed by a median 0.1%, at most 2.9%)
 BR (bedrock-token): 1 events
@@ -99,6 +100,8 @@ ERA (caldera): 13 events
   prices: binance-futures ERAUSDT (CoinGecko differed by a median 0.3%, at most 171.8%)
 ES (eclipse-3): 1 events
   prices: coingecko  (CoinGecko differed by a median None%, at most None%)
+ESP (espresso): 1 events
+  prices: binance-futures ESPUSDT (CoinGecko differed by a median 0.1%, at most 4.0%)
 ESPORTS (yooldo-games): 1 events
   prices: binance-futures ESPORTSUSDT (CoinGecko differed by a median 0.4%, at most 53.7%)
 EVAA (evaa-protocol): 1 events
@@ -129,6 +132,8 @@ H (humanity): 5 events
   prices: binance-futures HUSDT (CoinGecko differed by a median 0.3%, at most 96.8%)
 HAEDAL (haedal): 12 events
   prices: binance-futures HAEDALUSDT (CoinGecko differed by a median 0.1%, at most 100.9%)
+HANA (hana-network): 12 events
+  prices: binance-futures HANAUSDT (CoinGecko differed by a median 0.3%, at most 5.2%)
 HEMI (hemi): 12 events
   prices: binance-futures HEMIUSDT (CoinGecko differed by a median 0.1%, at most 6.0%)
 HOLO (holoworld): 6 events
@@ -177,10 +182,14 @@ LAVA (lava-network): 1 events
   prices: coingecko  (CoinGecko differed by a median None%, at most None%)
 LAYER (solayer): 3 events
   prices: binance-futures LAYERUSDT (CoinGecko differed by a median 0.1%, at most 272.9%)
+LIGHT (bitlight): 9 events
+  prices: binance-futures LIGHTUSDT (CoinGecko differed by a median 0.2%, at most 7.5%)
 LINEA (linea): 2 events
   prices: binance-futures LINEAUSDT (CoinGecko differed by a median 0.1%, at most 5.8%)
 M (memecore): 2 events
   prices: binance-futures MUSDT (CoinGecko differed by a median 0.2%, at most 3.9%)
+MAGMA (magma-finance): 1 events
+  prices: binance-futures MAGMAUSDT (CoinGecko differed by a median 0.2%, at most 14.1%)
 MANTA (manta-network): 10 events
   prices: binance-futures MANTAUSDT (CoinGecko differed by a median 0.1%, at most 9.0%)
 MAV (maverick-protocol): 12 events
@@ -223,7 +232,7 @@ OPEN (openledger-2): 11 events
 OPN (opinion): 1 events
   prices: binance-futures OPNUSDT (CoinGecko differed by a median 0.1%, at most 9.8%)
 PARTI (particle-network): 1 events
-  prices: binance-futures PARTIUSDT (CoinGecko differed by a median 0.1%, at most 16.9%)
+  prices: binance-futures PARTIUSDT (CoinGecko differed by a median 0.2%, at most 16.9%)
 PEAQ (peaq-2): 1 events
   prices: coingecko  (CoinGecko differed by a median None%, at most None%)
 PENGU (pudgy-penguins): 11 events
@@ -246,8 +255,6 @@ PUMP (pump-fun): 2 events
 PYTH (pyth-network): 1 events
   prices: binance-futures PYTHUSDT (CoinGecko differed by a median 0.1%, at most 4.4%)
 Q (quack-ai): 2 events
-  rate limited, waiting 30s
-  rate limited, waiting 60s
   prices: binance-futures QUSDT (CoinGecko differed by a median 0.3%, at most 2.8%)
 RAIN (rain): 2 events
   prices: coingecko  (CoinGecko differed by a median None%, at most None%)
@@ -272,7 +279,7 @@ SCR (scroll): 1 events
 SEI (sei-network): 2 events
   prices: binance-futures SEIUSDT (CoinGecko differed by a median 0.1%, at most 2.7%)
 SIGN (sign-global): 2 events
-  prices: binance-futures SIGNUSDT (CoinGecko differed by a median 0.2%, at most 10.6%)
+  prices: binance-futures SIGNUSDT (CoinGecko differed by a median 0.1%, at most 10.6%)
 SKATE (skate): 11 events
   prices: coingecko  (CoinGecko differed by a median None%, at most None%)
 SOLV (solv-protocol): 1 events
@@ -296,8 +303,6 @@ STO (stakestone): 8 events
 STRK (starknet): 12 events
   prices: binance-futures STRKUSDT (CoinGecko differed by a median 0.1%, at most 4.3%)
 SUI (sui): 13 events
-  rate limited, waiting 30s
-  rate limited, waiting 60s
   prices: binance-futures SUIUSDT (CoinGecko differed by a median 0.1%, at most 5.3%)
 SXT (space-and-time): 1 events
   prices: binance-futures SXTUSDT (CoinGecko differed by a median 0.1%, at most 3.5%)
@@ -313,6 +318,8 @@ TRUMP (official-trump): 1 events
   prices: binance-futures TRUMPUSDT (CoinGecko differed by a median 0.1%, at most 5.4%)
 TURTLE (turtle-4): 2 events
   prices: binance-futures TURTLEUSDT (CoinGecko differed by a median 0.1%, at most 3.4%)
+UB (unibase): 1 events
+  prices: binance-futures UBUSDT (CoinGecko differed by a median 0.2%, at most 2.6%)
 UDS (undeads-games): 1 events
   prices: coingecko  (CoinGecko differed by a median None%, at most None%)
 US (talus): 1 events
@@ -359,10 +366,4 @@ ZORA (zora): 12 events
   prices: binance-futures ZORAUSDT (CoinGecko differed by a median 0.1%, at most 3.6%)
 ZRO (layerzero): 11 events
   prices: binance-futures ZROUSDT (CoinGecko differed by a median 0.1%, at most 3.4%)
-UB (unibase): 1 events
-  prices: binance-futures UBUSDT (CoinGecko differed by a median 0.2%, at most 2.6%)
-ESP (espresso): 1 events
-  prices: binance-futures ESPUSDT (CoinGecko differed by a median 0.1%, at most 4.0%)
-MAGMA (magma-finance): 1 events
-  prices: binance-futures MAGMAUSDT (CoinGecko differed by a median 0.2%, at most 14.1%)
-measured 1004 events (897 kept from earlier runs), skipped 75
+measured 1025 events (899 kept from earlier runs), skipped 78
