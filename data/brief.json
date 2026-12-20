@@ -1,9 +1,9 @@
 {
- "made": "2026-12-20 06:44 UTC",
- "day": "2026-12-20",
+ "made": "2026-12-20 17:53 UTC",
+ "day": "2026-12-21",
  "rules": "v5, frozen 25 Nov 2026: only unlocks we can short. Short 25%+ unlocks, or first insider unlocks with open interest down 10%+; skip anything up 30%+ going in. Short the day -7 open, stop 12%, target 35%, out day +14. Short on Binance; if Binance has no perp, on OKX, Bitget, Gate, Hyperliquid or KuCoin (never MEXC), only where the price confirms it's the same token.",
  "shortable": {
-  "checkedAt": "2026-12-20 06:44 UTC",
+  "checkedAt": "2026-12-20 17:53 UTC",
   "counts": {
    "yes": 62,
    "no": 8,
@@ -31,7 +31,7 @@
     "notes": [
      "Bitget: different asset: price 366.5 vs ~7.27 (the unlock data)",
      "Gate: different asset: price 368.4 vs ~7.27 (the unlock data)",
-     "Bybit: different asset: price 365.3 vs ~7.27 (the unlock data)"
+     "Bybit: different asset: price 366.5 vs ~7.27 (the unlock data)"
     ]
    },
    {
@@ -90,7 +90,7 @@
    ],
    "alsoListed": [],
    "venueNotes": [],
-   "daysToEntry": 3
+   "daysToEntry": 2
   },
   {
    "id": "MON|2026-11-24",
@@ -315,6 +315,41 @@
    "alsoListed": [],
    "venueNotes": [],
    "resultR": 2.75
+  },
+  {
+   "id": "ONDO|2027-01-18",
+   "section": "skipped",
+   "token": "ONDO",
+   "name": "Ondo",
+   "setup": "Big unlock",
+   "unlockDate": "2027-01-18",
+   "entryDate": "2027-01-11",
+   "coverDate": "2027-02-01",
+   "sizePct": 35.1,
+   "firstInsider": false,
+   "pumpPct": null,
+   "oiChangePct": null,
+   "call": "SKIP",
+   "why": "only Bybit has a perp, and the server can't get Bybit's candles to run the rules (Bybit refuses GitHub's servers), so no call; check it by hand if you want it",
+   "action": "Skip: only Bybit has a perp, and the server can't get Bybit's candles to run the rules (Bybit refuses GitHub's servers), so no call; check it by hand if you want it.",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "chart": "https://www.tradingview.com/chart/?symbol=BINANCE:ONDOUSDT.P",
+   "chartLabel": "Chart on TradingView",
+   "lateCall": false,
+   "venue": null,
+   "where": [
+    "OKX",
+    "Bitget",
+    "Gate",
+    "Hyperliquid",
+    "KuCoin",
+    "Bybit"
+   ],
+   "alsoListed": [],
+   "venueNotes": [],
+   "daysToEntry": 21
   }
  ],
  "record": [
