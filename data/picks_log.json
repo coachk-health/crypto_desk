@@ -597,6 +597,41 @@
      "day": 2
     }
    }
+  },
+  {
+   "token": "KNTQ",
+   "name": "Kinetiq",
+   "unlockDate": "2026-12-27",
+   "entryDate": "2026-12-20",
+   "coverDate": "2027-01-10",
+   "pctCirculating": null,
+   "firstInsider": true,
+   "setup": "First insider unlock",
+   "recipients": "Core contributors (23.5% of supply) and investors (7.5%), first monthly tranche after the one-year cliff.",
+   "confidence": "confirmed",
+   "source": "https://tokenomist.ai/kinetiq/unlock-events",
+   "where": [],
+   "alsoListed": [],
+   "venueNotes": [],
+   "venueCheck": {
+    "at": "2026-12-20 06:44 UTC",
+    "reached": [
+     "Binance (data files)",
+     "OKX",
+     "Bitget",
+     "Gate",
+     "Hyperliquid",
+     "KuCoin",
+     "Bybit (via CoinGecko)"
+    ],
+    "unreachable": []
+   },
+   "call": "SKIP",
+   "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-20 06:44 UTC; MEXC is never used)",
+   "rules": "v5",
+   "calledAt": "2026-12-20T06:44:39Z",
+   "lateCall": false,
+   "practice": null
   }
  ]
 }
