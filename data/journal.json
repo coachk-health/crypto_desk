@@ -3,6 +3,18 @@
   "entries": [
     {
       "date": "2026-12-20",
+      "title": "Weekly past-unlock research: 12 tokens checked, 3 added (BLESS, HANA, LIGHT)",
+      "did": "Researched the first 12 pending tokens in the past-unlock queue (VELVET, ARIA, XPIN, UB, TRADOOR, BLESS, FLUID, HANA, ORDER, LIGHT, XAN, EVAA) for dated unlocks between 2025-12-20 and 2026-12-05, with 2 researchers and 1 independent checker for the first insider unlocks. Merged with scripts/merge_past_research.py and pushed; the track-record workflow prices and grades them.",
+      "found": "Added BLESS (12 unlocks), HANA (12) and LIGHT (9): 33 unlocks, 2 first insider unlocks (HANA 2026-01-26 and LIGHT 2026-03-27, both the start of a stream, not a lump). BLESS 2026-09-23 is the first team/seed block (about 511M) but not the first insider unlock: a small Strategic release began 2026-07-23. XPIN, TRADOOR, FLUID, ORDER and XAN had no dated unlock (XAN's 2026-09-29 is the start of a daily stream with no block; FLUID's only item was a DAO-treasury outflow, not an unlock). VELVET, ARIA, UB and EVAA were already in the track record from the daily harvest, so the merge script skipped them and they are still marked pending in the queue. All amounts for the added tokens come from tracker schedules (tokenomics.com, DropsTab, CoinLaunch), not project documents; HANA and BLESS are marked partial.",
+      "decided": "Left FLUID's 2026-08-07 treasury outflow out. Held EVAA back: its one datable unlock has conflicting dates (Tokenomist 3 Dec vs CoinMarketCap late-month). No rule changes. Open point for Coach K: the queue keeps offering tokens that are already in the track record.",
+      "files": [
+        "data/past_unlocks.json",
+        "data/past_queue.json",
+        "data/journal.json"
+      ]
+    },
+    {
+      "date": "2026-12-20",
       "title": "Desk update 06:52: bitcoin holds near $47,000; Friday DeFi hacks (Gala, Panoptic, EVAA); FBI fake-job warning",
       "did": "Four-hourly news refresh: market, stories, briefs and calendar re-researched and independently re-checked in 2 rounds (100 claims, 7 removed, 2 corrected). Unlock loop not due (last checked 04:18 UTC 19 Dec).",
       "found": "US spot bitcoin funds lost about $902M over the week despite Friday's $12.55M inflow; US ether funds took in $47.7M, ending 11 weeks of outflows; Panoptic (~351K USDC) and EVAA (~$1.21M) were exploited Friday alongside Gala; Gala's take is $4.5M (The Block) or $5.8M (PeckShield); KuCoin will challenge EU sanctions and urges withdrawals before 7 Jan; Block (Cash App) $964.4M DOJ settlement; consumer confidence confirmed for Tue 22 Dec by the Conference Board; China LPR at 8:15pm ET per Global-View.",
