@@ -1,9 +1,9 @@
 {
  "date": "2026-12-20",
- "updated": "2026-12-20T12:02:22Z",
- "headline": "Bitcoin is a little lower around $46,000 on Sunday with sentiment still at extreme fear, exchanges keep cutting off wallets linked to EU-sanctioned KuCoin, and a run of DeFi hacks has new updates from Gala, EVAA and Metis.",
+ "updated": "2026-12-20T16:05:31Z",
+ "headline": "Bitcoin has given back Saturday's jump and sits around $46,000 with sentiment at extreme fear, the US Senate confirmed new SEC and CFTC commissioners on Sunday, and exchanges keep cutting off wallets linked to EU-sanctioned KuCoin.",
  "market": {
-  "asOf": "Not live. Read from CoinMarketCap's homepage table as of about 10:20 UTC Sun 20 Dec (17:20 Bangkok). crypto.news, at 11:03 UTC, had bitcoin at about $46,236 and down 1.6% over 24 hours, so the two sources disagree on the 24h direction. Use the live prices on this page for the current level.",
+  "asOf": "Not live. Prices read from CoinMarketCap's homepage table as of about 10:20 UTC Sun 20 Dec (17:20 Bangkok). Newer reports disagree on the 24h direction: crypto.news, at 11:03 UTC, had bitcoin at about $46,236 and down 1.6% over 24 hours. Use the live prices on this page for the current level.",
   "btc": {
    "price": 46289.71,
    "chg24h": 1.46
@@ -16,32 +16,27 @@
    "price": 59.64,
    "chg24h": 0.74
   },
-  "fearGreed": "Extreme fear on every index: CoinMarketCap's own Fear & Greed index at 8 (Sun 20 Dec). CoinGecko's index read 17 and says it has been in extreme fear for 37 days in a row; Alternative.me's index was 13 (reported by Cryptonomist on Sun 20 Dec)."
+  "fearGreed": "Extreme fear: CoinMarketCap's own Fear & Greed index at 8 (Sun 20 Dec). CoinGecko's index read 17 and says it has been in extreme fear for 37 days in a row."
  },
  "stories": [
   {
-   "title": "Bitcoin slips back toward $46,000; an OpenAI math paper sparks security worries that don't apply to Bitcoin",
+   "title": "Bitcoin gives back Saturday's jump and sits around $46,000",
    "mood": "volatile",
-   "summary": "Bitcoin has given back part of the weekend jump. Some traders pointed to a long math paper OpenAI posted on 19 Dec about elliptic curves, the kind of maths Bitcoin's signatures also use. Crypto Briefing says the paper says nothing about cryptography and does not touch the problem that keeps Bitcoin keys safe, and crypto.news notes a BitGo report could not establish that security fears caused the selling. US bitcoin funds still lost money over the week.",
+   "summary": "Bitcoin jumped more than 6% on Saturday, and CoinDesk says short sellers closing out (buying back) played a bigger role in bitcoin's recovery than in ether's. By Sunday it had slipped back. Big swings in both directions in a few days show how borrowed money (leverage) makes crypto prices jumpy.",
    "points": [
-    "At 11:03 UTC on Sunday crypto.news had bitcoin at about $46,236, down 1.6% in 24 hours, and the total crypto market at $1.72 trillion (crypto.news).",
-    "Bitcoin was above $50,000 on 9 Dec and touched about $42,478 on Wednesday before bouncing (crypto.news).",
-    "The OpenAI paper runs 896 pages; no independent mathematician has confirmed the proof yet, and Bitcoin's curve relies on a problem the paper does not address (Crypto Briefing).",
-    "US spot bitcoin funds lost about $902.4 million in the week of 14-18 Dec, led by BlackRock's IBIT at $433.2 million; US ether funds took in about $47.7 million (Crypto Times, citing SoSoValue).",
-    "About $201 million of leveraged bets were wiped out on 19 Dec, mostly bets on lower prices ($157 million) (liqwall)."
+    "On Saturday bitcoin rose more than 6% to above $47,000 and ether rose 8.5%; more than $313 million of bets on lower bitcoin and ether prices were wiped out (CoinDesk).",
+    "At 11:03 UTC on Sunday crypto.news had bitcoin at about $46,236, down 1.6% in 24 hours (crypto.news).",
+    "About $201 million of leveraged bets were wiped out on Saturday 19 Dec, mostly bets on lower prices ($157 million) (liqwall).",
+    "An OpenAI maths paper on elliptic curves is still being cited by worried traders; crypto.news says it does not show a way to recover Bitcoin private keys."
    ],
    "sources": [
     {
+     "label": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
+    },
+    {
      "label": "crypto.news",
      "url": "https://crypto.news/bitcoin-price-drops-ai-security-fears-crypto-market/"
-    },
-    {
-     "label": "Crypto Briefing",
-     "url": "https://cryptobriefing.com/openai-proof-birch-swinnerton-dyer/"
-    },
-    {
-     "label": "Crypto Times",
-     "url": "https://www.cryptotimes.io/2026/12/20/bitcoin-etfs-shed-902m-in-five-days-as-ether-funds-attract-new-money/"
     },
     {
      "label": "liqwall",
@@ -50,92 +45,59 @@
    ]
   },
   {
+   "title": "Senate confirms two new SEC and two new CFTC commissioners",
+   "mood": "neutral",
+   "summary": "In a Sunday-morning vote the US Senate confirmed new members for both of the main US market regulators. They will help shape the coming rules for crypto, tokenization and prediction markets in the new year.",
+   "points": [
+    "CFTC: Matthew Rowland (Democrat) and Nathan Anonick (Republican) were confirmed (The Block).",
+    "SEC: Kristin Johnson (Democrat) and Steven Levine (Republican) were confirmed (The Block).",
+    "The CFTC is taking a bigger role over crypto and prediction markets, including fights with states over sports-event contracts (The Block).",
+    "Sen. Alsobrooks criticised the SEC's proposed 'innovation exemption', which would give tokenized securities five years of relief, for skipping public comment (The Block)."
+   ],
+   "sources": [
+    {
+     "label": "The Block",
+     "url": "https://theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179"
+    }
+   ]
+  },
+  {
    "title": "Exchanges keep cutting off KuCoin-linked wallets after EU sanctions",
    "mood": "bearish",
-   "summary": "The EU named KuCoin in its 22nd Russia sanctions package, adopted on 17 Dec, and other platforms are now blocking money that comes from or goes to KuCoin. Hyperliquid blocks its main trading site for wallets that sent funds to or received funds from KuCoin. Where your coins have been can follow you: if you have ever moved crypto between KuCoin and another platform, that platform may now restrict your wallet.",
+   "summary": "The EU named KuCoin in its 22nd Russia sanctions package, and other platforms are now blocking money that comes from or goes to KuCoin. Where your coins have been can follow you: if you have ever moved crypto between KuCoin and another platform, that platform may now restrict your wallet.",
    "points": [
-    "Hyperliquid's block covers wallets that dealt with KuCoin as of 17 Dec and does not freeze assets (crypto.news).",
+    "Hyperliquid blocks its app for wallets that sent funds to or received funds from KuCoin as of 17 Dec; it does not freeze assets (crypto.news).",
     "Bybit updated its restricted list on 18 Dec; Binance is restricting 16 sanctioned entities but allows closing-out transactions until 7 Jan 2027 (crypto.news).",
-    "Blockchain analysts Global Ledger count $4.45 billion of high-risk flows through KuCoin in 2021-2025, about $2.82 billion of it sanctions-related (crypto.news).",
-    "KuCoin's CEO says the measure is 'a transaction ban, not an asset freeze', and KuCoin will challenge it, including at the EU Court of Justice (crypto.news)."
+    "KuCoin told EU customers to withdraw by 7 Jan 2027; users outside the EU are not affected (Trending Topics).",
+    "KuCoin's CEO calls it 'a transaction ban, not an asset freeze', and KuCoin will challenge it, including at the EU Court of Justice (crypto.news)."
    ],
    "sources": [
     {
      "label": "crypto.news",
      "url": "https://crypto.news/hyperliquid-restricts-kucoin-wallets-eu-sanctions/"
-    }
-   ]
-  },
-  {
-   "title": "DeFi hack wave: Gala bridge, EVAA and Panoptic, and a partial fix at Metis",
-   "mood": "bearish",
-   "summary": "Several crypto apps that hold pooled money were drained this week. A hacker created billions of new GALA through Gala's bridge, the tool that moves its token between blockchains, and sent the proceeds to the Tornado Cash mixer; Gala has not published a detailed report or said whether users will be repaid. Lending app EVAA and trading app Panoptic were both exploited at the end of the week despite having been audited: Panoptic on Friday evening US time and EVAA overnight into Saturday. Being audited does not make an app safe.",
-   "points": [
-    "Gala: PeckShield puts losses at about $5.8 million; other estimates start around $4.5 million (thedailyscout). About 2,974 ETH went to Tornado Cash (thedailyscout).",
-    "EVAA, on the TON blockchain, lost about $1.21 million in an 83-minute window; all four of its pools are paused with no reopening date or compensation terms (Trend & Ticker).",
-    "Panoptic lost 351,024 USDC and paused its V2 markets (The Block).",
-    "Metis: 25,975 METIS were minted without authorization on 15 Dec; a 20 Dec upgrade removed 13,920.86 of them (53.59%), and its bridge stays suspended with no restart date (crypto.news)."
-   ],
-   "sources": [
-    {
-     "label": "thedailyscout",
-     "url": "https://thedailyscout.com/s/K4wQVGk4Mo4"
     },
     {
-     "label": "Trend & Ticker",
-     "url": "https://trendandticker.com/news/technology/2026-12-20/evaa-main-pool-exploit-1-21-million-all-pools-paused"
-    },
-    {
-     "label": "The Block",
-     "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225"
-    },
-    {
-     "label": "crypto.news",
-     "url": "https://crypto.news/what-happened-to-metis/"
+     "label": "Trending Topics",
+     "url": "https://www.trendingtopics.eu/kucoin-eu-ban-sanctions-withdraw-funds/"
     }
    ]
   }
  ],
  "briefs": [
   {
-   "title": "Coinbase: 24% tax withholding from 1 Jan 2027 without a verified W-9",
-   "summary": "Coinbase says US users without a verified W-9 tax form face 24% federal backup withholding on crypto sale proceeds from 1 Jan 2027, and that most transactions are blocked while backup withholding applies.",
-   "url": "https://help.coinbase.com/en/coinbase/taxes/general-information/withholding"
+   "title": "Tether points to a $20 billion buffer as USDT shrinks",
+   "summary": "Tether says it can tap a separate portfolio of nearly $20 billion to back USDT and that its excess reserves are still above $6 billion. USDT's market value is about $170 billion after about $12 billion of redemptions since October.",
+   "url": "https://cryptotimes.io/2026/12/20/tether-reveals-20b-portfolio-to-support-usdt-amid-btc-drop"
   },
   {
-   "title": "Bitcoin wallets asleep for 15+ years move about $92 million",
-   "summary": "Four bitcoin addresses dormant for more than 15 years moved 2,037.79 BTC. It is not clear whether any of it was sold.",
-   "url": "https://thecurrencyanalytics.com/bitcoin/four-dormant-bitcoin-addresses-move-2037-btc-315517"
-  },
-  {
-   "title": "Bitcoin and Ethereum developers rework quantum-safety plans",
-   "summary": "Bitcoin developers dropped the 'Tripwire' part of their Waystone quantum-resistance draft; Ethereum cut 20 proposals from its Hegotá upgrade to prioritise quantum-resistant signatures.",
-   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197"
+   "title": "Gala bridge hack: about 3.5 billion GALA minted",
+   "summary": "A hacker minted about 3.5 billion GALA through Gala's bridge and sent about 2,975 ETH to the Tornado Cash mixer. There is no confirmed loss total and no detailed statement from Gala yet.",
+   "url": "https://www.cryptotimes.io/2026/12/19/gala-token-hit-by-second-gala-games-hack-in-four-months-after-3-5b-tokens-minted/"
   },
   {
    "title": "Binance launches traditional-market perpetuals on Monday",
-   "summary": "Binance is due to launch USDC-settled perpetual contracts on gold, silver, SanDisk and SOXL on 21 Dec, with leverage of up to 100x on the metals. High leverage can wipe out a position on a small move.",
+   "summary": "Binance is due to launch USDC-settled perpetual contracts on gold, silver, SanDisk and SOXL on Monday, with leverage of up to 100x on the metals. High leverage can wipe out a position on a small move.",
    "url": "https://theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186"
-  },
-  {
-   "title": "FBI: fake 'CITA Lab' startup is a North Korean front",
-   "summary": "The FBI says North Korea's TraderTraitor group ran a fake company called CITA Lab, using fake job offers and booby-trapped coding tests to target crypto workers. Never run code sent by a recruiter you cannot verify.",
-   "url": "https://theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080"
-  },
-  {
-   "title": "Block agrees $964 million penalty over Cash App",
-   "summary": "Block agreed a $964 million deal with the US Justice Department over anti-money-laundering failures at Cash App.",
-   "url": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074"
-  },
-  {
-   "title": "Robinhood applies for a trust bank charter",
-   "summary": "Robinhood has applied to the US bank regulator, the OCC, for a national trust bank charter that would cover crypto custody.",
-   "url": "https://theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856"
-  },
-  {
-   "title": "Justin Sun warns against World Liberty's USD1 stablecoin",
-   "summary": "Justin Sun posted that 'holding USD1 is simply not safe'; crypto.news reports USD1 supply has fallen 51% in two months.",
-   "url": "https://crypto.news/justin-sun-warns-against-holding-usd1-as-stablecoin-supply-falls-51/"
   }
  ],
  "calendar": [
@@ -148,12 +110,12 @@
    "note": "ZRO, KAITO, BR and LISTA on Sun 20; AKE on Mon 21; ID and SENT on Tue 22; SOON, BLESS, MET and ANIME on Wed 23; MON, SOSO, NEWT and NIL on Thu 24; XPL, H, COAI and IRYS on Fri 25; SAHARA on Sat 26; KNTQ on Sun 27. See the unlock table on this page for sizes, dates and confidence. (Dates from this desk's unlock data.)"
   },
   {
-   "et": "Sun 20 Dec · 8:00pm",
-   "bkk": "Mon 21 · 08:00",
+   "et": "Sun 20 Dec · 8:15pm",
+   "bkk": "Mon 21 · 08:15",
    "event": "China loan prime rates",
    "impact": "neutral",
    "key": false,
-   "note": "Expected to stay at 3.00% (1-year) and 3.50% (5-year) (Trading Economics). Time from FinanceCalendar, which lists the date as expected."
+   "note": "Expected to stay at 3.00% (1-year) and 3.50% (5-year) (Trading Economics). Time from thriveinmarkets."
   },
   {
    "et": "Tue 22 Dec · 10:00am",
@@ -161,7 +123,7 @@
    "event": "US consumer confidence (December)",
    "impact": "neutral",
    "key": false,
-   "note": "November was 103.3. TalkMarkets' forecast is 101.5."
+   "note": "November was 103.3 (Conference Board). Forecasts differ: 101.6 (FXEmpire), 102.0 (Global View)."
   },
   {
    "et": "Wed 23 Dec · 8:30am",
@@ -169,15 +131,7 @@
    "event": "US November PCE inflation, personal income and spending, Q3 GDP (third estimate) and November durable goods",
    "impact": "volatile",
    "key": true,
-   "note": "PCE inflation forecast 3.7% on the year (October 3.8%); monthly forecasts differ: 0.0% (Trading Economics) or +0.1% (TalkMarkets). Core forecast +0.2% on the month and 3.3% on the year (October 3.3%). GDP expected to stay at 4.3%. Durable goods forecasts differ: -0.5% (Trading Economics) or +0.5% (TalkMarkets); October was +0.2%."
-  },
-  {
-   "et": "Wed 23 or Thu 24 Dec · 8:30am",
-   "bkk": "Wed 23 or Thu 24 · 20:30",
-   "event": "US weekly jobless claims (day not yet confirmed)",
-   "impact": "neutral",
-   "key": false,
-   "note": "Federal offices close on Thu 24 Dec (White House order). FXStreet lists claims on Wednesday; Newsquawk still lists Thursday. Last week's figure was 181,000 (StockAnalysis)."
+   "note": "PCE inflation forecast 0.0% on the month and 3.7% on the year (October 3.8%); core forecast +0.2% on the month and 3.3% on the year (October 3.3%) (Global View, Trading Economics). GDP expected to stay at 4.3%. Durable goods forecast -0.5% (October +0.2%)."
   },
   {
    "et": "Wed 23 Dec · 10:00am",
@@ -185,7 +139,23 @@
    "event": "US new home sales (November)",
    "impact": "neutral",
    "key": false,
-   "note": "TalkMarkets forecasts 675,000; October was 701,000."
+   "note": "October was 701,000. Forecasts differ: 655,000 (FXEmpire) or 649,000 (Global View)."
+  },
+  {
+   "et": "Thu 24 Dec · 8:30am",
+   "bkk": "Thu 24 · 20:30",
+   "event": "US weekly jobless claims (date not confirmed)",
+   "impact": "neutral",
+   "key": false,
+   "note": "FXEmpire and Newsquawk list Thursday; thriveinmarkets says there is no release this week. Last week's figure was 181,000 (US Labor Department). Federal offices close on Thu 24 Dec (Federal News Network)."
+  },
+  {
+   "et": "Thu 24 Dec · 1:00pm",
+   "bkk": "Fri 25 · 01:00",
+   "event": "US stock markets close early for Christmas Eve",
+   "impact": "neutral",
+   "key": false,
+   "note": "Stocks close at 1pm ET and bonds at 2pm ET; US, UK and European markets are shut on Fri 25 Dec, so trading will be thin (Investrade, Global View). Crypto keeps trading."
   },
   {
    "et": "Fri 25 Dec · 3:00am",
@@ -193,7 +163,7 @@
    "event": "Christmas Day bitcoin and ether options expiry (settles 08:00 UTC)",
    "impact": "volatile",
    "key": true,
-   "note": "On Deribit about $9.9 billion of bitcoin options and $1.33 billion of ether options expire (TokenPost, 19 Dec). 'Max pain' (the price at which option sellers pay out the least) was $64,000 on Deribit and $60,000 on OKX in mid-December data (Bitcoinist), well above the current price."
+   "note": "Sizes differ by source and date: about $9.84 billion of bitcoin options on Deribit (Blockchain Reporter, 13 Dec data); $11.78 billion bitcoin and $2.05 billion ether across Deribit, OKX, Bybit and Binance (ETHNews, 18 Dec). 'Max pain' (the price at which option sellers pay out the least) was $64,000 on Deribit (Blockchain Reporter, 13 Dec data) and $60,000 across the four exchanges (ETHNews, 18 Dec), both well above the current price."
   },
   {
    "et": "Tue 26 – Wed 27 Jan 2027",
@@ -206,10 +176,10 @@
  ],
  "breaking": [],
  "verification": {
-  "checkedAt": "2026-12-20T12:11:18Z",
-  "claimsChecked": 107,
-  "claimsRemoved": 5,
-  "rounds": 2,
+  "checkedAt": "2026-12-20T16:05:31Z",
+  "claimsChecked": 140,
+  "claimsRemoved": 17,
+  "rounds": 3,
   "method": "Independent source check: every claim re-opened at its cited URL"
  }
 }
