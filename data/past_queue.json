@@ -827,31 +827,47 @@
    "why": "No dated unlock in the window: Tokenomist and DefiLlama both list none and show the token as fully unlocked. Tokenomist's event table is paywalled, so a small past item cannot be fully ruled out. coingeckoId not verified in this run (CoinGecko blocked); probable id 'sky' is unconfirmed."
   },
   "XPIN": {
-   "status": "pending"
+   "status": "no_events",
+   "checkedAt": "2026-12-20T03:05:42Z",
+   "why": "No dated unlock found in the window on any source opened. Terms (DropsTab, citing the official tokenomics): Team & Advisors 20% with 6-month cliff then 24 months linear; Strategic partners & Investors 16% with 6-month cliff then 15 months linear; Foundation 8% with 12-month cliff then 48 months. Listing was 22 Aug 2025 (OKX learn page), so the insider cliff would end around late Feb 2026 and the F"
   },
   "UB": {
    "status": "pending"
   },
   "TRADOOR": {
-   "status": "pending"
+   "status": "no_events",
+   "checkedAt": "2026-12-20T03:05:42Z",
+   "why": "No dated unlock found in the window on any source opened; no tracker page with a schedule was reachable (DropsTab's coin page has no vesting data in text; its vesting tab and docs.tradoor.io were not opened). Only terms are known, from Bitget Academy (https://www.bitget.com/academy/what-is-tradoor-and-how-does-it-work; rows sum to 100.5%): Pre-Seed 6% 8-month cliff + 24m linear; Seed 6.7% 5% TGE, "
   },
   "BLESS": {
-   "status": "pending"
+   "status": "added",
+   "checkedAt": "2026-12-20T03:05:42Z",
+   "events": 12
   },
   "FLUID": {
-   "status": "pending"
+   "status": "no_events",
+   "checkedAt": "2026-12-20T03:05:42Z",
+   "why": "No dated vesting unlock in the window. DefiLlama shows one 5M FLUID DAO-treasury outflow on 2026-08-07, but it is an observed treasury transfer of unconfirmed purpose, not a scheduled unlock, so it was left out. No scheduled insider unlock found in the window: Blockworks filing says team (23.79%) and investor (12.07%) 4-year vesting began July 2021 and is complete; Tokenomist says no upcoming clif"
   },
   "HANA": {
-   "status": "pending"
+   "status": "added",
+   "checkedAt": "2026-12-20T03:05:42Z",
+   "events": 12
   },
   "ORDER": {
-   "status": "pending"
+   "status": "no_events",
+   "checkedAt": "2026-12-20T03:05:42Z",
+   "why": "No dated unlock in the window: the only discrete insider event the vesting terms create (team 25% at the 1-year cliff, about 26 Aug 2025) is before the window start; that date is derived, not confirmed by an opened source. Trackers disagree on how to draw the linear vest: tokenomics.com shows monthly steps on the 26th (e.g. 16,113,095 ORDER on 26 Dec 2026, including community emissions, and past s"
   },
   "LIGHT": {
-   "status": "pending"
+   "status": "added",
+   "checkedAt": "2026-12-20T03:05:42Z",
+   "events": 9
   },
   "XAN": {
-   "status": "pending"
+   "status": "no_events",
+   "checkedAt": "2026-12-20T03:05:42Z",
+   "why": "One dated event (stream start). No lump unlock in the window per the vesting terms. Listed month from the Blockworks filing (TGE 29 Sep 2025 on Ethereum, KuCoin call auction 09:00-10:00 UTC). CoinLaunch's Anoma page failed to load. CoinGecko API id confirmed on the coin page; it lists the Binance (Futures) XAN/USDT market."
   },
   "EVAA": {
    "status": "pending"

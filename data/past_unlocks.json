@@ -7952,6 +7952,510 @@
    }
   },
   {
+   "token": "BLESS",
+   "name": "Bless (Bless Network)",
+   "coingeckoId": "bless",
+   "maxSupply": 10000000000,
+   "maxSupplyBasis": "max",
+   "listed": "2025-09",
+   "events": [
+    {
+     "date": "2025-12-23",
+     "timeUTC": null,
+     "amountTokens": 41160000,
+     "amountHow": "stated by CoinLaunch for the Community Incentives round (41.16M monthly); same figure on DropsTab",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.0,
+      "investors": 0.0,
+      "community": 1.0,
+      "ecosystem": 0.0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinLaunch Bless Network past unlocks (monthly rows on the 23rd; models Team/Advisors/Foundation as monthly, so totals differ)",
+       "url": "https://coinlaunch.space/projects/bless-network/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "date"
+       ]
+      },
+      {
+       "label": "DropsTab Bless vesting (allocations; quarterly tranche amounts: Team 78.95M, Advisors 15.79M, Seed 137.14M, Pre-Seed 87.85M, Foundation 111.11M, Ecosystem 39.28M, Strategic 6.25M; Community Incentives 41.16M monthly)",
+       "url": "https://dropstab.com/coins/bless/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": null
+    },
+    {
+     "date": "2026-01-23",
+     "timeUTC": null,
+     "amountTokens": 41160000,
+     "amountHow": "stated by CoinLaunch for the Community Incentives round (41.16M monthly); same figure on DropsTab",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.0,
+      "investors": 0.0,
+      "community": 1.0,
+      "ecosystem": 0.0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinLaunch Bless Network past unlocks (monthly rows on the 23rd; models Team/Advisors/Foundation as monthly, so totals differ)",
+       "url": "https://coinlaunch.space/projects/bless-network/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "date"
+       ]
+      },
+      {
+       "label": "DropsTab Bless vesting (allocations; quarterly tranche amounts: Team 78.95M, Advisors 15.79M, Seed 137.14M, Pre-Seed 87.85M, Foundation 111.11M, Ecosystem 39.28M, Strategic 6.25M; Community Incentives 41.16M monthly)",
+       "url": "https://dropstab.com/coins/bless/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": null
+    },
+    {
+     "date": "2026-02-23",
+     "timeUTC": null,
+     "amountTokens": 41160000,
+     "amountHow": "stated by CoinLaunch for the Community Incentives round (41.16M monthly); same figure on DropsTab",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.0,
+      "investors": 0.0,
+      "community": 1.0,
+      "ecosystem": 0.0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinLaunch Bless Network past unlocks (monthly rows on the 23rd; models Team/Advisors/Foundation as monthly, so totals differ)",
+       "url": "https://coinlaunch.space/projects/bless-network/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "date"
+       ]
+      },
+      {
+       "label": "DropsTab Bless vesting (allocations; quarterly tranche amounts: Team 78.95M, Advisors 15.79M, Seed 137.14M, Pre-Seed 87.85M, Foundation 111.11M, Ecosystem 39.28M, Strategic 6.25M; Community Incentives 41.16M monthly)",
+       "url": "https://dropstab.com/coins/bless/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": null
+    },
+    {
+     "date": "2026-03-23",
+     "timeUTC": null,
+     "amountTokens": 191550000,
+     "amountHow": "derived from DropsTab's quarterly tranche sizes (Foundation 111.11M + Ecosystem 39.28M, 6-month cliff then every 3 months per tokenomics.com) plus Community Incentives 41.16M",
+     "type": "cliff",
+     "shape": "lump",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.0,
+      "investors": 0.0,
+      "community": 0.215,
+      "ecosystem": 0.785,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "DropsTab Bless vesting (allocations; quarterly tranche amounts: Team 78.95M, Advisors 15.79M, Seed 137.14M, Pre-Seed 87.85M, Foundation 111.11M, Ecosystem 39.28M, Strategic 6.25M; Community Incentives 41.16M monthly)",
+       "url": "https://dropstab.com/coins/bless/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com Bless Network unlocks (TGE 23 Sep 2025; terms; Sep 23 2026 = 4 recipient groups, Oct 23 = 2, Nov 23 = 1; Dec 23 2026 = 512.3M)",
+       "url": "https://app.tokenomics.com/tokenomics/bless-network/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinLaunch Bless Network past unlocks (monthly rows on the 23rd; models Team/Advisors/Foundation as monthly, so totals differ)",
+       "url": "https://coinlaunch.space/projects/bless-network/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "date"
+       ]
+      }
+     ],
+     "gaps": "End of the 6-month cliff for Foundation and Ecosystem (first quarterly block). CoinLaunch shows 96.84M for this date (it spreads Foundation monthly at 16.39M); trackers disagree, so the amount is uncertain. No team or investor tokens."
+    },
+    {
+     "date": "2026-04-23",
+     "timeUTC": null,
+     "amountTokens": 41160000,
+     "amountHow": "stated by CoinLaunch for the Community Incentives round (41.16M monthly); same figure on DropsTab",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.0,
+      "investors": 0.0,
+      "community": 1.0,
+      "ecosystem": 0.0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinLaunch Bless Network past unlocks (monthly rows on the 23rd; models Team/Advisors/Foundation as monthly, so totals differ)",
+       "url": "https://coinlaunch.space/projects/bless-network/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "date"
+       ]
+      },
+      {
+       "label": "DropsTab Bless vesting (allocations; quarterly tranche amounts: Team 78.95M, Advisors 15.79M, Seed 137.14M, Pre-Seed 87.85M, Foundation 111.11M, Ecosystem 39.28M, Strategic 6.25M; Community Incentives 41.16M monthly)",
+       "url": "https://dropstab.com/coins/bless/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": "CoinLaunch shows 57.56M for this date (adds Foundation at 16.39M/month, and Team/Advisors from Sep 2026); DropsTab and tokenomics.com schedule only Community Incentives this month."
+    },
+    {
+     "date": "2026-05-23",
+     "timeUTC": null,
+     "amountTokens": 41160000,
+     "amountHow": "stated by CoinLaunch for the Community Incentives round (41.16M monthly); same figure on DropsTab",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.0,
+      "investors": 0.0,
+      "community": 1.0,
+      "ecosystem": 0.0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinLaunch Bless Network past unlocks (monthly rows on the 23rd; models Team/Advisors/Foundation as monthly, so totals differ)",
+       "url": "https://coinlaunch.space/projects/bless-network/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "date"
+       ]
+      },
+      {
+       "label": "DropsTab Bless vesting (allocations; quarterly tranche amounts: Team 78.95M, Advisors 15.79M, Seed 137.14M, Pre-Seed 87.85M, Foundation 111.11M, Ecosystem 39.28M, Strategic 6.25M; Community Incentives 41.16M monthly)",
+       "url": "https://dropstab.com/coins/bless/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": "CoinLaunch shows 57.56M for this date (adds Foundation at 16.39M/month, and Team/Advisors from Sep 2026); DropsTab and tokenomics.com schedule only Community Incentives this month."
+    },
+    {
+     "date": "2026-06-23",
+     "timeUTC": null,
+     "amountTokens": 191550000,
+     "amountHow": "derived from DropsTab's quarterly tranche sizes (Foundation 111.11M + Ecosystem 39.28M, 6-month cliff then every 3 months per tokenomics.com) plus Community Incentives 41.16M",
+     "type": "cliff",
+     "shape": "lump",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.0,
+      "investors": 0.0,
+      "community": 0.215,
+      "ecosystem": 0.785,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "DropsTab Bless vesting (allocations; quarterly tranche amounts: Team 78.95M, Advisors 15.79M, Seed 137.14M, Pre-Seed 87.85M, Foundation 111.11M, Ecosystem 39.28M, Strategic 6.25M; Community Incentives 41.16M monthly)",
+       "url": "https://dropstab.com/coins/bless/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com Bless Network unlocks (TGE 23 Sep 2025; terms; Sep 23 2026 = 4 recipient groups, Oct 23 = 2, Nov 23 = 1; Dec 23 2026 = 512.3M)",
+       "url": "https://app.tokenomics.com/tokenomics/bless-network/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinLaunch Bless Network past unlocks (monthly rows on the 23rd; models Team/Advisors/Foundation as monthly, so totals differ)",
+       "url": "https://coinlaunch.space/projects/bless-network/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "date"
+       ]
+      }
+     ],
+     "gaps": "CoinLaunch shows 96.84M for this date (it spreads Foundation monthly at 16.39M); trackers disagree, so the amount is uncertain. No team or investor tokens."
+    },
+    {
+     "date": "2026-07-23",
+     "timeUTC": null,
+     "amountTokens": 47410000,
+     "amountHow": "derived: Community Incentives 41.16M + Strategic quarterly tranche 6.25M (DropsTab; 10-month cliff then every 3 months per tokenomics.com)",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.0,
+      "investors": 0.132,
+      "community": 0.868,
+      "ecosystem": 0.0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "DropsTab Bless vesting (allocations; quarterly tranche amounts: Team 78.95M, Advisors 15.79M, Seed 137.14M, Pre-Seed 87.85M, Foundation 111.11M, Ecosystem 39.28M, Strategic 6.25M; Community Incentives 41.16M monthly)",
+       "url": "https://dropstab.com/coins/bless/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com Bless Network unlocks (TGE 23 Sep 2025; terms; Sep 23 2026 = 4 recipient groups, Oct 23 = 2, Nov 23 = 1; Dec 23 2026 = 512.3M)",
+       "url": "https://app.tokenomics.com/tokenomics/bless-network/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinLaunch Bless Network past unlocks (monthly rows on the 23rd; models Team/Advisors/Foundation as monthly, so totals differ)",
+       "url": "https://coinlaunch.space/projects/bless-network/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "date"
+       ]
+      }
+     ],
+     "gaps": "First Strategic (investor) tranche after its 10-month cliff - only 6.25M, 0.06% of supply. CoinLaunch shows 63.81M for this date."
+    },
+    {
+     "date": "2026-08-23",
+     "timeUTC": null,
+     "amountTokens": 41160000,
+     "amountHow": "stated by CoinLaunch for the Community Incentives round (41.16M monthly); same figure on DropsTab",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.0,
+      "investors": 0.0,
+      "community": 1.0,
+      "ecosystem": 0.0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinLaunch Bless Network past unlocks (monthly rows on the 23rd; models Team/Advisors/Foundation as monthly, so totals differ)",
+       "url": "https://coinlaunch.space/projects/bless-network/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "date"
+       ]
+      },
+      {
+       "label": "DropsTab Bless vesting (allocations; quarterly tranche amounts: Team 78.95M, Advisors 15.79M, Seed 137.14M, Pre-Seed 87.85M, Foundation 111.11M, Ecosystem 39.28M, Strategic 6.25M; Community Incentives 41.16M monthly)",
+       "url": "https://dropstab.com/coins/bless/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": "CoinLaunch shows 57.56M for this date (adds Foundation at 16.39M/month, and Team/Advisors from Sep 2026); DropsTab and tokenomics.com schedule only Community Incentives this month."
+    },
+    {
+     "date": "2026-09-23",
+     "timeUTC": null,
+     "amountTokens": 511280000,
+     "amountHow": "derived: DropsTab's per-round amounts for the identical 23 Dec 2026 quarterly tranche (sum 511.28M; tokenomics.com states 512.3M for that tranche) applied to the cliff-end quarter",
+     "type": "cliff",
+     "shape": "lump",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.185,
+      "investors": 0.44,
+      "community": 0.081,
+      "ecosystem": 0.294,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "DropsTab Bless vesting (allocations; quarterly tranche amounts: Team 78.95M, Advisors 15.79M, Seed 137.14M, Pre-Seed 87.85M, Foundation 111.11M, Ecosystem 39.28M, Strategic 6.25M; Community Incentives 41.16M monthly)",
+       "url": "https://dropstab.com/coins/bless/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com Bless Network unlocks (TGE 23 Sep 2025; terms; Sep 23 2026 = 4 recipient groups, Oct 23 = 2, Nov 23 = 1; Dec 23 2026 = 512.3M)",
+       "url": "https://app.tokenomics.com/tokenomics/bless-network/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinLaunch Bless Network past unlocks (monthly rows on the 23rd; models Team/Advisors/Foundation as monthly, so totals differ)",
+       "url": "https://coinlaunch.space/projects/bless-network/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "date"
+       ]
+      }
+     ],
+     "gaps": "End of the 12-month cliff for Team, Advisors, Seed and Pre-Seed: first quarterly block (1/19 of Team/Advisors, 1/7 of Seed/Pre-Seed in DropsTab's model). tokenomics.com confirms 23 Sep 2026 as a 4-recipient-group event worth 19.9% of market cap but shows no token count. CoinLaunch shows 351.35M for this date (Team/Advisors/Foundation modelled monthly). Marked first insider unlock because it is the first Team/Seed/Pre-Seed release; the 0.5% Strategic round began 23 Jul 2026."
+    },
+    {
+     "date": "2026-10-23",
+     "timeUTC": null,
+     "amountTokens": 47410000,
+     "amountHow": "derived: Community Incentives 41.16M + Strategic quarterly tranche 6.25M (DropsTab; 10-month cliff then every 3 months per tokenomics.com)",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.0,
+      "investors": 0.132,
+      "community": 0.868,
+      "ecosystem": 0.0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "DropsTab Bless vesting (allocations; quarterly tranche amounts: Team 78.95M, Advisors 15.79M, Seed 137.14M, Pre-Seed 87.85M, Foundation 111.11M, Ecosystem 39.28M, Strategic 6.25M; Community Incentives 41.16M monthly)",
+       "url": "https://dropstab.com/coins/bless/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com Bless Network unlocks (TGE 23 Sep 2025; terms; Sep 23 2026 = 4 recipient groups, Oct 23 = 2, Nov 23 = 1; Dec 23 2026 = 512.3M)",
+       "url": "https://app.tokenomics.com/tokenomics/bless-network/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinLaunch Bless Network past unlocks (monthly rows on the 23rd; models Team/Advisors/Foundation as monthly, so totals differ)",
+       "url": "https://coinlaunch.space/projects/bless-network/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "date"
+       ]
+      }
+     ],
+     "gaps": "tokenomics.com shows 2 recipient groups for this date. CoinLaunch shows 93.31M for this date."
+    },
+    {
+     "date": "2026-11-23",
+     "timeUTC": null,
+     "amountTokens": 41160000,
+     "amountHow": "stated by CoinLaunch for the Community Incentives round (41.16M monthly); same figure on DropsTab",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.0,
+      "investors": 0.0,
+      "community": 1.0,
+      "ecosystem": 0.0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinLaunch Bless Network past unlocks (monthly rows on the 23rd; models Team/Advisors/Foundation as monthly, so totals differ)",
+       "url": "https://coinlaunch.space/projects/bless-network/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "date"
+       ]
+      },
+      {
+       "label": "DropsTab Bless vesting (allocations; quarterly tranche amounts: Team 78.95M, Advisors 15.79M, Seed 137.14M, Pre-Seed 87.85M, Foundation 111.11M, Ecosystem 39.28M, Strategic 6.25M; Community Incentives 41.16M monthly)",
+       "url": "https://dropstab.com/coins/bless/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com Bless Network unlocks (TGE 23 Sep 2025; terms; Sep 23 2026 = 4 recipient groups, Oct 23 = 2, Nov 23 = 1; Dec 23 2026 = 512.3M)",
+       "url": "https://app.tokenomics.com/tokenomics/bless-network/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": "CoinLaunch shows 87.06M for this date (adds Foundation at 16.39M/month, and Team/Advisors from Sep 2026); DropsTab and tokenomics.com schedule only Community Incentives this month."
+    }
+   ],
+   "continuous": null,
+   "gaps": "No primary source opened (bless.network/litepaper and docs.bless.network were blocked), so the schedule rests on aggregators that disagree: DropsTab and tokenomics.com release Team, Advisors, Foundation, Seed, Pre-Seed, Ecosystem and Strategic in quarterly blocks (used here), while CoinLaunch spreads Team/Advisors/Foundation monthly (e.g. 23 Sep 2026 = 351.35M instead of about 511M). The quarterly amounts for Mar/Jun/Sep 2026 are taken from the identical upcoming Dec 2026 tranche, not from a past-event row. Community Incentives (35%, 84-month linear, 41.16M per month) may in reality be a continuous node-reward emission rather than a monthly step. coingeckoId from the CoinGecko page address; API id not checked directly.",
+   "verify": {
+    "status": "partial",
+    "notes": "23 Sep 2026 is confirmed as the first Team/Advisors/Seed/Pre-Seed release and as a block: DropsTab shows exactly one tranche unlocked for each (Team 78.9M = 1/19, Seed 137.18M = 1/7) and tokenomics.com gives 12-month cliff then every 3 months, with a 4-group event that day; the 511.28M sum checks out. But it is NOT the first insider unlock: the 0.5% Strategic round (10-month cliff per tokenomics.com and CoinLaunch) released 6.25M on 23 Jul 2026 (CoinLaunch row 63.81M = 57.56M + 6.25M; DropsTab shows two Strategic tranches unlocked, next 23 Jan 2027). No project document was found, and CoinLaunch still models Team/Advisors/Foundation monthly (351.35M that day) against two trackers saying quarterly. First-insider flag removed from 2026-09-23; the 2026-07-23 Strategic release (about 6.25M, 0.06% of supply) is inside that day's 47.41M event and is not flagged.",
+    "checkedAt": "2026-12-20T03:05:42Z"
+   },
+   "addedAt": "2026-12-20T03:05:42Z"
+  },
+  {
    "token": "BMT",
    "name": "Bubblemaps",
    "coingeckoId": "bubblemaps",
@@ -16715,6 +17219,84 @@
    }
   },
   {
+   "token": "ESP",
+   "name": "Espresso",
+   "coingeckoId": "espresso",
+   "events": [
+    {
+     "date": "2026-12-12",
+     "timeUTC": "11:00",
+     "amountTokens": 19850000,
+     "amountHow": "from the live page's researched row",
+     "type": "linear-monthly",
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.623,
+      "ecosystem": 0.377,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomist - Espresso unlock events",
+       "url": "https://tokenomist.ai/espresso/unlock-events",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinGecko Espresso page (Tokenomist widget, not independent)",
+       "url": "https://www.coingecko.com/en/coins/espresso",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com - Espresso vesting",
+       "url": "https://app.tokenomics.com/tokenomics/espresso",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "TechFlow weekly unlock list (Dec 12 ~19:00 BJT)",
+       "url": "https://techflowpost.com/en-US/newsletter/148623/this-week-m-ub-wet-large-token-unlock",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount",
+        "time"
+       ]
+      },
+      {
+       "label": "Bitrue blog (9 Dec 2026)",
+       "url": "https://www.bitrue.com/blog/espresso-price-analysis-token-unlock",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 2.93,
+      "confidence": 67,
+      "scoredAt": "2026-12-13T00:07:17Z"
+     }
+    }
+   ],
+   "harvested": true
+  },
+  {
    "token": "ESPORTS",
    "name": "Yooldo",
    "coingeckoId": "yooldo-games",
@@ -22414,6 +22996,601 @@
     "notes": "Routine tranche dates come from tracker schedules and were not independently re-checked."
    },
    "addedAt": "2026-11-17T06:29:11Z"
+  },
+  {
+   "token": "HANA",
+   "name": "Hana Network",
+   "coingeckoId": "hana-network",
+   "maxSupply": 1000000000,
+   "maxSupplyBasis": "max",
+   "listed": "2025-09",
+   "events": [
+    {
+     "date": "2025-12-26",
+     "timeUTC": null,
+     "amountTokens": 7083333,
+     "amountHow": "derived: Treasury 20% (200M), 15% at TGE, rest over 24 months = 7,083,333 per month (tokenomics.com terms; CoinLaunch shows 7.08M Treasury-only steps). This month is not itemised on the tokenomics.com page (only 14 of 49 events render); it is implied by its event count (15 past events = TGE + 14 monthly) and Treasury release progress of 64.6% (= 15% + 14/24 of 85%).",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.0,
+      "investors": 0.0,
+      "community": 0.0,
+      "ecosystem": 1.0,
+      "other": 0.0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com: Hana Network unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/hana-network/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "vesting terms"
+       ]
+      },
+      {
+       "label": "tokenomics.com: Hana Network overview",
+       "url": "https://app.tokenomics.com/tokenomics/hana-network",
+       "kind": "aggregator",
+       "confirms": [
+        "vesting terms",
+        "release progress per allocation"
+       ]
+      },
+      {
+       "label": "CoinLaunch: Hana Network vesting (past)",
+       "url": "https://coinlaunch.space/projects/hana-network/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "amount per step (dates differ)"
+       ]
+      }
+     ],
+     "gaps": "Dates and amounts rest on one aggregator (tokenomics.com: TGE 26 Sep 2025, steps on the 26th). CoinLaunch shows the same per-step amounts but anchors them to a 5 Dec 2025 TGE (steps on the 5th, big cliff end on 5 Jan 2027), which conflicts with the 26 Sep 2025 trading start given by Bitget Wallet. No project document was opened (hanafuda.hana.network/tge was blocked), so whether releases are real monthly steps or a continuous stream is unconfirmed; a CMC note cites 'daily releases of 273,460 HANA' in early Dec 2026."
+    },
+    {
+     "date": "2026-01-26",
+     "timeUTC": null,
+     "amountTokens": 8035714,
+     "amountHow": "derived: Treasury 7,083,333 + Strategic Round 952,381 (20M over 21 steps, implied by 52.4% released after the 26 Nov 2026 step = 11/21) = 8,035,714; matches CoinLaunch's 8.04M '2 Rounds' steps. This month is not itemised on the tokenomics.com page; implied by the vesting terms and release-progress figures.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": true,
+     "recipientsMix": {
+      "team": 0.0,
+      "investors": 0.1185,
+      "community": 0.0,
+      "ecosystem": 0.8815,
+      "other": 0.0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com: Hana Network unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/hana-network/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "vesting terms"
+       ]
+      },
+      {
+       "label": "tokenomics.com: Hana Network overview",
+       "url": "https://app.tokenomics.com/tokenomics/hana-network",
+       "kind": "aggregator",
+       "confirms": [
+        "vesting terms",
+        "release progress per allocation"
+       ]
+      },
+      {
+       "label": "CoinLaunch: Hana Network vesting (past)",
+       "url": "https://coinlaunch.space/projects/hana-network/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "amount per step (dates differ)"
+       ]
+      }
+     ],
+     "gaps": "First investor (Strategic Round) step: 4-month cliff from 26 Sep 2025 ends here per tokenomics.com terms, and 11 Strategic steps by 26 Nov 2026 put the first one on 26 Jan 2026 (derived, not shown by a source). MEXC's article says no team or investor tokens unlock in the first 4 months after TGE. Dates and amounts rest on one aggregator (tokenomics.com: TGE 26 Sep 2025, steps on the 26th). CoinLaunch shows the same per-step amounts but anchors them to a 5 Dec 2025 TGE (steps on the 5th, big cliff end on 5 Jan 2027), which conflicts with the 26 Sep 2025 trading start given by Bitget Wallet. No project document was opened (hanafuda.hana.network/tge was blocked), so whether releases are real monthly steps or a continuous stream is unconfirmed; a CMC note cites 'daily releases of 273,460 HANA' in early Dec 2026."
+    },
+    {
+     "date": "2026-02-26",
+     "timeUTC": null,
+     "amountTokens": 8035714,
+     "amountHow": "derived: Treasury 7,083,333 + Strategic Round 952,381 (20M over 21 steps, implied by 52.4% released after the 26 Nov 2026 step = 11/21) = 8,035,714; matches CoinLaunch's 8.04M '2 Rounds' steps. This month is not itemised on the tokenomics.com page; implied by the vesting terms and release-progress figures.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.0,
+      "investors": 0.1185,
+      "community": 0.0,
+      "ecosystem": 0.8815,
+      "other": 0.0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com: Hana Network unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/hana-network/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "vesting terms"
+       ]
+      },
+      {
+       "label": "tokenomics.com: Hana Network overview",
+       "url": "https://app.tokenomics.com/tokenomics/hana-network",
+       "kind": "aggregator",
+       "confirms": [
+        "vesting terms",
+        "release progress per allocation"
+       ]
+      },
+      {
+       "label": "CoinLaunch: Hana Network vesting (past)",
+       "url": "https://coinlaunch.space/projects/hana-network/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "amount per step (dates differ)"
+       ]
+      }
+     ],
+     "gaps": "Dates and amounts rest on one aggregator (tokenomics.com: TGE 26 Sep 2025, steps on the 26th). CoinLaunch shows the same per-step amounts but anchors them to a 5 Dec 2025 TGE (steps on the 5th, big cliff end on 5 Jan 2027), which conflicts with the 26 Sep 2025 trading start given by Bitget Wallet. No project document was opened (hanafuda.hana.network/tge was blocked), so whether releases are real monthly steps or a continuous stream is unconfirmed; a CMC note cites 'daily releases of 273,460 HANA' in early Dec 2026."
+    },
+    {
+     "date": "2026-03-26",
+     "timeUTC": null,
+     "amountTokens": 8035714,
+     "amountHow": "derived: Treasury 7,083,333 + Strategic Round 952,381 (20M over 21 steps, implied by 52.4% released after the 26 Nov 2026 step = 11/21) = 8,035,714; matches CoinLaunch's 8.04M '2 Rounds' steps. This month is not itemised on the tokenomics.com page; implied by the vesting terms and release-progress figures.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.0,
+      "investors": 0.1185,
+      "community": 0.0,
+      "ecosystem": 0.8815,
+      "other": 0.0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com: Hana Network unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/hana-network/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "vesting terms"
+       ]
+      },
+      {
+       "label": "tokenomics.com: Hana Network overview",
+       "url": "https://app.tokenomics.com/tokenomics/hana-network",
+       "kind": "aggregator",
+       "confirms": [
+        "vesting terms",
+        "release progress per allocation"
+       ]
+      },
+      {
+       "label": "CoinLaunch: Hana Network vesting (past)",
+       "url": "https://coinlaunch.space/projects/hana-network/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "amount per step (dates differ)"
+       ]
+      }
+     ],
+     "gaps": "Dates and amounts rest on one aggregator (tokenomics.com: TGE 26 Sep 2025, steps on the 26th). CoinLaunch shows the same per-step amounts but anchors them to a 5 Dec 2025 TGE (steps on the 5th, big cliff end on 5 Jan 2027), which conflicts with the 26 Sep 2025 trading start given by Bitget Wallet. No project document was opened (hanafuda.hana.network/tge was blocked), so whether releases are real monthly steps or a continuous stream is unconfirmed; a CMC note cites 'daily releases of 273,460 HANA' in early Dec 2026."
+    },
+    {
+     "date": "2026-04-26",
+     "timeUTC": null,
+     "amountTokens": 8035714,
+     "amountHow": "derived: Treasury 7,083,333 + Strategic Round 952,381 (20M over 21 steps, implied by 52.4% released after the 26 Nov 2026 step = 11/21) = 8,035,714; matches CoinLaunch's 8.04M '2 Rounds' steps. This month is not itemised on the tokenomics.com page; implied by the vesting terms and release-progress figures.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.0,
+      "investors": 0.1185,
+      "community": 0.0,
+      "ecosystem": 0.8815,
+      "other": 0.0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com: Hana Network unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/hana-network/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "vesting terms"
+       ]
+      },
+      {
+       "label": "tokenomics.com: Hana Network overview",
+       "url": "https://app.tokenomics.com/tokenomics/hana-network",
+       "kind": "aggregator",
+       "confirms": [
+        "vesting terms",
+        "release progress per allocation"
+       ]
+      },
+      {
+       "label": "CoinLaunch: Hana Network vesting (past)",
+       "url": "https://coinlaunch.space/projects/hana-network/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "amount per step (dates differ)"
+       ]
+      }
+     ],
+     "gaps": "Dates and amounts rest on one aggregator (tokenomics.com: TGE 26 Sep 2025, steps on the 26th). CoinLaunch shows the same per-step amounts but anchors them to a 5 Dec 2025 TGE (steps on the 5th, big cliff end on 5 Jan 2027), which conflicts with the 26 Sep 2025 trading start given by Bitget Wallet. No project document was opened (hanafuda.hana.network/tge was blocked), so whether releases are real monthly steps or a continuous stream is unconfirmed; a CMC note cites 'daily releases of 273,460 HANA' in early Dec 2026."
+    },
+    {
+     "date": "2026-05-26",
+     "timeUTC": null,
+     "amountTokens": 8035714,
+     "amountHow": "derived: Treasury 7,083,333 + Strategic Round 952,381 (20M over 21 steps, implied by 52.4% released after the 26 Nov 2026 step = 11/21) = 8,035,714; matches CoinLaunch's 8.04M '2 Rounds' steps. tokenomics.com lists this date as a past unlock with 2 recipients.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.0,
+      "investors": 0.1185,
+      "community": 0.0,
+      "ecosystem": 0.8815,
+      "other": 0.0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com: Hana Network unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/hana-network/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "vesting terms"
+       ]
+      },
+      {
+       "label": "tokenomics.com: Hana Network overview",
+       "url": "https://app.tokenomics.com/tokenomics/hana-network",
+       "kind": "aggregator",
+       "confirms": [
+        "vesting terms",
+        "release progress per allocation"
+       ]
+      },
+      {
+       "label": "CoinLaunch: Hana Network vesting (past)",
+       "url": "https://coinlaunch.space/projects/hana-network/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "amount per step (dates differ)"
+       ]
+      }
+     ],
+     "gaps": "Dates and amounts rest on one aggregator (tokenomics.com: TGE 26 Sep 2025, steps on the 26th). CoinLaunch shows the same per-step amounts but anchors them to a 5 Dec 2025 TGE (steps on the 5th, big cliff end on 5 Jan 2027), which conflicts with the 26 Sep 2025 trading start given by Bitget Wallet. No project document was opened (hanafuda.hana.network/tge was blocked), so whether releases are real monthly steps or a continuous stream is unconfirmed; a CMC note cites 'daily releases of 273,460 HANA' in early Dec 2026."
+    },
+    {
+     "date": "2026-06-26",
+     "timeUTC": null,
+     "amountTokens": 8035714,
+     "amountHow": "derived: Treasury 7,083,333 + Strategic Round 952,381 (20M over 21 steps, implied by 52.4% released after the 26 Nov 2026 step = 11/21) = 8,035,714; matches CoinLaunch's 8.04M '2 Rounds' steps. tokenomics.com lists this date as a past unlock with 2 recipients.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.0,
+      "investors": 0.1185,
+      "community": 0.0,
+      "ecosystem": 0.8815,
+      "other": 0.0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com: Hana Network unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/hana-network/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "vesting terms"
+       ]
+      },
+      {
+       "label": "tokenomics.com: Hana Network overview",
+       "url": "https://app.tokenomics.com/tokenomics/hana-network",
+       "kind": "aggregator",
+       "confirms": [
+        "vesting terms",
+        "release progress per allocation"
+       ]
+      },
+      {
+       "label": "CoinLaunch: Hana Network vesting (past)",
+       "url": "https://coinlaunch.space/projects/hana-network/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "amount per step (dates differ)"
+       ]
+      }
+     ],
+     "gaps": "Dates and amounts rest on one aggregator (tokenomics.com: TGE 26 Sep 2025, steps on the 26th). CoinLaunch shows the same per-step amounts but anchors them to a 5 Dec 2025 TGE (steps on the 5th, big cliff end on 5 Jan 2027), which conflicts with the 26 Sep 2025 trading start given by Bitget Wallet. No project document was opened (hanafuda.hana.network/tge was blocked), so whether releases are real monthly steps or a continuous stream is unconfirmed; a CMC note cites 'daily releases of 273,460 HANA' in early Dec 2026."
+    },
+    {
+     "date": "2026-07-26",
+     "timeUTC": null,
+     "amountTokens": 8035714,
+     "amountHow": "derived: Treasury 7,083,333 + Strategic Round 952,381 (20M over 21 steps, implied by 52.4% released after the 26 Nov 2026 step = 11/21) = 8,035,714; matches CoinLaunch's 8.04M '2 Rounds' steps. tokenomics.com lists this date as a past unlock with 2 recipients.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.0,
+      "investors": 0.1185,
+      "community": 0.0,
+      "ecosystem": 0.8815,
+      "other": 0.0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com: Hana Network unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/hana-network/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "vesting terms"
+       ]
+      },
+      {
+       "label": "tokenomics.com: Hana Network overview",
+       "url": "https://app.tokenomics.com/tokenomics/hana-network",
+       "kind": "aggregator",
+       "confirms": [
+        "vesting terms",
+        "release progress per allocation"
+       ]
+      },
+      {
+       "label": "CoinLaunch: Hana Network vesting (past)",
+       "url": "https://coinlaunch.space/projects/hana-network/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "amount per step (dates differ)"
+       ]
+      }
+     ],
+     "gaps": "Dates and amounts rest on one aggregator (tokenomics.com: TGE 26 Sep 2025, steps on the 26th). CoinLaunch shows the same per-step amounts but anchors them to a 5 Dec 2025 TGE (steps on the 5th, big cliff end on 5 Jan 2027), which conflicts with the 26 Sep 2025 trading start given by Bitget Wallet. No project document was opened (hanafuda.hana.network/tge was blocked), so whether releases are real monthly steps or a continuous stream is unconfirmed; a CMC note cites 'daily releases of 273,460 HANA' in early Dec 2026."
+    },
+    {
+     "date": "2026-08-26",
+     "timeUTC": null,
+     "amountTokens": 8035714,
+     "amountHow": "derived: Treasury 7,083,333 + Strategic Round 952,381 (20M over 21 steps, implied by 52.4% released after the 26 Nov 2026 step = 11/21) = 8,035,714; matches CoinLaunch's 8.04M '2 Rounds' steps. tokenomics.com lists this date as a past unlock with 2 recipients.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.0,
+      "investors": 0.1185,
+      "community": 0.0,
+      "ecosystem": 0.8815,
+      "other": 0.0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com: Hana Network unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/hana-network/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "vesting terms"
+       ]
+      },
+      {
+       "label": "tokenomics.com: Hana Network overview",
+       "url": "https://app.tokenomics.com/tokenomics/hana-network",
+       "kind": "aggregator",
+       "confirms": [
+        "vesting terms",
+        "release progress per allocation"
+       ]
+      },
+      {
+       "label": "CoinLaunch: Hana Network vesting (past)",
+       "url": "https://coinlaunch.space/projects/hana-network/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "amount per step (dates differ)"
+       ]
+      }
+     ],
+     "gaps": "Dates and amounts rest on one aggregator (tokenomics.com: TGE 26 Sep 2025, steps on the 26th). CoinLaunch shows the same per-step amounts but anchors them to a 5 Dec 2025 TGE (steps on the 5th, big cliff end on 5 Jan 2027), which conflicts with the 26 Sep 2025 trading start given by Bitget Wallet. No project document was opened (hanafuda.hana.network/tge was blocked), so whether releases are real monthly steps or a continuous stream is unconfirmed; a CMC note cites 'daily releases of 273,460 HANA' in early Dec 2026."
+    },
+    {
+     "date": "2026-09-26",
+     "timeUTC": null,
+     "amountTokens": 37266484,
+     "amountHow": "derived: Treasury 7,083,333 + Strategic 952,381 + Ecosystem Growth 23,076,923 (300M over 13 steps; 23.1% released after 3 steps) + Pre Seed 6,153,846 (80M over 13 steps) = 37,266,483; matches the 37,266,000 tokenomics.com states for the identical 26 Dec 2026 step. tokenomics.com lists this date as a past unlock with 3 recipient groups.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.0,
+      "investors": 0.1907,
+      "community": 0.0,
+      "ecosystem": 0.8093,
+      "other": 0.0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com: Hana Network unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/hana-network/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "vesting terms"
+       ]
+      },
+      {
+       "label": "tokenomics.com: Hana Network overview",
+       "url": "https://app.tokenomics.com/tokenomics/hana-network",
+       "kind": "aggregator",
+       "confirms": [
+        "vesting terms",
+        "release progress per allocation"
+       ]
+      },
+      {
+       "label": "CoinLaunch: Hana Network vesting (past)",
+       "url": "https://coinlaunch.space/projects/hana-network/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "amount per step (dates differ)"
+       ]
+      }
+     ],
+     "gaps": "End of the 12-month cliff for Pre Seed investors (8%) and Ecosystem Growth (30%): the monthly amount jumps from 8.0M to 37.3M. Per the stated terms a 12-month linear vest starts here with no extra block. CoinLaunch instead puts this step-up on 5 Jan 2027, outside the window, so this is the least certain HANA event. Dates and amounts rest on one aggregator (tokenomics.com: TGE 26 Sep 2025, steps on the 26th). CoinLaunch shows the same per-step amounts but anchors them to a 5 Dec 2025 TGE (steps on the 5th, big cliff end on 5 Jan 2027), which conflicts with the 26 Sep 2025 trading start given by Bitget Wallet. No project document was opened (hanafuda.hana.network/tge was blocked), so whether releases are real monthly steps or a continuous stream is unconfirmed; a CMC note cites 'daily releases of 273,460 HANA' in early Dec 2026."
+    },
+    {
+     "date": "2026-10-26",
+     "timeUTC": null,
+     "amountTokens": 37266484,
+     "amountHow": "derived: Treasury 7,083,333 + Strategic 952,381 + Ecosystem Growth 23,076,923 (300M over 13 steps; 23.1% released after 3 steps) + Pre Seed 6,153,846 (80M over 13 steps) = 37,266,483; matches the 37,266,000 tokenomics.com states for the identical 26 Dec 2026 step. tokenomics.com lists this date as a past unlock with 3 recipient groups.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.0,
+      "investors": 0.1907,
+      "community": 0.0,
+      "ecosystem": 0.8093,
+      "other": 0.0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com: Hana Network unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/hana-network/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "vesting terms"
+       ]
+      },
+      {
+       "label": "tokenomics.com: Hana Network overview",
+       "url": "https://app.tokenomics.com/tokenomics/hana-network",
+       "kind": "aggregator",
+       "confirms": [
+        "vesting terms",
+        "release progress per allocation"
+       ]
+      },
+      {
+       "label": "CoinLaunch: Hana Network vesting (past)",
+       "url": "https://coinlaunch.space/projects/hana-network/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "amount per step (dates differ)"
+       ]
+      }
+     ],
+     "gaps": "Dates and amounts rest on one aggregator (tokenomics.com: TGE 26 Sep 2025, steps on the 26th). CoinLaunch shows the same per-step amounts but anchors them to a 5 Dec 2025 TGE (steps on the 5th, big cliff end on 5 Jan 2027), which conflicts with the 26 Sep 2025 trading start given by Bitget Wallet. No project document was opened (hanafuda.hana.network/tge was blocked), so whether releases are real monthly steps or a continuous stream is unconfirmed; a CMC note cites 'daily releases of 273,460 HANA' in early Dec 2026."
+    },
+    {
+     "date": "2026-11-26",
+     "timeUTC": null,
+     "amountTokens": 37266484,
+     "amountHow": "derived: Treasury 7,083,333 + Strategic 952,381 + Ecosystem Growth 23,076,923 (300M over 13 steps; 23.1% released after 3 steps) + Pre Seed 6,153,846 (80M over 13 steps) = 37,266,483; matches the 37,266,000 tokenomics.com states for the identical 26 Dec 2026 step. tokenomics.com lists this date as a past unlock with 3 recipient groups.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.0,
+      "investors": 0.1907,
+      "community": 0.0,
+      "ecosystem": 0.8093,
+      "other": 0.0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com: Hana Network unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/hana-network/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "vesting terms"
+       ]
+      },
+      {
+       "label": "tokenomics.com: Hana Network overview",
+       "url": "https://app.tokenomics.com/tokenomics/hana-network",
+       "kind": "aggregator",
+       "confirms": [
+        "vesting terms",
+        "release progress per allocation"
+       ]
+      },
+      {
+       "label": "CoinLaunch: Hana Network vesting (past)",
+       "url": "https://coinlaunch.space/projects/hana-network/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "amount per step (dates differ)"
+       ]
+      }
+     ],
+     "gaps": "Dates and amounts rest on one aggregator (tokenomics.com: TGE 26 Sep 2025, steps on the 26th). CoinLaunch shows the same per-step amounts but anchors them to a 5 Dec 2025 TGE (steps on the 5th, big cliff end on 5 Jan 2027), which conflicts with the 26 Sep 2025 trading start given by Bitget Wallet. No project document was opened (hanafuda.hana.network/tge was blocked), so whether releases are real monthly steps or a continuous stream is unconfirmed; a CMC note cites 'daily releases of 273,460 HANA' in early Dec 2026."
+    }
+   ],
+   "continuous": null,
+   "gaps": "All 12 events come from tokenomics.com's schedule (TGE 26 Sep 2025) with amounts derived from its vesting terms; no primary vesting document was opened. Two things are unresolved: (1) the anchor date: CoinLaunch dates every step to the 5th from a 5 Dec 2025 TGE, which would move the Pre Seed / Ecosystem Growth cliff end from 26 Sep 2026 to 5 Jan 2027; Bitget Wallet's article gives trading start 26 Sep 2025 11:00 UTC, which supports tokenomics.com; (2) cadence: monthly steps vs a daily stream (CMC community note mentions daily releases of 273,460 HANA). MEXC's article describes Treasury as 'up to 25% unlocked at TGE' and investors as 10%, which differs from tokenomics.com (15% at TGE; Pre Seed 8% + Strategic 2% + Pre Sale 5%). Team (19%) has a 24-month cliff, so no team unlock in the window. Listed month from Bitget Wallet (trading start 26 Sep 2025). CoinGecko API id confirmed on the coin page; it lists the Binance (Futures) HANA/USDT perpetual.",
+   "tokenSources": [
+    {
+     "label": "Bitget Wallet academy: Hana Network listing",
+     "url": "https://web3.bitget.cloud/en/academy/what-is-hana-network-hana-the-next-web4-blockchain-powering-gamified-crypto-finance",
+     "kind": "news",
+     "confirms": [
+      "trading start 2025-09-26 11:00 UTC"
+     ]
+    },
+    {
+     "label": "MEXC Learn: What is Hana Network",
+     "url": "https://www.mexc.com/learn/article/what-is-hana-network-a-new-tiktok-gateway-to-the-crypto-world/1",
+     "kind": "news",
+     "confirms": [
+      "supply",
+      "vesting terms (partly different)"
+     ]
+    },
+    {
+     "label": "CoinGecko: Hana Network",
+     "url": "https://www.coingecko.com/en/coins/hana-network",
+     "kind": "aggregator",
+     "confirms": [
+      "coingeckoId",
+      "max supply",
+      "Binance futures market"
+     ]
+    },
+    {
+     "label": "CMC AI: Hana Network latest updates",
+     "url": "https://coinmarketcap.com/cmc-ai/hana-network/latest-updates",
+     "kind": "news",
+     "confirms": [
+      "mention of daily releases in Dec 2026"
+     ]
+    }
+   ],
+   "verify": {
+    "status": "partial",
+    "notes": "Anchor settled: KuCoin (trading 26 Sep 2025 13:00 UTC) and MEXC (26 Sep 2025 11:00 UTC) listing notices confirm the 26 Sep 2025 launch, so CoinLaunch's 5 Dec 2025 TGE is wrong and its dates should be ignored (its 8.04M '2 Rounds' step size still matches). tokenomics.com terms (Strategic 4-month cliff + 20-month linear, Team 24-month cliff) are echoed by a Gate news item ('team 24-month cliff, investors 4-20 months'), giving 26 Jan 2026 as the first investor step with no block. Unconfirmed: no source shows the 26 Jan 2026 row or its 8,035,714 amount directly (derived; the investor part is only about 0.95M), monthly steps versus daily release is open, and the project's 'Road to TGE' Medium post could not be opened.",
+    "checkedAt": "2026-12-20T03:05:42Z"
+   },
+   "addedAt": "2026-12-20T03:05:42Z"
   },
   {
    "token": "HEMI",
@@ -29674,6 +30851,396 @@
    "addedAt": "2026-11-17T06:29:11Z"
   },
   {
+   "token": "LIGHT",
+   "name": "Bitlight (Bitlight Labs)",
+   "coingeckoId": "bitlight",
+   "maxSupply": 420000000,
+   "maxSupplyBasis": "max",
+   "listed": "2025-09",
+   "events": [
+    {
+     "date": "2026-03-27",
+     "timeUTC": null,
+     "amountTokens": 1542649,
+     "amountHow": "derived: Private Sales 13.59% of 420M = 57,078,000 over 37 monthly steps = 1,542,649 (DropsTab shows 1.54M per step and 13.88M = 24.32% unlocked after 9 steps; terms '6-month cliff, then 36-month linear' per Phemex).",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": true,
+     "recipientsMix": {
+      "team": 0.0,
+      "investors": 1.0,
+      "community": 0.0,
+      "ecosystem": 0.0,
+      "other": 0.0
+     },
+     "sources": [
+      {
+       "label": "DropsTab: Bitlight Labs vesting",
+       "url": "https://dropstab.com/bn/coins/bitlight-labs/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients",
+        "month of each step",
+        "TGE date"
+       ]
+      },
+      {
+       "label": "Phemex Academy: What is Bitlight (LIGHT)",
+       "url": "https://phemex.com/academy/what-is-bitlight-light-bitcoin-smart-contract-layer",
+       "kind": "news",
+       "confirms": [
+        "vesting terms per allocation",
+        "supply"
+       ]
+      }
+     ],
+     "gaps": "First insider unlock: end of the 6-month Private Sales cliff; per the stated terms a 36-month linear vest starts with no extra block. Date is derived, not shown: DropsTab gives the TGE unlock as 27 Sep 2025, a monthly table (Mar 2026 start for Private Sales, Sep 2026 start for Team and Foundation, ends Mar 2029 / Sep 2029 / Sep 2031) and 'days left' counters that land on the 27th of those months; it does not list past events by day. Vesting terms come from Phemex's article citing a Bitlight Labs X post; the X post and project docs were not opened. Whether tokens release as monthly steps or a continuous stream is unconfirmed."
+    },
+    {
+     "date": "2026-04-27",
+     "timeUTC": null,
+     "amountTokens": 1542649,
+     "amountHow": "derived: Private Sales 13.59% of 420M = 57,078,000 over 37 monthly steps = 1,542,649 (DropsTab shows 1.54M per step and 13.88M = 24.32% unlocked after 9 steps; terms '6-month cliff, then 36-month linear' per Phemex).",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.0,
+      "investors": 1.0,
+      "community": 0.0,
+      "ecosystem": 0.0,
+      "other": 0.0
+     },
+     "sources": [
+      {
+       "label": "DropsTab: Bitlight Labs vesting",
+       "url": "https://dropstab.com/bn/coins/bitlight-labs/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients",
+        "month of each step",
+        "TGE date"
+       ]
+      },
+      {
+       "label": "Phemex Academy: What is Bitlight (LIGHT)",
+       "url": "https://phemex.com/academy/what-is-bitlight-light-bitcoin-smart-contract-layer",
+       "kind": "news",
+       "confirms": [
+        "vesting terms per allocation",
+        "supply"
+       ]
+      }
+     ],
+     "gaps": "Date is derived, not shown: DropsTab gives the TGE unlock as 27 Sep 2025, a monthly table (Mar 2026 start for Private Sales, Sep 2026 start for Team and Foundation, ends Mar 2029 / Sep 2029 / Sep 2031) and 'days left' counters that land on the 27th of those months; it does not list past events by day. Vesting terms come from Phemex's article citing a Bitlight Labs X post; the X post and project docs were not opened. Whether tokens release as monthly steps or a continuous stream is unconfirmed."
+    },
+    {
+     "date": "2026-05-27",
+     "timeUTC": null,
+     "amountTokens": 1542649,
+     "amountHow": "derived: Private Sales 13.59% of 420M = 57,078,000 over 37 monthly steps = 1,542,649 (DropsTab shows 1.54M per step and 13.88M = 24.32% unlocked after 9 steps; terms '6-month cliff, then 36-month linear' per Phemex).",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.0,
+      "investors": 1.0,
+      "community": 0.0,
+      "ecosystem": 0.0,
+      "other": 0.0
+     },
+     "sources": [
+      {
+       "label": "DropsTab: Bitlight Labs vesting",
+       "url": "https://dropstab.com/bn/coins/bitlight-labs/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients",
+        "month of each step",
+        "TGE date"
+       ]
+      },
+      {
+       "label": "Phemex Academy: What is Bitlight (LIGHT)",
+       "url": "https://phemex.com/academy/what-is-bitlight-light-bitcoin-smart-contract-layer",
+       "kind": "news",
+       "confirms": [
+        "vesting terms per allocation",
+        "supply"
+       ]
+      }
+     ],
+     "gaps": "Date is derived, not shown: DropsTab gives the TGE unlock as 27 Sep 2025, a monthly table (Mar 2026 start for Private Sales, Sep 2026 start for Team and Foundation, ends Mar 2029 / Sep 2029 / Sep 2031) and 'days left' counters that land on the 27th of those months; it does not list past events by day. Vesting terms come from Phemex's article citing a Bitlight Labs X post; the X post and project docs were not opened. Whether tokens release as monthly steps or a continuous stream is unconfirmed."
+    },
+    {
+     "date": "2026-06-27",
+     "timeUTC": null,
+     "amountTokens": 1542649,
+     "amountHow": "derived: Private Sales 13.59% of 420M = 57,078,000 over 37 monthly steps = 1,542,649 (DropsTab shows 1.54M per step and 13.88M = 24.32% unlocked after 9 steps; terms '6-month cliff, then 36-month linear' per Phemex).",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.0,
+      "investors": 1.0,
+      "community": 0.0,
+      "ecosystem": 0.0,
+      "other": 0.0
+     },
+     "sources": [
+      {
+       "label": "DropsTab: Bitlight Labs vesting",
+       "url": "https://dropstab.com/bn/coins/bitlight-labs/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients",
+        "month of each step",
+        "TGE date"
+       ]
+      },
+      {
+       "label": "Phemex Academy: What is Bitlight (LIGHT)",
+       "url": "https://phemex.com/academy/what-is-bitlight-light-bitcoin-smart-contract-layer",
+       "kind": "news",
+       "confirms": [
+        "vesting terms per allocation",
+        "supply"
+       ]
+      }
+     ],
+     "gaps": "Date is derived, not shown: DropsTab gives the TGE unlock as 27 Sep 2025, a monthly table (Mar 2026 start for Private Sales, Sep 2026 start for Team and Foundation, ends Mar 2029 / Sep 2029 / Sep 2031) and 'days left' counters that land on the 27th of those months; it does not list past events by day. Vesting terms come from Phemex's article citing a Bitlight Labs X post; the X post and project docs were not opened. Whether tokens release as monthly steps or a continuous stream is unconfirmed."
+    },
+    {
+     "date": "2026-07-27",
+     "timeUTC": null,
+     "amountTokens": 1542649,
+     "amountHow": "derived: Private Sales 13.59% of 420M = 57,078,000 over 37 monthly steps = 1,542,649 (DropsTab shows 1.54M per step and 13.88M = 24.32% unlocked after 9 steps; terms '6-month cliff, then 36-month linear' per Phemex).",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.0,
+      "investors": 1.0,
+      "community": 0.0,
+      "ecosystem": 0.0,
+      "other": 0.0
+     },
+     "sources": [
+      {
+       "label": "DropsTab: Bitlight Labs vesting",
+       "url": "https://dropstab.com/bn/coins/bitlight-labs/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients",
+        "month of each step",
+        "TGE date"
+       ]
+      },
+      {
+       "label": "Phemex Academy: What is Bitlight (LIGHT)",
+       "url": "https://phemex.com/academy/what-is-bitlight-light-bitcoin-smart-contract-layer",
+       "kind": "news",
+       "confirms": [
+        "vesting terms per allocation",
+        "supply"
+       ]
+      }
+     ],
+     "gaps": "Date is derived, not shown: DropsTab gives the TGE unlock as 27 Sep 2025, a monthly table (Mar 2026 start for Private Sales, Sep 2026 start for Team and Foundation, ends Mar 2029 / Sep 2029 / Sep 2031) and 'days left' counters that land on the 27th of those months; it does not list past events by day. Vesting terms come from Phemex's article citing a Bitlight Labs X post; the X post and project docs were not opened. Whether tokens release as monthly steps or a continuous stream is unconfirmed."
+    },
+    {
+     "date": "2026-08-27",
+     "timeUTC": null,
+     "amountTokens": 1542649,
+     "amountHow": "derived: Private Sales 13.59% of 420M = 57,078,000 over 37 monthly steps = 1,542,649 (DropsTab shows 1.54M per step and 13.88M = 24.32% unlocked after 9 steps; terms '6-month cliff, then 36-month linear' per Phemex).",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.0,
+      "investors": 1.0,
+      "community": 0.0,
+      "ecosystem": 0.0,
+      "other": 0.0
+     },
+     "sources": [
+      {
+       "label": "DropsTab: Bitlight Labs vesting",
+       "url": "https://dropstab.com/bn/coins/bitlight-labs/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients",
+        "month of each step",
+        "TGE date"
+       ]
+      },
+      {
+       "label": "Phemex Academy: What is Bitlight (LIGHT)",
+       "url": "https://phemex.com/academy/what-is-bitlight-light-bitcoin-smart-contract-layer",
+       "kind": "news",
+       "confirms": [
+        "vesting terms per allocation",
+        "supply"
+       ]
+      }
+     ],
+     "gaps": "Date is derived, not shown: DropsTab gives the TGE unlock as 27 Sep 2025, a monthly table (Mar 2026 start for Private Sales, Sep 2026 start for Team and Foundation, ends Mar 2029 / Sep 2029 / Sep 2031) and 'days left' counters that land on the 27th of those months; it does not list past events by day. Vesting terms come from Phemex's article citing a Bitlight Labs X post; the X post and project docs were not opened. Whether tokens release as monthly steps or a continuous stream is unconfirmed."
+    },
+    {
+     "date": "2026-09-27",
+     "timeUTC": null,
+     "amountTokens": 3522566,
+     "amountHow": "derived: Private Sales 1,542,649 + Team & Advisors 1,222,541 (10.77% of 420M over 37 steps; DropsTab 3.67M = 8.11% after 3 steps) + Protocol Development & Bitlight Foundation 757,377 (46.2M over 61 steps; DropsTab 2.27M = 4.92% after 3 steps) = 3,522,567; DropsTab states 3.52M for the identical next step.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.3471,
+      "investors": 0.4379,
+      "community": 0.0,
+      "ecosystem": 0.215,
+      "other": 0.0
+     },
+     "sources": [
+      {
+       "label": "DropsTab: Bitlight Labs vesting",
+       "url": "https://dropstab.com/bn/coins/bitlight-labs/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients",
+        "month of each step",
+        "TGE date"
+       ]
+      },
+      {
+       "label": "Phemex Academy: What is Bitlight (LIGHT)",
+       "url": "https://phemex.com/academy/what-is-bitlight-light-bitcoin-smart-contract-layer",
+       "kind": "news",
+       "confirms": [
+        "vesting terms per allocation",
+        "supply"
+       ]
+      }
+     ],
+     "gaps": "End of the 12-month lock for Team & Advisors and for Protocol Development & Bitlight Foundation: monthly amount rises from 1.54M to 3.52M. Date is derived, not shown: DropsTab gives the TGE unlock as 27 Sep 2025, a monthly table (Mar 2026 start for Private Sales, Sep 2026 start for Team and Foundation, ends Mar 2029 / Sep 2029 / Sep 2031) and 'days left' counters that land on the 27th of those months; it does not list past events by day. Vesting terms come from Phemex's article citing a Bitlight Labs X post; the X post and project docs were not opened. Whether tokens release as monthly steps or a continuous stream is unconfirmed."
+    },
+    {
+     "date": "2026-10-27",
+     "timeUTC": null,
+     "amountTokens": 3522566,
+     "amountHow": "derived: Private Sales 1,542,649 + Team & Advisors 1,222,541 (10.77% of 420M over 37 steps; DropsTab 3.67M = 8.11% after 3 steps) + Protocol Development & Bitlight Foundation 757,377 (46.2M over 61 steps; DropsTab 2.27M = 4.92% after 3 steps) = 3,522,567; DropsTab states 3.52M for the identical next step.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.3471,
+      "investors": 0.4379,
+      "community": 0.0,
+      "ecosystem": 0.215,
+      "other": 0.0
+     },
+     "sources": [
+      {
+       "label": "DropsTab: Bitlight Labs vesting",
+       "url": "https://dropstab.com/bn/coins/bitlight-labs/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients",
+        "month of each step",
+        "TGE date"
+       ]
+      },
+      {
+       "label": "Phemex Academy: What is Bitlight (LIGHT)",
+       "url": "https://phemex.com/academy/what-is-bitlight-light-bitcoin-smart-contract-layer",
+       "kind": "news",
+       "confirms": [
+        "vesting terms per allocation",
+        "supply"
+       ]
+      }
+     ],
+     "gaps": "Date is derived, not shown: DropsTab gives the TGE unlock as 27 Sep 2025, a monthly table (Mar 2026 start for Private Sales, Sep 2026 start for Team and Foundation, ends Mar 2029 / Sep 2029 / Sep 2031) and 'days left' counters that land on the 27th of those months; it does not list past events by day. Vesting terms come from Phemex's article citing a Bitlight Labs X post; the X post and project docs were not opened. Whether tokens release as monthly steps or a continuous stream is unconfirmed."
+    },
+    {
+     "date": "2026-11-27",
+     "timeUTC": null,
+     "amountTokens": 3522566,
+     "amountHow": "derived: Private Sales 1,542,649 + Team & Advisors 1,222,541 (10.77% of 420M over 37 steps; DropsTab 3.67M = 8.11% after 3 steps) + Protocol Development & Bitlight Foundation 757,377 (46.2M over 61 steps; DropsTab 2.27M = 4.92% after 3 steps) = 3,522,567; DropsTab states 3.52M for the identical next step.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0.3471,
+      "investors": 0.4379,
+      "community": 0.0,
+      "ecosystem": 0.215,
+      "other": 0.0
+     },
+     "sources": [
+      {
+       "label": "DropsTab: Bitlight Labs vesting",
+       "url": "https://dropstab.com/bn/coins/bitlight-labs/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients",
+        "month of each step",
+        "TGE date"
+       ]
+      },
+      {
+       "label": "Phemex Academy: What is Bitlight (LIGHT)",
+       "url": "https://phemex.com/academy/what-is-bitlight-light-bitcoin-smart-contract-layer",
+       "kind": "news",
+       "confirms": [
+        "vesting terms per allocation",
+        "supply"
+       ]
+      }
+     ],
+     "gaps": "Date is derived, not shown: DropsTab gives the TGE unlock as 27 Sep 2025, a monthly table (Mar 2026 start for Private Sales, Sep 2026 start for Team and Foundation, ends Mar 2029 / Sep 2029 / Sep 2031) and 'days left' counters that land on the 27th of those months; it does not list past events by day. Vesting terms come from Phemex's article citing a Bitlight Labs X post; the X post and project docs were not opened. Whether tokens release as monthly steps or a continuous stream is unconfirmed."
+    }
+   ],
+   "continuous": null,
+   "gaps": "All 9 events are derived from one aggregator (DropsTab) plus vesting terms reported by Phemex; no primary document and no dated news of any individual unlock was opened, and the day of month (27th) is inferred from DropsTab's TGE date and day counters. Tokenomist, CryptoRank and tokenomics.com had no usable Bitlight vesting page (CryptoRank shows only total supply 420M and a launchpool 25-29 Sep 2025). Not covered: Ecosystem & Community Growth (50.64%, 3.22% initially unlocked, rest milestone-based) and Listing Reserve (10%, schedule not set) have no dated schedule on any source opened. Ticker collision: another LIGHT (Heaven, a Solana launchpad) exists; CoinGecko's Bitlight page lists the Binance (Futures) LIGHT/USDT perpetual, so Bitlight is the Binance-listed one. CoinGecko API id confirmed on the coin page.",
+   "tokenSources": [
+    {
+     "label": "CoinGecko: Bitlight",
+     "url": "https://www.coingecko.com/en/coins/bitlight",
+     "kind": "aggregator",
+     "confirms": [
+      "coingeckoId",
+      "max supply",
+      "Binance futures market"
+     ]
+    },
+    {
+     "label": "CryptoRank: Bitlight Labs",
+     "url": "https://cryptorank.io/ico/bitlight-labs",
+     "kind": "aggregator",
+     "confirms": [
+      "total supply",
+      "launchpool dates"
+     ]
+    }
+   ],
+   "verify": {
+    "status": "confirmed",
+    "notes": "Gate's listing notice (not cited by the researcher) gives trading start 27 Sep 2025 13:00 UTC and the project's terms: Private Sales 13.59% with 6-month cliff then 36-month linear, Team 12-month cliff, so the first insider release is 27 Mar 2026 and it is a stream start with no block. DropsTab shows 13.88M (24.32%) of Private Sales unlocked = 9 steps of 1.54M by Dec 2026, matching the amount and the March start; the exact day (27th) and monthly stepping follow from the launch date and DropsTab's model, not from a dated transfer.",
+    "checkedAt": "2026-12-20T03:05:42Z"
+   },
+   "addedAt": "2026-12-20T03:05:42Z"
+  },
+  {
    "token": "LINEA",
    "name": "Linea",
    "coingeckoId": "linea",
@@ -29881,6 +31448,67 @@
       "points": 5.82,
       "confidence": 30,
       "scoredAt": "2026-12-04T00:04:19Z"
+     }
+    }
+   ],
+   "harvested": true
+  },
+  {
+   "token": "MAGMA",
+   "name": "Magma Finance",
+   "coingeckoId": "magma-finance",
+   "events": [
+    {
+     "date": "2026-12-16",
+     "timeUTC": null,
+     "amountTokens": 22620000,
+     "amountHow": "from the live page's researched row",
+     "type": "linear-monthly",
+     "recipientsMix": {
+      "team": 0.265,
+      "investors": 0.265,
+      "community": 0,
+      "ecosystem": 0.47,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CryptoRank MAGMA vesting",
+       "url": "https://cryptorank.io/price/magma-finance/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      },
+      {
+       "label": "tokenomics.com Magma Finance",
+       "url": "https://app.tokenomics.com/tokenomics/magma-finance",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "ICO Drops Magma Finance",
+       "url": "https://icodrops.com/magma-finance/",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist Magma Finance unlock events",
+       "url": "https://tokenomist.ai/magma-finance/unlock-events",
+       "kind": "aggregator",
+       "confirms": []
+      }
+     ],
+     "predicted": {
+      "grade": "Very high",
+      "points": 6.56,
+      "confidence": 37,
+      "scoredAt": "2026-12-17T04:23:42Z"
      }
     }
    ],
@@ -48877,6 +50505,85 @@
    "addedAt": "2026-11-17T06:29:11Z"
   },
   {
+   "token": "UB",
+   "name": "Unibase",
+   "coingeckoId": "unibase",
+   "events": [
+    {
+     "date": "2026-12-12",
+     "timeUTC": "00:00",
+     "amountTokens": 312500000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.24,
+      "investors": 0,
+      "community": 0.36,
+      "ecosystem": 0.4,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomist Unibase unlock events (read 12 Dec): 12 Dec 2026, 312.50M UB (5.88% of released), ~$28.12M, to Community, Treasury, Team & Advisors, Ecosystem; says cliff vesting in discrete lumps; circ 2.5B, max 10B",
+       "url": "https://tokenomist.ai/unibase/unlock-events",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinGecko UB page, unlock widget (Tokenomist feed, same source as above; stored copy 10 Dec 04:15 UTC): 12 Dec, 312.5M UB = Community 112.5M, Ecosystem 41.67M, Team & Advisors 75M, Treasury 83.33M",
+       "url": "https://www.coingecko.com/en/coins/unibase",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Bitrue blog: 12 Dec 2026 00:00 UTC per Tokenomist/Unlock Pulse; NAUT 313M (community ~113M, treasury 83.3M, team & advisors 75M); TokenPost/Odaily ~310M; Unlock Pulse describes daily releases",
+       "url": "https://www.bitrue.com/blog/unibase-ub-token-unlock",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "time",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Mitrade copy of BeInCrypto 2nd-week-of-Dec list (Tokenomist data, marked pending verification): 12 Dec, 312.50M UB, $26.74M, community 112.50M / treasury 83.33M / team & advisors 75M / ecosystem 41.67M",
+       "url": "https://www.mitrade.com/insights/news/live-news/article-3-2299204-20261207",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Coinlaunch vesting table: monthly 303.45M UB tranches on the 12th Mar-Nov 2026; no Dec 2026 row; next listed 12 Jan 2027 303.45M (Community 103.45M, Ecosystem 41.67M, Treasury 83.33M, Team & Advisors 75M); team/treasury/ecosystem 6-month cliff with 37.5% released Mar 2026",
+       "url": "https://coinlaunch.space/projects/unibase/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Very high",
+      "points": 7.64,
+      "confidence": 67,
+      "scoredAt": "2026-12-13T00:07:17Z"
+     }
+    }
+   ],
+   "harvested": true
+  },
+  {
    "token": "UDS",
    "name": "Undeads Games",
    "coingeckoId": "undeads-games",
@@ -57496,224 +59203,6 @@
     "notes": "The monthly rhythm on the 20th is confirmed: PANews 25.71M on 20 Dec 2025 at 11:00 UTC, and BeInCrypto/Coinotag 25.71M on 20 Sep 2026 with the 13.42/10.63/1.67 split, which fills the missing Sep amount. LayerZero's own blog says the Sep 2025 buyback cut the Strategic Partner monthly unlock from 15M to 12.7M, so 25.71M is a tracker figure that may be about 2.4M too high. The blog also says the repurchased FTX tokens were returned to Strategic Partners, so that 1.67M belongs in investors, not other.",
     "checkedAt": "2026-10-26T11:51:16Z"
    }
-  },
-  {
-   "token": "UB",
-   "name": "Unibase",
-   "coingeckoId": "unibase",
-   "events": [
-    {
-     "date": "2026-12-12",
-     "timeUTC": "00:00",
-     "amountTokens": 312500000,
-     "amountHow": "from the live page's researched row",
-     "type": "cliff",
-     "recipientsMix": {
-      "team": 0.24,
-      "investors": 0,
-      "community": 0.36,
-      "ecosystem": 0.4,
-      "other": 0
-     },
-     "sources": [
-      {
-       "label": "Tokenomist Unibase unlock events (read 12 Dec): 12 Dec 2026, 312.50M UB (5.88% of released), ~$28.12M, to Community, Treasury, Team & Advisors, Ecosystem; says cliff vesting in discrete lumps; circ 2.5B, max 10B",
-       "url": "https://tokenomist.ai/unibase/unlock-events",
-       "kind": "aggregator",
-       "confirms": [
-        "date",
-        "amount",
-        "recipients"
-       ]
-      },
-      {
-       "label": "CoinGecko UB page, unlock widget (Tokenomist feed, same source as above; stored copy 10 Dec 04:15 UTC): 12 Dec, 312.5M UB = Community 112.5M, Ecosystem 41.67M, Team & Advisors 75M, Treasury 83.33M",
-       "url": "https://www.coingecko.com/en/coins/unibase",
-       "kind": "aggregator",
-       "confirms": [
-        "date",
-        "amount",
-        "recipients"
-       ]
-      },
-      {
-       "label": "Bitrue blog: 12 Dec 2026 00:00 UTC per Tokenomist/Unlock Pulse; NAUT 313M (community ~113M, treasury 83.3M, team & advisors 75M); TokenPost/Odaily ~310M; Unlock Pulse describes daily releases",
-       "url": "https://www.bitrue.com/blog/unibase-ub-token-unlock",
-       "kind": "news",
-       "confirms": [
-        "date",
-        "time",
-        "amount",
-        "recipients"
-       ]
-      },
-      {
-       "label": "Mitrade copy of BeInCrypto 2nd-week-of-Dec list (Tokenomist data, marked pending verification): 12 Dec, 312.50M UB, $26.74M, community 112.50M / treasury 83.33M / team & advisors 75M / ecosystem 41.67M",
-       "url": "https://www.mitrade.com/insights/news/live-news/article-3-2299204-20261207",
-       "kind": "news",
-       "confirms": [
-        "date",
-        "amount",
-        "recipients"
-       ]
-      },
-      {
-       "label": "Coinlaunch vesting table: monthly 303.45M UB tranches on the 12th Mar-Nov 2026; no Dec 2026 row; next listed 12 Jan 2027 303.45M (Community 103.45M, Ecosystem 41.67M, Treasury 83.33M, Team & Advisors 75M); team/treasury/ecosystem 6-month cliff with 37.5% released Mar 2026",
-       "url": "https://coinlaunch.space/projects/unibase/vesting/?timeStatus=past",
-       "kind": "aggregator",
-       "confirms": [
-        "recipients"
-       ]
-      }
-     ],
-     "predicted": {
-      "grade": "Very high",
-      "points": 7.64,
-      "confidence": 67,
-      "scoredAt": "2026-12-13T00:07:17Z"
-     }
-    }
-   ],
-   "harvested": true
-  },
-  {
-   "token": "ESP",
-   "name": "Espresso",
-   "coingeckoId": "espresso",
-   "events": [
-    {
-     "date": "2026-12-12",
-     "timeUTC": "11:00",
-     "amountTokens": 19850000,
-     "amountHow": "from the live page's researched row",
-     "type": "linear-monthly",
-     "recipientsMix": {
-      "team": 0,
-      "investors": 0,
-      "community": 0.623,
-      "ecosystem": 0.377,
-      "other": 0
-     },
-     "sources": [
-      {
-       "label": "Tokenomist - Espresso unlock events",
-       "url": "https://tokenomist.ai/espresso/unlock-events",
-       "kind": "aggregator",
-       "confirms": [
-        "date",
-        "amount",
-        "recipients"
-       ]
-      },
-      {
-       "label": "CoinGecko Espresso page (Tokenomist widget, not independent)",
-       "url": "https://www.coingecko.com/en/coins/espresso",
-       "kind": "aggregator",
-       "confirms": [
-        "date",
-        "amount",
-        "recipients"
-       ]
-      },
-      {
-       "label": "tokenomics.com - Espresso vesting",
-       "url": "https://app.tokenomics.com/tokenomics/espresso",
-       "kind": "aggregator",
-       "confirms": [
-        "recipients"
-       ]
-      },
-      {
-       "label": "TechFlow weekly unlock list (Dec 12 ~19:00 BJT)",
-       "url": "https://techflowpost.com/en-US/newsletter/148623/this-week-m-ub-wet-large-token-unlock",
-       "kind": "news",
-       "confirms": [
-        "date",
-        "amount",
-        "time"
-       ]
-      },
-      {
-       "label": "Bitrue blog (9 Dec 2026)",
-       "url": "https://www.bitrue.com/blog/espresso-price-analysis-token-unlock",
-       "kind": "news",
-       "confirms": [
-        "date",
-        "amount",
-        "recipients"
-       ]
-      }
-     ],
-     "predicted": {
-      "grade": "High",
-      "points": 2.93,
-      "confidence": 67,
-      "scoredAt": "2026-12-13T00:07:17Z"
-     }
-    }
-   ],
-   "harvested": true
-  },
-  {
-   "token": "MAGMA",
-   "name": "Magma Finance",
-   "coingeckoId": "magma-finance",
-   "events": [
-    {
-     "date": "2026-12-16",
-     "timeUTC": null,
-     "amountTokens": 22620000,
-     "amountHow": "from the live page's researched row",
-     "type": "linear-monthly",
-     "recipientsMix": {
-      "team": 0.265,
-      "investors": 0.265,
-      "community": 0,
-      "ecosystem": 0.47,
-      "other": 0
-     },
-     "sources": [
-      {
-       "label": "CryptoRank MAGMA vesting",
-       "url": "https://cryptorank.io/price/magma-finance/vesting",
-       "kind": "aggregator",
-       "confirms": [
-        "date",
-        "amount"
-       ]
-      },
-      {
-       "label": "tokenomics.com Magma Finance",
-       "url": "https://app.tokenomics.com/tokenomics/magma-finance",
-       "kind": "aggregator",
-       "confirms": [
-        "recipients"
-       ]
-      },
-      {
-       "label": "ICO Drops Magma Finance",
-       "url": "https://icodrops.com/magma-finance/",
-       "kind": "aggregator",
-       "confirms": [
-        "recipients"
-       ]
-      },
-      {
-       "label": "Tokenomist Magma Finance unlock events",
-       "url": "https://tokenomist.ai/magma-finance/unlock-events",
-       "kind": "aggregator",
-       "confirms": []
-      }
-     ],
-     "predicted": {
-      "grade": "Very high",
-      "points": 6.56,
-      "confidence": 37,
-      "scoredAt": "2026-12-17T04:23:42Z"
-     }
-    }
-   ],
-   "harvested": true
   }
  ],
  "dropped": [
