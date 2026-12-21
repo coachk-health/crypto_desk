@@ -1,25 +1,15 @@
 {
- "made": "2026-12-20 17:53 UTC",
+ "made": "2026-12-21 02:36 UTC",
  "day": "2026-12-21",
  "rules": "v5, frozen 25 Nov 2026: only unlocks we can short. Short 25%+ unlocks, or first insider unlocks with open interest down 10%+; skip anything up 30%+ going in. Short the day -7 open, stop 12%, target 35%, out day +14. Short on Binance; if Binance has no perp, on OKX, Bitget, Gate, Hyperliquid or KuCoin (never MEXC), only where the price confirms it's the same token.",
  "shortable": {
-  "checkedAt": "2026-12-20 17:53 UTC",
+  "checkedAt": "2026-12-21 02:36 UTC",
   "counts": {
-   "yes": 62,
-   "no": 8,
+   "yes": 61,
+   "no": 6,
    "unknown": 0
   },
   "no": [
-   {
-    "token": "GF",
-    "date": "2026-12-06",
-    "notes": []
-   },
-   {
-    "token": "TON",
-    "date": "2026-12-06",
-    "notes": []
-   },
    {
     "token": "WPAY",
     "date": "2026-12-08",
@@ -29,9 +19,9 @@
     "token": "ADI",
     "date": "2026-12-09",
     "notes": [
-     "Bitget: different asset: price 366.5 vs ~7.27 (the unlock data)",
-     "Gate: different asset: price 368.4 vs ~7.27 (the unlock data)",
-     "Bybit: different asset: price 366.5 vs ~7.27 (the unlock data)"
+     "Bitget: different asset: price 365.2 vs ~6.96 (CoinGecko's price)",
+     "Gate: different asset: price 368.6 vs ~6.96 (CoinGecko's price)",
+     "Bybit: different asset: price 364 vs ~6.96 (CoinGecko's price)"
     ]
    },
    {
@@ -68,7 +58,7 @@
    "coverDate": "2027-01-13",
    "sizePct": 5.6,
    "firstInsider": true,
-   "pumpPct": -11.8,
+   "pumpPct": -8.8,
    "oiChangePct": null,
    "call": "WATCH",
    "why": "open interest not available yet",
