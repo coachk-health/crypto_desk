@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T08:02:43Z",
+ "generatedAt": "2026-12-21T08:50:57Z",
  "playbook": {
   "entry": -7,
   "exit": 7,
@@ -2624,7 +2624,7 @@
     "7": 83.88,
     "14": 81.87
    },
-   "edgeVsRandom": 77.1,
+   "edgeVsRandom": 77.13,
    "priceSource": "binance-futures",
    "live": true,
    "check": null,
@@ -2667,7 +2667,7 @@
     "7": -16.52,
     "14": -36.87
    },
-   "edgeVsRandom": -20.93,
+   "edgeVsRandom": -20.8,
    "priceSource": "binance-futures",
    "live": false,
    "check": "partial",
@@ -2746,7 +2746,7 @@
     "7": 0.42,
     "14": -10.17
    },
-   "edgeVsRandom": 0.44,
+   "edgeVsRandom": 0.37,
    "priceSource": "binance-futures",
    "live": true,
    "check": null,
@@ -2832,7 +2832,7 @@
     "7": -37.97,
     "14": -28.27
    },
-   "edgeVsRandom": -42.38,
+   "edgeVsRandom": -42.25,
    "priceSource": "binance-futures",
    "live": false,
    "check": "partial",
@@ -3651,7 +3651,7 @@
     "7": -2.21,
     "14": 3.76
    },
-   "edgeVsRandom": -9.2,
+   "edgeVsRandom": -9.07,
    "priceSource": "binance-futures",
    "live": false,
    "check": "partial",
@@ -4214,7 +4214,7 @@
     "7": 42.73,
     "14": 37.79
    },
-   "edgeVsRandom": 44.78,
+   "edgeVsRandom": 45.37,
    "priceSource": "binance-futures",
    "live": false,
    "check": "partial",
@@ -5353,7 +5353,7 @@
     "7": 65.73,
     "14": 66.34
    },
-   "edgeVsRandom": 59.9,
+   "edgeVsRandom": 60.02,
    "priceSource": "binance-futures",
    "live": false,
    "check": "partial",
@@ -7800,7 +7800,7 @@
     "7": -5.93,
     "14": -20.31
    },
-   "edgeVsRandom": -8.62,
+   "edgeVsRandom": -8.48,
    "priceSource": "binance-futures",
    "live": false,
    "check": "partial",
@@ -15512,7 +15512,8 @@
   "ZK": "zksync",
   "ZKC": "boundless",
   "ZORA": "zora",
-  "ZRO": "layerzero"
+  "ZRO": "layerzero",
+  "LISTA": "lista"
  },
  "method": "Fixed playbook applied to every past unlock in the track record. Entry and exit use CoinGecko daily prices at 00:00 UTC; day 0 is the unlock date. Profit is for a short: positive when the price fell. Costs assumed: 0.10% fees for the round trip and 0.03% funding per day held. The 'with stop' version covers at the first daily close 20% above entry, so a real stop-loss order could fill earlier or later. The account curve books $1,000 per trade on its exit date. Trades are skipped when the token rose 30% or more from 30 days before the unlock to the entry day; that guard was chosen after seeing the worst losses, so results are shown with and without it. Rules were chosen from published research and this same year of data, so the first-half and second-half results and the live-tracked trades are the fairer test."
 }

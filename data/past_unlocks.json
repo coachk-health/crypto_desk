@@ -9046,6 +9046,89 @@
      ],
      "gaps": "Single list source: 59.66% of market value.",
      "fixNote": "End of the 12-month Founding Team and Seed cliffs. The amount is derived from tokenomics.com terms and matches its % of MCAP. No source prints a token count."
+    },
+    {
+     "date": "2026-12-20",
+     "timeUTC": "14:00",
+     "amountTokens": 40630000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.615,
+      "investors": 0.385,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "DropsTab Bedrock vesting (stored 10 Dec): next unlock 40.63M (Founding Team 25M + Seed 15.63M), 13.47% of mcap; no explicit date",
+       "url": "https://dropstab.com/id/coins/bedrock-2/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com Bedrock unlocks (read 19 Dec 22:53 UTC): 20 Dec 2026, 70,833,333 BR, Insiders 70.6% / Private Investors 29.4%; past 20 Sep, 20 Jun, 20 Mar 2026",
+       "url": "https://app.tokenomics.com/tokenomics/bedrock/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinLaunch Bedrock vesting: 48.44M on 20 Jun and 20 Sep 2026 (2 rounds); Seed 125M 1-yr cliff, Founding Team 200M 1-yr-3-mo cliff",
+       "url": "https://coinlaunch.space/projects/bedrock-defi/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinGecko Bedrock unlock widget (= Tokenomist, read 19 Dec 21:03 UTC): 20 Dec, 4.92M BR to Seed Investment 2, '2 hours away'",
+       "url": "https://www.coingecko.com/en/coins/bedrock",
+       "kind": "aggregator",
+       "confirms": [
+        "date"
+       ]
+      },
+      {
+       "label": "KuCoin flash (13 Dec 2026): BR 20 Dec 17:00 UTC+3, $10.94M, 13.47% of mcap (same % as DropsTab, likely same feed)",
+       "url": "https://www.kucoin.com/news/flash/major-token-unlocks-scheduled-for-18-altcoins-this-week",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "time"
+       ]
+      },
+      {
+       "label": "RootData Bedrock (previous pass, not re-opened): 20 Dec 2026, 40.62M BR, 2 allocations",
+       "url": "https://www.rootdata.com/projects/detail/bedrock?k=MTI1OTM%3D",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      },
+      {
+       "label": "KuCoin flash (19 Mar 2026): seed 3.125% at 20 Mar 2026 then 0.52% monthly for 17 months (not re-opened)",
+       "url": "https://www.kucoin.com/news/flash/bedrock-s-seed-round-tokens-to-begin-unlocking-on-march-20",
+       "kind": "news",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Very high",
+      "points": 8.61,
+      "confidence": 30,
+      "scoredAt": "2026-12-21T04:17:15Z"
+     }
     }
    ],
    "gaps": "CoinGecko (bedrock) confirms Bedrock / BR, max 1B. Tokenomics.com TGE 2025-03-19, so this is the 12-month mark. Amount and recipients not found.",
@@ -29268,6 +29351,83 @@
       "points": 5.29,
       "confidence": 67,
       "scoredAt": "2026-11-21T08:07:01Z"
+     }
+    },
+    {
+     "date": "2026-12-20",
+     "timeUTC": "00:00",
+     "amountTokens": 17600000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.394,
+      "investors": 0.131,
+      "community": 0,
+      "ecosystem": 0.475,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinGecko Kaito unlock widget (= Tokenomist), read 19 Dec: 20 Dec, 17.6M (Ecosystem 7.16M, Core Contributors 6.94M, Early Backers 2.31M, Foundation 1.19M)",
+       "url": "https://www.coingecko.com/en/coins/kaito",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist Kaito tokenomics (last updated 20 Dec 2026 03:55 UTC): 20 Dec 2026, 17.60M, 3.43% of released supply; same feed as CoinGecko widget",
+       "url": "https://www.tokenomist.ai/kaito/tokenomics",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DefiLlama Kaito unlocks (read 20 Dec 01:08 UTC): Dec event already rolled off; next 19 Jan 2027 with identical 7.16M/6.94M/1.19M/2.31M lines (sum 17.6M, header 9.25M = insider part)",
+       "url": "https://defillama.com/unlocks/kaito",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "KuCoin flash (13 Dec 2026): KAITO 20 Dec 03:00 UTC+3, $1.98M, 7.29% of market value",
+       "url": "https://www.kucoin.com/news/flash/major-token-unlocks-scheduled-for-18-altcoins-this-week",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "time"
+       ]
+      },
+      {
+       "label": "CoinMarketCap AI latest updates (read 20 Dec 01:08 UTC): 18.1M KAITO on 20 Dec (~7.5% of circulating); CoinMarketCal up to 17.6M",
+       "url": "https://coinmarketcap.com/cmc-ai/kaito/latest-updates/",
+       "kind": "aggregator",
+       "confirms": [
+        "date"
+       ]
+      },
+      {
+       "label": "TechFlow weekly unlocks (14 Dec 2026): 20 Dec, ~17.60M KAITO (not re-opened this pass)",
+       "url": "https://www.techflowpost.com/en-US/newsletter/149634/this-week-pieverse-cro-zro-token-unlocks-269m",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Very high",
+      "points": 4.68,
+      "confidence": 67,
+      "scoredAt": "2026-12-21T04:17:15Z"
      }
     }
    ],
@@ -59195,6 +59355,92 @@
       "confidence": 67,
       "scoredAt": "2026-11-21T08:07:01Z"
      }
+    },
+    {
+     "date": "2026-12-20",
+     "timeUTC": null,
+     "amountTokens": 23280000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.457,
+      "investors": 0.472,
+      "community": 0,
+      "ecosystem": 0.071,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinGecko LayerZero unlock widget (= Tokenomist, read 19 Dec): 20 Dec, 23.28M ($16.22M; core contributors 10.63M, strategic partners 10.99M, tokens repurchased 1.67M)",
+       "url": "https://www.coingecko.com/en/coins/layerzero",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DefiLlama LayerZero unlocks (read 19 Dec 05:52 UTC): 20 Dec 2026 02:31 UTC, 23.63M (core contributors 10.63M, strategic partners 13M)",
+       "url": "https://defillama.com/unlocks/layerzero",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "time",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "TechFlow weekly unlocks (14 Dec 2026): 20 Dec, ~23.28M ZRO (likely Tokenomist feed)",
+       "url": "https://www.techflowpost.com/en-US/newsletter/149634/this-week-pieverse-cro-zro-token-unlocks-269m",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      },
+      {
+       "label": "KuCoin flash (13 Dec 2026): ZRO 20 Dec 18:00 UTC+3, $16.31M, 3.16% of market value",
+       "url": "https://www.kucoin.com/news/flash/major-token-unlocks-scheduled-for-18-altcoins-this-week",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "time"
+       ]
+      },
+      {
+       "label": "LayerZero blog: The ZRO token (strategic partner monthly unlock 12.7M after 50M buyback; investor holdings/sales)",
+       "url": "https://layerzero.network/blog/the-zro-token",
+       "kind": "primary",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinDCX (20 Nov 2026): prior tranche 23.28M (10.99M partners, 10.63M contributors, 1.67M Foundation-repurchased)",
+       "url": "https://coindcx.com/blog/news/layerzero-unlocks-23-million-tokens-today",
+       "kind": "news",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinGabbar December 2026 unlock calendar (updated 14 Dec): ZRO 20 Dec, 23.28M per tracker, ~$26.3M est.",
+       "url": "https://www.coingabbar.com/en/december-2026-token-unlocks",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 3.35,
+      "confidence": 67,
+      "scoredAt": "2026-12-21T04:17:15Z"
+     }
     }
    ],
    "gaps": "coingeckoId not confirmed from a fetched CoinGecko page (expected 'layerzero', which is also the DefiLlama/Tokenomist slug; please verify). First insider unlock was 20 Jun 2025 (outside window), so all window events are routine tranches. Main gap: the per-month amount. Aggregators use 25.71M but LayerZero's own blog implies a smaller Strategic Partner tranche (12.7M gross) after the Sept 2025 buyback; no on-chain check was possible. Times: 11:00 UTC stated only for Dec and Feb (PANews); DefiLlama shows 05:33 UTC for Oct 2026 and 16:02 UTC on the 19th for Nov 2026, so the hour may vary. Listed month from KuCoin 'ZRO airdrop starts June 20' (2024). Web search budget ran out mid-task; May/Jun/Sep 2026 amounts could not be searched individually.",
@@ -59203,6 +59449,91 @@
     "notes": "The monthly rhythm on the 20th is confirmed: PANews 25.71M on 20 Dec 2025 at 11:00 UTC, and BeInCrypto/Coinotag 25.71M on 20 Sep 2026 with the 13.42/10.63/1.67 split, which fills the missing Sep amount. LayerZero's own blog says the Sep 2025 buyback cut the Strategic Partner monthly unlock from 15M to 12.7M, so 25.71M is a tracker figure that may be about 2.4M too high. The blog also says the repurchased FTX tokens were returned to Strategic Partners, so that 1.67M belongs in investors, not other.",
     "checkedAt": "2026-10-26T11:51:16Z"
    }
+  },
+  {
+   "token": "LISTA",
+   "name": "Lista DAO",
+   "coingeckoId": "lista",
+   "events": [
+    {
+     "date": "2026-12-20",
+     "timeUTC": null,
+     "amountTokens": 33440000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.065,
+      "investors": 0.673,
+      "community": 0,
+      "ecosystem": 0.262,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinGecko Lista unlock widget (= Tokenomist, read 19 Dec 23:31 UTC): 20 Dec, 33.44M ($3.26M; investors & advisors 22.5M, DAO treasury 5M, ecosystem 3.75M, team 2.19M), '9 hours away'",
+       "url": "https://www.coingecko.com/en/coins/lista-dao",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com Lista unlocks (read 19 Dec 12:23 UTC): 20 Dec 2026, 32,094,368 LISTA; Private Investors 70.1% (~22.5M), Foundation 15.6%, Community 7.5%, Insiders 6.8%",
+       "url": "https://app.tokenomics.com/tokenomics/lista-dao/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DefiLlama Lista unlocks (read 19 Dec 05:42 UTC): 20 Dec 02:31 UTC, only 3.13M to DAO Treasury; notes Aug 2025 20% burn cut community/treasury/investor/team allocations",
+       "url": "https://defillama.com/protocol/unlocks/lista-dao",
+       "kind": "aggregator",
+       "confirms": [
+        "date"
+       ]
+      },
+      {
+       "label": "KuCoin flash (13 Dec 2026): LISTA 20 Dec 15:00 UTC+3, $3.02M, 8.46% of market value",
+       "url": "https://www.kucoin.com/news/flash/major-token-unlocks-scheduled-for-18-altcoins-this-week",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "time"
+       ]
+      },
+      {
+       "label": "Lista DAO Medium unlocking schedule (previous pass, not re-opened: blocked): investors 180M over 8 quarters to Mar 2027 = 22.5M/quarter",
+       "url": "https://medium.com/listadao/product-update-lista-unlocking-schedule-99a65d77204c",
+       "kind": "primary",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinLaunch Lista vesting (previous pass, not re-opened): 20 Dec 2026, 33M",
+       "url": "https://coinlaunch.space/projects/lista-dao/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 2.67,
+      "confidence": 75,
+      "scoredAt": "2026-12-21T04:17:15Z"
+     }
+    }
+   ],
+   "harvested": true
   }
  ],
  "dropped": [
