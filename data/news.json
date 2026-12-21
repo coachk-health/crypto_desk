@@ -1,145 +1,139 @@
 {
- "date": "2026-12-21",
- "updated": "2026-12-21T16:10:00Z",
- "headline": "Bitcoin dipped below $45,000 on Monday and is down about 48% this year, as Coinbase customers learn their ID data was exposed in a vendor breach and bridge hacks keep coming.",
+ "date": "2026-12-22",
+ "updated": "2026-12-21T20:06:58Z",
+ "headline": "Bitcoin is back under $45,000 after more than $260 million of leveraged bets were wiped out, while a weekend wave of 12 crypto hacks and a Hong Kong order on withdrawals keep security in focus.",
  "market": {
-  "asOf": "Read about 15:55 UTC Mon 21 Dec (22:55 Bangkok): bitcoin and Solana from CoinMarketCap, ether from Blockchain.com (which says its data may be delayed). Use the live prices on this page for the current level.",
+  "asOf": "Read about 19:58-20:03 UTC Mon 21 Dec (02:58-03:03 Bangkok Tue 22 Dec) from CoinMarketCap; Solana from CoinMarketCap's converter as of 19:51 UTC. Use the live prices on this page for the current level.",
   "btc": {
-   "price": 45141,
-   "chg24h": -2.6
+   "price": 44804,
+   "chg24h": -4.46
   },
   "eth": {
-   "price": 1480,
-   "chg24h": -3.3
+   "price": 1478,
+   "chg24h": -4.98
   },
   "sol": {
-   "price": 57.63,
-   "chg24h": -3.7
+   "price": 57.33,
+   "chg24h": -5.0
   },
-  "fearGreed": "Extreme fear on both indexes we read: CoinMarketCap 8 out of 100 (updated 01:53 UTC 21 Dec) and CoinGecko 20 (38 days in a row of extreme fear). They are different indexes, so the numbers differ."
+  "fearGreed": "Extreme fear: CoinGecko's Fear & Greed index read 20 out of 100 on 21 Dec. We could not open CoinMarketCap's or alternative.me's index this run."
  },
  "stories": [
   {
-   "title": "Bitcoin slips below $45,000, down about 48% this year, as ETF money keeps leaving",
+   "title": "Bitcoin stays under $45,000 as more than $260 million of leveraged bets are wiped out",
    "mood": "bearish",
-   "summary": "Bitcoin fell through $45,000 during the US morning on Monday while US stocks have been rising. Big funds that hold bitcoin through US ETFs pulled money out last week. This holiday week is short but busy: US inflation data on Wednesday, then a large bitcoin options expiry on Christmas Day, which can make prices jumpy in thin trading.",
+   "summary": "Bitcoin climbed back above $46,000 over the weekend, then fell below $45,000 again during Monday's US session. US bitcoin ETFs had net outflows last week, and this short holiday week brings US inflation data on Wednesday and a large options expiry on Christmas Day.",
    "points": [
-    "Bitcoin traded at $44,962 on Binance at 9:32am ET on Monday (TokenPost); it is down about 48% for the year (CoinGabbar), from $87,648 at the end of 2025 (FinanceFeeds, Binance price).",
-    "US spot bitcoin ETFs had $902.4 million of net outflows for 14-18 Dec, though Friday 18 Dec brought a small $12.6 million inflow (FinanceFeeds).",
-    "About $267 million of leveraged trades were forcibly closed in 24 hours, $208 million of them bets on higher prices (CoinGlass, via PANews).",
-    "Last week the Nasdaq 100 rose 5.5% and the S&P 500 3.3% while bitcoin fell (FXStreet).",
-    "Christmas Day options: about $10 billion of bitcoin options on Deribit (BitcoinWorld, as of 12 Dec) and about $12 billion across exchanges (Cointribune, as of 14 Dec) expire at 08:00 UTC on 25 Dec."
+    "Bitcoin hit $44,604.86 on Coinbase around 14:40 UTC Monday, against $46,557.49 at the same time Sunday; the weekend high was $47,437.54 on 19 Dec (Invezz).",
+    "About $270 million of leveraged trades were forcibly closed, $211 million of them bets on higher prices (CoinGlass data, via Finway).",
+    "The whole crypto market was worth $1.732 trillion at 15:00 UTC, down 5.3% in 24 hours (The Crypto Times).",
+    "US spot bitcoin ETFs had $902.4 million of net outflows for 14-18 Dec, though Friday 18 Dec brought a $12.6 million inflow; bitcoin is down about 48% this year from $87,648 at the end of 2025 (FinanceFeeds).",
+    "About $11.59 billion of Deribit options expire at 08:00 UTC on 25 Dec, about $10.12 billion of it bitcoin (Kriptofoni)."
    ],
    "sources": [
     {
-     "label": "TokenPost",
-     "url": "https://www.tokenpost.com/news/investing/79708"
+     "label": "Invezz",
+     "url": "https://invezz.com/news/2026/12/21/bitcoin-price-today-slips-from-weekend-high-strategy-triples-weekly-buy/"
     },
     {
-     "label": "CoinGabbar",
-     "url": "https://www.coingabbar.com/en/bitcoin-worst-december-2026-btc-history"
+     "label": "Finway",
+     "url": "https://finway.com.ua/en/bitcoin-falls-below-45000-amid/"
+    },
+    {
+     "label": "The Crypto Times",
+     "url": "https://www.cryptotimes.io/2026/12/21/crypto-market-falls-5-3-to-1-732t-as-bitcoin-drops-2-and-ether-sheds-3/"
     },
     {
      "label": "FinanceFeeds",
      "url": "https://financefeeds.com/bitcoin-price-45900-monday-worst-year-since-2022-etf-outflows-902-million-bull-51000-bear-42500/"
-    },
-    {
-     "label": "PANews",
-     "url": "https://panews.io/articles/01a29939-52b8-7242-bffe-ae0cf1200afe"
-    },
-    {
-     "label": "FXStreet",
-     "url": "https://fxstreet.com/cryptocurrencies/news/why-is-btc-falling-despite-the-stock-market-rebound-202612211324"
     }
    ]
   },
   {
-   "title": "Coinbase customers' ID data exposed in a breach at its identity-check provider",
+   "title": "Weekend hack wave: 12 crypto projects hit for nearly $20 million, and Arbitrum hands back $20.5 million to Binance",
    "mood": "bearish",
-   "summary": "Hackers broke into AU10TIX, the company that checked customer IDs for Coinbase and other firms, and took identity records. Coinbase says its own systems were not breached and customer funds remain secure, but stolen ID details make fake 'Coinbase support' calls, texts and emails more convincing. Treat any unexpected message claiming to be Coinbase with suspicion.",
+   "summary": "Protos counted 12 exploits from Friday to Monday, mostly bridges (tools that move coins between blockchains) and DeFi apps, with losses of over $19 million. TAC's bridge was hit for the third time this year and its token collapsed. Separately, Arbitrum's Security Council used a temporary code change to move funds stolen in Binance's 29 Oct hack without the hacker's keys and return them.",
    "points": [
-    "AU10TIX detected the access on 25 Nov and disclosed it on 5 Dec (BleepingComputer).",
-    "Exposed: names, government ID details such as ID numbers and dates of birth, and links to ID images and selfies (BleepingComputer).",
-    "Not exposed, per Coinbase: Social Security numbers, bank or card numbers or logins (BleepingComputer); Coinbase says customer funds remain secure (Decrypt).",
-    "Coinbase has not given a total; its filing with the Texas Attorney General lists 17,382 Texans (BleepingComputer).",
-    "Coinbase has moved its ID checks to another provider (Decrypt)."
+    "Biggest losses per Protos: Gala Games bridge $5.8 million, TAC/TON bridge almost $5 million, a Doge token bridge $2.1 million, Velo bridge about $1.65 million, EVAA and DexFi $1.2 million each.",
+    "TAC's token fell 88.1% in 24 hours as of 3:53pm UTC; TAC offered the attacker 69.8 ETH to keep if at least 628.3 ETH and the remaining tokens come back by 12:00 UTC on 23 Dec (Cointelegraph).",
+    "TAC has halted transfers in and out and asked users not to bridge assets until further notice (The Cryptonomist).",
+    "Arbitrum returned $20.51 million (8,426 ETH and 74.56 million ARB) to Binance; the funds were worth about $30.25 million when frozen, and Binance agreed to cover Arbitrum against legal claims (GN Crypto)."
    ],
    "sources": [
     {
-     "label": "BleepingComputer",
-     "url": "https://bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information"
-    },
-    {
-     "label": "Decrypt",
-     "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach"
-    }
-   ]
-  },
-  {
-   "title": "Bridge hacks pile up, and Hong Kong tells crypto brokers to stop withdrawals",
-   "mood": "bearish",
-   "summary": "Bridges (services that move tokens between blockchains) remain crypto's weak spot. TAC is still waiting for its hacker to take a bounty, a little-known Dogecoin bridge was drained, and Metis has reopened its bridge. Separately, Hong Kong's market regulator told licensed crypto brokers to stop withdrawals unless they can show safeguards.",
-   "points": [
-    "TAC lost about $4.97 million (PeckShield) and offers the hacker 69.8 ETH (10%) if at least 628.3 ETH plus the TAC tokens come back by 12:00 UTC on 23 Dec (Cryptonomist).",
-    "The doge.gay bridge, a third-party Dogecoin bridge, was hit on 20 Dec: the attacker minted fake DOGE tokens and sold them for about $2.9 million. Dogecoin's own blockchain was not affected (CoinGape).",
-    "Metis reopened its bridge on 21 Dec after 25,975 METIS were minted without authorization; it says the flaws are fixed and it will cover losses (PANews).",
-    "Hong Kong's SFC told licensed brokers to halt crypto withdrawals unless they can prove safeguards against unauthorized transfers, after four losses from pooled client accounts in 12 months (Cointelegraph)."
-   ],
-   "sources": [
-    {
-     "label": "Cryptonomist",
-     "url": "https://en.cryptonomist.ch/2026/12/21/tac-bridge-exploit/"
-    },
-    {
-     "label": "CoinGape",
-     "url": "https://coingape.com/markets/dogecoin-price-forecast-amid-5-million-hacking-incident-on-doge-bridge/"
-    },
-    {
-     "label": "PANews",
-     "url": "https://panews.io/articles/01a29915-1590-73d8-93df-84f1cd961371"
+     "label": "Protos",
+     "url": "https://protos.com/weekend-wipeout-12-crypto-projects-hacked-for-nearly-20m/"
     },
     {
      "label": "Cointelegraph",
-     "url": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards"
+     "url": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges"
+    },
+    {
+     "label": "The Cryptonomist",
+     "url": "https://en.cryptonomist.ch/2026/12/21/tac-bridge-exploit/"
+    },
+    {
+     "label": "GN Crypto",
+     "url": "https://www.gncrypto.news/news/arbitrum-recovers-binance-crypto-without-private-keys/"
+    }
+   ]
+  },
+  {
+   "title": "Hong Kong tells licensed crypto brokers to lock down withdrawals, or stop them",
+   "mood": "neutral",
+   "summary": "Hong Kong's market regulator, the SFC, sent a circular dated 21 Dec telling licensed firms they must be able to detect and stop unauthorized activity before assets leave client accounts, including work done by outside vendors. Firms that cannot do this must halt withdrawals in an orderly way.",
+   "points": [
+    "The SFC reviewed four unauthorized withdrawals from brokers' pooled client accounts over the past 12 months; in one case an attacker went undetected for about a month and deleted logs (Cryptopolitan).",
+    "Expected controls include limiting staff access, independent transaction checks, caps on withdrawal size and frequency, and an immediate shut-off when activity looks suspicious; a 24-hour wait before new withdrawal addresses can be used is suggested (Cryptopolitan).",
+    "Weak controls can lead to restrictions or suspension of a firm's business (The Cryptonomist)."
+   ],
+   "sources": [
+    {
+     "label": "Cryptopolitan",
+     "url": "https://www.cryptopolitan.com/hong-kong-crypto-brokers-fix-withdrawal-hack/"
+    },
+    {
+     "label": "The Cryptonomist",
+     "url": "https://en.cryptonomist.ch/2026/12/21/hong-kong-crypto-withdrawal-ban/"
     }
    ]
   }
  ],
  "briefs": [
   {
-   "title": "Strategy now holds 855,000 bitcoin",
-   "summary": "Monday's filing shows 1,500 BTC bought for $68.3 million (average $45,551) during 14-20 Dec, taking holdings to 855,000 BTC at an average cost of $75,340.",
-   "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526504333/mstr-20261221.htm"
+   "title": "Coinbase ID breach also hit Payoneer and Saxo customers",
+   "summary": "The breach at identity-check provider Au10tix, found on 25 Nov, also affected Payoneer and Saxo customers; Coinbase says no Social Security numbers, bank data or logins were exposed and it has stopped sending data to Au10tix.",
+   "url": "https://pasqualepillitteri.it/en/news/44858/au10tix-data-breach-coinbase-saxo-payoneer-customers"
   },
   {
-   "title": "Coinbase boss: the speculative phase of crypto tokens is over",
-   "summary": "Coinbase CEO Brian Armstrong wrote that most crypto tokens were 'noise and speculation. That phase is over.' HashKey's Tim Sun largely agreed; Wincent's Paul Howard said 'speculation never really ends'.",
-   "url": "https://coindesk.com/markets/2026/12/21/coinbase-ceo-says-crypto-s-speculative-token-era-is-over-industry-leaders-largely-agree"
+   "title": "ONDO falls after Delaware court ruling",
+   "summary": "ONDO dropped more than 21% in 24 hours to below $0.16 after a Delaware court found Ondo Finance's president had not validly become CEO.",
+   "url": "https://primexbt.com/news/ondo-falls-below-0-16-after-delaware-court-ruling-in-ondo-finance-leadership-dis"
   },
   {
-   "title": "Bitmine reaches its 5%-of-ether goal",
-   "summary": "Tom Lee's Bitmine holds 6,115,953 ETH after buying 6,548 ETH last week.",
-   "url": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310"
+   "title": "Galaxy: 1,836 bitcoin stolen from Coldcard wallets",
+   "summary": "Attackers took 1,836.79 BTC from 9,218 addresses through a flaw in how some Coldcard wallets made recovery seeds; about 73% has not moved.",
+   "url": "https://thecryptobasic.com/2026/12/21/galaxy-reveals-73-of-1836-bitcoin-stolen-in-coldcard-wallet-attacks-remains-untouched/"
   },
   {
-   "title": "Saylor opposes forced quantum-safety upgrades for bitcoin",
-   "summary": "Strategy's Michael Saylor said cracking one bitcoin key would take about 4 quadrillion years and wants quantum-resistant signatures to be optional rather than forced.",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273"
+   "title": "Metis restores its bridge and promises to cover losses",
+   "summary": "The Metis Foundation restored its bridge on 21 Dec, patched four validation bugs and says user losses will be fully covered.",
+   "url": "https://www.kucoin.com/news/flash/metis-announces-full-compensation-for-user-losses-cross-chain-bridge-restored"
   },
   {
-   "title": "Coinbase: 92% of its bitcoin now protected against quantum attacks",
-   "summary": "Coinbase's security chief says all its bitcoin cold wallets now use single-use keys and the rest of the shift should be done by 19 Jan 2027.",
-   "url": "https://cryptotimes.io/2026/12/21/coinbases-bitcoin-quantum-shift-reaches-92-ahead-of-january-deadline"
+   "title": "Ether ETFs post first weekly inflow in four weeks",
+   "summary": "US spot ether ETFs took in a net $47.8 million last week after three negative weeks, but December is still about $207.8 million negative (SoSoValue data).",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/ethereum-etfs-post-47-8m-161057673.html"
   },
   {
    "title": "Senate confirms new SEC and CFTC commissioners",
-   "summary": "The Senate confirmed two commissioners for each agency on a 50-47 vote; they will have a say on crypto rules.",
-   "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules"
+   "summary": "The Senate voted 50-47 on Sunday to confirm Kristin Johnson and Steven Levine to the SEC and Matthew Rowland and Nathan Anonick to the CFTC.",
+   "url": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations"
   },
   {
-   "title": "SEC staff clears Bullish and Equiniti stock-token plan",
-   "summary": "SEC staff gave no-action relief for a 'Digital Share Bridge' to tokenize shares, expected to run in early 2027.",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today"
+   "title": "Crypto stocks mixed at Monday's open",
+   "summary": "Coinbase rose 1.58%, Robinhood 1.48% and Circle 1.16% at the open while miner MARA fell 4.56%, with bitcoin at $45,096 at 10:07am ET.",
+   "url": "https://www.tokenpost.com/news/investing/79750"
   }
  ],
  "calendar": [
@@ -152,20 +146,12 @@
    "note": "ID and SENT on Tue 22; SOON, BLESS, MET and ANIME on Wed 23; MON, SOSO, NEWT and NIL on Thu 24; XPL, H, COAI and IRYS on Fri 25; SAHARA on Sat 26; KNTQ on Sun 27. See the unlock table on this page for sizes, dates and confidence. (Dates are UTC days from this desk's unlock data.)"
   },
   {
-   "et": "Mon 21 Dec · 8:30am",
-   "bkk": "Mon 21 · 20:30",
-   "event": "Chicago Fed National Activity Index (November) — released",
-   "impact": "neutral",
-   "key": false,
-   "note": "Actual -0.15 against a 0.2 forecast; prior shown as 0.00 (FXEmpire). October was first reported at -0.06 (Advisor Perspectives)."
-  },
-  {
    "et": "Tue 22 Dec · 10:00am",
    "bkk": "Tue 22 · 22:00",
-   "event": "US consumer confidence (December), date unconfirmed",
+   "event": "US consumer confidence (December)",
    "impact": "neutral",
    "key": false,
-   "note": "Investrade lists it on Tue 22 Dec; FinanceCalendar lists Tue 29 Dec. November was 103.3 (investingLive). No forecast found."
+   "note": "The Conference Board confirms Tue 22 Dec at 10am ET. Forecast 101.5 (TalkMarkets) or 101.6 (Finviz); November was 103.3."
   },
   {
    "et": "Tue 22 Dec · 10:00am",
@@ -173,7 +159,15 @@
    "event": "Richmond Fed manufacturing index (December)",
    "impact": "neutral",
    "key": false,
-   "note": "November was +3 (investingLive). No forecast found."
+   "note": "Forecast 4 (Finviz, TalkMarkets); November was +3 (investingLive)."
+  },
+  {
+   "et": "Wed 23 Dec · 7:00am",
+   "bkk": "Wed 23 · 19:00",
+   "event": "Deadline TAC set for its bridge hacker (12:00 UTC)",
+   "impact": "neutral",
+   "key": false,
+   "note": "TAC offered a bounty if at least 628.3 ETH and remaining tokens are returned by 12:00 UTC (Cointelegraph)."
   },
   {
    "et": "Wed 23 Dec · 8:30am",
@@ -181,7 +175,15 @@
    "event": "US November PCE inflation, personal income and spending, Q3 GDP (third estimate) and November durable goods",
    "impact": "volatile",
    "key": true,
-   "note": "PCE forecast flat on the month, core +0.2%; October was +0.3% for both (Trading Economics). Core about 3.3% on the year (Thrive). GDP expected to confirm 4.3%. Income and spending forecast +0.3% each; durable goods -0.5% (Trading Economics)."
+   "note": "PCE forecast flat on the month, core +0.2%; October was +0.3% for both (Trading Economics). Core on the year: 3.3% (Letters to a Young Investor) or 3.4% (Reuters poll, via GazeWire). GDP expected to stay at 4.3%. Durable goods -0.5% (Trading Economics)."
+  },
+  {
+   "et": "Wed 23 Dec · 8:30am",
+   "bkk": "Wed 23 · 20:30",
+   "event": "US weekly jobless claims, likely a day early",
+   "impact": "neutral",
+   "key": false,
+   "note": "FinanceCalendar lists Wed 23 Dec; Finviz still shows Thu 24. Forecast 190,000 (Finviz); last week was 181,000 (Labor Department)."
   },
   {
    "et": "Wed 23 Dec · 10:00am",
@@ -189,15 +191,7 @@
    "event": "US new home sales (November)",
    "impact": "neutral",
    "key": false,
-   "note": "Trading Economics expects a fall of almost 6%; Wells Fargo forecasts 668,000 (via FXStreet). October was 701,000 (HUD)."
-  },
-  {
-   "et": "Thu 24 Dec · 8:30am",
-   "bkk": "Thu 24 · 20:30",
-   "event": "US weekly jobless claims",
-   "impact": "neutral",
-   "key": false,
-   "note": "Last week's figure was 181,000 against an estimate of 195,000 (StockAnalysis). No forecast found for this week."
+   "note": "Forecast 655,000 (FinancialMarkets) or 660,000 (Finviz); October was 701,000."
   },
   {
    "et": "Thu 24 Dec · 11:00am",
@@ -205,7 +199,7 @@
    "event": "CME December bitcoin futures last trade (16:00 London)",
    "impact": "volatile",
    "key": false,
-   "note": "Moves up to Thursday because Friday is a holiday in the UK and US (CME rulebook)."
+   "note": "Moves up to Thursday because Friday is a holiday (CME rulebook)."
   },
   {
    "et": "Thu 24 Dec · 1:00pm",
@@ -213,30 +207,38 @@
    "event": "US markets close early for Christmas Eve (bonds at 2pm ET)",
    "impact": "neutral",
    "key": false,
-   "note": "US stocks close at 1pm ET and bonds at 2pm ET on Thu 24, and markets are closed on Fri 25 Dec (Investrade, Newsquawk)."
+   "note": "US stocks close at 1pm ET and bonds at 2pm ET on Thu 24, and markets are closed on Fri 25 Dec (Investrade)."
   },
   {
    "et": "Fri 25 Dec · 3:00am",
    "bkk": "Fri 25 · 15:00",
-   "event": "Christmas Day bitcoin options expiry (Deribit settles 08:00 UTC)",
+   "event": "Christmas Day options expiry (Deribit settles 08:00 UTC)",
    "impact": "volatile",
    "key": true,
-   "note": "About $10 billion of bitcoin options on Deribit (BitcoinWorld, as of 12 Dec); about $12 billion across exchanges (Cointribune, as of 14 Dec). Settlement uses Deribit's 07:30-08:00 UTC average (CryptoSlate)."
+   "note": "About $10 billion of bitcoin options on Deribit and about $12 billion across exchanges (Bitcoin.com, 20 Dec); Kriptofoni puts Deribit's total at $11.59 billion including $1.47 billion of ether."
   },
   {
-   "et": "Tue 26 – Wed 27 Jan 2027",
-   "bkk": "26-28 Jan 2027",
-   "event": "Next Fed decision (Wed 27 Jan, 2:00pm ET)",
+   "et": "Wed 30 Dec · 2:00pm",
+   "bkk": "Thu 31 · 02:00",
+   "event": "Fed minutes from the 8-9 Dec meeting",
+   "impact": "neutral",
+   "key": false,
+   "note": "Scheduled on the Federal Reserve's December calendar."
+  },
+  {
+   "et": "Wed 27 Jan 2027",
+   "bkk": "27-28 Jan 2027",
+   "event": "Next Fed decision",
    "impact": "volatile",
    "key": true,
-   "note": "The Fed raised rates to 4.00-4.25% on 9 Dec (Crypto Briefing, Coinpaper). CME FedWatch showed an 81.5% chance of another quarter-point rise in January as of 16 Dec (via CME Lite Group); Kalshi showed 82% as of 18 Dec (Coinpaper)."
+   "note": "The Fed raised rates to 4.00-4.25% in December. CME FedWatch showed an 83.8% chance of another quarter-point rise in January on 21 Dec (via Phemex)."
   }
  ],
  "breaking": [],
  "verification": {
-  "checkedAt": "2026-12-21T16:35:00Z",
-  "claimsChecked": 117,
-  "claimsRemoved": 6,
+  "checkedAt": "2026-12-21T20:06:58Z",
+  "claimsChecked": 81,
+  "claimsRemoved": 10,
   "rounds": 2,
   "method": "Independent source check: every claim re-opened at its cited URL"
  }
