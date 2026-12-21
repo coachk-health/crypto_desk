@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T07:29:51Z",
+ "generatedAt": "2026-12-21T21:47:39Z",
  "rules": {
   "version": "v5",
   "frozenOn": "2026-11-25",
@@ -144,6 +144,37 @@
    }
   },
   {
+   "token": "ONDO",
+   "name": "Ondo",
+   "unlockDate": "2027-01-18",
+   "entryDate": "2027-01-11",
+   "coverDate": "2027-02-01",
+   "pctCirculating": 35.12,
+   "firstInsider": false,
+   "setup": "Big unlock",
+   "recipients": "Annual cliff: Ecosystem Growth 792.05M (46.3%), Protocol Development 660M (38.6%), Private Sales investors 258.05M (15.1%), per DefiLlama/tokenomics.com.",
+   "confidence": "confirmed",
+   "source": "https://app.tokenomics.com/tokenomics/ondo/unlocks",
+   "where": [
+    "Binance",
+    "OKX",
+    "Bitget",
+    "Gate",
+    "Hyperliquid",
+    "KuCoin",
+    "Bybit"
+   ],
+   "alsoListed": [],
+   "venueNotes": [],
+   "venue": "binance",
+   "symbol": "ONDOUSDT",
+   "pump": 2.8,
+   "pumpTo": "2026-12-20",
+   "call": "WATCH",
+   "why": "passes so far",
+   "practice": null
+  },
+  {
    "token": "ADI",
    "name": "ADI (ADI Chain)",
    "unlockDate": "2026-12-09",
@@ -158,12 +189,12 @@
    "where": [],
    "alsoListed": [],
    "venueNotes": [
-    "Bitget: different asset: price 365.2 vs ~6.96 (CoinGecko's price)",
-    "Gate: different asset: price 368.6 vs ~6.96 (CoinGecko's price)",
-    "Bybit: different asset: price 366.3 vs ~6.96 (CoinGecko's price)"
+    "Bitget: different asset: price 365.2 vs ~6.95 (CoinGecko's price)",
+    "Gate: different asset: price 368.6 vs ~6.95 (CoinGecko's price)",
+    "Bybit: different asset: price 368.8 vs ~6.95 (CoinGecko's price)"
    ],
    "venueCheck": {
-    "at": "2026-12-21 07:29 UTC",
+    "at": "2026-12-21 21:47 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -252,13 +283,13 @@
      "1": 0.20513,
      "3": 0.1978
     },
-    "lastClose": 0.1978,
-    "asOf": "2026-12-19",
+    "lastClose": 0.18458,
+    "asOf": "2026-12-20",
     "shadowPartial": {
      "status": "open",
-     "pct": 14.5,
+     "pct": 20.3,
      "why": "no target yet",
-     "day": 3
+     "day": 4
     }
    }
   },
@@ -278,7 +309,7 @@
    "alsoListed": [],
    "venueNotes": [],
    "venueCheck": {
-    "at": "2026-12-21 07:29 UTC",
+    "at": "2026-12-21 21:47 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -293,45 +324,6 @@
    "call": "SKIP",
    "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-20 06:44 UTC; MEXC is never used)",
    "lateCall": false,
-   "practice": null
-  },
-  {
-   "token": "ONDO",
-   "name": "Ondo",
-   "unlockDate": "2027-01-18",
-   "entryDate": "2027-01-11",
-   "coverDate": "2027-02-01",
-   "pctCirculating": 35.12,
-   "firstInsider": false,
-   "setup": "Big unlock",
-   "recipients": "Annual cliff: Ecosystem Growth 792.05M (46.3%), Protocol Development 660M (38.6%), Private Sales investors 258.05M (15.1%), per DefiLlama/tokenomics.com.",
-   "confidence": "confirmed",
-   "source": "https://app.tokenomics.com/tokenomics/ondo/unlocks",
-   "where": [
-    "OKX",
-    "Bitget",
-    "Gate",
-    "Hyperliquid",
-    "KuCoin",
-    "Bybit"
-   ],
-   "alsoListed": [],
-   "venueNotes": [],
-   "venueCheck": {
-    "at": "2026-12-21 07:29 UTC",
-    "reached": [
-     "Binance (data files)",
-     "OKX",
-     "Bitget",
-     "Gate",
-     "Hyperliquid",
-     "KuCoin",
-     "Bybit (via CoinGecko)"
-    ],
-    "unreachable": []
-   },
-   "call": "SKIP",
-   "why": "only Bybit has a perp, and the server can't get Bybit's candles to run the rules (Bybit refuses GitHub's servers), so no call; check it by hand if you want it",
    "practice": null
   }
  ],
@@ -931,13 +923,13 @@
      "1": 0.20513,
      "3": 0.1978
     },
-    "lastClose": 0.1978,
-    "asOf": "2026-12-19",
+    "lastClose": 0.18458,
+    "asOf": "2026-12-20",
     "shadowPartial": {
      "status": "open",
-     "pct": 14.5,
+     "pct": 20.3,
      "why": "no target yet",
-     "day": 3
+     "day": 4
     }
    }
   },
