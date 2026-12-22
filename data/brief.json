@@ -1,87 +1,17 @@
 {
- "made": "2026-12-22 07:42 UTC",
- "day": "2026-12-22",
+ "made": "2026-12-22 20:00 UTC",
+ "day": "2026-12-23",
  "rules": "v5, frozen 25 Nov 2026: only unlocks we can short. Short 25%+ unlocks, or first insider unlocks with open interest down 10%+; skip anything up 30%+ going in. Short the day -7 open, stop 12%, target 35%, out day +14. Short on Binance; if Binance has no perp, on OKX, Bitget, Gate, Hyperliquid or KuCoin (never MEXC), only where the price confirms it's the same token.",
  "shortable": {
-  "checkedAt": "2026-12-22 07:41 UTC",
+  "checkedAt": "2026-12-22 19:59 UTC",
   "counts": {
-   "yes": 67,
-   "no": 6,
-   "unknown": 0
+   "yes": 66,
+   "no": 0,
+   "unknown": 7
   },
-  "no": [
-   {
-    "token": "WPAY",
-    "date": "2026-12-08",
-    "notes": []
-   },
-   {
-    "token": "ADI",
-    "date": "2026-12-09",
-    "notes": [
-     "Bitget: different asset: price 367.2 vs ~6.93 (CoinGecko's price)",
-     "Gate: different asset: price 368.6 vs ~6.93 (CoinGecko's price)",
-     "Bybit: different asset: price 361.3 vs ~6.93 (CoinGecko's price)"
-    ]
-   },
-   {
-    "token": "RAIN",
-    "date": "2026-12-10",
-    "notes": []
-   },
-   {
-    "token": "YZY",
-    "date": "2026-12-14",
-    "notes": []
-   },
-   {
-    "token": "SOSO",
-    "date": "2026-12-24",
-    "notes": []
-   },
-   {
-    "token": "KNTQ",
-    "date": "2026-12-27",
-    "notes": []
-   }
-  ]
+  "no": []
  },
  "setups": [
-  {
-   "id": "LIT|2026-12-30",
-   "section": "coming",
-   "token": "LIT",
-   "name": "Lighter",
-   "setup": "First insider unlock",
-   "unlockDate": "2026-12-30",
-   "entryDate": "2026-12-23",
-   "coverDate": "2027-01-13",
-   "sizePct": 5.6,
-   "firstInsider": true,
-   "pumpPct": -13.4,
-   "oiChangePct": null,
-   "call": "WATCH",
-   "why": "open interest not available yet",
-   "action": "Decided at the 23 Dec open. Needs: price not up 30%+ since 30 days before the unlock; open interest down 10%+ in the week before entry. Now: open interest not available yet.",
-   "entry": null,
-   "stop": null,
-   "target": null,
-   "chart": "https://www.tradingview.com/chart/?symbol=OKX:LITUSDT.P",
-   "chartLabel": "Chart on TradingView",
-   "lateCall": false,
-   "venue": "OKX",
-   "where": [
-    "OKX",
-    "Bitget",
-    "Gate",
-    "Hyperliquid",
-    "KuCoin",
-    "Bybit"
-   ],
-   "alsoListed": [],
-   "venueNotes": [],
-   "daysToEntry": 1
-  },
   {
    "id": "ONDO|2027-01-18",
    "section": "coming",
@@ -93,7 +23,7 @@
    "coverDate": "2027-02-01",
    "sizePct": 35.1,
    "firstInsider": false,
-   "pumpPct": 2.8,
+   "pumpPct": -13.5,
    "oiChangePct": null,
    "call": "WATCH",
    "why": "passes so far",
@@ -116,7 +46,7 @@
    ],
    "alsoListed": [],
    "venueNotes": [],
-   "daysToEntry": 20
+   "daysToEntry": 19
   },
   {
    "id": "MON|2026-11-24",
@@ -341,6 +271,41 @@
    "alsoListed": [],
    "venueNotes": [],
    "resultR": 2.75
+  },
+  {
+   "id": "LIT|2026-12-30",
+   "section": "skipped",
+   "token": "LIT",
+   "name": "Lighter",
+   "setup": "First insider unlock",
+   "unlockDate": "2026-12-30",
+   "entryDate": "2026-12-23",
+   "coverDate": "2027-01-13",
+   "sizePct": 5.6,
+   "firstInsider": true,
+   "pumpPct": -13.4,
+   "oiChangePct": null,
+   "call": "SKIP",
+   "why": "no open-interest data",
+   "action": "Skip: no open-interest data.",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "chart": "https://www.tradingview.com/chart/?symbol=OKX:LITUSDT.P",
+   "chartLabel": "Chart on TradingView",
+   "lateCall": false,
+   "venue": "OKX",
+   "where": [
+    "OKX",
+    "Bitget",
+    "Gate",
+    "Hyperliquid",
+    "KuCoin",
+    "Bybit"
+   ],
+   "alsoListed": [],
+   "venueNotes": [],
+   "daysToEntry": 0
   }
  ],
  "record": [
