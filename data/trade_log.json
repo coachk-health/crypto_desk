@@ -1488,10 +1488,10 @@
    "worstAgainst": 7.89,
    "note": "no price data yet",
    "mark": {
-    "date": "2026-12-20",
-    "price": 0.174527,
-    "pnl": 0.45,
-    "r": 0.04
+    "date": "2026-12-21",
+    "price": 0.171433,
+    "pnl": 2.19,
+    "r": 0.17
    }
   },
   {
@@ -1555,10 +1555,10 @@
    "worstAgainst": 8.53,
    "note": "no price data yet",
    "mark": {
-    "date": "2026-12-20",
-    "price": 0.00395251,
-    "pnl": 8.67,
-    "r": 0.68
+    "date": "2026-12-21",
+    "price": 0.00405107,
+    "pnl": 6.37,
+    "r": 0.5
    }
   },
   {
@@ -1615,8 +1615,32 @@
     "first"
    ],
    "setup": "A",
-   "history": [],
-   "status": "watching"
+   "history": [
+    {
+     "at": "2026-12-22T07:39:57+00:00",
+     "event": "check day: called"
+    }
+   ],
+   "decision": {
+    "confidence": 70,
+    "pctCirculating": 5.56,
+    "investorsShare": 0.48,
+    "firstInsiderUnlock": true,
+    "usdM": 35.14,
+    "amount": "~13.89M LIT first monthly slice per Coinlaunch (500M over 36 months); Tokenomist models ~3.2M/week",
+    "frozenAt": "2026-12-22T07:39:57+00:00"
+   },
+   "plan": {
+    "stop": 12,
+    "target": 35,
+    "cover": 14,
+    "zone": 1.0,
+    "rr": 2.92,
+    "riskPct": 12.66,
+    "pumpPct": 30.0,
+    "fromSignals": "2026-12-21T08:50:57Z"
+   },
+   "status": "called"
   },
   {
    "id": "BTW-2027-01-02",
@@ -1651,14 +1675,14 @@
    "status": "watching"
   },
   {
-   "id": "PIEVERSE-2027-01-14",
-   "token": "PIEVERSE",
-   "name": "Pieverse",
-   "coingeckoId": "pieverse",
-   "unlockDate": "2027-01-14",
-   "checkDate": "2027-01-06",
-   "entryDate": "2027-01-07",
-   "coverDate": "2027-01-28",
+   "id": "MAGMA-2027-01-16",
+   "token": "MAGMA",
+   "name": "Magma Finance",
+   "coingeckoId": "magma-finance",
+   "unlockDate": "2027-01-16",
+   "checkDate": "2027-01-08",
+   "entryDate": "2027-01-09",
+   "coverDate": "2027-01-30",
    "rules": [
     "big"
    ],
@@ -1699,7 +1723,7 @@
    "status": "watching"
   }
  ],
- "updatedAt": "2026-12-21T21:45:00Z",
+ "updatedAt": "2026-12-22T07:39:57Z",
  "summary": {
   "closed": 7,
   "won": 2,
@@ -1708,7 +1732,7 @@
   "totalUsd": -70,
   "open": 2,
   "skipped": 9,
-  "watching": 6,
+  "watching": 5,
   "byTag": {
    "strong": {
     "closed": 2,
