@@ -2074,6 +2074,65 @@
       "confidence": 62,
       "scoredAt": "2026-11-22T08:05:21Z"
      }
+    },
+    {
+     "date": "2026-12-21",
+     "timeUTC": null,
+     "amountTokens": 2158800000,
+     "amountHow": "from the live page's researched row",
+     "type": "linear-monthly",
+     "recipientsMix": {
+      "team": 0.2206,
+      "investors": 0.4817,
+      "community": 0.2977,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Akedo unlocks (stored copy 20 Dec 14:54 UTC): 21 Dec 2026, 2,107,800,000 AKE; Private Investors 47.4%, Community 30.5%, Insiders 22.1%; all-day entry, no time",
+       "url": "https://app.tokenomics.com/tokenomics/akedo-games/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinLaunch Akedo vesting (stored 19 Dec): 21 Dec 2026, 2.16B = investors 1.04B, community 642.6M, early contributors 357.14M, advisors 119.05M",
+       "url": "https://coinlaunch.space/projects/akedo-games/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Blockworks Token Transparency filing (project disclosure): investors 25% 3-month cliff then 24 months linear; community 31.5% 2.08% at TGE then 48 months; early contributors 15% and advisors 5% 6-month cliff then 42 months; TGE 21 Aug 2025",
+       "url": "https://blockworks.com/token-transparency/filing/akedo/akedo-2026-h2-b1-initial",
+       "kind": "primary",
+       "confirms": [
+        "recipients",
+        "amount"
+       ]
+      },
+      {
+       "label": "Bitrue blog (updated 19 Oct 2026): releases on the 21st of each month, 21 Aug 2025 to 21 Aug 2029 (cites tokenomics.com and CoinLaunch, so not independent)",
+       "url": "https://www.bitrue.com/blog/ake-token-unlock-date-amount-price-impact",
+       "kind": "news",
+       "confirms": [
+        "date"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 3.72,
+      "confidence": 70,
+      "scoredAt": "2026-12-22T04:17:37Z"
+     }
     }
    ],
    "continuous": null,
