@@ -1,15 +1,50 @@
 {
- "made": "2026-12-21 21:47 UTC",
+ "made": "2026-12-22 04:09 UTC",
  "day": "2026-12-22",
  "rules": "v5, frozen 25 Nov 2026: only unlocks we can short. Short 25%+ unlocks, or first insider unlocks with open interest down 10%+; skip anything up 30%+ going in. Short the day -7 open, stop 12%, target 35%, out day +14. Short on Binance; if Binance has no perp, on OKX, Bitget, Gate, Hyperliquid or KuCoin (never MEXC), only where the price confirms it's the same token.",
  "shortable": {
-  "checkedAt": "2026-12-21 21:47 UTC",
+  "checkedAt": "2026-12-22 04:09 UTC",
   "counts": {
-   "yes": 65,
-   "no": 0,
-   "unknown": 6
+   "yes": 64,
+   "no": 6,
+   "unknown": 0
   },
-  "no": []
+  "no": [
+   {
+    "token": "WPAY",
+    "date": "2026-12-08",
+    "notes": []
+   },
+   {
+    "token": "ADI",
+    "date": "2026-12-09",
+    "notes": [
+     "Bitget: different asset: price 367.2 vs ~6.94 (CoinGecko's price)",
+     "Gate: different asset: price 368.6 vs ~6.94 (CoinGecko's price)",
+     "Bybit: different asset: price 367 vs ~6.94 (CoinGecko's price)"
+    ]
+   },
+   {
+    "token": "RAIN",
+    "date": "2026-12-10",
+    "notes": []
+   },
+   {
+    "token": "YZY",
+    "date": "2026-12-14",
+    "notes": []
+   },
+   {
+    "token": "SOSO",
+    "date": "2026-12-24",
+    "notes": []
+   },
+   {
+    "token": "KNTQ",
+    "date": "2026-12-27",
+    "notes": []
+   }
+  ]
  },
  "setups": [
   {
@@ -23,7 +58,7 @@
    "coverDate": "2027-01-13",
    "sizePct": 5.6,
    "firstInsider": true,
-   "pumpPct": -8.8,
+   "pumpPct": -13.4,
    "oiChangePct": null,
    "call": "WATCH",
    "why": "open interest not available yet",
