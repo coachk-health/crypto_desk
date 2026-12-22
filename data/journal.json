@@ -3,6 +3,19 @@
  "entries": [
   {
    "date": "2026-12-22",
+   "title": "Desk update 10:52: bitcoin hovers around $45,000 after a weekend of 12 hacks; Congress passes prediction-market war/death bet ban; 30 unlocks re-checked",
+   "did": "Full 4-hourly refresh with the daily unlock loop. Re-researched 26 unlocks (all due in the next 30 days; none skipped as can't-short since shortable.json marks none 'no') plus 4 new shortable ones (DBR, MAGMA, STBL, PENGU) in 6 research batches, then 3 independent re-check batches. News: market snapshot, 3 stories, 6 briefs, 12-row calendar.",
+   "found": "BTC $45,805 +0.6% 24h (CoinGecko ~04:06 UTC); Monday spot BTC ETF flows about -$114.6M preliminary (Farside via Aktualita). Protos: 12 hacks worth $19M+ Fri-Mon. House passed the DEATH BETS Act; it goes to Trump. Jobless claims likely moved to Wed 23 (federal offices close Thu 24). Deribit Christmas expiry ~$10B BTC (~$12B all venues). Unlocks: PIEVERSE 14 Jan now community-only 8.30M (insider unlocks deferred, Tokenomist v2); KAITO moved to 20 Jan (DefiLlama still 19 Jan); IRYS team/investor unlocks moved to Nov 2027 per Tokenomist v2; CRO 16 Jan release may be replaced by Proposal 38 burns; HBAR 3.83B on 31 Dec seen only on Tokenomist.",
+   "decided": "Unlock re-check: 8 confirmed, 21 partial, 1 contradicted (STBL 16 Jan: insider cliffs reported pushed to 2027, amount on one source) so the new STBL row was removed. ID kept for today (due 22 Dec, no source shows whether it went out). Impact grades changed: MON Moderate->High, SOSO Very high->High, SAHARA Very high->High, KNTQ Not enough data->High. News check over 2 rounds: 101 claims checked, 2 removed (Polymarket/crypto-overlap sentence, 'optional' on Aptos), 1 corrected (SEC vote Fri 18 Dec, not 19), 2 re-cited (core PCE y/y to Finviz, Fed minutes date to Regards of Wall Street). DOJ 48-sites story dropped: no primary page could be opened.",
+   "files": [
+    "data/news.json",
+    "data/unlocks.json",
+    "data/archive.json",
+    "data/journal.json"
+   ]
+  },
+  {
+   "date": "2026-12-22",
    "title": "Desk update 06:52: bitcoin under $45,000, heading for a first back-to-back losing year; SynFutures drained; DOJ seizes 48 scam sites",
    "did": "Full 4-hourly refresh (unlock loop skipped: unlocks checked at 04:15 UTC 21 Dec, under 24h). News: market snapshot, 3 stories, 7 briefs, 12-row calendar; scores recomputed.",
    "found": "BTC $44,997, -3.0% 24h (CoinGecko ~00:00 UTC 22 Dec); CoinDesk 4:27pm ET $44,850 while US stocks rose ~0.5%. Fear & Greed: CoinGecko 20, CoinMarketCap 7. SynFutures (Base) lost a reported ~$610K USDC; TAC bounty deadline 23 Dec 12:00 UTC, nothing returned. DOJ Scam Center Strike Force took down 48 sites. Jobless claims date still split (FinanceCalendar/Goldman Wed 23, Deutsche Bank/ActionForex Thu 24). FedWatch 83.8% Mon morning, ~82% Fed funds futures Mon evening (aktiencheck). Monday ETF flows not yet published.",
