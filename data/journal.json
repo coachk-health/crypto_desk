@@ -3,6 +3,18 @@
  "entries": [
   {
    "date": "2026-12-23",
+   "title": "Desk update 10:52: bitcoin briefly tops $49,000 after Anthropic quantum rally, then cools; PCE inflation due tonight; unlock loop re-checked 28 rows, CRO release dropped",
+   "did": "4-hourly news refresh plus the daily unlock verification loop. Researched 24 unlocks in the next 30 days (4 batches) and searched for new shortable unlocks; 28 rows re-checked by 3 independent checkers (7 confirmed, 19 partial, 2 contradicted). Skipped SOSO and KNTQ (shortable no). Market snapshot, 3 stories, 6 briefs, 12-row calendar; 2 verification rounds (105 claims checked, 8 removed).",
+   "found": "BTC $46,852.62 +3.16% (Binance 02:37 UTC), ETH $1,520.37 +1.2%, SOL $58.44 +0.62% (CMC ~04:50 UTC); CoinGecko Fear and Greed 14. BTC briefly above $49,000 in Asia (Investing.com). Cronos Proposal 38 moves the CRO strategic reserve into monthly burns from the 12 Jan v9 upgrade, so the 16 Jan CRO release row was removed. New rows: CARDS 29 Dec, Q 2 Jan, SOL (FTX estate) 11 Jan, SENT 22 Jan (first insider cliff; size disputed, 1.94B Tokenomist vs 512.5M tokenomics.com). ZRO moved to 20 Jan (Tokenomist) vs 19 Jan (DefiLlama). Grade changes: NIL Low to Moderate, SAHARA High to Very high, MAGMA Very high to High. Jobless claims day disputed (Wed vs Thu).",
+   "decided": "Rows where the re-check found sources disagreeing on date or size (SOL, M, PIEVERSE, MAGMA, ZRO, KAITO, SENT) marked confidence 'disputed'. Dropped SEI (size under the bar by one source) and FIGHT (no sourced amount or date) from the new-unlock candidates.",
+   "files": [
+    "data/news.json",
+    "data/unlocks.json",
+    "data/journal.json"
+   ]
+  },
+  {
+   "date": "2026-12-23",
    "title": "Desk update 06:52: bitcoin jumps about 7% toward $48,000 after Anthropic posts quantum-safety research; Zcash up over 20%; PCE inflation due today",
    "did": "4-hourly news refresh (unlock loop skipped: unlocks checked 04:16 UTC 22 Dec, under 24h; score.py re-run). Market snapshot, 3 stories, 5 briefs, 12-row calendar; 2 independent verification rounds (143 claims checked, 21 removed).",
    "found": "BTC $47,966 +6.6%, ETH $1,555.55 +4.9%, SOL $60.38 +4.0% on CoinGecko about 00:00 UTC 23 Dec. Anthropic published 222 Claude-written crypto notes; BTC touched $49,537 on Bitstamp; ZEC +22-25%; $121.2M liquidated in an hour, ~95% shorts. Nasdaq actually closed -1.08% Tuesday (the earlier 'nearly 2%' was pre-market futures). Congress passed the Export Controls Modernization Act. Jobless claims moved to Wednesday (federal closure on 24 Dec). Fear & Greed: only a 22 Dec CoinGecko reading (20) could be opened.",
