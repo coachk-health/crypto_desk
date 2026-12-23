@@ -26623,6 +26623,64 @@
       }
      ],
      "gaps": "Marketing, foundation and ecosystem-fund tranches are all counted as ecosystem. Time of day not published. Tokenomics.com lists this date at 0.60% of market cap with 2 recipient groups."
+    },
+    {
+     "date": "2026-12-22",
+     "timeUTC": null,
+     "amountTokens": 69875000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.3817,
+      "investors": 0.477,
+      "community": 0,
+      "ecosystem": 0.0716,
+      "other": 0.0697
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com SPACE ID unlocks: 22 Dec 2026, 69,875,000 ID, 4.30% of mcap; Private Investors 47.7%, Insiders 38.2%, Foundation 7.2%, Community 7.0%",
+       "url": "https://app.tokenomics.com/tokenomics/space-id/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinMarketCap Academy: Seed 20% (12-mo cliff, 60-mo quarterly), Strategic 8% (12-mo cliff, 36-mo quarterly), Team 15% (12-mo cliff, 60-mo quarterly), Advisors 7% (12-mo cliff, 36-mo quarterly), Foundation monthly over 48 mo, Marketing 13% (10% TGE, 48-mo monthly). On 2B supply this gives 20M + 13.33M + 15M + 11.67M + 4.875M marketing per tranche (my arithmetic)",
+       "url": "https://coinmarketcap.com/academy/article/what-is-space-id-features-and-tokenomics",
+       "kind": "news",
+       "confirms": [
+        "recipients",
+        "amount"
+       ]
+      },
+      {
+       "label": "DropsTab SPACE ID vesting: Advisors 140M shown fully unlocked on 22 Dec 2026; Seed, Team, Strategic, Advisors quarterly; monthly Foundation 5.00M + Marketing 4.88M",
+       "url": "https://dropstab.com/hi/coins/space-id/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist SPACE ID claim page (read 22 Dec 2026): next unlock now 22 Jan 2027, 9.88M ID to Foundation and Marketing, i.e. the 22 Dec event is no longer shown as upcoming",
+       "url": "https://tokenomist.ai/space-id/claim",
+       "kind": "aggregator",
+       "confirms": [
+        "date"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 2.99,
+      "confidence": 62,
+      "scoredAt": "2026-12-23T04:29:57Z"
+     }
     }
    ],
    "continuous": null,
@@ -59589,6 +59647,73 @@
       "points": 2.67,
       "confidence": 75,
       "scoredAt": "2026-12-21T04:17:15Z"
+     }
+    }
+   ],
+   "harvested": true
+  },
+  {
+   "token": "SENT",
+   "name": "Sentient",
+   "coingeckoId": "sentient",
+   "events": [
+    {
+     "date": "2026-12-22",
+     "timeUTC": null,
+     "amountTokens": 318436034,
+     "amountHow": "from the live page's researched row",
+     "type": "linear-monthly",
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.6923,
+      "ecosystem": 0.3077,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Sentient unlocks: 22 Dec 2026 ('Unlock Today'), 318.4M SENT, 3.10% of mcap, Community 100%",
+       "url": "https://app.tokenomics.com/tokenomics/sentient/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinLaunch Sentient vesting: 318.44M SENT on the 22nd of each month Feb-Nov 2026 (2 rounds); Jan 2027 split Community 220.47M + Ecosystem 97.96M + Team 104.99M + Investors 89.12M",
+       "url": "https://coinlaunch.space/projects/sentient/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Bitrue blog (15 Sep 2026): 318.4M SENT monthly Oct-Dec 2026 to Community Initiatives & Airdrop and Ecosystem & R&D; team (~105.0M) and investors (~89.1M) first unlock 22 Jan 2027 (modelled)",
+       "url": "https://www.bitrue.com/blog/sentient-sent-token-unlock-dates-market-impact",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Blockworks Token Transparency filing: Community 44% and Ecosystem 19.55% each 30% at TGE then 70% linear over 4 years; Team 22% and Investors 12.45% 1-year cliff",
+       "url": "https://blockworks.com/token-transparency/filing/sentient",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 3.04,
+      "confidence": 62,
+      "scoredAt": "2026-12-23T04:29:57Z"
      }
     }
    ],
