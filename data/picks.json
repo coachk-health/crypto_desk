@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T20:00:04Z",
+ "generatedAt": "2026-12-23T07:29:29Z",
  "rules": {
   "version": "v5",
   "frozenOn": "2026-11-25",
@@ -104,46 +104,6 @@
    "practice": null
   },
   {
-   "token": "LIT",
-   "name": "Lighter",
-   "unlockDate": "2026-12-30",
-   "entryDate": "2026-12-23",
-   "coverDate": "2027-01-13",
-   "pctCirculating": 5.56,
-   "firstInsider": true,
-   "setup": "First insider unlock",
-   "recipients": "Team (260M) and investors (240M), linear over three years after the one-year lock.",
-   "confidence": "confirmed",
-   "source": "https://threadreaderapp.com/thread/2005862682608472263.html",
-   "where": [
-    "OKX",
-    "Bitget",
-    "Gate",
-    "Hyperliquid",
-    "KuCoin",
-    "Bybit"
-   ],
-   "alsoListed": [],
-   "venueNotes": [],
-   "venue": "okx",
-   "tradeLink": "https://www.okx.com/trade-swap/lit-usdt-swap",
-   "symbol": "LIT-USDT-SWAP",
-   "pump": -13.4,
-   "pumpTo": "2026-12-21",
-   "oiChange": null,
-   "oiTo": null,
-   "call": "WATCH",
-   "why": "open interest not available yet",
-   "practice": {
-    "entries": {
-     "-14": 2.1573
-    },
-    "exits": {},
-    "lastClose": 2.3847,
-    "asOf": "2026-12-21"
-   }
-  },
-  {
    "token": "ONDO",
    "name": "Ondo",
    "unlockDate": "2027-01-18",
@@ -189,12 +149,12 @@
    "where": [],
    "alsoListed": [],
    "venueNotes": [
-    "Bitget: different asset: price 367.2 vs ~6.93 (CoinGecko's price)",
-    "Gate: different asset: price 368.6 vs ~6.93 (CoinGecko's price)",
-    "Bybit: different asset: price 357.3 vs ~6.93 (CoinGecko's price)"
+    "Bitget: different asset: price 357.6 vs ~6.93 (CoinGecko's price)",
+    "Gate: different asset: price 357 vs ~6.93 (CoinGecko's price)",
+    "Bybit: different asset: price 354.1 vs ~6.93 (CoinGecko's price)"
    ],
    "venueCheck": {
-    "at": "2026-12-22 19:59 UTC",
+    "at": "2026-12-23 07:29 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -309,7 +269,7 @@
    "alsoListed": [],
    "venueNotes": [],
    "venueCheck": {
-    "at": "2026-12-22 19:59 UTC",
+    "at": "2026-12-23 07:29 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -325,6 +285,46 @@
    "why": "can't short it: no USDT perp on Binance, Bybit, OKX, Bitget, Gate, Hyperliquid or KuCoin (all checked 2026-12-20 06:44 UTC; MEXC is never used)",
    "lateCall": false,
    "practice": null
+  },
+  {
+   "token": "LIT",
+   "name": "Lighter",
+   "unlockDate": "2026-12-30",
+   "entryDate": "2026-12-23",
+   "coverDate": "2027-01-13",
+   "pctCirculating": 5.18,
+   "firstInsider": true,
+   "setup": "First insider unlock",
+   "recipients": "Team (260M) and investors (240M), released linearly over three years after the one-year lock.",
+   "confidence": "confirmed",
+   "source": "https://www.theblock.co/news/ecosystems/2025-12-30-lighter-native-token-lit-383940",
+   "where": [
+    "OKX",
+    "Bitget",
+    "Gate",
+    "Hyperliquid",
+    "KuCoin",
+    "Bybit"
+   ],
+   "alsoListed": [],
+   "venueNotes": [],
+   "venue": "okx",
+   "tradeLink": "https://www.okx.com/trade-swap/lit-usdt-swap",
+   "symbol": "LIT-USDT-SWAP",
+   "pump": -16.7,
+   "pumpTo": "2026-12-22",
+   "oiChange": null,
+   "oiTo": null,
+   "call": "SKIP",
+   "why": "no open-interest data",
+   "practice": {
+    "entries": {
+     "-14": 2.1573
+    },
+    "exits": {},
+    "lastClose": 2.3281,
+    "asOf": "2026-12-22"
+   }
   }
  ],
  "live": {
@@ -967,6 +967,49 @@
    "calledAt": "2026-12-20T06:44:39Z",
    "lateCall": false,
    "practice": null
+  },
+  {
+   "token": "LIT",
+   "name": "Lighter",
+   "unlockDate": "2026-12-30",
+   "entryDate": "2026-12-23",
+   "coverDate": "2027-01-13",
+   "pctCirculating": 5.18,
+   "firstInsider": true,
+   "setup": "First insider unlock",
+   "recipients": "Team (260M) and investors (240M), released linearly over three years after the one-year lock.",
+   "confidence": "confirmed",
+   "source": "https://www.theblock.co/news/ecosystems/2025-12-30-lighter-native-token-lit-383940",
+   "where": [
+    "OKX",
+    "Bitget",
+    "Gate",
+    "Hyperliquid",
+    "KuCoin",
+    "Bybit"
+   ],
+   "alsoListed": [],
+   "venueNotes": [],
+   "venue": "okx",
+   "tradeLink": "https://www.okx.com/trade-swap/lit-usdt-swap",
+   "symbol": "LIT-USDT-SWAP",
+   "pump": -16.7,
+   "pumpTo": "2026-12-22",
+   "oiChange": null,
+   "oiTo": null,
+   "call": "SKIP",
+   "why": "no open-interest data",
+   "rules": "v5",
+   "calledAt": "2026-12-23T07:29:27Z",
+   "lateCall": false,
+   "practice": {
+    "entries": {
+     "-14": 2.1573
+    },
+    "exits": {},
+    "lastClose": 2.3281,
+    "asOf": "2026-12-22"
+   }
   }
  ]
 }

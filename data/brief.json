@@ -1,11 +1,11 @@
 {
- "made": "2026-12-23 03:37 UTC",
+ "made": "2026-12-23 07:29 UTC",
  "day": "2026-12-23",
  "rules": "v5, frozen 25 Nov 2026: only unlocks we can short. Short 25%+ unlocks, or first insider unlocks with open interest down 10%+; skip anything up 30%+ going in. Short the day -7 open, stop 12%, target 35%, out day +14. Short on Binance; if Binance has no perp, on OKX, Bitget, Gate, Hyperliquid or KuCoin (never MEXC), only where the price confirms it's the same token.",
  "shortable": {
-  "checkedAt": "2026-12-23 03:37 UTC",
+  "checkedAt": "2026-12-23 07:29 UTC",
   "counts": {
-   "yes": 67,
+   "yes": 70,
    "no": 5,
    "unknown": 0
   },
@@ -16,7 +16,7 @@
     "notes": [
      "Bitget: different asset: price 357.6 vs ~6.93 (CoinGecko's price)",
      "Gate: different asset: price 357 vs ~6.93 (CoinGecko's price)",
-     "Bybit: different asset: price 351.7 vs ~6.93 (CoinGecko's price)"
+     "Bybit: different asset: price 354.1 vs ~6.93 (CoinGecko's price)"
     ]
    },
    {
@@ -301,41 +301,6 @@
    "alsoListed": [],
    "venueNotes": [],
    "resultR": 2.75
-  },
-  {
-   "id": "LIT|2026-12-30",
-   "section": "skipped",
-   "token": "LIT",
-   "name": "Lighter",
-   "setup": "First insider unlock",
-   "unlockDate": "2026-12-30",
-   "entryDate": "2026-12-23",
-   "coverDate": "2027-01-13",
-   "sizePct": 5.6,
-   "firstInsider": true,
-   "pumpPct": -16.7,
-   "oiChangePct": null,
-   "call": "SKIP",
-   "why": "no open-interest data",
-   "action": "Skip: no open-interest data.",
-   "entry": null,
-   "stop": null,
-   "target": null,
-   "chart": "https://www.tradingview.com/chart/?symbol=OKX:LITUSDT.P",
-   "chartLabel": "Chart on TradingView",
-   "lateCall": false,
-   "venue": "OKX",
-   "where": [
-    "OKX",
-    "Bitget",
-    "Gate",
-    "Hyperliquid",
-    "KuCoin",
-    "Bybit"
-   ],
-   "alsoListed": [],
-   "venueNotes": [],
-   "daysToEntry": 0
   }
  ],
  "record": [
@@ -357,6 +322,26 @@
   }
  ],
  "calls": [
+  {
+   "token": "LIT",
+   "name": "Lighter",
+   "setup": "First insider unlock",
+   "unlockDate": "2026-12-30",
+   "entryDate": "2026-12-23",
+   "coverDate": "2027-01-13",
+   "pctCirculating": 5.18,
+   "firstInsider": true,
+   "pump": -16.7,
+   "oiChange": null,
+   "call": "SKIP",
+   "why": "no open-interest data",
+   "lateCall": false,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "calledAt": "2026-12-23T07:29:27Z",
+   "result": null
+  },
   {
    "token": "KNTQ",
    "name": "Kinetiq",

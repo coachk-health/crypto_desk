@@ -1488,10 +1488,10 @@
    "worstAgainst": 7.89,
    "note": "no price data yet",
    "mark": {
-    "date": "2026-12-21",
-    "price": 0.171433,
-    "pnl": 2.19,
-    "r": 0.17
+    "date": "2026-12-22",
+    "price": 0.17034,
+    "pnl": 2.78,
+    "r": 0.22
    }
   },
   {
@@ -1555,10 +1555,10 @@
    "worstAgainst": 8.53,
    "note": "no price data yet",
    "mark": {
-    "date": "2026-12-21",
-    "price": 0.00405107,
-    "pnl": 6.37,
-    "r": 0.5
+    "date": "2026-12-22",
+    "price": 0.00419322,
+    "pnl": 3.06,
+    "r": 0.24
    }
   },
   {
@@ -1619,6 +1619,10 @@
     {
      "at": "2026-12-22T07:39:57+00:00",
      "event": "check day: called"
+    },
+    {
+     "at": "2026-12-23T07:26:32+00:00",
+     "event": "entry: short at 2.2027 (coingecko)"
     }
    ],
    "decision": {
@@ -1640,7 +1644,24 @@
     "pumpPct": 30.0,
     "fromSignals": "2026-12-21T08:50:57Z"
    },
-   "status": "called"
+   "status": "open",
+   "ref": 2.2027,
+   "refSource": "coingecko",
+   "pump": -23.0,
+   "weekMove": 2.0,
+   "tags": [
+    "first",
+    "sizeSmall",
+    "weekFlatUp",
+    "core"
+   ],
+   "levels": {
+    "zoneLow": 2.2027,
+    "zoneHigh": 2.22472,
+    "stop": 2.46702,
+    "target": 1.43175
+   },
+   "worstAgainst": 0.0
   },
   {
    "id": "BTW-2027-01-02",
@@ -1675,22 +1696,6 @@
    "status": "watching"
   },
   {
-   "id": "MAGMA-2027-01-16",
-   "token": "MAGMA",
-   "name": "Magma Finance",
-   "coingeckoId": "magma-finance",
-   "unlockDate": "2027-01-16",
-   "checkDate": "2027-01-08",
-   "entryDate": "2027-01-09",
-   "coverDate": "2027-01-30",
-   "rules": [
-    "big"
-   ],
-   "setup": "B",
-   "history": [],
-   "status": "watching"
-  },
-  {
    "id": "ONDO-2027-01-18",
    "token": "ONDO",
    "name": "Ondo",
@@ -1701,6 +1706,23 @@
    "coverDate": "2027-02-01",
    "rules": [
     "big"
+   ],
+   "setup": "B",
+   "history": [],
+   "status": "watching"
+  },
+  {
+   "id": "SENT-2027-01-22",
+   "token": "SENT",
+   "name": "Sentient",
+   "coingeckoId": "sentient",
+   "unlockDate": "2027-01-22",
+   "checkDate": "2027-01-14",
+   "entryDate": "2027-01-15",
+   "coverDate": "2027-02-05",
+   "rules": [
+    "big",
+    "first"
    ],
    "setup": "B",
    "history": [],
@@ -1723,14 +1745,14 @@
    "status": "watching"
   }
  ],
- "updatedAt": "2026-12-22T19:57:48Z",
+ "updatedAt": "2026-12-23T07:26:32Z",
  "summary": {
   "closed": 7,
   "won": 2,
   "riskUsd": 100,
   "rTotal": -0.7,
   "totalUsd": -70,
-  "open": 2,
+  "open": 3,
   "skipped": 9,
   "watching": 5,
   "byTag": {
