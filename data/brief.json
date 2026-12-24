@@ -1,36 +1,15 @@
 {
- "made": "2026-12-24 07:36 UTC",
- "day": "2026-12-24",
+ "made": "2026-12-24 19:38 UTC",
+ "day": "2026-12-25",
  "rules": "v5, frozen 25 Nov 2026: only unlocks we can short. Short 25%+ unlocks, or first insider unlocks with open interest down 10%+; skip anything up 30%+ going in. Short the day -7 open, stop 12%, target 35%, out day +14. Short on Binance; if Binance has no perp, on OKX, Bitget, Gate, Hyperliquid or KuCoin (never MEXC), only where the price confirms it's the same token.",
  "shortable": {
-  "checkedAt": "2026-12-24 07:36 UTC",
+  "checkedAt": "2026-12-24 19:38 UTC",
   "counts": {
-   "yes": 73,
-   "no": 4,
-   "unknown": 0
+   "yes": 72,
+   "no": 0,
+   "unknown": 5
   },
-  "no": [
-   {
-    "token": "RAIN",
-    "date": "2026-12-10",
-    "notes": []
-   },
-   {
-    "token": "YZY",
-    "date": "2026-12-14",
-    "notes": []
-   },
-   {
-    "token": "SOSO",
-    "date": "2026-12-24",
-    "notes": []
-   },
-   {
-    "token": "KNTQ",
-    "date": "2026-12-27",
-    "notes": []
-   }
-  ]
+  "no": []
  },
  "setups": [
   {
@@ -44,7 +23,7 @@
    "coverDate": "2027-02-01",
    "sizePct": 39.8,
    "firstInsider": false,
-   "pumpPct": -32.1,
+   "pumpPct": -27.6,
    "oiChangePct": null,
    "call": "WATCH",
    "why": "passes so far",
@@ -67,7 +46,42 @@
    ],
    "alsoListed": [],
    "venueNotes": [],
-   "daysToEntry": 18
+   "daysToEntry": 17
+  },
+  {
+   "id": "SENT|2027-01-22",
+   "section": "coming",
+   "token": "SENT",
+   "name": "Sentient",
+   "setup": "First insider unlock",
+   "unlockDate": "2027-01-22",
+   "entryDate": "2027-01-15",
+   "coverDate": "2027-02-05",
+   "sizePct": 7.1,
+   "firstInsider": true,
+   "pumpPct": 0.0,
+   "oiChangePct": null,
+   "call": "WATCH",
+   "why": "open interest not available yet",
+   "action": "Decided at the 15 Jan open. Needs: price not up 30%+ since 30 days before the unlock; open interest down 10%+ in the week before entry. Now: open interest not available yet.",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "chart": "https://www.tradingview.com/chart/?symbol=BINANCE:SENTUSDT.P",
+   "chartLabel": "Chart on TradingView",
+   "lateCall": false,
+   "venue": "Binance",
+   "where": [
+    "Binance",
+    "OKX",
+    "Bitget",
+    "Gate",
+    "KuCoin",
+    "Bybit"
+   ],
+   "alsoListed": [],
+   "venueNotes": [],
+   "daysToEntry": 21
   },
   {
    "id": "MON|2026-11-24",
