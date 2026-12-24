@@ -3,6 +3,18 @@
   "entries": [
     {
       "date": "2026-12-24",
+      "title": "Desk update 14:52: bitcoin near $47K as Fed-hike odds stay at 85%; bitcoin ETFs back to a small inflow; ~$10.6B Christmas options expiry; SOL Strategies sells 35% of its SOL",
+      "did": "Full 4-hourly update without the unlock loop (unlocks checked at 04:16 UTC, under 24h old). News: 3 stories, 5 briefs, 12-row calendar; 2 verification rounds (124 claims checked, 18 removed, 2 corrected). Ran score.py and verify.py (0 problems).",
+      "found": "Spot bitcoin ETFs +$19.8M on 23 Dec after two outflow days; ether ETFs -$13.7M. A 74% January-hike figure turned out to date from 9 Dec, so it was dropped. SOL Strategies filing: about 302,000 SOL left, Kamino loan liquidation near $44.",
+      "decided": "Replaced the CFTC perpetuals lead (no fresh page) with SOL Strategies. Dropped three carried briefs (quantum letters, WLFI, Dogecoin bridge) because their pages could not be re-opened this run, and KuCoin's Fear & Greed 13 (report not found).",
+      "files": [
+        "data/news.json",
+        "data/unlocks.json",
+        "data/journal.json"
+      ]
+    },
+    {
+      "date": "2026-12-24",
       "title": "Desk update 10:52: bitcoin near $47K after hot PCE, Fed-hike odds 85%; ~$10.6B Christmas options expiry; CFTC chair orders perp rules",
       "did": "Full 4-hourly update with the daily unlock loop. Researched 31 unlocks (5 batches) plus a search for new ones; independently re-checked all 36 rows (7 confirmed, 25 partial, 4 contradicted). Skipped SOSO and KNTQ as can't-short. News: 3 stories, 8 briefs, 12-row calendar; 2 verification rounds (99 claims checked, 5 removed, 1 corrected). Ran score.py and verify.py.",
       "found": "Added 5 new shortable unlocks: XRP (1 Jan, 1B from escrow), KITE (3 Jan), SIGN (28 Dec, cut to the 50M community slice two trackers agree on), ERA (17 Jan), VELVET (10 Jan); dropped ADI (perps are the Analog Devices stock), STABLE (supply relocked to Dec 2027), LDO, ASTR, SEI, YZY. Contradicted: SAHARA size, PIEVERSE size/recipients, XDC date (DefiLlama 1 Jan vs Tokenomist 5 Feb), SIGN tranche. BTW now about $115M at $1.13 (was $343M). Grade changes: MON High to Moderate, SAHARA Very high to Moderate, PUMP High to Moderate, Q, KAITO and XDC Very high to High, EIGEN Moderate to High. HYPE's 9.92M scheduled tranche likely overstated (December released about 60K).",
