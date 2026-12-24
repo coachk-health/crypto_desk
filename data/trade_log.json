@@ -1488,10 +1488,10 @@
    "worstAgainst": 7.89,
    "note": "no price data yet",
    "mark": {
-    "date": "2026-12-22",
-    "price": 0.17034,
-    "pnl": 2.78,
-    "r": 0.22
+    "date": "2026-12-23",
+    "price": 0.167487,
+    "pnl": 4.37,
+    "r": 0.35
    }
   },
   {
@@ -1555,10 +1555,10 @@
    "worstAgainst": 8.53,
    "note": "no price data yet",
    "mark": {
-    "date": "2026-12-22",
-    "price": 0.00419322,
-    "pnl": 3.06,
-    "r": 0.24
+    "date": "2026-12-23",
+    "price": 0.00427406,
+    "pnl": 1.17,
+    "r": 0.09
    }
   },
   {
@@ -1661,7 +1661,13 @@
     "stop": 2.46702,
     "target": 1.43175
    },
-   "worstAgainst": 0.0
+   "worstAgainst": 7.6,
+   "mark": {
+    "date": "2026-12-23",
+    "price": 2.31,
+    "pnl": -5.0,
+    "r": -0.39
+   }
   },
   {
    "id": "BTW-2027-01-02",
@@ -1696,6 +1702,22 @@
    "status": "watching"
   },
   {
+   "id": "ERA-2027-01-17",
+   "token": "ERA",
+   "name": "Caldera",
+   "coingeckoId": "caldera",
+   "unlockDate": "2027-01-17",
+   "checkDate": "2027-01-09",
+   "entryDate": "2027-01-10",
+   "coverDate": "2027-01-31",
+   "rules": [
+    "big"
+   ],
+   "setup": "B",
+   "history": [],
+   "status": "watching"
+  },
+  {
    "id": "ONDO-2027-01-18",
    "token": "ONDO",
    "name": "Ondo",
@@ -1721,7 +1743,6 @@
    "entryDate": "2027-01-15",
    "coverDate": "2027-02-05",
    "rules": [
-    "big",
     "first"
    ],
    "setup": "B",
@@ -1745,7 +1766,7 @@
    "status": "watching"
   }
  ],
- "updatedAt": "2026-12-23T19:38:49Z",
+ "updatedAt": "2026-12-24T07:33:25Z",
  "summary": {
   "closed": 7,
   "won": 2,
@@ -1754,7 +1775,7 @@
   "totalUsd": -70,
   "open": 3,
   "skipped": 9,
-  "watching": 5,
+  "watching": 6,
   "byTag": {
    "strong": {
     "closed": 2,
