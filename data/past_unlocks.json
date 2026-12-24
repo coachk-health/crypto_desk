@@ -3308,10 +3308,63 @@
   {
    "token": "ANIME",
    "name": "Animecoin",
-   "coingeckoId": null,
+   "coingeckoId": "anime",
    "maxSupply": null,
    "listed": null,
-   "events": [],
+   "events": [
+    {
+     "date": "2026-12-23",
+     "timeUTC": null,
+     "amountTokens": 130490000,
+     "amountHow": "from the live page's researched row",
+     "type": "linear-monthly",
+     "recipientsMix": {
+      "team": 0.4909,
+      "investors": 0,
+      "community": 0.2075,
+      "ecosystem": 0.3016,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinGecko ANIME page (API ID anime), unlock widget (Tokenomist feed): 23 Dec ('8 hours away'), 130.49M = Team and Advisors 43.39M, Domain Expansion (Foundation) 39.35M, Community Cultivation 27.08M, Company 20.67M",
+       "url": "https://www.coingecko.com/en/coins/anime/usd",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com Animecoin unlocks (stored 22 Dec 06:44 UTC): 23 Dec 2026, 133,275,655 ANIME; Insiders 50.1%, Foundation 29.5%, Community 20.3%; monthly on the 23rd; TGE 22 Jan 2025",
+       "url": "https://app.tokenomics.com/tokenomics/animecoin/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DropsTab ANIME vesting (stored 22 Dec 04:01 UTC): 'tomorrow', 129.22M = Team & Advisors 43.39M, Domain Expansion 38.08M, Company 20.67M, Community Cultivation 27.08M; Team & Advisors 1.56B of which 954.53M unlocked; no investor rounds",
+       "url": "https://dropstab.com/bn/coins/anime-coin/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Moderate",
+      "points": 1.54,
+      "confidence": 62,
+      "scoredAt": "2026-12-24T04:17:25Z"
+     }
+    }
+   ],
    "gaps": "CANDIDATE, NOT RESOLVED: Jan 19-26, 2026 cliff: 835.10M ANIME, $6.25M, 13.84% of supply, no day given. Seen in: https://www.mexc.com/news/506760"
   },
   {
@@ -8503,6 +8556,63 @@
       }
      ],
      "gaps": "CoinLaunch shows 87.06M for this date (adds Foundation at 16.39M/month, and Team/Advisors from Sep 2026); DropsTab and tokenomics.com schedule only Community Incentives this month."
+    },
+    {
+     "date": "2026-12-23",
+     "timeUTC": null,
+     "amountTokens": 511290000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.1853,
+      "investors": 0.44,
+      "community": 0.0805,
+      "ecosystem": 0.2941,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Bless unlocks (stored 22 Dec 21:56 UTC): 23 Dec 2026, 512.3M BLESS, 5.1% of supply, 16.1% of mcap; Private Investors 43.9%, Foundation 21.7%, Insiders 18.5%, Community 15.9%",
+       "url": "https://app.tokenomics.com/tokenomics/bless-network/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DropsTab BLESS vesting (stored 22 Dec 04:00 UTC): 'Unlock Tomorrow' 511.29M = Seed 137.14M, Foundation 111.11M, Pre-Seed 87.85M, Team 78.95M, Community Incentives 41.16M, Ecosystem 39.28M, Advisors 15.79M; quarterly release after cliff",
+       "url": "https://dropstab.com/coins/bless/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinLaunch Bless vesting (stored 22 Dec): 23 Dec 2026, 351.35M (Team 24.59M, Advisors 4.92M, Foundation 16.39M; other lines match DropsTab); TGE 23 Sep 2025; 1-year cliff for team, advisors, seed, pre-seed",
+       "url": "https://coinlaunch.space/projects/bless-network/vesting/",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinMarketCap BLESS: price, volume, circ 2.67B, max 10B",
+       "url": "https://coinmarketcap.com/currencies/Bless/",
+       "kind": "aggregator",
+       "confirms": []
+      }
+     ],
+     "predicted": {
+      "grade": "Very high",
+      "points": 6.74,
+      "confidence": 62,
+      "scoredAt": "2026-12-24T04:17:25Z"
+     }
     }
    ],
    "continuous": null,
@@ -34216,6 +34326,65 @@
       }
      ],
      "gaps": "The project only says 'vested linearly over 6 years'; DefiLlama models the team part as a daily stream, while Tokenomist and tokenomics.com show a monthly step on the 23rd. About two-thirds is the Reserve, which reaches the market only when it is paid out as liquidity-mining rewards."
+    },
+    {
+     "date": "2026-12-23",
+     "timeUTC": null,
+     "amountTokens": 7222800,
+     "amountHow": "from the live page's researched row",
+     "type": "linear-monthly",
+     "recipientsMix": {
+      "team": 0.3461,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 0.6539,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com MET unlocks: 23 Dec 2026, 7,222,800 MET, 1.3% of mcap; Community 65.4%, Insiders 34.6%; TGE 23 Oct 2025, vesting to 23 Oct 2031",
+       "url": "https://app.tokenomics.com/tokenomics/meteora/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinGecko MET page (stored 22 Dec 05:46 UTC), unlock widget (Tokenomist feed): 23 Dec, 7.33M = Ecosystem Reserve 4.79M + Team 2.54M",
+       "url": "https://coingecko.com/coins/meteora",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DropsTab MET vesting: 7.12M = Team 2.47M + Ecosystem Reserve 4.66M; Team 180M and Reserve 340M linear over 72 months, 0% at TGE; no investor rounds",
+       "url": "https://dropstab.com/coins/meteora/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DefiLlama Meteora unlocks: team stream ~583,100 MET/week starting 22 Nov 2025 10:29 UTC; reserve tracked by actual outflows",
+       "url": "https://defillama.com/protocol/unlocks/meteora",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Moderate",
+      "points": 1.87,
+      "confidence": 62,
+      "scoredAt": "2026-12-24T04:17:25Z"
+     }
     }
    ],
    "continuous": null,
@@ -45929,6 +46098,65 @@
       "points": 4.2,
       "confidence": 62,
       "scoredAt": "2026-11-24T08:09:43Z"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "timeUTC": null,
+     "amountTokens": 13575556,
+     "amountHow": "from the live page's researched row",
+     "type": "linear-monthly",
+     "recipientsMix": {
+      "team": 0.2047,
+      "investors": 0,
+      "community": 0.3653,
+      "ecosystem": 0.43,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com SOON unlocks (stored 23 Dec 01:25 UTC): 23 Dec 2026, 13,575,556 SOON, 2.2% of mcap; Community 67.3%, Insiders 20.5%, Foundation 12.3%; monthly on the 23rd since May 2026",
+       "url": "https://app.tokenomics.com/tokenomics/soon/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinGecko SOON page, unlock widget (Tokenomist feed): 23 Dec, 13.58M = Ecosystem 4.17M, Team & Co-builders 2.78M, SOON Pill 2.22M, Community Incentives 2.22M, Foundation/Treasury 1.67M, Airdrop/Liquidity 0.52M",
+       "url": "https://www.coingecko.com/en/coins/soon-2",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinLaunch SOON vesting (past tab): monthly unlocks on the 23rd; Nov 2026 20.24M; lists 13.58M as next unlock (labelled 23 Jan 2027, page inconsistent); Team/SOON Pill/Foundation 1-year-1-month cliff then linear; TGE 23 May 2025",
+       "url": "https://coinlaunch.space/projects/soon-network/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinGlass SOON vesting (stored 22 Dec): 13.82M SOON for Dec 2026 released daily (~445.9K/day), Ecosystem and Team & Co-builders",
+       "url": "https://www.coinglass.com/currencies/SOON/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Moderate",
+      "points": 2.06,
+      "confidence": 62,
+      "scoredAt": "2026-12-24T04:17:25Z"
      }
     }
    ],
