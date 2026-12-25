@@ -35971,6 +35971,75 @@
       "confidence": 62,
       "scoredAt": "2026-11-25T08:10:37Z"
      }
+    },
+    {
+     "date": "2026-12-24",
+     "timeUTC": "16:17",
+     "amountTokens": 492710000,
+     "amountHow": "from the live page's researched row",
+     "type": "linear-monthly",
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0.833,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0.167
+     },
+     "sources": [
+      {
+       "label": "DefiLlama Monad unlocks (stored 23 Dec 10:09 UTC): 24 Dec 2026 16:17 UTC; investors ~410.42M, Category Labs Treasury ~82.29M; 1.9% of float",
+       "url": "https://defillama.com/protocol/unlocks/monad",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "time",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinGecko Monad page (stored 23 Dec 23:21 UTC), unlock widget = Tokenomist feed: 24 Dec, 992.42M = Investors 410.07M, Category Labs Treasury 82.35M, Team 500M",
+       "url": "https://www.coingecko.com/en/coins/monad/usd",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "BeInCrypto (21 Dec 2026, Tokenomist data, marked pending verification): 24 Dec, 992.42M = team 500M, investors 410.07M, treasury 82.35M (same feed as CoinGecko widget)",
+       "url": "https://beincrypto.com/token-unlocks-fourth-week-of-december-2026/",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinGlass MON vesting (stored 23 Dec 14:47 UTC): 24 Dec 2026 then every 24th, 944.68M each, Team and Investors",
+       "url": "https://www.coinglass.com/currencies/MON/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "date"
+       ]
+      },
+      {
+       "label": "Monad tokenomics overview: investors ~19.7B and Category Labs treasury ~3.95B, one-year cliff then equal 1/48 monthly; team ~27B, all locked first year, ~10.7% of supply released at one-year mark, rest over the following three years",
+       "url": "https://monad.xyz/announcements/mon-tokenomics-overview",
+       "kind": "primary",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Moderate",
+      "points": 2.17,
+      "confidence": 70,
+      "scoredAt": "2026-12-25T04:23:50Z"
+     }
     }
    ],
    "gaps": "No unlock events found in the window (28 Nov 2025-11 Oct 2026). Monad's tokenomics post (earlier pass: https://monad.xyz/blog/mon-tokenomics-overview) puts team, investors and the Category Labs treasury on a 1-year lock from the 24 Nov 2025 launch, so the first insider unlock is 24 Nov 2026, after the window; tokenomics.com, DefiLlama and Tokenomist all date the first insider event 24 Nov 2026. Not confirmed: whether the Ecosystem Development pool or any airdrop/public-sale tokens had discrete releases inside the window, and The Block's launch piece said unlocks 'begin in the second half of 2026 and increase quarterly', which is vaguer and could imply earlier releases. None of these sources could be re-opened in this run."
@@ -36721,6 +36790,56 @@
       }
      ],
      "gaps": "Magic Labs (the developer) is counted as team. The amount is derived from the vesting terms, not stated by an unlock tracker."
+    },
+    {
+     "date": "2026-12-24",
+     "timeUTC": null,
+     "amountTokens": 17370000,
+     "amountHow": "from the live page's researched row",
+     "type": "linear-monthly",
+     "recipientsMix": {
+      "team": 0.3759,
+      "investors": 0.2642,
+      "community": 0,
+      "ecosystem": 0.3592,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinGecko NEWT page (stored 23 Dec 04:01 UTC), unlock widget = Tokenomist feed: 24 Dec ('19 hours away'), 17.84M = Core 5.36M, Early Backers 4.78M, Eco Growth 2.58M, Eco Dev 2.08M, Foundation 1.58M, Magic Labs 1.45M",
+       "url": "https://www.coingecko.com/en/coins/newton-protocol",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DropsTab NEWT vesting (stored 23 Dec 04:00 UTC): 'Unlock Tomorrow' 17.37M = Core 5.14M, Early Backers 4.59M, Eco Growth 2.58M, Eco Dev 2.08M, Foundation 1.58M, Magic Labs 1.39M; TGE 24 Jun 2025; insider pools 47.20% unlocked",
+       "url": "https://dropstab.com/coins/newton-protocol/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "The Block press release (25 Jun 2025): 1B supply; team and contributor allocations 36-month vesting with 12-month lock-up",
+       "url": "https://www.theblock.co/post/359611/magic-newton-foundation-redefines-fair-token-launches-with-newt",
+       "kind": "primary",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Moderate",
+      "points": 1.34,
+      "confidence": 67,
+      "scoredAt": "2026-12-25T04:23:50Z"
+     }
     }
    ],
    "gaps": "CoinGecko (newton-protocol) confirms Newton Protocol / NEWT, max 1B. Tokenomics.com TGE 2025-06-24.",
@@ -37362,6 +37481,73 @@
       }
      ],
      "gaps": "The repost's weekday labels look wrong ('Mon, Mar 24' was 2025) and its body says 2025, but the metadata is 2026 and Tokenomist's Mar 23-29, 2026 digest cites NIL at 36.4%. Name 'Nillion' not confirmed. firstInsiderUnlock = true is DERIVED from the 12-month insider cliff (Tokenomics.com); not stated for this event."
+    },
+    {
+     "date": "2026-12-24",
+     "timeUTC": null,
+     "amountTokens": 19810000,
+     "amountHow": "from the live page's researched row",
+     "type": "linear-monthly",
+     "recipientsMix": {
+      "team": 0.21,
+      "investors": 0.221,
+      "community": 0.078,
+      "ecosystem": 0.491,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinGecko Nillion page (stored 23 Dec 09:54 UTC), unlock widget = Tokenomist feed: 24 Dec ('1 days away'), 19.48M = Ecosystem & R&D 6.94M, Early Backers 4.38M, Core Contributors 4.17M, Protocol Development 2.5M, Community 1.5M",
+       "url": "https://www.coingecko.com/en/coins/nillion",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DropsTab NIL vesting (stored 22 Dec 03:59 UTC): next unlock 19.81M 'in 2 days' = Ecosystem & R&D 6.94M, Early Backers 4.38M, Core Contributors 4.17M, Protocol Dev 2.78M, Community 1.55M; Core 200M and Early Backers 210M linear 36 months from Mar 2026",
+       "url": "https://dropstab.com/coins/nillion/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com Nillion unlocks (stored 23 Dec 03:59 UTC): 24 Dec 2026, 24,549,372 NIL; Foundation 43.6%, Private Investors 23.8%, Insiders 22.6%, Community 10.0%; last unlock 24 Nov 2026",
+       "url": "https://app.tokenomics.com/tokenomics/nillion/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinLaunch Nillion vesting: past unlocks 19.81M on 24 Oct and 24 Nov 2026, 113.76M on 24 Mar 2026, 11.26M monthly Oct 2025-Feb 2026, 56.83M 24 Sep 2025; TGE 24 Mar 2025",
+       "url": "https://coinlaunch.space/projects/nillion/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "RootData Nillion: Series A Dec 2022 $20M at $400M; now lists next unlock 24 Jan 2027 (16.15M), no 24 Dec row",
+       "url": "https://www.rootdata.com/projects/detail/Nillion?k=NTk1Mw%3D%3D",
+       "kind": "aggregator",
+       "confirms": []
+      }
+     ],
+     "predicted": {
+      "grade": "Moderate",
+      "points": 0.72,
+      "confidence": 62,
+      "scoredAt": "2026-12-25T04:23:50Z"
+     }
     }
    ],
    "gaps": "CoinGecko (nillion) confirms Nillion / NIL. Tokenomics.com TGE 2025-03-23 with a 12-month insider cliff, which fits Mar 24, 2026.",
@@ -46892,6 +47078,76 @@
       "points": 2.77,
       "confidence": 62,
       "scoredAt": "2026-11-25T08:10:37Z"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "timeUTC": null,
+     "amountTokens": 23463889,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.391,
+      "investors": 0.391,
+      "community": 0.11,
+      "ecosystem": 0.067,
+      "other": 0.041
+     },
+     "sources": [
+      {
+       "label": "CoinGecko SOSO page (API ID sosovalue), read 22 Dec: next unlock 24 Dec, 23.46M = Core Contributors 9.17M, Investors 9.17M, Ecosystem & Airdrop 2.58M, Foundation 1.58M, Partners 972.22K (Tokenomist feed)",
+       "url": "https://coingecko.com/en/coins/sosovalue",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist SoSoValue tokenomics: next unlock 24 Dec 2026, 23.46M to the same five recipients (same feed as CoinGecko; one source)",
+       "url": "https://www.tokenomist.ai/sosovalue/tokenomics",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com SoSoValue unlocks (stored 21 Dec 18:43 UTC): 24 Dec 2026, 23,463,889 SOSO; Private Investors 39.1%, Insiders 39.1%, Community 11.0%, Foundation 10.9%; previous 24 Nov 2026; TGE 23 Jan 2025",
+       "url": "https://app.tokenomics.com/tokenomics/sosovalue/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Coinlaunch SOSO vesting: 24 Dec 2026, 19.31M = investors 9.17M, core contributors 9.17M, partners 972.22K (no foundation/ecosystem slice that day)",
+       "url": "https://coinlaunch.space/projects/sosovalue/vesting/",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Coinranking (24 Nov 2026, Tokenomist data): 24 Nov tranche of 23.46M with the same split",
+       "url": "https://coinranking.com/news/sosovalue-releases-23-46-million-soso-contributors-investors",
+       "kind": "news",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 4.27,
+      "confidence": 62,
+      "scoredAt": "2026-12-25T04:23:50Z"
      }
     }
    ],
