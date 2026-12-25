@@ -1488,10 +1488,10 @@
    "worstAgainst": 7.89,
    "note": "no price data yet",
    "mark": {
-    "date": "2026-12-23",
-    "price": 0.167487,
-    "pnl": 4.37,
-    "r": 0.35
+    "date": "2026-12-24",
+    "price": 0.168907,
+    "pnl": 3.53,
+    "r": 0.28
    }
   },
   {
@@ -1555,10 +1555,10 @@
    "worstAgainst": 8.53,
    "note": "no price data yet",
    "mark": {
-    "date": "2026-12-23",
-    "price": 0.00427406,
-    "pnl": 1.17,
-    "r": 0.09
+    "date": "2026-12-24",
+    "price": 0.00430893,
+    "pnl": 0.33,
+    "r": 0.03
    }
   },
   {
@@ -1623,6 +1623,10 @@
     {
      "at": "2026-12-23T07:26:32+00:00",
      "event": "entry: short at 2.2027 (coingecko)"
+    },
+    {
+     "at": "2026-12-25T07:47:10+00:00",
+     "event": "closed: stop on 2026-12-24 at 2.47936, -12.69%"
     }
    ],
    "decision": {
@@ -1644,7 +1648,7 @@
     "pumpPct": 30.0,
     "fromSignals": "2026-12-21T08:50:57Z"
    },
-   "status": "open",
+   "status": "closed",
    "ref": 2.2027,
    "refSource": "coingecko",
    "pump": -23.0,
@@ -1661,14 +1665,15 @@
     "stop": 2.46702,
     "target": 1.43175
    },
-   "worstAgainst": 7.6,
-   "mark": {
-    "date": "2026-12-23",
-    "price": 2.31,
-    "pnl": -5.0,
-    "r": -0.39
+   "worstAgainst": 17.58,
+   "note": "no price data yet",
+   "exit": {
+    "date": "2026-12-24",
+    "price": 2.47936,
+    "why": "stop"
    },
-   "note": "no price data yet"
+   "pnl": -12.69,
+   "r": -1.0
   },
   {
    "id": "BTW-2027-01-02",
@@ -1683,8 +1688,32 @@
     "big"
    ],
    "setup": "B",
-   "history": [],
-   "status": "watching"
+   "history": [
+    {
+     "at": "2026-12-25T07:47:10+00:00",
+     "event": "check day: called"
+    }
+   ],
+   "decision": {
+    "confidence": 62,
+    "pctCirculating": 14.14,
+    "investorsShare": 0.0,
+    "firstInsiderUnlock": false,
+    "usdM": 114.8,
+    "amount": "101.63M BTW",
+    "frozenAt": "2026-12-25T07:47:10+00:00"
+   },
+   "plan": {
+    "stop": 12,
+    "target": 35,
+    "cover": 14,
+    "zone": 1.0,
+    "rr": 2.92,
+    "riskPct": 12.66,
+    "pumpPct": 30.0,
+    "fromSignals": "2026-12-24T08:53:11Z"
+   },
+   "status": "called"
   },
   {
    "id": "UB-2027-01-12",
@@ -1695,6 +1724,22 @@
    "checkDate": "2027-01-04",
    "entryDate": "2027-01-05",
    "coverDate": "2027-01-26",
+   "rules": [
+    "big"
+   ],
+   "setup": "B",
+   "history": [],
+   "status": "watching"
+  },
+  {
+   "id": "SIGN-2027-01-15",
+   "token": "SIGN",
+   "name": "Sign",
+   "coingeckoId": "sign-global",
+   "unlockDate": "2027-01-15",
+   "checkDate": "2027-01-07",
+   "entryDate": "2027-01-08",
+   "coverDate": "2027-01-29",
    "rules": [
     "big"
    ],
@@ -1751,6 +1796,22 @@
    "status": "watching"
   },
   {
+   "id": "H-2027-01-25",
+   "token": "H",
+   "name": "Humanity Protocol",
+   "coingeckoId": "humanity",
+   "unlockDate": "2027-01-25",
+   "checkDate": "2027-01-17",
+   "entryDate": "2027-01-18",
+   "coverDate": "2027-02-08",
+   "rules": [
+    "big"
+   ],
+   "setup": "B",
+   "history": [],
+   "status": "watching"
+  },
+  {
    "id": "ALLO-2027-05-11",
    "token": "ALLO",
    "name": "Allora",
@@ -1767,16 +1828,16 @@
    "status": "watching"
   }
  ],
- "updatedAt": "2026-12-24T19:36:31Z",
+ "updatedAt": "2026-12-25T07:47:10Z",
  "summary": {
-  "closed": 7,
+  "closed": 8,
   "won": 2,
   "riskUsd": 100,
-  "rTotal": -0.7,
-  "totalUsd": -70,
-  "open": 3,
+  "rTotal": -1.7,
+  "totalUsd": -170,
+  "open": 2,
   "skipped": 9,
-  "watching": 6,
+  "watching": 7,
   "byTag": {
    "strong": {
     "closed": 2,
@@ -1784,9 +1845,9 @@
     "rTotal": 1.72
    },
    "core": {
-    "closed": 5,
+    "closed": 6,
     "won": 2,
-    "rTotal": 1.3
+    "rTotal": 0.3
    },
    "repeat10to25": {
     "closed": 2,
@@ -1799,9 +1860,9 @@
     "rTotal": -0.28
    },
    "weekFlatUp": {
-    "closed": 2,
+    "closed": 3,
     "won": 0,
-    "rTotal": -2.02
+    "rTotal": -3.02
    },
    "size25": {
     "closed": 2,
@@ -1814,9 +1875,9 @@
     "rTotal": 1.72
    },
    "first": {
-    "closed": 4,
+    "closed": 5,
     "won": 2,
-    "rTotal": 2.32
+    "rTotal": 1.32
    }
   }
  },

@@ -1,33 +1,51 @@
 {
- "made": "2026-12-25 03:21 UTC",
+ "made": "2026-12-25 07:50 UTC",
  "day": "2026-12-25",
  "rules": "v5, frozen 25 Nov 2026: only unlocks we can short. Short 25%+ unlocks, or first insider unlocks with open interest down 10%+; skip anything up 30%+ going in. Short the day -7 open, stop 12%, target 35%, out day +14. Short on Binance; if Binance has no perp, on OKX, Bitget, Gate, Hyperliquid or KuCoin (never MEXC), only where the price confirms it's the same token.",
  "shortable": {
-  "checkedAt": "2026-12-25 03:21 UTC",
+  "checkedAt": "2026-12-25 07:50 UTC",
   "counts": {
-   "yes": 68,
-   "no": 3,
-   "unknown": 0
+   "yes": 70,
+   "no": 0,
+   "unknown": 5
   },
-  "no": [
-   {
-    "token": "YZY",
-    "date": "2026-12-14",
-    "notes": []
-   },
-   {
-    "token": "SOSO",
-    "date": "2026-12-24",
-    "notes": []
-   },
-   {
-    "token": "KNTQ",
-    "date": "2026-12-27",
-    "notes": []
-   }
-  ]
+  "no": []
  },
  "setups": [
+  {
+   "id": "SIGN|2027-01-15",
+   "section": "coming",
+   "token": "SIGN",
+   "name": "Sign",
+   "setup": "Big unlock",
+   "unlockDate": "2027-01-15",
+   "entryDate": "2027-01-08",
+   "coverDate": "2027-01-29",
+   "sizePct": 26.4,
+   "firstInsider": false,
+   "pumpPct": -0.6,
+   "oiChangePct": null,
+   "call": "WATCH",
+   "why": "passes so far",
+   "action": "Decided at the 8 Jan open. Needs: price not up 30%+ since 30 days before the unlock. Now: passes so far.",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "chart": "https://www.tradingview.com/chart/?symbol=OKX:SIGNUSDT.P",
+   "chartLabel": "Chart on TradingView",
+   "lateCall": false,
+   "venue": "OKX",
+   "where": [
+    "OKX",
+    "Bitget",
+    "Gate",
+    "KuCoin",
+    "Bybit"
+   ],
+   "alsoListed": [],
+   "venueNotes": [],
+   "daysToEntry": 14
+  },
   {
    "id": "ONDO|2027-01-18",
    "section": "coming",
