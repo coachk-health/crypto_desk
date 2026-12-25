@@ -1,96 +1,97 @@
 {
  "date": "2026-12-25",
- "updated": "2026-12-25T12:04:56Z",
- "headline": "Bitcoin held around $50,000 on Christmas Day after a big options expiry passed without a sharp move, helped by about $260 million of forced closures of bets on a falling price.",
+ "updated": "2026-12-25T16:07:50Z",
+ "headline": "Coinbase said a platform bug let attackers take some of its own company cash on Christmas Day; on-chain trackers put it at $80-86 million, and Coinbase says no customer funds were affected.",
  "market": {
-  "asOf": "BTC from CoinGecko, ETH and SOL from CoinMarketCap, read about 11:55-12:00 UTC Fri 25 Dec (18:55-19:00 Bangkok). Use the live prices on this page for the current level.",
+  "asOf": "BTC from MLQ (Coinbase price, Bitstamp 24h change) at 14:38 UTC, ETH from Binance at 15:33 UTC, SOL from Kraken's page as last updated about 08:46 UTC, all Fri 25 Dec. These readings are hours apart; use the live prices on this page for the current level.",
   "btc": {
-   "price": 50245.38,
-   "chg24h": 4.3
+   "price": 49433.13,
+   "chg24h": 2.4
   },
   "eth": {
-   "price": 1608.46,
-   "chg24h": 3.07
+   "price": 1568.97,
+   "chg24h": -1.05
   },
   "sol": {
-   "price": 62.33,
-   "chg24h": 3.27
+   "price": 61.83,
+   "chg24h": 2.57
   },
-  "fearGreed": "Extreme fear: CoinMarketCap's Fear & Greed Index read 13 at 11:38 UTC on 25 Dec. CoinGecko's own index (a different measure) read 17 earlier on 25 Dec."
+  "fearGreed": "Extreme fear: CoinGecko's Fear & Greed Index read 17 ('Extreme Fear') on 25 Dec, its 41st day in a row of extreme fear. Alternative.me's index, a different measure, rose to 13 on 24 Dec from 10 the day before (Crypto Times)."
  },
  "stories": [
   {
-   "title": "Bitcoin holds near $50,000 on Christmas Day as short bets get squeezed",
-   "mood": "volatile",
-   "summary": "Bitcoin broke $50,000 at 07:51 UTC on Binance and dipped to about $49,590 after the 08:00 UTC options expiry (NewsBTC). It reached $50,200 on Bitstamp, its highest since 10 Dec (Cointelegraph), and traded near $50,300 at 09:55 UTC (TokenPost).",
+   "title": "Coinbase says a bug let attackers take its own company cash; trackers estimate $80-86 million",
+   "mood": "bearish",
+   "summary": "Coinbase's security chief, Jeff Lunglhofer, said the company detected 'a deposit processing bug that was exploited to take a small amount of our corporate cash' (CoinDesk). Coinbase Support said there was no access to Coinbase systems or accounts, the bug has been patched, it is pursuing those responsible, and no customer funds were affected (Crypto Times).",
    "points": [
-    "About $375 million of leveraged trades were forced closed in the 24 hours to 08:39 UTC, about $259 million of them bets on a falling price ('shorts'), per CoinGlass data reported by NewsBTC. Cointelegraph counted about $260 million of shorts. When shorts are forced to buy back, it can push the price up further.",
-    "Ether rose about 1.4% to $1,595 at 09:55 UTC (TokenPost).",
-    "Bitcoin is still down 16.4% in December (Investing.com via Yahoo Finance).",
-    "Why it matters: $50,000 is a big round number traders watch. US markets are shut today and holiday trading is thin, so moves can reverse quickly. Cointelegraph's analyst said the move is not a clear sign of a lasting breakout."
+    "Coinbase has not given a dollar figure. CoinDesk estimates more than $80 million; on-chain tracker Lookonchain says over $86 million left through 40 wallets (The CyberSec Guru), made up of more than 80 million USDC plus 115.5 cbBTC worth about $5.76 million (Crypto Times).",
+    "Trackers say most of the money was swapped into ether and about 18.7 million DAI, a dollar stablecoin (Crypto Times).",
+    "Coinbase referred questions about the tracked transactions to its public statements, so it has not confirmed they are the stolen funds (GN Crypto).",
+    "For scale, Coinbase held about $8.6 billion of corporate cash at the end of September, per its Q3 filing (The CyberSec Guru).",
+    "Why it matters: the company says customer money is untouched, but the final size of the loss is still not confirmed."
    ],
    "sources": [
+    {
+     "label": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million"
+    },
+    {
+     "label": "Crypto Times",
+     "url": "https://www.cryptotimes.io/2026/12/25/coinbase-says-bug-let-attackers-withdraw-80m-in-corporate-cash/"
+    },
+    {
+     "label": "GN Crypto",
+     "url": "https://www.gncrypto.news/news/coinbase-christmas-day-bug-hit-corporate-funds/"
+    },
+    {
+     "label": "The CyberSec Guru",
+     "url": "https://thecybersecguru.com/news/coinbase-hack-christmas-day-platform-bug/"
+    }
+   ]
+  },
+  {
+   "title": "Bitcoin topped $50,000 on Christmas Day, then slipped back below it",
+   "mood": "volatile",
+   "summary": "Bitcoin rose above $50,000 on 25 Dec for the first time since 10 Dec, but the gain did not hold: it was $49,433 on Coinbase at 14:38 UTC, after a peak of $50,681 earlier in the day (MLQ). Bitstamp showed it up 2.4% over 24 hours at that time (MLQ).",
+   "points": [
+    "The jump came as bets on a falling price ('shorts') were forced closed: about $375 million of leveraged trades in the 24 hours to 08:39 UTC, $259 million of them shorts, per CoinGlass data reported by NewsBTC.",
+    "The Deribit options expiry settled at 08:00 UTC; about $9.5 billion of bitcoin options expired (Vufine). We have not seen Deribit's official settlement price.",
+    "Bitcoin is down about 44% in 2026 and its record high is $126,080 from October 2025 (Vufine).",
+    "Why it matters: US markets are shut today and holiday trading is thin, so moves can reverse quickly, as this one partly did."
+   ],
+   "sources": [
+    {
+     "label": "MLQ",
+     "url": "https://mlq.ai/news/bitcoin-tops-50000-on-christmas-day-then-slips-back-below-it"
+    },
     {
      "label": "NewsBTC",
      "url": "https://www.newsbtc.com/bitcoin-news/crypto-liquidations-bitcoin-50000-christmas"
     },
     {
+     "label": "Vufine",
+     "url": "https://vufine.com/bitcoin-price-today-december-25-2026/"
+    }
+   ]
+  },
+  {
+   "title": "US Treasury sets rules for state-licensed stablecoin issuers before the GENIUS Act starts",
+   "mood": "neutral",
+   "summary": "The US Treasury finalized standards, released on Wednesday 23 Dec, for how states show their stablecoin rules are 'substantially similar' to the federal framework (Cointelegraph). Stablecoins are crypto tokens meant to stay worth $1. The GENIUS Act stablecoin law takes effect on 18 Jan 2027 (Cointelegraph).",
+   "points": [
+    "Issuers with up to $10 billion of stablecoins outstanding may choose state oversight (Cointelegraph).",
+    "State issuers that were approved and already issuing before 1 Dec 2026 get a safe harbor of up to 12 months (Unchained).",
+    "During that time, new issuance is capped at 200% of what they issued in the year to 30 Nov 2026 (Unchained).",
+    "Why it matters: it decides which US stablecoin issuers can keep running under state licences when the federal rules begin in about three weeks."
+   ],
+   "sources": [
+    {
      "label": "Cointelegraph",
-     "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds"
+     "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight"
     },
     {
-     "label": "TokenPost",
-     "url": "https://www.tokenpost.com/news/investing/82276"
-    },
-    {
-     "label": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-nears-50k-crypto-extends-080318114.html"
-    }
-   ]
-  },
-  {
-   "title": "The $10.8 billion Christmas options expiry passed calmly",
-   "mood": "neutral",
-   "summary": "About $10.83 billion of bitcoin and ether options expired on Deribit at 08:00 UTC on 25 Dec (CoinGape). Options are contracts that pay off if the price is above or below a set level on a set date. Bitcoin rose to $50,289.70 on OKX in the 15 minutes before the deadline, slipped to about $49,850, then moved back above $50,000 without a sharp reaction either way (BBN Times).",
-   "points": [
-    "Bitcoin options were $9.49 billion and ether options $1.34 billion, with a bitcoin put/call ratio of 0.58, meaning more bets on a rise than a fall (CoinGape).",
-    "'Max pain', the price at which the most option buyers lose money, was $60,000 for bitcoin and $1,750 for ether (CoinGape). Bitcoin ended about $10,000 below it, so it was not pulled toward that level. Max pain is not a price target.",
-    "We have not seen Deribit's official settlement price reported yet.",
-    "Why it matters: a big year-end event that often brings swings is now out of the way."
-   ],
-   "sources": [
-    {
-     "label": "CoinGape",
-     "url": "https://coingape.com/markets/bitcoin-price-reclaims-50k-on-christmas-day-after-10-83b-options-expiry-more-recovery"
-    },
-    {
-     "label": "BBN Times",
-     "url": "https://www.bbntimes.com/financial/financial-bitcoin-price-today-btc-50000-christmas-day"
-    },
-    {
-     "label": "TokenPost",
-     "url": "https://www.tokenpost.com/news/investing/82276"
-    }
-   ]
-  },
-  {
-   "title": "US bank regulator may ease a costly stablecoin rule before the GENIUS Act starts",
-   "mood": "neutral",
-   "summary": "The OCC, which supervises US national banks, said in a bulletin dated 22 Dec that it may revise its rule requiring stablecoin issuers to hold a 12-month 'expense backstop', after becoming aware of issues with how it is calculated, and will hear issuer requests for lower requirements (Cryptonews). Stablecoins are crypto tokens meant to stay worth $1. The GENIUS Act stablecoin rules take effect on 18 Jan 2027.",
-   "points": [
-    "A 12-month backstop would cost about $1.3 billion across the industry; a 6-month one about $650 million (Cryptonews).",
-    "The OCC expects about $272.3 billion of stablecoins and 22 issuers under its supervision in 2027 (Cryptonews).",
-    "Separately, a final US Treasury rule lets smaller issuers, with up to $10 billion outstanding, choose state oversight (ChainCatcher).",
-    "Why it matters: these rules decide who can afford to issue dollar stablecoins in the US from next month."
-   ],
-   "sources": [
-    {
-     "label": "Cryptonews",
-     "url": "https://cryptonews.com/news/occ-stablecoin-buffer-review-genius-act/"
-    },
-    {
-     "label": "ChainCatcher",
-     "url": "https://www.chaincatcher.com/en/article/2315387"
+     "label": "Unchained",
+     "url": "https://unchainedcrypto.com/treasury-limits-genius-act-safe-harbor-to-state-stablecoin-issuers-active-before-dec-1/"
     }
    ]
   }
@@ -98,8 +99,8 @@
  "briefs": [
   {
    "title": "US bitcoin funds' best day since 8 December",
-   "summary": "US spot bitcoin ETFs took in $281.7 million on 24 Dec, the largest daily inflow since 8 Dec, led by Fidelity's fund ($140.8 million) and BlackRock's ($135.7 million). US markets are closed on 25 Dec (BBN Times).",
-   "url": "https://www.bbntimes.com/financial/financial-bitcoin-price-today-btc-50000-christmas-day"
+   "summary": "US spot bitcoin ETFs took in a net $281.7 million on 24 Dec, led by Fidelity's fund ($140.8 million) and BlackRock's ($135.7 million) (Crypto Times, Farside data).",
+   "url": "https://www.cryptotimes.io/2026/12/25/bitcoin-price-today-btc-retakes-50k-on-christmas-day-wiping-out-343m-in-bearish-bets/"
   },
   {
    "title": "Strategy buys another 1,500 bitcoin",
@@ -107,37 +108,47 @@
    "url": "https://cryptobriefing.com/strategy-buys-1500-btc-68-million/"
   },
   {
-   "title": "Over $9.6 billion stolen in crypto hacks this year",
-   "summary": "Over $9.6 billion was stolen as of 14 Dec 2026, including the $6.3 billion Binance hack (Finscans).",
-   "url": "https://finscans.com/news/2026/12/25/crypto-security-review-over-96-billion-stolen-in-2026-hacks"
+   "title": "Record year for crypto theft",
+   "summary": "More than $9.6 billion has been stolen in crypto hacks in 2026, which Cointelegraph calls a record year.",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today"
   },
   {
-   "title": "Mid-size bitcoin holders keep buying",
-   "summary": "Wallets holding 10 to 10,000 BTC added more than 80,000 BTC since 17 Dec (KuCoin).",
-   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-25-2026"
+   "title": "Russia's Sberbank opens bitcoin and ether trading",
+   "summary": "Russia's largest bank now lets customers trade BTC and ETH for rubles in its app (Cointelegraph).",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today"
+  },
+  {
+   "title": "Most Korean banks plan stablecoin moves",
+   "summary": "In a Bank of Korea survey, 71% of Korean banks and brokers said they plan to enter stablecoins, mostly through partnerships (Cointelegraph).",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today"
   },
   {
    "title": "Supreme Court to weigh taking prediction-market cases",
-   "summary": "On 8 Jan the Supreme Court will consider whether to hear cases involving Kalshi, Crypto.com and Robinhood (CoinMarketCap).",
-   "url": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-24-2026"
+   "summary": "On 8 Jan the Supreme Court will meet privately to decide whether to hear petitions involving Kalshi, Crypto.com and Robinhood over federal versus state control of sports event contracts (Crypto Briefing).",
+   "url": "https://cryptobriefing.com/supreme-court-prediction-markets-kalshi-crypto-robinhood/"
+  },
+  {
+   "title": "XRP leads the big coins on Christmas Day",
+   "summary": "XRP rose about 5% to $0.83 on Binance, beating bitcoin, ether and solana, then eased to just under $0.82 (The Crypto Basic).",
+   "url": "https://thecryptobasic.com/2026/12/25/xrp-climbs-5-to-0-83-on-christmas-day-beating-bitcoin-ethereum-and-solana/"
   }
  ],
  "calendar": [
   {
-   "et": "Fri 25 Dec – Fri 1 Jan",
-   "bkk": "Fri 25 Dec – Fri 1 Jan",
-   "event": "Token unlocks: XPL, H, COAI, IRYS, SAHARA, KNTQ, VVV, B2, SIGN, FF, CARDS, LIT, KMNO, HBAR, XRP, SUI, EIGEN",
+   "et": "Sat 26 Dec – Fri 1 Jan",
+   "bkk": "Sat 26 Dec – Fri 1 Jan",
+   "event": "Token unlocks: SAHARA, KNTQ, VVV, B2, SIGN, FF, CARDS, LIT, KMNO, HBAR, XRP, SUI, EIGEN",
    "impact": "bearish",
    "key": false,
-   "note": "XPL, H, COAI and IRYS on Fri 25; SAHARA on Sat 26; KNTQ and VVV on Sun 27; B2 and SIGN on Mon 28; FF and CARDS on Tue 29; LIT and KMNO on Wed 30; HBAR on Thu 31; XRP, SUI and EIGEN on Fri 1 Jan. See the unlock table on this page for sizes, dates and confidence. (Dates are UTC days from this desk's unlock data.)"
+   "note": "SAHARA on Sat 26; KNTQ and VVV on Sun 27; B2 and SIGN on Mon 28; FF and CARDS on Tue 29; LIT and KMNO on Wed 30; HBAR on Thu 31; XRP, SUI and EIGEN on Fri 1 Jan. See the unlock table on this page for sizes, dates and confidence. (Dates are UTC days from this desk's unlock data.)"
   },
   {
-   "et": "Sun 27 Dec · 6:50pm",
-   "bkk": "Mon 28 · 06:50",
+   "et": "Sun 27 Dec (evening)",
+   "bkk": "Mon 28 (morning)",
    "event": "Bank of Japan Summary of Opinions (17-18 Dec meeting)",
    "impact": "neutral",
    "key": false,
-   "note": "Due 8:50am Mon 28 Dec Tokyo time (BOJ). The BOJ raised its rate to about 1.5% on 18 Dec by a 7-2 vote (BOJ)."
+   "note": "Due Mon 28 Dec Tokyo time (BOJ schedule). On 18 Dec the BOJ set its rate at around 1.5% by a 7-2 vote (BOJ)."
   },
   {
    "et": "Mon 28 Dec · 8:30am",
@@ -145,7 +156,7 @@
    "event": "US advance goods trade balance and inventories (November)",
    "impact": "neutral",
    "key": false,
-   "note": "Prior (October): trade deficit $149.5 billion (Census Bureau). London is closed on 28 Dec for a holiday."
+   "note": "Prior (October): trade deficit $149.5 billion (Census Bureau). Wholesale inventories also out. London is closed on 28 Dec for a holiday (SIFMA)."
   },
   {
    "et": "Mon 28 Dec · 1:00pm",
@@ -153,7 +164,7 @@
    "event": "US Treasury 2-year and 5-year note auctions; 7-year on Tue 29 at 1:00pm ET (Wed 30, 01:00 Bangkok)",
    "impact": "neutral",
    "key": false,
-   "note": "Sizes: $69 billion 2-year, $70 billion 5-year, $44 billion 7-year (Newsquawk, RTTNews). Note auctions usually run at 1:00pm ET; the 2-year time was not confirmed."
+   "note": "Sizes: $69 billion 2-year, $70 billion 5-year, $44 billion 7-year (RTTNews, Newsquawk). The 1:00pm ET times are from Scotiabank's calendar."
   },
   {
    "et": "Tue 29 Dec · 9:00am",
@@ -161,7 +172,7 @@
    "event": "US Case-Shiller house prices (October)",
    "impact": "neutral",
    "key": false,
-   "note": "Prior (September): national +2.1% and 20-city +2.6% from a year earlier (S&P). Scotiabank forecasts +2.7%."
+   "note": "Prior (September): national +2.1% and 20-city +2.6% from a year earlier (S&P). Scotiabank forecasts +2.7% from a year earlier."
   },
   {
    "et": "Wed 30 Dec · 9:45am",
@@ -169,7 +180,7 @@
    "event": "Chicago PMI (December)",
    "impact": "neutral",
    "key": false,
-   "note": "Forecast 56.6 (FXEmpire), prior 57.4 (Newsquawk). Date confirmed by MNI, which publishes it."
+   "note": "Forecast 56.6 (FXEmpire), prior 57.4 (Newsquawk)."
   },
   {
    "et": "Wed 30 Dec · 2:00pm",
@@ -193,7 +204,7 @@
    "event": "US weekly jobless claims",
    "impact": "neutral",
    "key": false,
-   "note": "Prior: 181,000. Consensus 190,000 (Scotiabank)."
+   "note": "Prior: 181,000 (week to 19 Dec). Consensus 190,000 (Scotiabank). Continuing claims also out (latest 1,652,000 for the week to 12 Dec)."
   },
   {
    "et": "Thu 31 Dec · 2:00pm",
@@ -209,7 +220,7 @@
    "event": "Deribit weekly bitcoin options expiry",
    "impact": "volatile",
    "key": false,
-   "note": "Weekly expiry at 08:00 UTC (Kalshi market description). No size published yet."
+   "note": "Weekly expiry at 08:00 UTC every Friday (Deribit). No size published yet."
   },
   {
    "et": "Wed 27 Jan 2027",
@@ -220,18 +231,11 @@
    "note": "Meeting dates from the Federal Reserve. The rate now stands at 4.00-4.25% after the December rise (Federal Reserve)."
   }
  ],
- "breaking": [
-  {
-   "at": "2026-12-25T13:03:00Z",
-   "title": "Coinbase says a bug let attackers take more than $80 million of its own corporate funds",
-   "summary": "Coinbase said on Christmas Day that a platform bug, which its security chief described as a deposit-processing flaw, was exploited to take what it called a small amount of corporate cash; the bug is patched and no customer funds were affected. Coinbase gave no figure; CoinDesk estimates more than $80 million and on-chain tracker Lookonchain puts it at $86 million.",
-   "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million"
-  }
- ],
+ "breaking": [],
  "verification": {
-  "checkedAt": "2026-12-25T12:04:56Z",
-  "claimsChecked": 79,
-  "claimsRemoved": 5,
+  "checkedAt": "2026-12-25T16:07:50Z",
+  "claimsChecked": 81,
+  "claimsRemoved": 6,
   "rounds": 2,
   "method": "Independent source check: every claim re-opened at its cited URL"
  }
