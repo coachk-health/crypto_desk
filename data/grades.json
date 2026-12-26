@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T09:03:32Z",
+ "generatedAt": "2026-12-26T08:48:16Z",
  "plan": {
   "stop": 12,
   "target": 35,
@@ -13,14 +13,14 @@
   "minLift": 0.1,
   "minWithR": 0.15,
   "pumpPct": 30.0,
-  "split": "2026-05-15",
+  "split": "2026-05-16",
   "wfMinHistory": 60
  },
  "sample": {
-  "trades": 886,
-  "tokens": 129,
+  "trades": 893,
+  "tokens": 135,
   "from": "2025-11-10",
-  "to": "2026-12-03"
+  "to": "2026-12-04"
  },
  "edges": [
   {
@@ -28,25 +28,25 @@
    "label": "25%+ of supply",
    "plain": "The unlock adds a quarter or more to the tokens already trading.",
    "with": {
-    "n": 25,
-    "tokens": 25,
-    "win": 60,
-    "meanR": 0.76,
-    "totalR": 19.1,
-    "medianR": 0.93
+    "n": 26,
+    "tokens": 26,
+    "win": 62,
+    "meanR": 0.84,
+    "totalR": 21.9,
+    "medianR": 0.96
    },
    "without": {
-    "n": 861,
-    "tokens": 112,
+    "n": 867,
+    "tokens": 117,
     "win": 38,
-    "meanR": -0.05,
-    "totalR": -40.8,
+    "meanR": -0.04,
+    "totalR": -35.7,
     "medianR": -1.0
    },
-   "lift": 0.81,
+   "lift": 0.88,
    "halves": [
-    1.13,
-    0.61
+    1.12,
+    0.73
    ],
    "status": "confirmed"
   },
@@ -63,17 +63,17 @@
     "medianR": -0.29
    },
    "without": {
-    "n": 826,
-    "tokens": 115,
+    "n": 833,
+    "tokens": 121,
     "win": 38,
-    "meanR": -0.05,
-    "totalR": -42.2,
+    "meanR": -0.04,
+    "totalR": -34.2,
     "medianR": -1.0
    },
-   "lift": 0.39,
+   "lift": 0.38,
    "halves": [
     0.45,
-    0.32
+    0.31
    ],
    "status": "confirmed"
   },
@@ -82,25 +82,79 @@
    "label": "One-day cliff",
    "plain": "Released in one go, not drip-fed monthly.",
    "with": {
-    "n": 91,
-    "tokens": 66,
-    "win": 48,
-    "meanR": 0.26,
-    "totalR": 23.4,
+    "n": 96,
+    "tokens": 71,
+    "win": 49,
+    "meanR": 0.31,
+    "totalR": 29.6,
+    "medianR": -0.82
+   },
+   "without": {
+    "n": 797,
+    "tokens": 91,
+    "win": 37,
+    "meanR": -0.05,
+    "totalR": -43.4,
+    "medianR": -1.0
+   },
+   "lift": 0.36,
+   "halves": [
+    0.26,
+    0.45
+   ],
+   "status": "confirmed"
+  },
+  {
+   "key": "inProfit",
+   "label": "Holders in profit",
+   "plain": "Price on the check day is above the token's first Binance price, so early holders can sell at a profit.",
+   "with": {
+    "n": 40,
+    "tokens": 19,
+    "win": 42,
+    "meanR": 0.23,
+    "totalR": 9.3,
     "medianR": -1.0
    },
    "without": {
-    "n": 795,
-    "tokens": 89,
-    "win": 37,
-    "meanR": -0.06,
-    "totalR": -45.1,
+    "n": 852,
+    "tokens": 128,
+    "win": 38,
+    "meanR": -0.03,
+    "totalR": -22.1,
     "medianR": -1.0
    },
-   "lift": 0.32,
+   "lift": 0.26,
    "halves": [
-    0.3,
-    0.33
+    0.13,
+    0.51
+   ],
+   "status": "confirmed"
+  },
+  {
+   "key": "big",
+   "label": "10%+ of supply",
+   "plain": "The unlock adds 10% or more to the tokens already trading.",
+   "with": {
+    "n": 114,
+    "tokens": 55,
+    "win": 44,
+    "meanR": 0.18,
+    "totalR": 20.6,
+    "medianR": -1.0
+   },
+   "without": {
+    "n": 779,
+    "tokens": 106,
+    "win": 38,
+    "meanR": -0.04,
+    "totalR": -34.4,
+    "medianR": -1.0
+   },
+   "lift": 0.22,
+   "halves": [
+    0.04,
+    0.38
    ],
    "status": "confirmed"
   },
@@ -117,17 +171,17 @@
     "medianR": -1.0
    },
    "without": {
-    "n": 510,
-    "tokens": 108,
+    "n": 512,
+    "tokens": 109,
     "win": 36,
-    "meanR": -0.12,
-    "totalR": -59.0,
+    "meanR": -0.11,
+    "totalR": -57.3,
     "medianR": -1.0
    },
-   "lift": 0.22,
+   "lift": 0.21,
    "halves": [
-    0.06,
-    0.37
+    0.04,
+    0.38
    ],
    "status": "watching"
   },
@@ -144,98 +198,44 @@
     "medianR": -0.35
    },
    "without": {
-    "n": 857,
-    "tokens": 120,
+    "n": 864,
+    "tokens": 126,
     "win": 38,
-    "meanR": -0.03,
-    "totalR": -26.8,
-    "medianR": -1.0
-   },
-   "lift": 0.21,
-   "halves": [
-    0.62,
-    0.07
-   ],
-   "status": "confirmed"
-  },
-  {
-   "key": "inProfit",
-   "label": "Holders in profit",
-   "plain": "Price on the check day is above the token's first Binance price, so early holders can sell at a profit.",
-   "with": {
-    "n": 39,
-    "tokens": 18,
-    "win": 41,
-    "meanR": 0.17,
-    "totalR": 6.5,
-    "medianR": -1.0
-   },
-   "without": {
-    "n": 846,
-    "tokens": 123,
-    "win": 38,
-    "meanR": -0.03,
-    "totalR": -27.3,
+    "meanR": -0.02,
+    "totalR": -18.9,
     "medianR": -1.0
    },
    "lift": 0.2,
    "halves": [
-    0.14,
-    0.33
+    0.61,
+    0.06
    ],
    "status": "confirmed"
-  },
-  {
-   "key": "big",
-   "label": "10%+ of supply",
-   "plain": "The unlock adds 10% or more to the tokens already trading.",
-   "with": {
-    "n": 111,
-    "tokens": 52,
-    "win": 43,
-    "meanR": 0.14,
-    "totalR": 16.1,
-    "medianR": -1.0
-   },
-   "without": {
-    "n": 775,
-    "tokens": 103,
-    "win": 38,
-    "meanR": -0.05,
-    "totalR": -37.8,
-    "medianR": -1.0
-   },
-   "lift": 0.19,
-   "halves": [
-    0.01,
-    0.35
-   ],
-   "status": "watching"
   },
   {
    "key": "team",
    "label": "Team gets 30%+",
    "plain": "At least 30% of the unlock goes to the team and advisors.",
    "with": {
-    "n": 311,
-    "tokens": 63,
+    "n": 315,
+    "tokens": 66,
     "win": 41,
-    "meanR": 0.04,
-    "totalR": 13.9,
+    "meanR": 0.07,
+    "totalR": 21.1,
     "medianR": -1.0
    },
    "without": {
-    "n": 575,
-    "tokens": 93,
+    "n": 578,
+    "tokens": 96,
     "win": 37,
     "meanR": -0.06,
-    "totalR": -35.6,
+    "totalR": -34.9,
     "medianR": -1.0
    },
-   "lift": 0.1,
+   "lift": 0.13,
    "halves": [
-    0.2,
-    0.03
+    0.18,
+    0.09
    ],
    "status": "watching"
   },
@@ -261,8 +261,8 @@
    },
    "lift": 0.09,
    "halves": [
-    0.09,
-    0.15
+    0.08,
+    0.17
    ],
    "status": "watching"
   },
@@ -271,27 +271,27 @@
    "label": "Investors get 30%+",
    "plain": "At least 30% of the unlock goes to private investors.",
    "with": {
-    "n": 304,
-    "tokens": 60,
-    "win": 38,
-    "meanR": -0.03,
-    "totalR": -8.0,
+    "n": 309,
+    "tokens": 64,
+    "win": 39,
+    "meanR": 0.01,
+    "totalR": 2.0,
     "medianR": -1.0
    },
    "without": {
-    "n": 582,
-    "tokens": 95,
+    "n": 584,
+    "tokens": 97,
     "win": 38,
-    "meanR": -0.02,
-    "totalR": -13.7,
+    "meanR": -0.03,
+    "totalR": -15.8,
     "medianR": -1.0
    },
-   "lift": -0.01,
+   "lift": 0.04,
    "halves": [
-    0.17,
-    -0.16
+    0.16,
+    -0.08
    ],
-   "status": "hurts"
+   "status": "watching"
   },
   {
    "key": "falling",
@@ -306,17 +306,17 @@
     "medianR": -1.0
    },
    "without": {
-    "n": 255,
-    "tokens": 90,
+    "n": 257,
+    "tokens": 91,
     "win": 39,
-    "meanR": 0.0,
-    "totalR": 1.0,
+    "meanR": 0.01,
+    "totalR": 2.7,
     "medianR": -1.0
    },
-   "lift": -0.05,
+   "lift": -0.06,
    "halves": [
-    0.07,
-    -0.17
+    0.06,
+    -0.18
    ],
    "status": "hurts"
   },
@@ -333,87 +333,87 @@
     "medianR": -1.0
    },
    "without": {
-    "n": 495,
-    "tokens": 71,
+    "n": 497,
+    "tokens": 72,
     "win": 41,
     "meanR": 0.02,
-    "totalR": 9.2,
+    "totalR": 10.9,
     "medianR": -1.0
    },
    "lift": -0.13,
    "halves": [
-    -0.11,
-    -0.16
+    -0.09,
+    -0.17
    ],
    "status": "hurts"
   }
  ],
  "confirmed": [
   "first",
+  "big",
   "cliff",
   "liquid",
   "inProfit",
   "vbig"
  ],
  "boosters": [
-  "first",
-  "big",
+  "cliff",
   "falling",
   "vbig",
   "weekDown"
  ],
  "boosterTests": [
   {
-   "key": "weekDown",
-   "label": "Fell 5%+ the week before",
-   "plain": "The price dropped 5% or more over the 7 days before entry (day -14 to day -7): the market is already selling the unlock.",
-   "with": {
-    "n": 63,
-    "tokens": 53,
-    "win": 65,
-    "meanR": 0.75,
-    "totalR": 47.0,
-    "medianR": 0.89
-   },
-   "without": {
-    "n": 86,
-    "tokens": 63,
-    "win": 30,
-    "meanR": -0.19,
-    "totalR": -16.7,
-    "medianR": -1.0
-   },
-   "lift": 0.94,
-   "halves": [
-    0.8,
-    1.1
-   ],
-   "status": "confirmed"
-  },
-  {
    "key": "vbig",
    "label": "25%+ of supply",
    "plain": "The unlock adds a quarter or more to the tokens already trading.",
    "with": {
-    "n": 25,
-    "tokens": 25,
-    "win": 60,
-    "meanR": 0.76,
-    "totalR": 19.1,
-    "medianR": 0.93
+    "n": 26,
+    "tokens": 26,
+    "win": 62,
+    "meanR": 0.84,
+    "totalR": 21.9,
+    "medianR": 0.96
    },
    "without": {
-    "n": 126,
-    "tokens": 72,
-    "win": 42,
-    "meanR": 0.09,
-    "totalR": 11.6,
+    "n": 185,
+    "tokens": 81,
+    "win": 41,
+    "meanR": 0.07,
+    "totalR": 13.8,
     "medianR": -1.0
    },
-   "lift": 0.67,
+   "lift": 0.77,
    "halves": [
-    1.0,
-    0.45
+    1.14,
+    0.48
+   ],
+   "status": "confirmed"
+  },
+  {
+   "key": "weekDown",
+   "label": "Fell 5%+ the week before",
+   "plain": "The price dropped 5% or more over the 7 days before entry (day -14 to day -7): the market is already selling the unlock.",
+   "with": {
+    "n": 87,
+    "tokens": 60,
+    "win": 59,
+    "meanR": 0.55,
+    "totalR": 48.2,
+    "medianR": 0.66
+   },
+   "without": {
+    "n": 118,
+    "tokens": 70,
+    "win": 31,
+    "meanR": -0.17,
+    "totalR": -20.2,
+    "medianR": -1.0
+   },
+   "lift": 0.72,
+   "halves": [
+    0.56,
+    0.86
    ],
    "status": "confirmed"
   },
@@ -422,52 +422,52 @@
    "label": "Already falling",
    "plain": "The price fell over the 3 weeks before entry.",
    "with": {
-    "n": 103,
-    "tokens": 71,
-    "win": 47,
-    "meanR": 0.26,
-    "totalR": 26.7,
-    "medianR": -0.64
+    "n": 136,
+    "tokens": 75,
+    "win": 46,
+    "meanR": 0.22,
+    "totalR": 30.1,
+    "medianR": -0.82
    },
    "without": {
-    "n": 42,
-    "tokens": 31,
-    "win": 40,
-    "meanR": 0.0,
-    "totalR": 0.2,
+    "n": 65,
+    "tokens": 41,
+    "win": 37,
+    "meanR": -0.09,
+    "totalR": -5.6,
     "medianR": -1.0
    },
-   "lift": 0.26,
+   "lift": 0.31,
    "halves": [
-    0.39,
-    0.12
+    0.46,
+    0.11
    ],
    "status": "confirmed"
   },
   {
-   "key": "big",
-   "label": "10%+ of supply",
-   "plain": "The unlock adds 10% or more to the tokens already trading.",
+   "key": "cliff",
+   "label": "One-day cliff",
+   "plain": "Released in one go, not drip-fed monthly.",
    "with": {
-    "n": 57,
-    "tokens": 46,
+    "n": 96,
+    "tokens": 71,
     "win": 49,
-    "meanR": 0.35,
-    "totalR": 20.1,
-    "medianR": -0.14
+    "meanR": 0.31,
+    "totalR": 29.6,
+    "medianR": -0.82
    },
    "without": {
-    "n": 94,
-    "tokens": 56,
-    "win": 43,
-    "meanR": 0.11,
-    "totalR": 10.6,
+    "n": 115,
+    "tokens": 41,
+    "win": 39,
+    "meanR": 0.05,
+    "totalR": 6.1,
     "medianR": -1.0
    },
-   "lift": 0.24,
+   "lift": 0.26,
    "halves": [
-    0.21,
-    0.28
+    0.29,
+    0.19
    ],
    "status": "confirmed"
   },
@@ -484,44 +484,17 @@
     "medianR": -0.29
    },
    "without": {
-    "n": 91,
-    "tokens": 54,
-    "win": 42,
-    "meanR": 0.11,
-    "totalR": 10.3,
+    "n": 151,
+    "tokens": 68,
+    "win": 41,
+    "meanR": 0.1,
+    "totalR": 15.2,
     "medianR": -1.0
    },
-   "lift": 0.23,
+   "lift": 0.24,
    "halves": [
-    0.3,
-    0.15
-   ],
-   "status": "confirmed"
-  },
-  {
-   "key": "cliff",
-   "label": "One-day cliff",
-   "plain": "Released in one go, not drip-fed monthly.",
-   "with": {
-    "n": 91,
-    "tokens": 66,
-    "win": 48,
-    "meanR": 0.26,
-    "totalR": 23.4,
-    "medianR": -1.0
-   },
-   "without": {
-    "n": 60,
-    "tokens": 35,
-    "win": 40,
-    "meanR": 0.12,
-    "totalR": 7.4,
-    "medianR": -1.0
-   },
-   "lift": 0.14,
-   "halves": [
-    0.12,
-    0.18
+    0.51,
+    -0.02
    ],
    "status": "watching"
   },
@@ -530,25 +503,106 @@
    "label": "Investors get 30%+",
    "plain": "At least 30% of the unlock goes to private investors.",
    "with": {
-    "n": 53,
-    "tokens": 39,
-    "win": 49,
-    "meanR": 0.26,
-    "totalR": 13.9,
-    "medianR": -0.64
+    "n": 76,
+    "tokens": 45,
+    "win": 46,
+    "meanR": 0.27,
+    "totalR": 20.3,
+    "medianR": -0.82
    },
    "without": {
-    "n": 98,
-    "tokens": 60,
-    "win": 43,
-    "meanR": 0.17,
-    "totalR": 16.8,
+    "n": 135,
+    "tokens": 65,
+    "win": 42,
+    "meanR": 0.11,
+    "totalR": 15.4,
     "medianR": -1.0
    },
-   "lift": 0.09,
+   "lift": 0.16,
    "halves": [
-    0.27,
-    -0.09
+    0.37,
+    -0.07
+   ],
+   "status": "watching"
+  },
+  {
+   "key": "team",
+   "label": "Team gets 30%+",
+   "plain": "At least 30% of the unlock goes to the team and advisors.",
+   "with": {
+    "n": 68,
+    "tokens": 43,
+    "win": 46,
+    "meanR": 0.24,
+    "totalR": 16.5,
+    "medianR": -0.82
+   },
+   "without": {
+    "n": 143,
+    "tokens": 66,
+    "win": 43,
+    "meanR": 0.13,
+    "totalR": 19.2,
+    "medianR": -1.0
+   },
+   "lift": 0.11,
+   "halves": [
+    0.06,
+    0.09
+   ],
+   "status": "watching"
+  },
+  {
+   "key": "inProfit",
+   "label": "Holders in profit",
+   "plain": "Price on the check day is above the token's first Binance price, so early holders can sell at a profit.",
+   "with": {
+    "n": 40,
+    "tokens": 19,
+    "win": 42,
+    "meanR": 0.23,
+    "totalR": 9.3,
+    "medianR": -1.0
+   },
+   "without": {
+    "n": 171,
+    "tokens": 88,
+    "win": 44,
+    "meanR": 0.15,
+    "totalR": 26.4,
+    "medianR": -1.0
+   },
+   "lift": 0.08,
+   "halves": [
+    0.08,
+    0.22
+   ],
+   "status": "watching"
+  },
+  {
+   "key": "big",
+   "label": "10%+ of supply",
+   "plain": "The unlock adds 10% or more to the tokens already trading.",
+   "with": {
+    "n": 114,
+    "tokens": 55,
+    "win": 44,
+    "meanR": 0.18,
+    "totalR": 20.6,
+    "medianR": -1.0
+   },
+   "without": {
+    "n": 97,
+    "tokens": 59,
+    "win": 43,
+    "meanR": 0.16,
+    "totalR": 15.1,
+    "medianR": -1.0
+   },
+   "lift": 0.02,
+   "halves": [
+    -0.06,
+    0.06
    ],
    "status": "watching"
   },
@@ -565,98 +619,44 @@
     "medianR": -0.35
    },
    "without": {
-    "n": 122,
-    "tokens": 77,
-    "win": 45,
-    "meanR": 0.21,
-    "totalR": 25.7,
-    "medianR": -1.0
-   },
-   "lift": -0.03,
-   "halves": [
-    0.42,
-    -0.22
-   ],
-   "status": "hurts"
-  },
-  {
-   "key": "inProfit",
-   "label": "Holders in profit",
-   "plain": "Price on the check day is above the token's first Binance price, so early holders can sell at a profit.",
-   "with": {
-    "n": 39,
-    "tokens": 18,
-    "win": 41,
+    "n": 182,
+    "tokens": 89,
+    "win": 43,
     "meanR": 0.17,
-    "totalR": 6.5,
+    "totalR": 30.6,
     "medianR": -1.0
    },
-   "without": {
-    "n": 112,
-    "tokens": 80,
-    "win": 46,
-    "meanR": 0.22,
-    "totalR": 24.2,
-    "medianR": -0.82
-   },
-   "lift": -0.05,
+   "lift": 0.01,
    "halves": [
-    -0.09,
-    -0.01
+    0.58,
+    -0.31
    ],
-   "status": "hurts"
+   "status": "watching"
   },
   {
    "key": "waited",
    "label": "Waited 12+ months",
    "plain": "The token has been trading for a year or more, so insiders have waited out a cliff.",
    "with": {
-    "n": 101,
-    "tokens": 70,
-    "win": 44,
-    "meanR": 0.12,
-    "totalR": 12.6,
+    "n": 137,
+    "tokens": 74,
+    "win": 42,
+    "meanR": 0.07,
+    "totalR": 9.9,
     "medianR": -1.0
    },
    "without": {
-    "n": 36,
-    "tokens": 25,
-    "win": 44,
-    "meanR": 0.27,
-    "totalR": 9.6,
+    "n": 54,
+    "tokens": 28,
+    "win": 41,
+    "meanR": 0.15,
+    "totalR": 8.2,
     "medianR": -1.0
    },
-   "lift": -0.15,
+   "lift": -0.08,
    "halves": [
-    0.15,
-    -1.25
-   ],
-   "status": "hurts"
-  },
-  {
-   "key": "team",
-   "label": "Team gets 30%+",
-   "plain": "At least 30% of the unlock goes to the team and advisors.",
-   "with": {
-    "n": 52,
-    "tokens": 39,
-    "win": 44,
-    "meanR": 0.09,
-    "totalR": 4.6,
-    "medianR": -1.0
-   },
-   "without": {
-    "n": 99,
-    "tokens": 60,
-    "win": 45,
-    "meanR": 0.26,
-    "totalR": 26.2,
-    "medianR": -1.0
-   },
-   "lift": -0.17,
-   "halves": [
-    -0.17,
-    -0.18
+    0.25,
+    -1.3
    ],
    "status": "hurts"
   },
@@ -665,25 +665,25 @@
    "label": "Under 30% circulating",
    "plain": "Less than 30% of the max supply is trading, so a lot more is still to come.",
    "with": {
-    "n": 90,
-    "tokens": 54,
-    "win": 40,
-    "meanR": 0.04,
-    "totalR": 3.5,
+    "n": 144,
+    "tokens": 59,
+    "win": 39,
+    "meanR": -0.0,
+    "totalR": -0.5,
     "medianR": -1.0
    },
    "without": {
-    "n": 52,
-    "tokens": 37,
+    "n": 54,
+    "tokens": 39,
     "win": 52,
-    "meanR": 0.34,
-    "totalR": 17.6,
+    "meanR": 0.36,
+    "totalR": 19.3,
     "medianR": 0.11
    },
-   "lift": -0.3,
+   "lift": -0.36,
    "halves": [
-    0.05,
-    -0.59
+    -0.13,
+    -0.49
    ],
    "status": "hurts"
   }
@@ -695,35 +695,35 @@
  },
  "ladder": {
   "AAA": {
-   "n": 94,
+   "n": 113,
    "tokens": 76,
-   "win": 52,
-   "meanR": 0.41,
-   "totalR": 38.6,
-   "medianR": 0.47
+   "win": 53,
+   "meanR": 0.44,
+   "totalR": 49.9,
+   "medianR": 0.51
   },
   "AA": {
-   "n": 41,
-   "tokens": 32,
-   "win": 39,
-   "meanR": 0.01,
-   "totalR": 0.6,
+   "n": 65,
+   "tokens": 45,
+   "win": 32,
+   "meanR": -0.14,
+   "totalR": -9.4,
    "medianR": -1.0
   },
   "A": {
-   "n": 16,
-   "tokens": 14,
-   "win": 19,
-   "meanR": -0.53,
-   "totalR": -8.5,
-   "medianR": -1.01
+   "n": 33,
+   "tokens": 20,
+   "win": 33,
+   "meanR": -0.15,
+   "totalR": -4.8,
+   "medianR": -1.0
   },
   "none": {
-   "n": 735,
+   "n": 682,
    "tokens": 88,
    "win": 37,
    "meanR": -0.07,
-   "totalR": -52.5,
+   "totalR": -49.5,
    "medianR": -1.0
   }
  },
@@ -731,40 +731,40 @@
  "walkForward": {
   "ladder": {
    "AAA": {
-    "n": 47,
-    "tokens": 44,
+    "n": 48,
+    "tokens": 45,
     "win": 60,
-    "meanR": 0.58,
-    "totalR": 27.2,
-    "medianR": 0.81
+    "meanR": 0.62,
+    "totalR": 30.0,
+    "medianR": 0.82
    },
    "AA": {
-    "n": 76,
-    "tokens": 57,
-    "win": 37,
-    "meanR": 0.0,
-    "totalR": 0.1,
+    "n": 77,
+    "tokens": 58,
+    "win": 36,
+    "meanR": -0.01,
+    "totalR": -0.9,
     "medianR": -1.0
    },
    "A": {
-    "n": 194,
-    "tokens": 71,
+    "n": 197,
+    "tokens": 73,
     "win": 38,
-    "meanR": -0.05,
-    "totalR": -9.5,
+    "meanR": -0.03,
+    "totalR": -5.1,
     "medianR": -1.0
    },
    "none": {
-    "n": 455,
-    "tokens": 90,
+    "n": 457,
+    "tokens": 92,
     "win": 36,
-    "meanR": -0.11,
-    "totalR": -48.6,
+    "meanR": -0.1,
+    "totalR": -46.9,
     "medianR": -1.0
    }
   },
   "holds": true,
-  "trades": 772,
+  "trades": 779,
   "months": [
    {
     "month": "2026-01",
@@ -946,225 +946,29 @@
      "vbig",
      "weekDown"
     ],
-    "trades": 3
+    "trades": 10
    }
   ],
   "from": "2026-01"
  },
  "upcoming": [
   {
-   "token": "BTW",
-   "name": "Bitway",
-   "date": "2027-01-02",
-   "usdM": 114.8,
-   "entry": "2026-12-26",
-   "grade": "AAA",
-   "edgeCount": 3,
-   "has": [
-    "cliff",
-    "inProfit",
-    "big",
-    "falling",
-    "weekDown"
-   ],
-   "missing": [
-    "first",
-    "vbig"
-   ],
-   "unknown": [
-    "liquid"
-   ],
-   "pumped": false,
-   "momentum": -60.9,
-   "vsLaunch": 4528.5,
-   "priceAsOf": "2026-12-25",
-   "confidenceScore": 62
-  },
-  {
-   "token": "M",
-   "name": "MemeCore",
-   "date": "2027-01-12",
-   "usdM": 28.78,
-   "entry": "2027-01-05",
+   "token": "HBAR",
+   "name": "Hedera",
+   "date": "2026-12-31",
+   "usdM": 180.7,
+   "entry": "2026-12-24",
    "grade": "AAA",
    "edgeCount": 2,
    "has": [
     "cliff",
-    "inProfit",
-    "falling",
-    "weekDown"
-   ],
-   "missing": [
-    "first",
-    "vbig",
-    "big"
-   ],
-   "unknown": [
-    "liquid"
-   ],
-   "pumped": false,
-   "momentum": -31.3,
-   "vsLaunch": 200.5,
-   "priceAsOf": "2026-12-25",
-   "confidenceScore": 49
-  },
-  {
-   "token": "UB",
-   "name": "Unibase",
-   "date": "2027-01-12",
-   "usdM": 22.66,
-   "entry": "2027-01-05",
-   "grade": "AAA",
-   "edgeCount": 3,
-   "has": [
-    "cliff",
-    "inProfit",
-    "big",
-    "falling",
-    "weekDown"
-   ],
-   "missing": [
-    "first",
-    "vbig"
-   ],
-   "unknown": [
-    "liquid"
-   ],
-   "pumped": false,
-   "momentum": -28.4,
-   "vsLaunch": 313.8,
-   "priceAsOf": "2026-12-25",
-   "confidenceScore": 62
-  },
-  {
-   "token": "SIGN",
-   "name": "Sign",
-   "date": "2027-01-15",
-   "usdM": 6.05,
-   "entry": "2027-01-08",
-   "grade": "AAA",
-   "edgeCount": 3,
-   "has": [
-    "cliff",
-    "vbig",
-    "big",
     "falling"
    ],
    "missing": [
     "first",
-    "inProfit",
-    "weekDown"
-   ],
-   "unknown": [
-    "liquid"
-   ],
-   "pumped": false,
-   "momentum": -4.8,
-   "vsLaunch": -88.8,
-   "priceAsOf": "2026-12-25",
-   "confidenceScore": 30
-  },
-  {
-   "token": "ONDO",
-   "name": "Ondo",
-   "date": "2027-01-18",
-   "usdM": 313.2,
-   "entry": "2027-01-11",
-   "grade": "AAA",
-   "edgeCount": 4,
-   "has": [
-    "cliff",
-    "vbig",
     "big",
-    "falling",
-    "weekDown"
-   ],
-   "missing": [
-    "first",
-    "inProfit"
-   ],
-   "unknown": [
-    "liquid"
-   ],
-   "pumped": false,
-   "momentum": -41.4,
-   "vsLaunch": -27.3,
-   "priceAsOf": "2026-12-25",
-   "confidenceScore": 67
-  },
-  {
-   "token": "KNTQ",
-   "name": "Kinetiq",
-   "date": "2026-12-27",
-   "usdM": 2.59,
-   "entry": "2026-12-20",
-   "grade": "AA",
-   "edgeCount": 1,
-   "has": [
-    "first"
-   ],
-   "missing": [
-    "cliff",
-    "vbig",
-    "big"
-   ],
-   "unknown": [
-    "liquid",
-    "inProfit",
-    "falling",
-    "weekDown"
-   ],
-   "pumped": false,
-   "momentum": null,
-   "vsLaunch": null,
-   "priceAsOf": null,
-   "confidenceScore": 70
-  },
-  {
-   "token": "LIT",
-   "name": "Lighter",
-   "date": "2026-12-30",
-   "usdM": 33.06,
-   "entry": "2026-12-23",
-   "grade": "AA",
-   "edgeCount": 1,
-   "has": [
-    "first",
-    "inProfit"
-   ],
-   "missing": [
-    "cliff",
-    "vbig",
-    "big",
-    "weekDown"
-   ],
-   "unknown": [
-    "liquid",
-    "falling"
-   ],
-   "pumped": false,
-   "momentum": null,
-   "vsLaunch": 293.3,
-   "priceAsOf": "2026-12-23",
-   "confidenceScore": 50
-  },
-  {
-   "token": "HBAR",
-   "name": "Hedera",
-   "date": "2026-12-31",
-   "usdM": 183.1,
-   "entry": "2026-12-24",
-   "grade": "AA",
-   "edgeCount": 1,
-   "has": [
-    "cliff",
-    "falling"
-   ],
-   "missing": [
-    "first",
     "inProfit",
     "vbig",
-    "big",
     "weekDown"
    ],
    "unknown": [
@@ -1174,16 +978,16 @@
    "momentum": -12.1,
    "vsLaunch": -84.8,
    "priceAsOf": "2026-12-24",
-   "confidenceScore": 37
+   "confidenceScore": 42
   },
   {
    "token": "XRP",
    "name": "XRP (Ripple escrow)",
    "date": "2027-01-01",
-   "usdM": 810.8,
+   "usdM": 816.5,
    "entry": "2026-12-25",
-   "grade": "AA",
-   "edgeCount": 1,
+   "grade": "AAA",
+   "edgeCount": 2,
    "has": [
     "cliff",
     "inProfit",
@@ -1191,8 +995,8 @@
    ],
    "missing": [
     "first",
-    "vbig",
     "big",
+    "vbig",
     "weekDown"
    ],
    "unknown": [
@@ -1205,13 +1009,41 @@
    "confidenceScore": 77
   },
   {
+   "token": "BTW",
+   "name": "Bitway",
+   "date": "2027-01-02",
+   "usdM": 91.2,
+   "entry": "2026-12-26",
+   "grade": "AAA",
+   "edgeCount": 3,
+   "has": [
+    "big",
+    "cliff",
+    "inProfit",
+    "falling",
+    "weekDown"
+   ],
+   "missing": [
+    "first",
+    "vbig"
+   ],
+   "unknown": [
+    "liquid"
+   ],
+   "pumped": false,
+   "momentum": -62.9,
+   "vsLaunch": 4405.3,
+   "priceAsOf": "2026-12-26",
+   "confidenceScore": 62
+  },
+  {
    "token": "KITE",
    "name": "Kite AI",
    "date": "2027-01-03",
-   "usdM": 9.51,
+   "usdM": 9.87,
    "entry": "2026-12-27",
-   "grade": "AA",
-   "edgeCount": 1,
+   "grade": "AAA",
+   "edgeCount": 2,
    "has": [
     "cliff",
     "inProfit",
@@ -1219,17 +1051,17 @@
    ],
    "missing": [
     "first",
-    "vbig",
     "big",
+    "vbig",
     "weekDown"
    ],
    "unknown": [
     "liquid"
    ],
    "pumped": false,
-   "momentum": -46.1,
-   "vsLaunch": 24.4,
-   "priceAsOf": "2026-12-25",
+   "momentum": -41.4,
+   "vsLaunch": 28.6,
+   "priceAsOf": "2026-12-26",
    "confidenceScore": 37
   },
   {
@@ -1238,26 +1070,26 @@
    "date": "2027-01-10",
    "usdM": 0.78,
    "entry": "2027-01-03",
-   "grade": "AA",
-   "edgeCount": 1,
+   "grade": "AAA",
+   "edgeCount": 2,
    "has": [
     "cliff",
     "falling"
    ],
    "missing": [
     "first",
+    "big",
     "inProfit",
     "vbig",
-    "big",
     "weekDown"
    ],
    "unknown": [
     "liquid"
    ],
    "pumped": false,
-   "momentum": -1.7,
-   "vsLaunch": -97.9,
-   "priceAsOf": "2026-12-25",
+   "momentum": -4.9,
+   "vsLaunch": -98.0,
+   "priceAsOf": "2026-12-26",
    "confidenceScore": 67
   },
   {
@@ -1266,36 +1098,36 @@
    "date": "2027-01-10",
    "usdM": 0.62,
    "entry": "2027-01-03",
-   "grade": "AA",
-   "edgeCount": 1,
+   "grade": "AAA",
+   "edgeCount": 2,
    "has": [
     "cliff",
     "falling"
    ],
    "missing": [
     "first",
+    "big",
     "inProfit",
     "vbig",
-    "big",
     "weekDown"
    ],
    "unknown": [
     "liquid"
    ],
    "pumped": false,
-   "momentum": -39.5,
-   "vsLaunch": -7.8,
-   "priceAsOf": "2026-12-25",
+   "momentum": -31.8,
+   "vsLaunch": -3.5,
+   "priceAsOf": "2026-12-26",
    "confidenceScore": 62
   },
   {
    "token": "SOL",
    "name": "Solana",
    "date": "2027-01-11",
-   "usdM": 39.14,
+   "usdM": 39.04,
    "entry": "2027-01-04",
-   "grade": "AA",
-   "edgeCount": 1,
+   "grade": "AAA",
+   "edgeCount": 2,
    "has": [
     "cliff",
     "inProfit",
@@ -1303,18 +1135,102 @@
    ],
    "missing": [
     "first",
-    "vbig",
     "big",
+    "vbig",
     "weekDown"
    ],
    "unknown": [
     "liquid"
    ],
    "pumped": false,
-   "momentum": -18.3,
-   "vsLaunch": 1749.6,
-   "priceAsOf": "2026-12-25",
-   "confidenceScore": 37
+   "momentum": -13.0,
+   "vsLaunch": 1817.4,
+   "priceAsOf": "2026-12-26",
+   "confidenceScore": 49
+  },
+  {
+   "token": "M",
+   "name": "MemeCore",
+   "date": "2027-01-12",
+   "usdM": 28.49,
+   "entry": "2027-01-05",
+   "grade": "AAA",
+   "edgeCount": 3,
+   "has": [
+    "cliff",
+    "inProfit",
+    "falling",
+    "weekDown"
+   ],
+   "missing": [
+    "first",
+    "big",
+    "vbig"
+   ],
+   "unknown": [
+    "liquid"
+   ],
+   "pumped": false,
+   "momentum": -31.9,
+   "vsLaunch": 198.3,
+   "priceAsOf": "2026-12-26",
+   "confidenceScore": 49
+  },
+  {
+   "token": "UB",
+   "name": "Unibase",
+   "date": "2027-01-12",
+   "usdM": 22.66,
+   "entry": "2027-01-05",
+   "grade": "AAA",
+   "edgeCount": 3,
+   "has": [
+    "big",
+    "cliff",
+    "inProfit",
+    "falling",
+    "weekDown"
+   ],
+   "missing": [
+    "first",
+    "vbig"
+   ],
+   "unknown": [
+    "liquid"
+   ],
+   "pumped": false,
+   "momentum": -26.8,
+   "vsLaunch": 318.1,
+   "priceAsOf": "2026-12-26",
+   "confidenceScore": 62
+  },
+  {
+   "token": "SIGN",
+   "name": "Sign",
+   "date": "2027-01-15",
+   "usdM": 5.5,
+   "entry": "2027-01-08",
+   "grade": "AAA",
+   "edgeCount": 2,
+   "has": [
+    "big",
+    "cliff",
+    "falling"
+   ],
+   "missing": [
+    "first",
+    "inProfit",
+    "vbig",
+    "weekDown"
+   ],
+   "unknown": [
+    "liquid"
+   ],
+   "pumped": false,
+   "momentum": -6.6,
+   "vsLaunch": -88.9,
+   "priceAsOf": "2026-12-26",
+   "confidenceScore": 51
   },
   {
    "token": "MAGMA",
@@ -1322,8 +1238,8 @@
    "date": "2027-01-16",
    "usdM": 4.62,
    "entry": "2027-01-09",
-   "grade": "AA",
-   "edgeCount": 1,
+   "grade": "AAA",
+   "edgeCount": 2,
    "has": [
     "cliff",
     "inProfit",
@@ -1331,17 +1247,213 @@
    ],
    "missing": [
     "first",
-    "vbig",
     "big",
+    "vbig",
     "weekDown"
    ],
    "unknown": [
     "liquid"
    ],
    "pumped": false,
-   "momentum": -12.2,
-   "vsLaunch": 36.8,
-   "priceAsOf": "2026-12-25",
+   "momentum": -14.2,
+   "vsLaunch": 34.5,
+   "priceAsOf": "2026-12-26",
+   "confidenceScore": 62
+  },
+  {
+   "token": "ONDO",
+   "name": "Ondo",
+   "date": "2027-01-18",
+   "usdM": 313.2,
+   "entry": "2027-01-11",
+   "grade": "AAA",
+   "edgeCount": 4,
+   "has": [
+    "big",
+    "cliff",
+    "vbig",
+    "falling",
+    "weekDown"
+   ],
+   "missing": [
+    "first",
+    "inProfit"
+   ],
+   "unknown": [
+    "liquid"
+   ],
+   "pumped": false,
+   "momentum": -42.3,
+   "vsLaunch": -29.5,
+   "priceAsOf": "2026-12-26",
+   "confidenceScore": 67
+  },
+  {
+   "token": "H",
+   "name": "Humanity Protocol",
+   "date": "2027-01-25",
+   "usdM": 1.25,
+   "entry": "2027-01-18",
+   "grade": "AAA",
+   "edgeCount": 2,
+   "has": [
+    "big",
+    "falling",
+    "weekDown"
+   ],
+   "missing": [
+    "first",
+    "cliff",
+    "inProfit",
+    "vbig"
+   ],
+   "unknown": [
+    "liquid"
+   ],
+   "pumped": false,
+   "momentum": -37.7,
+   "vsLaunch": -88.2,
+   "priceAsOf": "2026-12-26",
+   "confidenceScore": 54
+  },
+  {
+   "token": "DGAI",
+   "name": "DGrid AI",
+   "date": "2026-12-28",
+   "usdM": 1.75,
+   "entry": "2026-12-21",
+   "grade": "AA",
+   "edgeCount": 1,
+   "has": [
+    "cliff"
+   ],
+   "missing": [
+    "first",
+    "big",
+    "vbig"
+   ],
+   "unknown": [
+    "liquid",
+    "inProfit",
+    "falling",
+    "weekDown"
+   ],
+   "pumped": false,
+   "momentum": null,
+   "vsLaunch": null,
+   "priceAsOf": null,
+   "confidenceScore": 43
+  },
+  {
+   "token": "CARDS",
+   "name": "Collector Crypt",
+   "date": "2026-12-29",
+   "usdM": 8.97,
+   "entry": "2026-12-22",
+   "grade": "AA",
+   "edgeCount": 1,
+   "has": [
+    "cliff"
+   ],
+   "missing": [
+    "first",
+    "big",
+    "vbig"
+   ],
+   "unknown": [
+    "liquid",
+    "inProfit",
+    "falling",
+    "weekDown"
+   ],
+   "pumped": false,
+   "momentum": null,
+   "vsLaunch": null,
+   "priceAsOf": null,
+   "confidenceScore": 62
+  },
+  {
+   "token": "PIEVERSE",
+   "name": "Pieverse",
+   "date": "2027-01-14",
+   "usdM": 32.37,
+   "entry": "2027-01-07",
+   "grade": "AA",
+   "edgeCount": 1,
+   "has": [
+    "cliff",
+    "inProfit"
+   ],
+   "missing": [
+    "first",
+    "big",
+    "vbig",
+    "falling",
+    "weekDown"
+   ],
+   "unknown": [
+    "liquid"
+   ],
+   "pumped": true,
+   "momentum": 37.8,
+   "vsLaunch": 2263.9,
+   "priceAsOf": "2026-12-26",
+   "confidenceScore": 50
+  },
+  {
+   "token": "DBR",
+   "name": "deBridge",
+   "date": "2027-01-17",
+   "usdM": 8.66,
+   "entry": "2027-01-10",
+   "grade": "AA",
+   "edgeCount": 1,
+   "has": [
+    "cliff"
+   ],
+   "missing": [
+    "first",
+    "big",
+    "vbig"
+   ],
+   "unknown": [
+    "liquid",
+    "inProfit",
+    "falling",
+    "weekDown"
+   ],
+   "pumped": false,
+   "momentum": null,
+   "vsLaunch": null,
+   "priceAsOf": null,
+   "confidenceScore": 62
+  },
+  {
+   "token": "ERA",
+   "name": "Caldera",
+   "date": "2027-01-17",
+   "usdM": 1.11,
+   "entry": "2027-01-10",
+   "grade": "AA",
+   "edgeCount": 1,
+   "has": [
+    "big",
+    "falling"
+   ],
+   "missing": [
+    "first",
+    "cliff",
+    "inProfit",
+    "vbig",
+    "weekDown"
+   ],
+   "unknown": [
+    "liquid"
+   ],
+   "pumped": false,
+   "momentum": -18.6,
+   "vsLaunch": -94.4,
+   "priceAsOf": "2026-12-26",
    "confidenceScore": 62
   },
   {
@@ -1357,9 +1469,9 @@
     "cliff"
    ],
    "missing": [
+    "big",
     "inProfit",
     "vbig",
-    "big",
     "falling",
     "weekDown"
    ],
@@ -1367,139 +1479,27 @@
     "liquid"
    ],
    "pumped": false,
-   "momentum": 11.1,
-   "vsLaunch": -48.3,
-   "priceAsOf": "2026-12-25",
+   "momentum": 6.2,
+   "vsLaunch": -49.6,
+   "priceAsOf": "2026-12-26",
    "confidenceScore": 62
   },
   {
-   "token": "VVV",
-   "name": "Venice Token",
-   "date": "2026-12-27",
-   "usdM": 10.4,
-   "entry": "2026-12-20",
-   "grade": "A",
-   "edgeCount": 0,
-   "has": [
-    "inProfit"
-   ],
-   "missing": [
-    "first",
-    "cliff",
-    "vbig",
-    "big",
-    "falling",
-    "weekDown"
-   ],
-   "unknown": [
-    "liquid"
-   ],
-   "pumped": false,
-   "momentum": 9.0,
-   "vsLaunch": 168.8,
-   "priceAsOf": "2026-12-20",
-   "confidenceScore": 62
-  },
-  {
-   "token": "CARDS",
-   "name": "Collector Crypt",
-   "date": "2026-12-29",
-   "usdM": 8.97,
-   "entry": "2026-12-22",
-   "grade": "A",
-   "edgeCount": 0,
+   "token": "MON",
+   "name": "Monad",
+   "date": "2027-01-24",
+   "usdM": 8.36,
+   "entry": "2027-01-17",
+   "grade": "AA",
+   "edgeCount": 1,
    "has": [
     "cliff"
    ],
    "missing": [
     "first",
-    "vbig",
-    "big"
-   ],
-   "unknown": [
-    "liquid",
-    "inProfit",
-    "falling",
-    "weekDown"
-   ],
-   "pumped": false,
-   "momentum": null,
-   "vsLaunch": null,
-   "priceAsOf": null,
-   "confidenceScore": 62
-  },
-  {
-   "token": "Q",
-   "name": "Quack AI",
-   "date": "2027-01-02",
-   "usdM": 5.58,
-   "entry": "2026-12-26",
-   "grade": "A",
-   "edgeCount": 0,
-   "has": [
-    "inProfit"
-   ],
-   "missing": [
-    "first",
-    "cliff",
-    "vbig",
     "big",
-    "falling",
-    "weekDown"
-   ],
-   "unknown": [
-    "liquid"
-   ],
-   "pumped": false,
-   "momentum": 2.3,
-   "vsLaunch": 168.8,
-   "priceAsOf": "2026-12-25",
-   "confidenceScore": 37
-  },
-  {
-   "token": "HYPE",
-   "name": "Hyperliquid",
-   "date": "2027-01-06",
-   "usdM": 697.9,
-   "entry": "2026-12-30",
-   "grade": "A",
-   "edgeCount": 0,
-   "has": [
-    "inProfit"
-   ],
-   "missing": [
-    "first",
-    "cliff",
-    "vbig",
-    "big",
-    "falling",
-    "weekDown"
-   ],
-   "unknown": [
-    "liquid"
-   ],
-   "pumped": false,
-   "momentum": 3.9,
-   "vsLaunch": 110.7,
-   "priceAsOf": "2026-12-25",
-   "confidenceScore": 37
-  },
-  {
-   "token": "PUMP",
-   "name": "Pump.fun",
-   "date": "2027-01-11",
-   "usdM": 18.98,
-   "entry": "2027-01-04",
-   "grade": "A",
-   "edgeCount": 0,
-   "has": [
-    "cliff"
-   ],
-   "missing": [
-    "first",
     "inProfit",
     "vbig",
-    "big",
     "falling",
     "weekDown"
    ],
@@ -1507,66 +1507,10 @@
     "liquid"
    ],
    "pumped": false,
-   "momentum": 10.3,
-   "vsLaunch": -96.7,
-   "priceAsOf": "2026-12-25",
-   "confidenceScore": 67
-  },
-  {
-   "token": "PIEVERSE",
-   "name": "Pieverse",
-   "date": "2027-01-14",
-   "usdM": 32.37,
-   "entry": "2027-01-07",
-   "grade": "A",
-   "edgeCount": 0,
-   "has": [
-    "cliff",
-    "inProfit"
-   ],
-   "missing": [
-    "first",
-    "vbig",
-    "big",
-    "falling",
-    "weekDown"
-   ],
-   "unknown": [
-    "liquid"
-   ],
-   "pumped": true,
-   "momentum": 40.7,
-   "vsLaunch": 2251.4,
-   "priceAsOf": "2026-12-25",
-   "confidenceScore": 50
-  },
-  {
-   "token": "DBR",
-   "name": "deBridge",
-   "date": "2027-01-17",
-   "usdM": 8.97,
-   "entry": "2027-01-10",
-   "grade": "A",
-   "edgeCount": 0,
-   "has": [
-    "cliff"
-   ],
-   "missing": [
-    "first",
-    "vbig",
-    "big"
-   ],
-   "unknown": [
-    "liquid",
-    "inProfit",
-    "falling",
-    "weekDown"
-   ],
-   "pumped": false,
-   "momentum": null,
-   "vsLaunch": null,
-   "priceAsOf": null,
-   "confidenceScore": 62
+   "momentum": 0.3,
+   "vsLaunch": -93.0,
+   "priceAsOf": "2026-12-26",
+   "confidenceScore": 60
   },
   {
    "token": "XDC",
@@ -1574,15 +1518,15 @@
    "date": "2027-02-05",
    "usdM": 21.25,
    "entry": "2027-01-29",
-   "grade": "A",
-   "edgeCount": 0,
+   "grade": "AA",
+   "edgeCount": 1,
    "has": [
     "cliff"
    ],
    "missing": [
     "first",
-    "vbig",
-    "big"
+    "big",
+    "vbig"
    ],
    "unknown": [
     "liquid",
@@ -1597,103 +1541,77 @@
    "confidenceScore": 30
   },
   {
-   "token": "XPL",
-   "name": "Plasma",
-   "date": "2026-12-25",
-   "usdM": 5.92,
-   "entry": "2026-12-18",
-   "grade": null,
-   "edgeCount": 0,
-   "has": [],
-   "missing": [
-    "first",
-    "cliff",
-    "inProfit",
-    "vbig",
-    "big",
-    "weekDown"
-   ],
-   "unknown": [
-    "liquid",
-    "falling"
-   ],
-   "pumped": false,
-   "momentum": null,
-   "vsLaunch": -94.1,
-   "priceAsOf": "2026-12-18",
-   "confidenceScore": 62
-  },
-  {
-   "token": "H",
-   "name": "Humanity Protocol",
-   "date": "2026-12-25",
-   "usdM": 1.18,
-   "entry": "2026-12-18",
-   "grade": null,
+   "token": "KNTQ",
+   "name": "Kinetiq",
+   "date": "2026-12-27",
+   "usdM": 2.59,
+   "entry": "2026-12-20",
+   "grade": "A",
    "edgeCount": 0,
    "has": [
-    "big"
+    "first"
    ],
    "missing": [
-    "first",
+    "big",
     "cliff",
-    "inProfit",
-    "vbig",
-    "weekDown"
+    "vbig"
    ],
    "unknown": [
     "liquid",
-    "falling"
+    "inProfit",
+    "falling",
+    "weekDown"
    ],
    "pumped": false,
    "momentum": null,
-   "vsLaunch": -87.6,
-   "priceAsOf": "2026-12-18",
-   "confidenceScore": 62
+   "vsLaunch": null,
+   "priceAsOf": null,
+   "confidenceScore": 67
   },
   {
-   "token": "COAI",
-   "name": "ChainOpera AI",
-   "date": "2026-12-25",
-   "usdM": 3.24,
-   "entry": "2026-12-18",
-   "grade": null,
+   "token": "VVV",
+   "name": "Venice Token",
+   "date": "2026-12-27",
+   "usdM": 10.09,
+   "entry": "2026-12-20",
+   "grade": "A",
    "edgeCount": 0,
    "has": [
-    "big"
+    "inProfit"
    ],
    "missing": [
     "first",
+    "big",
     "cliff",
-    "inProfit",
     "vbig",
+    "falling",
     "weekDown"
    ],
    "unknown": [
-    "liquid",
-    "falling"
+    "liquid"
    ],
    "pumped": false,
-   "momentum": null,
-   "vsLaunch": -64.8,
-   "priceAsOf": "2026-12-18",
+   "momentum": 9.0,
+   "vsLaunch": 168.8,
+   "priceAsOf": "2026-12-20",
    "confidenceScore": 62
   },
   {
-   "token": "IRYS",
-   "name": "Irys",
-   "date": "2026-12-25",
-   "usdM": 0.97,
-   "entry": "2026-12-18",
-   "grade": null,
+   "token": "LIT",
+   "name": "Lighter",
+   "date": "2026-12-30",
+   "usdM": 35.14,
+   "entry": "2026-12-23",
+   "grade": "A",
    "edgeCount": 0,
-   "has": [],
-   "missing": [
+   "has": [
     "first",
-    "cliff",
-    "inProfit",
-    "vbig",
+    "inProfit"
+   ],
+   "missing": [
     "big",
+    "cliff",
+    "vbig",
     "weekDown"
    ],
    "unknown": [
@@ -1702,9 +1620,65 @@
    ],
    "pumped": false,
    "momentum": null,
-   "vsLaunch": -62.1,
-   "priceAsOf": "2026-12-18",
-   "confidenceScore": 37
+   "vsLaunch": 293.3,
+   "priceAsOf": "2026-12-23",
+   "confidenceScore": 50
+  },
+  {
+   "token": "Q",
+   "name": "Quack AI",
+   "date": "2027-01-02",
+   "usdM": 5.57,
+   "entry": "2026-12-26",
+   "grade": "A",
+   "edgeCount": 0,
+   "has": [
+    "inProfit"
+   ],
+   "missing": [
+    "first",
+    "big",
+    "cliff",
+    "vbig",
+    "falling",
+    "weekDown"
+   ],
+   "unknown": [
+    "liquid"
+   ],
+   "pumped": false,
+   "momentum": 5.4,
+   "vsLaunch": 171.1,
+   "priceAsOf": "2026-12-26",
+   "confidenceScore": 50
+  },
+  {
+   "token": "HYPE",
+   "name": "Hyperliquid",
+   "date": "2027-01-06",
+   "usdM": 690.9,
+   "entry": "2026-12-30",
+   "grade": "A",
+   "edgeCount": 0,
+   "has": [
+    "inProfit"
+   ],
+   "missing": [
+    "first",
+    "big",
+    "cliff",
+    "vbig",
+    "falling",
+    "weekDown"
+   ],
+   "unknown": [
+    "liquid"
+   ],
+   "pumped": false,
+   "momentum": 8.9,
+   "vsLaunch": 109.5,
+   "priceAsOf": "2026-12-26",
+   "confidenceScore": 50
   },
   {
    "token": "SAHARA",
@@ -1717,10 +1691,10 @@
    "has": [],
    "missing": [
     "first",
+    "big",
     "cliff",
     "inProfit",
     "vbig",
-    "big",
     "weekDown"
    ],
    "unknown": [
@@ -1737,17 +1711,17 @@
    "token": "B2",
    "name": "BSquared Network",
    "date": "2026-12-28",
-   "usdM": 1.54,
+   "usdM": 1.48,
    "entry": "2026-12-21",
    "grade": null,
    "edgeCount": 0,
    "has": [],
    "missing": [
     "first",
+    "big",
     "cliff",
     "inProfit",
     "vbig",
-    "big",
     "falling",
     "weekDown"
    ],
@@ -1764,7 +1738,7 @@
    "token": "SIGN",
    "name": "Sign",
    "date": "2026-12-28",
-   "usdM": 0.4,
+   "usdM": 0.41,
    "entry": "2026-12-21",
    "grade": null,
    "edgeCount": 0,
@@ -1773,10 +1747,10 @@
    ],
    "missing": [
     "first",
+    "big",
     "cliff",
     "inProfit",
-    "vbig",
-    "big"
+    "vbig"
    ],
    "unknown": [
     "liquid",
@@ -1786,7 +1760,7 @@
    "momentum": null,
    "vsLaunch": -89.2,
    "priceAsOf": "2026-12-21",
-   "confidenceScore": 33
+   "confidenceScore": 62
   },
   {
    "token": "FF",
@@ -1799,10 +1773,10 @@
    "has": [],
    "missing": [
     "first",
+    "big",
     "cliff",
     "inProfit",
     "vbig",
-    "big",
     "weekDown"
    ],
    "unknown": [
@@ -1819,7 +1793,7 @@
    "token": "KMNO",
    "name": "Kamino",
    "date": "2026-12-30",
-   "usdM": 3.85,
+   "usdM": 3.82,
    "entry": "2026-12-23",
    "grade": null,
    "edgeCount": 0,
@@ -1828,10 +1802,10 @@
    ],
    "missing": [
     "first",
+    "big",
     "cliff",
     "inProfit",
-    "vbig",
-    "big"
+    "vbig"
    ],
    "unknown": [
     "liquid",
@@ -1847,7 +1821,7 @@
    "token": "SUI",
    "name": "Sui",
    "date": "2027-01-01",
-   "usdM": 7.49,
+   "usdM": 7.73,
    "entry": "2026-12-25",
    "grade": null,
    "edgeCount": 0,
@@ -1856,10 +1830,10 @@
    ],
    "missing": [
     "first",
+    "big",
     "cliff",
     "inProfit",
     "vbig",
-    "big",
     "weekDown"
    ],
    "unknown": [
@@ -1875,7 +1849,7 @@
    "token": "EIGEN",
    "name": "EigenCloud (prev. EigenLayer)",
    "date": "2027-01-01",
-   "usdM": 2.58,
+   "usdM": 2.63,
    "entry": "2026-12-25",
    "grade": null,
    "edgeCount": 0,
@@ -1884,10 +1858,10 @@
    ],
    "missing": [
     "first",
+    "big",
     "cliff",
     "inProfit",
     "vbig",
-    "big",
     "weekDown"
    ],
    "unknown": [
@@ -1910,10 +1884,10 @@
    "has": [],
    "missing": [
     "first",
+    "big",
     "cliff",
     "inProfit",
     "vbig",
-    "big",
     "falling",
     "weekDown"
    ],
@@ -1921,9 +1895,9 @@
     "liquid"
    ],
    "pumped": false,
-   "momentum": 24.4,
-   "vsLaunch": -78.8,
-   "priceAsOf": "2026-12-25",
+   "momentum": 24.0,
+   "vsLaunch": -79.0,
+   "priceAsOf": "2026-12-26",
    "confidenceScore": 67
   },
   {
@@ -1939,20 +1913,47 @@
    ],
    "missing": [
     "first",
+    "big",
     "cliff",
     "inProfit",
     "vbig",
-    "big",
     "weekDown"
    ],
    "unknown": [
     "liquid"
    ],
    "pumped": false,
-   "momentum": -23.9,
-   "vsLaunch": -53.7,
-   "priceAsOf": "2026-12-25",
+   "momentum": -20.6,
+   "vsLaunch": -53.9,
+   "priceAsOf": "2026-12-26",
    "confidenceScore": 62
+  },
+  {
+   "token": "PUMP",
+   "name": "Pump.fun",
+   "date": "2027-01-11",
+   "usdM": 18.98,
+   "entry": "2027-01-04",
+   "grade": null,
+   "edgeCount": 0,
+   "has": [],
+   "missing": [
+    "first",
+    "big",
+    "cliff",
+    "inProfit",
+    "vbig",
+    "falling",
+    "weekDown"
+   ],
+   "unknown": [
+    "liquid"
+   ],
+   "pumped": false,
+   "momentum": 12.5,
+   "vsLaunch": -96.7,
+   "priceAsOf": "2026-12-26",
+   "confidenceScore": 67
   },
   {
    "token": "STRK",
@@ -1965,10 +1966,10 @@
    "has": [],
    "missing": [
     "first",
+    "big",
     "cliff",
     "inProfit",
     "vbig",
-    "big",
     "falling",
     "weekDown"
    ],
@@ -1976,16 +1977,16 @@
     "liquid"
    ],
    "pumped": true,
-   "momentum": 102.0,
-   "vsLaunch": -97.4,
-   "priceAsOf": "2026-12-25",
+   "momentum": 151.1,
+   "vsLaunch": -97.0,
+   "priceAsOf": "2026-12-26",
    "confidenceScore": 85
   },
   {
    "token": "ARB",
    "name": "Arbitrum",
    "date": "2027-01-16",
-   "usdM": 9.59,
+   "usdM": 9.99,
    "entry": "2027-01-09",
    "grade": null,
    "edgeCount": 0,
@@ -1994,26 +1995,26 @@
    ],
    "missing": [
     "first",
+    "big",
     "cliff",
     "inProfit",
     "vbig",
-    "big",
     "weekDown"
    ],
    "unknown": [
     "liquid"
    ],
    "pumped": false,
-   "momentum": -7.1,
+   "momentum": -6.8,
    "vsLaunch": -92.0,
-   "priceAsOf": "2026-12-25",
+   "priceAsOf": "2026-12-26",
    "confidenceScore": 62
   },
   {
    "token": "PENGU",
    "name": "Pudgy Penguins",
    "date": "2027-01-17",
-   "usdM": 2.26,
+   "usdM": 2.33,
    "entry": "2027-01-10",
    "grade": null,
    "edgeCount": 0,
@@ -2022,35 +2023,7 @@
    ],
    "missing": [
     "first",
-    "cliff",
-    "inProfit",
-    "vbig",
     "big",
-    "weekDown"
-   ],
-   "unknown": [
-    "liquid"
-   ],
-   "pumped": false,
-   "momentum": -23.6,
-   "vsLaunch": -89.9,
-   "priceAsOf": "2026-12-25",
-   "confidenceScore": 62
-  },
-  {
-   "token": "ERA",
-   "name": "Caldera",
-   "date": "2027-01-17",
-   "usdM": 1.11,
-   "entry": "2027-01-10",
-   "grade": null,
-   "edgeCount": 0,
-   "has": [
-    "big",
-    "falling"
-   ],
-   "missing": [
-    "first",
     "cliff",
     "inProfit",
     "vbig",
@@ -2060,10 +2033,10 @@
     "liquid"
    ],
    "pumped": false,
-   "momentum": -19.3,
-   "vsLaunch": -94.3,
-   "priceAsOf": "2026-12-25",
-   "confidenceScore": 62
+   "momentum": -23.8,
+   "vsLaunch": -90.0,
+   "priceAsOf": "2026-12-26",
+   "confidenceScore": 50
   },
   {
    "token": "ZRO",
@@ -2079,18 +2052,18 @@
    ],
    "missing": [
     "first",
+    "big",
     "cliff",
     "inProfit",
-    "vbig",
-    "big"
+    "vbig"
    ],
    "unknown": [
     "liquid"
    ],
    "pumped": false,
-   "momentum": -44.3,
-   "vsLaunch": -83.1,
-   "priceAsOf": "2026-12-25",
+   "momentum": -40.4,
+   "vsLaunch": -82.6,
+   "priceAsOf": "2026-12-26",
    "confidenceScore": 67
   },
   {
@@ -2106,35 +2079,35 @@
    ],
    "missing": [
     "first",
+    "big",
     "cliff",
     "inProfit",
     "vbig",
-    "big",
     "weekDown"
    ],
    "unknown": [
     "liquid"
    ],
    "pumped": false,
-   "momentum": -28.6,
-   "vsLaunch": -92.5,
-   "priceAsOf": "2026-12-25",
+   "momentum": -28.7,
+   "vsLaunch": -92.4,
+   "priceAsOf": "2026-12-26",
    "confidenceScore": 62
   },
   {
-   "token": "H",
-   "name": "Humanity Protocol",
+   "token": "XPL",
+   "name": "Plasma",
    "date": "2027-01-25",
-   "usdM": 1.25,
+   "usdM": 5.92,
    "entry": "2027-01-18",
    "grade": null,
    "edgeCount": 0,
    "has": [
-    "big",
     "falling"
    ],
    "missing": [
     "first",
+    "big",
     "cliff",
     "inProfit",
     "vbig",
@@ -2144,13 +2117,20 @@
     "liquid"
    ],
    "pumped": false,
-   "momentum": -41.3,
-   "vsLaunch": -87.7,
-   "priceAsOf": "2026-12-25",
-   "confidenceScore": 30
+   "momentum": -43.7,
+   "vsLaunch": -93.9,
+   "priceAsOf": "2026-12-26",
+   "confidenceScore": 50
   }
  ],
  "recentAAA": [
+  {
+   "token": "US",
+   "unlockDate": "2026-12-11",
+   "r": 2.75,
+   "why": "target",
+   "vsLaunch": -87.3
+  },
   {
    "token": "ME",
    "unlockDate": "2026-12-10",
@@ -2159,11 +2139,25 @@
    "vsLaunch": -99.2
   },
   {
+   "token": "IN",
+   "unlockDate": "2026-12-07",
+   "r": 2.75,
+   "why": "target",
+   "vsLaunch": -73.3
+  },
+  {
    "token": "AZTEC",
    "unlockDate": "2026-11-13",
    "r": 2.72,
    "why": "target",
    "vsLaunch": -45.5
+  },
+  {
+   "token": "AVAX",
+   "unlockDate": "2026-11-08",
+   "r": 1.77,
+   "why": "time",
+   "vsLaunch": 117.3
   },
   {
    "token": "GRAM",
@@ -2187,6 +2181,13 @@
    "vsLaunch": -96.9
   },
   {
+   "token": "HANA",
+   "unlockDate": "2026-10-26",
+   "r": -1.01,
+   "why": "stop",
+   "vsLaunch": -94.3
+  },
+  {
    "token": "AT",
    "unlockDate": "2026-10-23",
    "r": -1.01,
@@ -2206,34 +2207,6 @@
    "r": 0.81,
    "why": "time",
    "vsLaunch": -98.1
-  },
-  {
-   "token": "TURTLE",
-   "unlockDate": "2026-10-21",
-   "r": 0.71,
-   "why": "time",
-   "vsLaunch": -84.9
-  },
-  {
-   "token": "TA",
-   "unlockDate": "2026-10-21",
-   "r": -1.02,
-   "why": "stop",
-   "vsLaunch": -62.0
-  },
-  {
-   "token": "SAPIEN",
-   "unlockDate": "2026-10-20",
-   "r": 1.96,
-   "why": "time",
-   "vsLaunch": -60.8
-  },
-  {
-   "token": "ZBT",
-   "unlockDate": "2026-10-17",
-   "r": 0.94,
-   "why": "time",
-   "vsLaunch": -89.4
   }
  ],
  "history": [
@@ -3710,6 +3683,36 @@
     "AA": 0.0,
     "A": -0.05,
     "none": -0.11
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "trades": 893,
+   "confirmed": [
+    "first",
+    "big",
+    "cliff",
+    "liquid",
+    "inProfit",
+    "vbig"
+   ],
+   "boosters": [
+    "cliff",
+    "falling",
+    "vbig",
+    "weekDown"
+   ],
+   "meanR": {
+    "AAA": 0.44,
+    "AA": -0.14,
+    "A": -0.15,
+    "none": -0.07
+   },
+   "wfMeanR": {
+    "AAA": 0.62,
+    "AA": -0.01,
+    "A": -0.03,
+    "none": -0.1
    }
   }
  ],

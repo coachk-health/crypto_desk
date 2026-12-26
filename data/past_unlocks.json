@@ -11936,6 +11936,67 @@
       "confidence": 62,
       "scoredAt": "2026-11-26T08:17:19Z"
      }
+    },
+    {
+     "date": "2026-12-25",
+     "timeUTC": null,
+     "amountTokens": 19550000,
+     "amountHow": "from the live page's researched row",
+     "type": "linear-monthly",
+     "recipientsMix": {
+      "team": 0.3497,
+      "investors": 0.2261,
+      "community": 0.1969,
+      "ecosystem": 0.2273,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinGecko ChainOpera page (stored 24 Dec 07:59 UTC), Tokenomist widget: 25 Dec, 19.55M = Core Team 6.42M, Ecosystem 4.45M, Early Backers 4.42M, Community 3.85M, Advisors 0.42M",
+       "url": "https://coingecko.com/coins/chainopera-ai",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist unlock events: next 25 Dec 2026, ~19.55M, 5.64% of released supply (same feed as CoinGecko widget)",
+       "url": "https://tokenomist.ai/chainopera-ai/unlock-events",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinLaunch vesting: 25 Dec 2026 19.55M (5 rounds); Jan 2027 split Ecosystem 4.47M, Community 3.83M, Core Team 6.42M, Advisors 0.42M, Early Backers 4.42M; TGE 25 Sep 2025",
+       "url": "https://coinlaunch.space/projects/chainopera-ai/vesting/",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DropsTab vesting (stored 25 Dec 02:25 UTC): next 19.26M due now (Core 6.24M, Ecosystem 4.47M, Backers 4.30M, Community 3.85M, Advisors 0.41M); insider allocations cliff then 36m linear",
+       "url": "https://dropstab.com/coins/chainopera-ai/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Very high",
+      "points": 6.51,
+      "confidence": 62,
+      "scoredAt": "2026-12-26T04:22:33Z"
+     }
     }
    ],
    "gaps": "Weakest token in this batch: no COAI page could be opened this session (tokenomics.com, Tokenomist, Bitrue, CoinGecko not on the fetch allowlist and the shared search budget ran out). All events rest on the desk's own 24-25 Oct 2026 readings of tokenomics.com, the CoinGecko/Tokenomist widget and Bitrue. No official ChainOpera tokenomics doc found. Dec-Aug amounts assume constant 48-month linear steps. Supply 1B is total (The Block, per desk snapshot), not a confirmed max.",
@@ -22512,6 +22573,58 @@
       "confidence": 62,
       "scoredAt": "2026-11-26T08:17:19Z"
      }
+    },
+    {
+     "date": "2026-12-25",
+     "timeUTC": null,
+     "amountTokens": 266470000,
+     "amountHow": "from the live page's researched row",
+     "type": "linear-monthly",
+     "recipientsMix": {
+      "team": 0.297,
+      "investors": 0.2085,
+      "community": 0.1608,
+      "ecosystem": 0.3337,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinGecko Humanity page (stored 24 Dec 15:36 UTC), unlock widget = Tokenomist: 25 Dec, 266.47M = Early Contributors 79.17M, Investors 55.56M, Ecosystem 50M, Identity Rewards 42.86M, Strategic Reserve 26.39M, Foundation 12.5M",
+       "url": "https://www.coingecko.com/en/coins/humanity",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinLaunch vesting (stored 24 Dec): 25 Dec 286.16M = Early Contributors 76M, Investors 52.63M, Reserve 26.32M, Foundation 24.49M, Ecosystem 64.86M, Identity 41.86M; 25 Nov 286.16M; TGE 25 Jun 2025",
+       "url": "https://coinlaunch.space/projects/humanity-protocol/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinMarketCap AI updates (18 Dec 2026): 25 Dec linear vesting ~269.74M to team, investors, ecosystem and other pools",
+       "url": "https://coinmarketcap.com/cmc-ai/humanity-protocol/latest-updates/",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Very high",
+      "points": 6.3,
+      "confidence": 62,
+      "scoredAt": "2026-12-26T04:22:33Z"
+     }
     }
    ],
    "gaps": "Weakest token in this batch. No primary Humanity vesting document found; Tokenomist's dated event list is paywalled and tokenomics.com could not be opened this pass. Monthly tranches on the 25th very likely also occurred 25 Dec 2025-25 Apr 2026 (ecosystem/community buckets) and 25 Aug 2026, but no source opened shows them, so they are omitted rather than invented. Token amounts are missing for May/Jun/Jul (only USD values published). June 2026 ~$36M exploit and 1:1 migration to a new contract: check that the CoinGecko 'humanity' price series is continuous across the migration before measuring Jun-Jul events. Investor vesting was restructured in Apr-Jun 2026 (haircut vs extension), so investor shares of each tranche are uncertain. listed 2025-06 from tokenomics.com TGE 25 Jun 2025 (via desk record), consistent with the 25 Jun 2026 one-year insider cliff.",
@@ -28362,6 +28475,54 @@
       "points": 6.37,
       "confidence": 30,
       "scoredAt": "2026-11-26T08:17:19Z"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "timeUTC": null,
+     "amountTokens": 74370000,
+     "amountHow": "from the live page's researched row",
+     "type": "linear-monthly",
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 1.0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomist Irys updates v2 (1 Dec 2026): Core Team & Advisors and Investors first unlock moved 2026-12-25 -> 2027-11-25; Echo round linear start moved to 2027-11-25; cites Irys X post 24 Nov 2026",
+       "url": "https://tokenomist.ai/irys/updates?version=2",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinMarketCap AI updates (stored 24 Dec): Irys announced 24 Nov team/investor lockups extended a year, first unlocks 25 Nov 2027; notes a report still listing 120.5M for 25 Dec",
+       "url": "https://coinmarketcap.com/cmc-ai/irys/latest-updates",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinLaunch vesting (stored 23 Dec): 25 Dec 2026 Foundation 20.2M + Ecosystem 54.17M, plus team/investor lines it still models (197.15M total); TGE 25 Nov 2025",
+       "url": "https://coinlaunch.space/projects/irys-crypto/vesting/?page=1",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Moderate",
+      "points": 1.0,
+      "confidence": 37,
+      "scoredAt": "2026-12-26T04:22:33Z"
      }
     }
    ],
@@ -55404,6 +55565,77 @@
       "points": 2.22,
       "confidence": 50,
       "scoredAt": "2026-11-26T08:17:19Z"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "timeUTC": null,
+     "amountTokens": 227780000,
+     "amountHow": "from the live page's researched row",
+     "type": "linear-monthly",
+     "recipientsMix": {
+      "team": 0.305,
+      "investors": 0.305,
+      "community": 0,
+      "ecosystem": 0.39,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinGecko Plasma page, unlock widget (Tokenomist feed): 25 Dec, 227.78M = Ecosystem & Growth 88.89M, Investors 69.44M, Team 69.44M",
+       "url": "https://www.coingecko.com/en/coins/plasma/usd",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist weekly digest Dec 21-27 2026: 25 Dec, 227.78M, $5.97M, 4.57% of released supply, same split (same feed as CoinGecko widget)",
+       "url": "https://tokenomist.ai/research/weekly-unlock-digest-dec-21-27-2026-5-97m-xpl-unlock-leads-christmas-week-2",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "BeInCrypto 21 Dec 2026: 25 Dec, 227.78M, 4.57% of released supply, Tokenomist data pending verification (same feed)",
+       "url": "https://beincrypto.com/token-unlocks-fourth-week-of-december-2026/",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinMarketCap AI updates (24 Dec 2026): 25 Dec, ~227.78M, 88.89M ecosystem, 69.44M team, 69.44M investors, pending verification",
+       "url": "https://coinmarketcap.com/cmc-ai/plasma-xpl/latest-updates/",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Coinranking 24 Nov 2026: previous 25 Nov 2026 tranche of the same 227.78M split",
+       "url": "https://coinranking.com/news/plasma-releases-227-78-million-xpl-team-investors-ecosystem",
+       "kind": "news",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Moderate",
+      "points": 1.22,
+      "confidence": 62,
+      "scoredAt": "2026-12-26T04:22:33Z"
      }
     }
    ],
