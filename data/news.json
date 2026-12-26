@@ -1,162 +1,129 @@
 {
   "date": "2026-12-26",
-  "updated": "2026-12-26T12:06:51Z",
-  "headline": "Coinbase still has not said how much company cash was taken through a Christmas Day bug, though Bybit has frozen about $604,000 of it; Lido's Launchnodes clean-up continues and bitcoin stays below $50,000.",
+  "updated": "2026-12-26T16:07:55Z",
+  "headline": "Coinbase still has not said how much company cash was taken through a Christmas Day bug; Lido is moving stakers' ETH away from a breached operator, and bitcoin holds just under $50,000.",
   "market": {
-    "asOf": "Bitcoin and solana read from CoinMarketCap and ether from CoinGecko at about 11:56-11:58 UTC Sat 26 Dec. Use the live prices on this page for the current level.",
+    "asOf": "Bitcoin and solana from CoinMarketCap pages and ether from Binance.US (no fresh CoinMarketCap or CoinGecko reading), all fetched at about 16:00-16:05 UTC Sat 26 Dec. Use the live prices on this page for the current level.",
     "btc": {
-      "price": 49253.07,
-      "chg24h": -1.98
+      "price": 49335.67,
+      "chg24h": 0.06
     },
     "eth": {
-      "price": 1573.26,
-      "chg24h": -2.7
+      "price": 1574.27,
+      "chg24h": 0.15
     },
     "sol": {
-      "price": 59.96,
-      "chg24h": -3.78
+      "price": 60.02,
+      "chg24h": -1.37
     },
-    "fearGreed": "Extreme fear: CoinMarketCap's Fear & Greed Index read 13 ('Extreme Fear') at 03:08 UTC on 26 Dec. CoinGecko's own index read 22 ('Extreme Fear') on a page copy taken at 04:23 UTC, its 43rd day in a row of Extreme Fear. Alternative.me's index stood at 15, CryptoTicker reported."
+    "fearGreed": "Extreme fear: CoinGecko's own Fear & Greed index read 22 ('Extreme Fear') on a page copy taken at 04:23 UTC on 26 Dec, its 43rd day in a row of Extreme Fear. Alternative.me's index stood at 15 ('extreme fear'), CryptoTicker reported on 26 Dec."
   },
   "stories": [
     {
-      "title": "Coinbase still has not given a figure for the company cash taken through a bug; Bybit freezes about $604,000 of it",
+      "title": "Coinbase still has not given a figure for the company cash taken through a bug; trackers put it at $80-86 million",
       "mood": "bearish",
-      "summary": "Coinbase's security chief Jeff Lunglhofer said a 'deposit processing bug' was exploited to take 'a small amount of our corporate cash', and Coinbase says customer funds were not affected (CoinDesk). Coinbase says it is 'pursuing the individuals responsible, and working to recover the funds' (Cryptopolitan). Security Affairs reported late on 25 Dec that Coinbase had not confirmed any loss figure.",
+      "summary": "Coinbase says 'a small amount of Coinbase corporate cash was taken through a bug in the platform', with 'no access to Coinbase systems or accounts', and that customer funds were not affected (BleepingComputer). Its security chief Jeff Lunglhofer said: 'We've patched the bug. We're now pursuing the individuals responsible, and working to recover the funds.' As of Saturday afternoon Coinbase had not confirmed any dollar figure (Yahoo Finance).",
       "points": [
-        "New on Saturday: Bybit froze about 604,095 USDC linked to the theft after a tip from on-chain investigator Darcy, about 0.7% of the estimated haul (Cryptopolitan).",
-        "Trackers disagree on the size: MLM Onchain flagged about $80 million of withdrawals, mostly USDC (Cointelegraph); Lookonchain estimated $85.6 million (The Hacker News).",
-        "The funds were swapped into ether and DAI, but counts differ: about 38,000 ETH and 18.7 million DAI (Cointelegraph) versus 42,454 ETH and 18.68 million DAI (Lookonchain, via The Hacker News).",
-        "For scale: Coinbase held $8.6 billion in cash and equivalents at 30 September, so the loss is about 1% of that (Security Affairs).",
-        "Why it matters: the loss falls on Coinbase, not its users, but the company has still not confirmed how big it is."
+        "Trackers disagree on the size: MLM counted about $80 million from a single wallet, Lookonchain more than $86 million moved to about 40 wallets, and Arkham $86.49 million (Cryptonews).",
+        "What was taken: over 80 million USDC plus 115.5 cbBTC; most was swapped into ether (38,000 to 41,791 ETH depending on the tracker) and about 18.7 million DAI (Cryptonews).",
+        "Bybit froze about 604,095 USDC across six deposit addresses after working with researcher Darcy (BleepingComputer); Time.news puts that at under 1% of the outflow.",
+        "Gray Wolf Analytics reported transfers from Coinbase to three of the wallets involved between 15 and 23 Dec, suggesting the attack was prepared in advance (Time.news).",
+        "Why it matters: the loss falls on Coinbase rather than its users, but its size is still unconfirmed."
       ],
       "sources": [
         {
-          "label": "CoinDesk",
-          "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million"
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
         },
         {
-          "label": "Cryptopolitan",
-          "url": "https://www.cryptopolitan.com/bybit-helps-freeze-coinbase-exploit-funds/"
+          "label": "Cryptonews",
+          "url": "https://cryptonews.com/news/coinbase-corporate-cash-stolen-platform-bug/"
         },
         {
-          "label": "Cointelegraph",
-          "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-says-christmas-day-bug-151230321.html"
         },
         {
-          "label": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
-        },
-        {
-          "label": "Security Affairs",
-          "url": "https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html"
+          "label": "Time.news",
+          "url": "https://time.news/coinbase-cso-lunglhofer-details-deposit-bug-theft/"
         }
       ]
     },
     {
-      "title": "Lido will ask operator Launchnodes to repay stakers after a breach forced its validators offline",
+      "title": "Lido is moving stakers' ETH away from Launchnodes after a breach knocked its validators offline",
       "mood": "bearish",
-      "summary": "Lido is exiting the Lido validators run by node operator Launchnodes after an infrastructure compromise at Launchnodes. Lido says 'there is no indication that validator keys were accessed' and 'No action is required from stETH holders' (MLQ).",
+      "summary": "Node operator Launchnodes disclosed an infrastructure compromise on 25 Dec, and all of its Lido validators are being exited as a precaution. Lido says there is 'no indication that validator keys were accessed' and stETH holders do not need to act (Lido research forum).",
       "points": [
-        "A Lido contributor said Launchnodes 'will be asked to reimburse stakers, following past precedents'; a post-mortem will come after the move, which Lido estimates takes about 20 days (MLQ).",
-        "The amount of ETH involved is disputed: BlockPinned counts 1,164 offline validators holding 185,305 ETH, a figure Lido has not confirmed (MLQ); Phemex puts all of Launchnodes' Lido stake at about 264,047 ETH, about 2.7% of ETH staked through Lido.",
-        "Penalties and missed rewards were at least 57 ETH by 03:53 UTC Saturday and could reach 320-340 ETH if no validators restart before they exit (MLQ).",
-        "Lido expects the stETH yield to run about 0.09 percentage points below a 2.30% reference rate (MLQ).",
-        "Why it matters: a large block of staked ETH is earning nothing while it waits to move."
+        "A commenter on Lido's research forum (BlockPinned) counts 1,164 validators holding 185,305 ETH that stopped working between 01:14 and 01:20 UTC on 23 Dec.",
+        "The cost is missed rewards and penalties, not lost principal: at least 57 ETH as of 03:53 UTC on 26 Dec, possibly 320-340 ETH if none of the validators restart, the same commenter estimates.",
+        "Launchnodes 'will be asked to reimburse' stakers, following past precedent; most of the ETH moves to other operators over about 20 days, with a post-mortem after (Lido research forum).",
+        "Why it matters: a large block of staked ETH is earning nothing while it waits to move, and it shows the risk of relying on outside node operators."
       ],
       "sources": [
         {
-          "label": "MLQ",
-          "url": "https://mlq.ai/news/lido-exits-1164-launchnodes-validators-after-infrastructure-compromise/"
-        },
-        {
-          "label": "Phemex",
-          "url": "https://phemex.com/news/article/launchnodes-exits-all-lido-validators-after-infrastructure-compromise-moving-250k-eth-worth-416m-107669"
+          "label": "Lido research forum",
+          "url": "https://research.lido.fi/t/security-disclosure-launchnodes-precautionary-exits/12340"
         }
       ]
     },
     {
-      "title": "Bitcoin stays below $50,000 after Christmas Day swings",
+      "title": "Bitcoin holds just under $50,000 with sentiment in 'extreme fear'",
       "mood": "volatile",
-      "summary": "Bitcoin was at $49,162 at 08:30 UTC on Saturday, down 1.93%, after briefly trading under $49,000 earlier in the day (PrimeXBT, TokenPost). The Christmas high was $50,681 (FinanceFeeds).",
+      "summary": "Bitcoin was at $48,900 on Coinbase at 06:55 UTC Saturday, down 2.0% from Friday's close of $49,873, after a Christmas high of $50,681 (FinanceFeeds). By about 15:16 UTC it was near $49,340, in a 24-hour range of $48,698 to $50,169 (newstodayworld, citing CoinGecko data).",
       "points": [
-        "Bitcoin traded at $48,918 on Binance at 04:13 UTC (TokenPost) and $48,900 on Coinbase at 06:55 UTC (FinanceFeeds).",
-        "December losses depend on the window: down 17.5% month to date (PrimeXBT) or down 19.35% over 30 days (Cryptonomist).",
-        "Bitcoin is down 44.1% this year from its 2025 close of $87,509 (FinanceFeeds).",
-        "US spot bitcoin ETFs took in $281.7 million on Christmas Eve, and ended the holiday week up $7.6 million net (crypto.news).",
-        "Why it matters: $50,000 is the level many watch, and sentiment indexes are still in 'extreme fear'."
+        "Bitcoin is down 44.1% this year from its 2025 close of $87,509, and 60.8% below its record close of $124,753 on 6 Oct 2025 (FinanceFeeds).",
+        "US spot bitcoin ETFs ended the holiday week up $7.6 million net, but December outflows total about $1.7 billion, after $6.2 billion in November (newstodayworld).",
+        "About $298.79 million of leveraged positions were liquidated over 24 hours, 57.07% of them shorts (Koin Bulteni).",
+        "Why it matters: US markets and the ETFs reopen on Monday 28 Dec, and sentiment indexes are still in 'extreme fear'."
       ],
       "sources": [
-        {
-          "label": "PrimeXBT",
-          "url": "https://primexbt.com/news/bitcoin-slips-to-49162-as-rebound-stalls-down-17-5-in-december/"
-        },
-        {
-          "label": "TokenPost",
-          "url": "https://www.tokenpost.com/news/investing/82450"
-        },
         {
           "label": "FinanceFeeds",
           "url": "https://financefeeds.com/bitcoin-price-48900-saturday-christmas-climb-above-50000-fades-bull-51000-bear-46100/"
         },
         {
-          "label": "Cryptonomist",
-          "url": "https://en.cryptonomist.ch/2026/12/26/bitcoin-price-s-monthly-drop-leaves-recovery-december-26-2026/"
+          "label": "newstodayworld",
+          "url": "https://newstodayworld.org/entertainment-news/2026/12/26/daily-crypto-news-december-26-2026/"
         },
         {
-          "label": "crypto.news",
-          "url": "https://crypto.news/bitcoin-50k-bitmine-ethereum-coinbase-theft-weekly-recap"
+          "label": "Koin Bulteni",
+          "url": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-26-2026-296338.html"
         }
       ]
     }
   ],
   "briefs": [
     {
-      "title": "WSJ: North Korean hackers got into Binance employees' computers",
-      "summary": "The Wall Street Journal reports hackers compromised computers of at least five Binance employees, including two executives, but its findings do not establish that this enabled the 29 October theft (The Crypto Basic).",
-      "url": "https://thecryptobasic.com/2026/12/26/north-korean-hackers-breached-computers-of-five-binance-employees-before-6-3-billion-crypto-theft-wsj/"
+      "title": "Antarctic Wallet says it was hacked and goes offline",
+      "summary": "The wallet first blamed a 'technical failure' on Saturday, then its CEO said internal systems had been hacked; servers are shut down and it promises full compensation from reserves. No loss figure has been given (Startup Fortune).",
+      "url": "https://startupfortune.com/antarctic-wallet-says-a-hack-took-it-offline-and-pledges-to-cover-losses/"
     },
     {
-      "title": "Manta Pacific appears to be producing blocks again",
-      "summary": "On-chain data shows the Manta Pacific network adding blocks again after its halt, but PANews says it is not yet possible to confirm it has fully returned to normal.",
-      "url": "https://panews.io/articles/01a2b161-002d-7174-b16a-f999b4e22a84"
+      "title": "WSJ: North Korean hackers used AI chatbots and got into Binance employees' computers",
+      "summary": "The scheme, which the FBI ties to more than $400 million in crypto theft, hacked computers of at least five Binance employees, two of them executives; Binance says it found no evidence of lost funds (TNW).",
+      "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj"
     },
     {
-      "title": "Bill banning bets on war and deaths still awaits Trump's signature",
-      "summary": "The DEATH BETS Act (S. 4035) would bar CFTC-registered venues from listing contracts on terrorism, assassination, war or a person's death; the House passed it by voice vote on 21 Dec and it is not yet law (Unchained).",
-      "url": "https://unchainedcrypto.com/death-bets-act-awaits-trumps-signature-after-house-votes-to-bar-war-and-death-contracts/"
+      "title": "Manta Pacific is producing blocks again after a halt",
+      "summary": "Co-founder Victor Ji blamed a 'highly anomalous block'; there are no signs user funds were hit. Bithumb and Coinone paused MANTA deposits and withdrawals (Startup Fortune).",
+      "url": "https://startupfortune.com/manta-pacific-restarts-after-a-halt-froze-its-ethereum-layer-2-for-hours/"
     },
     {
-      "title": "US Treasury sets rules for state-licensed stablecoin issuers",
-      "summary": "A final rule under the GENIUS Act lets issuers with up to $10 billion outstanding choose state oversight (Investing News).",
-      "url": "https://investingnews.com/cryptocurrency-market-recap/"
+      "title": "SEC scraps two old stock-trading rules, easing tokenized trading",
+      "summary": "Rule 611 and Rule 610(e) end on 21 June 2027; Chair Paul Atkins said Rule 611 'stifled innovation' (Cryptonews).",
+      "url": "https://cryptonews.com/news/sec-rule-611-tokenized-stocks-ends-june-21-2027"
     },
     {
-      "title": "China drafts a wider bitcoin-mining ban",
-      "summary": "A draft from China's planning agency (NDRC) would extend the ban to producing, storing and repairing mining hardware. Public comment runs to 21 Jan 2027; it is not final (Coinotag).",
-      "url": "https://en.coinotag.com/china-ndrc-wider-bitcoin-btc-mining-ban-draft-comment-january-21"
-    },
-    {
-      "title": "Sifi drained of about $320,000 through old token approvals",
-      "summary": "Attackers used existing token approvals across four chains on 25 Dec; the same contract is still live on Avalanche, Base and BNB Chain (Tron Weekly).",
-      "url": "https://www.tronweekly.com/sifi-exploit-drains-320k-across-four/"
-    },
-    {
-      "title": "Butter Network exploit hit about 2,500 wallets",
-      "summary": "The exploit reached 2,507 wallets across six blockchains; the main attacker took about $3.05 million, and about $372,000 more was taken on Tron (TokenPost).",
-      "url": "https://www.tokenpost.com/news/technology/82216"
-    },
-    {
-      "title": "Onyx (XCN) says its exploit is mostly contained",
-      "summary": "Onyx says 99.85% of the XCN taken was kept from leaving its network; a post-mortem is pending (Cryptonews).",
-      "url": "https://cryptonews.com/news/onyx-xcn-exploit-bridge-99-85-contained/"
+      "title": "Fuel Network's o2 exchange exploited for about $500,000",
+      "summary": "About $486,000 (SlowMist) or $497,000 (Arisk) was lost across 14 of its 17 markets on 24 Dec; o2 says user funds are safe and the Fuel bridge is paused (The Crypto Times).",
+      "url": "https://www.cryptotimes.io/2026/12/25/fuel-networks-o2-exchange-hit-by-exploit-nearly-500000-lost-across-14-markets/"
     }
   ],
   "calendar": [
     {
       "et": "Sun 27 Dec – Sat 2 Jan",
       "bkk": "Sun 27 Dec – Sat 2 Jan",
-      "event": "Token unlocks: VVV, KNTQ, B2, SIGN, DGAI, FF, CARDS, LIT, KMNO, HBAR, XRP, SUI, EIGEN, BTW, Q",
+      "event": "Token unlocks: KNTQ, VVV, B2, SIGN, DGAI, FF, CARDS, LIT, KMNO, HBAR, XRP, SUI, EIGEN, BTW, Q",
       "impact": "bearish",
       "key": false,
       "note": "KNTQ and VVV on Sun 27; B2, SIGN and DGAI on Mon 28; FF and CARDS on Tue 29; LIT and KMNO on Wed 30; HBAR on Thu 31; XRP, SUI and EIGEN on Fri 1 Jan; BTW and Q on Sat 2 Jan. See the unlock table on this page for sizes, dates and confidence. (Dates are UTC days from this desk's unlock data.)"
@@ -167,7 +134,7 @@
       "event": "Bank of Japan Summary of Opinions (17-18 Dec meeting)",
       "impact": "neutral",
       "key": false,
-      "note": "Due 28 Dec per the BOJ schedule; time is the usual 8:50am Tokyo slot. On 18 Dec the BOJ set its rate at around 1.5% by a 7-2 vote (BOJ)."
+      "note": "Due Mon 28 Dec at 8:50am Tokyo (BOJ). On 18 Dec the BOJ set its rate at about 1.5% by a 7-2 vote (BOJ). Japan's November industrial production and retail sales are due at the same time (ActionForex)."
     },
     {
       "et": "Mon 28 Dec · 8:30am",
@@ -175,15 +142,15 @@
       "event": "US advance goods trade balance (November)",
       "impact": "neutral",
       "key": false,
-      "note": "Prior (October) goods deficit: $149.5 billion (Census Bureau)."
+      "note": "Consensus: -$145.7 billion (ActionForex). Prior (October): $149.5 billion deficit (Census Bureau)."
     },
     {
-      "et": "Mon 28 Dec",
-      "bkk": "Mon 28 – Tue 29",
-      "event": "US Treasury note auctions: 2-year ($69 billion) and 5-year ($70 billion) on Mon 28; 7-year ($44 billion) on Tue 29",
+      "et": "Mon 28 Dec · 1:00pm",
+      "bkk": "Tue 29 · 01:00",
+      "event": "US Treasury note auctions: 2-year ($69 billion) and 5-year ($70 billion); 7-year ($44 billion) on Tue 29 at 1:00pm ET",
       "impact": "neutral",
       "key": false,
-      "note": "Sizes and dates from Newsquawk."
+      "note": "Sizes and times from eOption's weekly calendar."
     },
     {
       "et": "Tue 29 Dec · 9:00am",
@@ -199,7 +166,7 @@
       "event": "Chicago PMI (December)",
       "impact": "neutral",
       "key": false,
-      "note": "Release time from MNI's Chicago PMI calendar."
+      "note": "Consensus 56.1, prior 57.4 (ActionForex)."
     },
     {
       "et": "Wed 30 Dec · 2:00pm",
@@ -207,15 +174,15 @@
       "event": "Minutes of the Fed's 8-9 December meeting",
       "impact": "volatile",
       "key": true,
-      "note": "At that meeting the Fed raised rates by a quarter point to 4.00-4.25%, unanimously (Federal Reserve, Newsquawk)."
+      "note": "At that meeting the Fed raised rates by a quarter point to 4.00-4.25%, by a 12-0 vote (Federal Reserve)."
     },
     {
-      "et": "Thu 31 Dec",
-      "bkk": "Thu 31 Dec",
+      "et": "Wed 30 Dec · 8:30pm",
+      "bkk": "Thu 31 · 08:30",
       "event": "China official PMIs (December)",
       "impact": "neutral",
       "key": false,
-      "note": "November: manufacturing 49.4, non-manufacturing 49.7 (National Bureau of Statistics)."
+      "note": "Manufacturing: consensus 49.3 (ActionForex) or 49.4 (Trading Economics), prior 49.4. Non-manufacturing: consensus and prior 49.7."
     },
     {
       "et": "Thu 31 Dec · 8:30am",
@@ -223,7 +190,7 @@
       "event": "US weekly jobless claims",
       "impact": "neutral",
       "key": false,
-      "note": "Prior: 181,000 (week to 19 Dec), unchanged from the week before."
+      "note": "Consensus 189,000 (ActionForex). Prior: 181,000 (week to 19 Dec), unchanged (StockAnalysis)."
     },
     {
       "et": "Thu 31 Dec · 2:00pm",
@@ -231,7 +198,7 @@
       "event": "US bond market closes early; markets shut on New Year's Day",
       "impact": "neutral",
       "key": false,
-      "note": "SIFMA recommends a 2pm ET US bond-market close on 31 Dec and a full close on 1 Jan in the US, UK and Japan."
+      "note": "SIFMA recommends a 2pm ET US bond-market close on 31 Dec and a full close on Fri 1 Jan. US stocks keep normal hours on 31 Dec (LiteFinance). Crypto trades through the holiday."
     },
     {
       "et": "Wed 27 Jan 2027",
@@ -239,14 +206,14 @@
       "event": "Next Fed decision (26-27 Jan meeting)",
       "impact": "volatile",
       "key": true,
-      "note": "Meeting dates from the Federal Reserve. The rate now stands at 4.00-4.25% after the December rise; Newsquawk says markets are pricing another rise."
+      "note": "Meeting dates from the Federal Reserve. The rate now stands at 4.00-4.25% after the December rise."
     }
   ],
   "breaking": [],
   "verification": {
-    "checkedAt": "2026-12-26T12:06:51Z",
-    "claimsChecked": 91,
-    "claimsRemoved": 13,
+    "checkedAt": "2026-12-26T16:07:55Z",
+    "claimsChecked": 129,
+    "claimsRemoved": 16,
     "rounds": 2,
     "method": "Independent source check: every claim re-opened at its cited URL"
   }
