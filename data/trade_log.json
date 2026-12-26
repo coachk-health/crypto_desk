@@ -1488,10 +1488,10 @@
    "worstAgainst": 7.89,
    "note": "no price data yet",
    "mark": {
-    "date": "2026-12-24",
-    "price": 0.168907,
-    "pnl": 3.53,
-    "r": 0.28
+    "date": "2026-12-25",
+    "price": 0.168205,
+    "pnl": 3.9,
+    "r": 0.31
    }
   },
   {
@@ -1555,10 +1555,10 @@
    "worstAgainst": 8.53,
    "note": "no price data yet",
    "mark": {
-    "date": "2026-12-24",
-    "price": 0.00430893,
-    "pnl": 0.33,
-    "r": 0.03
+    "date": "2026-12-25",
+    "price": 0.00413902,
+    "pnl": 4.22,
+    "r": 0.33
    }
   },
   {
@@ -1692,6 +1692,10 @@
     {
      "at": "2026-12-25T07:47:10+00:00",
      "event": "check day: called"
+    },
+    {
+     "at": "2026-12-26T07:27:52+00:00",
+     "event": "entry: short at 0.883035 (coingecko)"
     }
    ],
    "decision": {
@@ -1713,7 +1717,23 @@
     "pumpPct": 30.0,
     "fromSignals": "2026-12-24T08:53:11Z"
    },
-   "status": "called"
+   "status": "open",
+   "ref": 0.883035,
+   "refSource": "coingecko",
+   "pump": -63.1,
+   "weekMove": -75.9,
+   "tags": [
+    "size10",
+    "weekDown",
+    "repeat10to25"
+   ],
+   "levels": {
+    "zoneLow": 0.883035,
+    "zoneHigh": 0.891866,
+    "stop": 0.989,
+    "target": 0.573973
+   },
+   "worstAgainst": 0.0
   },
   {
    "id": "UB-2027-01-12",
@@ -1828,14 +1848,14 @@
    "status": "watching"
   }
  ],
- "updatedAt": "2026-12-25T19:23:08Z",
+ "updatedAt": "2026-12-26T07:27:52Z",
  "summary": {
   "closed": 8,
   "won": 2,
   "riskUsd": 100,
   "rTotal": -1.7,
   "totalUsd": -170,
-  "open": 2,
+  "open": 3,
   "skipped": 9,
   "watching": 7,
   "byTag": {
