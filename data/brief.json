@@ -1,15 +1,36 @@
 {
- "made": "2026-12-25 19:25 UTC",
+ "made": "2026-12-26 03:19 UTC",
  "day": "2026-12-26",
  "rules": "v5, frozen 25 Nov 2026: only unlocks we can short. Short 25%+ unlocks, or first insider unlocks with open interest down 10%+; skip anything up 30%+ going in. Short the day -7 open, stop 12%, target 35%, out day +14. Short on Binance; if Binance has no perp, on OKX, Bitget, Gate, Hyperliquid or KuCoin (never MEXC), only where the price confirms it's the same token.",
  "shortable": {
-  "checkedAt": "2026-12-25 19:25 UTC",
+  "checkedAt": "2026-12-26 03:19 UTC",
   "counts": {
-   "yes": 70,
-   "no": 0,
-   "unknown": 5
+   "yes": 68,
+   "no": 4,
+   "unknown": 0
   },
-  "no": []
+  "no": [
+   {
+    "token": "YZY",
+    "date": "2026-12-14",
+    "notes": []
+   },
+   {
+    "token": "SOSO",
+    "date": "2026-12-24",
+    "notes": []
+   },
+   {
+    "token": "KNTQ",
+    "date": "2026-12-27",
+    "notes": []
+   },
+   {
+    "token": "CARDS",
+    "date": "2026-12-29",
+    "notes": []
+   }
+  ]
  },
  "setups": [
   {
@@ -23,7 +44,7 @@
    "coverDate": "2027-01-29",
    "sizePct": 26.4,
    "firstInsider": false,
-   "pumpPct": -0.6,
+   "pumpPct": 1.7,
    "oiChangePct": null,
    "call": "WATCH",
    "why": "passes so far",
@@ -116,36 +137,6 @@
    "alsoListed": [],
    "venueNotes": [],
    "daysToEntry": 20
-  },
-  {
-   "id": "IRYS|2026-11-25",
-   "section": "closed",
-   "token": "IRYS",
-   "name": "Irys",
-   "setup": "Big unlock",
-   "unlockDate": "2026-11-25",
-   "entryDate": "2026-11-18",
-   "coverDate": "2026-12-09",
-   "sizePct": 46.0,
-   "firstInsider": true,
-   "pumpPct": -61.0,
-   "oiChangePct": null,
-   "call": "TAKE",
-   "why": "passes every rule",
-   "action": "Closed: stopped (called late, not counted).",
-   "entry": 0.01481,
-   "stop": 0.0165872,
-   "target": 0.0096265,
-   "chart": "https://www.tradingview.com/chart/?symbol=BINANCE:IRYSUSDT.P",
-   "chartLabel": "Chart on TradingView",
-   "lateCall": true,
-   "venue": "Binance",
-   "where": [
-    "Binance"
-   ],
-   "alsoListed": [],
-   "venueNotes": [],
-   "resultR": -1.0
   },
   {
    "id": "HUMA|2026-11-26",
