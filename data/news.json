@@ -1,90 +1,84 @@
 {
   "date": "2026-12-27",
-  "updated": "2026-12-27T00:09:02Z",
-  "headline": "Coinbase still has not said how much company cash a bug let attackers take, Turkish exchange Paribu details a $13.58 million hack, and the Antarctic Wallet attacker keeps moving funds.",
+  "updated": "2026-12-27T04:15:11Z",
+  "headline": "Coinbase still has not said how much a Christmas Day bug cost it while on-chain data points to about $86 million, and a Wall Street Journal report details North Korean hackers using AI-made video calls to steal from ordinary people.",
   "market": {
-    "asOf": "Read by this desk at about 00:00 UTC Sun 27 Dec. Bitcoin from CoinGecko's live page (CoinMarketCap showed $49,251.75, down 1.32%, at the same time). Ether and Solana are from CoinGecko page copies from 22:06 UTC and 18:30 UTC Sat 26 Dec. Use the live prices on this page for the current level.",
+    "asOf": "Read by this desk between 03:55 and 04:10 UTC Sun 27 Dec. Bitcoin and Ether from Binance's price pages (last updated 03:55 UTC and 03:06 UTC); Solana from CoinMarketCap's live page. Use the live prices on this page for the current level.",
     "btc": {
-      "price": 49258.09,
-      "chg24h": -1.3
+      "price": 49245.75,
+      "chg24h": 0.12
     },
     "eth": {
-      "price": 1576.54,
-      "chg24h": -1.2
+      "price": 1576.04,
+      "chg24h": 0.23
     },
     "sol": {
-      "price": 60.3,
-      "chg24h": -1.3
+      "price": 59.79,
+      "chg24h": -1.07
     },
-    "fearGreed": "Extreme fear: CoinMarketCap's Fear & Greed index read 13 ('Extreme Fear') at 03:08 UTC on 26 Dec, up from 12 a day earlier. CoinGecko's own index read 22 ('Extreme Fear'), its 43rd day in a row of Extreme Fear."
+    "fearGreed": "Extreme fear: CoinGecko's Fear & Greed index read 22 ('Extreme Fear'), its 43rd day in a row of Extreme Fear (page copy from 04:23 UTC Sat 26 Dec). The Alternative.me index read 10 ('Extreme Fear') on 23 Dec (247 Wall St)."
   },
   "stories": [
     {
-      "title": "Coinbase still has not given a figure for the company cash taken through a bug; on-chain trackers put it near $86 million",
+      "title": "Coinbase still won't put a number on the company cash taken through a Christmas Day bug; on-chain data points to about $86 million",
       "mood": "bearish",
-      "summary": "Coinbase says 'a small amount of Coinbase corporate cash was taken through a bug in the platform', that the bug is patched and that 'there's no impact to customer funds' (Security Affairs). Coinbase 'did not provide any further information on the amount withdrawn in the incident' and pointed to its earlier statements (Reuters via Investing.com).",
+      "summary": "Attackers used a bug at Coinbase to take company money on 25 Dec. Coinbase says the bug is patched and customer funds were not touched, but a spokesperson 'declined to confirm the exact value of the stolen funds' (The Block). On-chain data show 43 wallets withdrew about $81.4 million in USDC and $5 million in cbBTC (The Block).",
       "points": [
-        "Security chief Jeff Lunglhofer: 'We're now pursuing the individuals responsible, and working to recover the funds' (Reuters via Investing.com).",
-        "On-chain tracker OnchainLens counts 80 linked addresses with transfers totalling $86.01 million; the tracked wallets hold about $86.41 million, including 42,454 ETH and 18.68 million DAI (Lookonchain).",
-        "Lookonchain says the attacker 'has begun moving funds to new wallets in preparation for money laundering' (Lookonchain).",
-        "Bybit froze about 604,095 USDC across six deposit addresses (Coin Turk).",
-        "Why it matters: Coinbase is the largest US exchange, and the size of its loss is still unconfirmed while the money moves."
+        "That is more than Coinbase's operating income of $61.7 million last quarter (The Block).",
+        "Two of the wallets made smaller test withdrawals first: about $150,000 on 20 Dec and about $400,000 on 23 Dec (The Block).",
+        "Security chief Jeff Lunglhofer called it 'a small amount of our corporate cash' (The Block) and said Coinbase is 'pursuing the individuals responsible' (Bloomberg via Business Standard).",
+        "Bybit froze about 604,000 USDC linked to the attack, according to an investigator quoted by Wu Blockchain (Crypto Briefing).",
+        "Why it matters: the size of the loss at a major US-listed exchange is still not officially confirmed."
       ],
       "sources": [
         {
-          "label": "Reuters via Investing.com",
-          "url": "https://investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104169"
+          "label": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852"
         },
         {
-          "label": "Security Affairs",
-          "url": "https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html"
+          "label": "Bloomberg via Business Standard",
+          "url": "https://www.business-standard.com/amp/world-news/coinbase-hit-by-hack-as-attackers-steal-small-amount-of-corporate-cash-126122700094_1.html"
         },
         {
-          "label": "Lookonchain",
-          "url": "https://www.lookonchain.com/feeds/87672"
+          "label": "CoinDesk",
+          "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million"
         },
         {
-          "label": "Coin Turk",
-          "url": "https://en.coin-turk.com/coinbase-reports-86-million-outflow-after-bug-defi-exploits-spread/"
+          "label": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/bybit-freezes-usdc-coinbase-exploit/"
         }
       ]
     },
     {
-      "title": "Turkish exchange Paribu says a $13.58 million hack began with a flaw in a security vendor's product",
+      "title": "WSJ: North Korean hackers used AI-made fake video calls to steal more than $400 million, and got into Binance staff computers before October's theft",
       "mood": "bearish",
-      "summary": "On 22 Dec, 39 unauthorized withdrawals left Paribu's hot wallets. Its preliminary report says an SQL injection flaw in a third-party security product gave first access, and that product's log held an employee's GitHub session cookie, which let the attacker push and run their own code (ShiftDelete).",
+      "summary": "The Wall Street Journal examined servers behind a North Korean operation known as 'FaceStealer'. The hackers copied real people's faces to lure victims into fake video calls, got them to install malware, then used AI tools to sort the stolen financial and crypto data (Jerusalem Post, The Crypto Basic).",
       "points": [
-        "Paribu says there is 'reasonable suspicion' that uncensored AI models or an AI-based attack tool were used (ShiftDelete).",
-        "Customer account access and the custody system's private keys were not affected; Paribu has refilled more than 50% of the shortfall from its own funds (TokenPost).",
-        "A prosecutor's investigation is under way, and the stolen assets had not moved since 23 Dec (TokenPost).",
-        "Paribu offered the attacker 20% to return 80% within 48 hours; about 6,718 ETH sat in 17 wallets, and CEO Yasin Oral says Paribu will cover the whole loss (ShiftDelete).",
-        "Why it matters: the attack came in through a security tool, not the exchange's own code."
+        "More than $400 million was stolen over 18 months, and the data list more than 1,400 victims (The Crypto Basic).",
+        "Separately, North Korean hackers got into the computers of at least five Binance employees, two of them executives, about a year before Binance's $6.3 billion theft in October (The Crypto Basic).",
+        "The reporting does not show that the earlier break-in enabled the October theft (The Crypto Basic).",
+        "Why it matters: this scam targets individuals through video calls, so it reaches ordinary users, not only exchanges."
       ],
       "sources": [
         {
-          "label": "ShiftDelete",
-          "url": "https://shiftdelete.net/en/paribu-preliminary-report-attack-ai-sql-injection-github-cookie"
+          "label": "Jerusalem Post",
+          "url": "https://www.jpost.com/international/article-919428"
         },
         {
-          "label": "TokenPost",
-          "url": "https://www.tokenpost.com/news/technology/82487"
-        },
-        {
-          "label": "ShiftDelete (bounty)",
-          "url": "https://shiftdelete.net/en/paribu-hack-white-hat-bounty-20-percent-on-chain-offer"
+          "label": "The Crypto Basic",
+          "url": "https://thecryptobasic.com/2026/12/26/north-korean-hackers-breached-computers-of-five-binance-employees-before-6-3-billion-crypto-theft-wsj/"
         }
       ]
     },
     {
-      "title": "Antarctic Wallet hack put at $2.4 million or more; the attacker keeps moving funds before a 05:00 UTC bounty deadline",
+      "title": "Weekend wallet thefts: Antarctic Wallet's bounty deadline arrives, and a new multi-chain theft sends 800 ETH to Tornado Cash",
       "mood": "bearish",
-      "summary": "Antarctic Wallet first told users of a 'technical failure', then its CEO confirmed a hack. Blockchain data firm Bitquery counted at least $2.4 million taken across eight networks; the company has not released an official loss figure (The Crypto Times).",
+      "summary": "Antarctic Wallet confirmed a break-in to its internal systems on 26 Dec and pledged to cover user losses from its reserves; blockchain data firm Bitquery counted at least $2.4 million taken across eight networks (The Crypto Times). Separately, more than $1.43 million was drained from wallets across Solana, Ethereum, Bitcoin and TRON on the evening of 26 Dec (TokenPost, ChainCatcher).",
       "points": [
-        "PublicAML puts the main attacker address at about 1,565 ETH (about $2.5 million) (The Crypto Times).",
-        "At least 555 ETH went to the Relay bridge between 15:24 and 18:19 UTC Saturday; the main address fell from 651.2 ETH to 390.1 ETH (The Crypto Times).",
-        "Earlier outflows went to Bybit (about 127 ETH), HitBTC (97), HTX (27) and THORChain (229) (The Crypto Times).",
-        "The company says it will 'cover all financial consequences in full from its reserve account'; it gave no amount, no user count and no date for users to regain access (Startup Fortune, The Crypto Times).",
-        "An on-chain bounty offer to the attacker runs until 05:00 UTC on Sun 27 Dec (The Crypto Times)."
+        "About 1,565 ETH reached the Antarctic attacker's main address (The Crypto Times).",
+        "Antarctic's on-chain bounty offer to the attacker ran until 05:00 UTC on Sun 27 Dec (The Crypto Times).",
+        "In the second theft, users of OKX, Phantom and TronLink wallets were affected, and 800 ETH went to Tornado Cash, a service that hides where crypto goes (TokenPost).",
+        "Why it matters: these thefts hit everyday wallet users rather than big exchanges."
       ],
       "sources": [
         {
@@ -92,74 +86,69 @@
           "url": "https://www.cryptotimes.io/2026/12/27/antarctic-wallet-hacked-over-2-4m-drained-across-multiple-chains-firm-vows-full-compensation/"
         },
         {
-          "label": "Startup Fortune",
-          "url": "https://startupfortune.com/antarctic-wallet-says-a-hack-took-it-offline-and-pledges-to-cover-losses/"
+          "label": "TokenPost",
+          "url": "https://www.tokenpost.com/news/technology/82572"
         },
         {
-          "label": "PANews",
-          "url": "https://panews.io/articles/01a2b24f-00d0-773c-bf7c-b07b51ca13a2"
+          "label": "ChainCatcher",
+          "url": "https://www.chaincatcher.com/en/article/2315674"
         }
       ]
     }
   ],
   "briefs": [
     {
-      "title": "US bitcoin ETFs on track for their first year of net outflows",
-      "summary": "Crypto Briefing counted $7.55 billion of net outflows from US spot bitcoin ETFs in 2026 in a report published 19 Dec, including $6.2 billion in November; assets were about $52.51 billion versus $113.29 billion at the end of 2025.",
-      "url": "https://cryptobriefing.com/spot-bitcoin-etfs-net-outflows-2026/"
+      "title": "Paribu's report on its $13.58 million hack",
+      "summary": "Turkish exchange Paribu counts 39 unauthorized hot-wallet withdrawals on 22 Dec, about $13.58 million in total. About 6,718 ETH has not moved since 23 Dec, and over half of the missing assets have been covered from company funds.",
+      "url": "https://chaincatcher.com/en/article/2315670"
     },
     {
-      "title": "Crypto's 2026 scoreboard with five days left",
-      "summary": "At 18:10 UTC Saturday bitcoin was at $49,596, down 43.4% for the year; ether -46.6%, XRP -56.2% and Solana -51.6% (FinanceFeeds).",
-      "url": "https://financefeeds.com/crypto-market-2026-scoreboard-bitcoin-down-43-ether-47-xrp-56-with-five-days-left/"
+      "title": "US bitcoin ETFs head for their first year of net outflows",
+      "summary": "US spot bitcoin ETFs have sold a net 133,491 BTC in 2026, even after about $281.7 million of inflows on Christmas Eve (Crypto Briefing).",
+      "url": "https://cryptobriefing.com/us-spot-bitcoin-etfs-first-annual-net-outflow/"
     },
     {
-      "title": "Lido's cost estimate for the Launchnodes breach rises to about 421 ETH",
-      "summary": "In a scenario where affected validators stay offline for the whole move, Lido puts the impact at about 421 ETH and will settle the final figure before asking Launchnodes to reimburse it. 1,144 validators holding 259,596 ETH are exiting over about 17 days; stETH holders need do nothing (TokenPost).",
-      "url": "https://www.tokenpost.com/news/technology/82543"
+      "title": "Lido helps node operator Launchnodes exit after a breach",
+      "summary": "Lido is helping Launchnodes exit 1,144 validators holding about 259,600 ETH, a process of about 17 days. The expected cost is about 421 ETH of missed rewards; stETH holders don't need to do anything.",
+      "url": "https://www.tokenpost.com/news/technology/82546"
     },
     {
-      "title": "WSJ: North Korean hackers breached Binance staff before October's hack",
-      "summary": "Bitcoin.com, citing the Wall Street Journal, says at least five Binance employees were breached, including a computer holding institutional custody keys; no losses were directly linked and Binance found no evidence institutional client assets were put at risk.",
-      "url": "https://news.bitcoin.com/security/wsj-uncovers-undisclosed-binance-breaches-before-6-3b-heist"
+      "title": "Curve pool drained of about $55,000",
+      "summary": "About $55,000 was drained from Curve's FPI/FRAX pool just before new protections for older pools went live. Curve says all other pools and funds remained safe.",
+      "url": "https://www.tokenpost.com/news/technology/82553"
     },
     {
-      "title": "Manta Pacific network halted for hours, then restarted",
-      "summary": "Blocks on the Ethereum layer 2 stopped at 01:36 UTC Saturday; co-founder Victor Ji blamed a 'highly anomalous block'. Bithumb paused MANTA deposits and withdrawals (Startup Fortune).",
-      "url": "https://startupfortune.com/manta-pacific-restarts-after-a-halt-froze-its-ethereum-layer-2-for-hours/"
+      "title": "Year-end shutdowns: withdraw before the deadlines",
+      "summary": "Binance closes accounts in France, Spain, Italy and Poland on 31 Dec because it lacks an EU MiCA licence, and several DeFi apps shut or wind down on 30-31 Dec.",
+      "url": "https://www.tokenpost.com/news/business/82577"
     },
     {
-      "title": "A run of smaller DeFi exploits this week",
-      "summary": "Blockonomi lists Sifi ($235,000-$320,000), o2 Exchange on Fuel ($497,000, trading and bridge suspended), a Curve pool (about $55,000) and Aktionariat (about $37,000).",
-      "url": "https://blockonomi.com/crypto-security-crisis-86m-coinbase-outflow-leads-wave-of-defi-exploits/"
+      "title": "Russia moves toward prison terms for unregistered crypto mining",
+      "summary": "Russia's upper house approved prison terms of up to five years for unregistered mining in serious cases and fines of up to 2.5 million rubles. The bill still needs Putin's signature.",
+      "url": "https://cryptobriefing.com/russia-prison-terms-unregistered-bitcoin-miners/"
     },
     {
-      "title": "Looputo loses 301.786 WETH through a stolen keeper key",
-      "summary": "About $438,000 was drained on 21 Dec; Looputo said the key sat on a server in a hot environment, and its bounty deadline passed with no confirmed return (CoinGabbar).",
-      "url": "https://www.coingabbar.com/en/looputo-hack-stolen-keeper-key-drains-438k-weth"
-    },
-    {
-      "title": "SEC scraps two old stock-trading rules, easing tokenized trading",
-      "summary": "Rule 611 and Rule 610(e) end on 21 June 2027; Chair Paul Atkins said Rule 611 'stifled innovation' (Cryptonews).",
-      "url": "https://cryptonews.com/news/sec-rule-611-tokenized-stocks-ends-june-21-2027"
+      "title": "A run of smaller DeFi exploits over Christmas",
+      "summary": "o2 Exchange on Fuel lost about $497,000 of its own funds, and Sifi an estimated $235,000-$320,000.",
+      "url": "https://en.coin-turk.com/coinbase-reports-86-million-outflow-after-bug-defi-exploits-spread/"
     }
   ],
   "calendar": [
     {
       "et": "Sun 27 Dec – Sun 3 Jan",
       "bkk": "Sun 27 Dec – Sun 3 Jan",
-      "event": "Token unlocks: KNTQ, VVV, B2, SIGN, DGAI, FF, CARDS, LIT, KMNO, HBAR, XRP, SUI, EIGEN, BTW, Q, KITE",
+      "event": "Token unlocks: KNTQ, VVV, B2, SIGN, DGAI, FF, CARDS, LIT, KMNO, ZORA, HBAR, XRP, ZETA, SUI, EIGEN, MAV, BTW, Q, KITE",
       "impact": "bearish",
-      "key": false,
-      "note": "KNTQ and VVV on Sun 27; B2, SIGN and DGAI on Mon 28; FF and CARDS on Tue 29; LIT and KMNO on Wed 30; HBAR on Thu 31; XRP, SUI and EIGEN on Fri 1 Jan; BTW and Q on Sat 2 Jan; KITE on Sun 3 Jan. See the unlock table on this page for sizes, dates and confidence. (Dates are UTC days from this desk's unlock data.)"
+      "key": true,
+      "note": "KNTQ and VVV on Sun 27; B2, SIGN and DGAI on Mon 28; FF and CARDS on Tue 29; LIT, KMNO and ZORA on Wed 30; HBAR on Thu 31; XRP, ZETA, SUI, EIGEN and MAV on Fri 1 Jan; BTW and Q on Sat 2 Jan; KITE on Sun 3 Jan. Several dates and sizes are disputed between trackers: see the unlock table on this page for sizes and confidence. (Dates are UTC days from this desk's unlock data.)"
     },
     {
       "et": "Sun 27 Dec · 6:50pm",
       "bkk": "Mon 28 · 06:50",
-      "event": "Bank of Japan Summary of Opinions (17-18 Dec meeting)",
+      "event": "Bank of Japan Summary of Opinions (17-18 Dec meeting) and Japan November retail sales",
       "impact": "neutral",
       "key": false,
-      "note": "Due Mon 28 Dec at 8:50am Tokyo time (BOJ). On 18 Dec the BOJ set its rate at about 1.5% by a 7-2 vote (BOJ). Japan's November retail sales are due at the same time: consensus +2.7% from a year earlier, prior +3.6% (ActionForex)."
+      "note": "On 18 Dec the BOJ set its rate at about 1.5% by a 7-2 vote (BOJ). Retail sales: consensus +2.7% from a year earlier, prior +3.6% (FXStreet)."
     },
     {
       "et": "Mon 28 Dec · 8:30am",
@@ -167,7 +156,7 @@
       "event": "US advance goods trade balance (November)",
       "impact": "neutral",
       "key": false,
-      "note": "Consensus -$145.7 billion (ActionForex). Prior (October): $150.3 billion deficit as revised by the BEA; Census's advance reading was $149.5 billion. Advance wholesale inventories at the same time: consensus +0.5%, prior +1.0% (ActionForex)."
+      "note": "Consensus -$145.8 billion (FXEmpire). Prior: October's advance reading was -$149.5 billion (Newsquawk)."
     },
     {
       "et": "Mon 28 Dec · 10:30am",
@@ -175,7 +164,7 @@
       "event": "Dallas Fed manufacturing survey (December)",
       "impact": "neutral",
       "key": false,
-      "note": "Prior (November): general business activity 6.8, down from 13.4 in October (Dallas Fed). No consensus published. The services survey follows Tue 29 at 10:30am ET."
+      "note": "Consensus 6.5 (FXEmpire). Prior (November) 6.8 (investingLive)."
     },
     {
       "et": "Mon 28 – Tue 29 Dec",
@@ -183,15 +172,15 @@
       "event": "US Treasury note auctions: 2-year ($69 billion) and 5-year ($70 billion) on Mon 28, 7-year ($44 billion) on Tue 29",
       "impact": "neutral",
       "key": false,
-      "note": "Sizes and dates from RTTNews; eOption lists the auctions at 1:00pm ET."
+      "note": "Sizes and dates from Newsquawk; all settle on 31 Dec."
     },
     {
       "et": "Tue 29 Dec · 9:00am",
       "bkk": "Tue 29 · 21:00",
-      "event": "US house prices: Case-Shiller and FHFA (October)",
+      "event": "US house prices: Case-Shiller and FHFA",
       "impact": "neutral",
       "key": false,
-      "note": "Case-Shiller prior (September): national +2.1% and 20-city +2.6% from a year earlier (S&P). House price index month-on-month: consensus +0.1%, prior 0.0% (ActionForex)."
+      "note": "Case-Shiller 20-city from a year earlier: consensus +2.4% (FXStreet), prior +2.6%; national prior +2.1% (S&P via Morningstar). FHFA month-on-month: consensus -0.1% (FXStreet), prior 0.0% (GV Wire)."
     },
     {
       "et": "Wed 30 Dec · 9:45am",
@@ -199,7 +188,7 @@
       "event": "Chicago PMI (December)",
       "impact": "neutral",
       "key": false,
-      "note": "Consensus 56.1 (ActionForex). Prior 57.4 (Newsquawk)."
+      "note": "Consensus 56.6 (FXEmpire). Prior 57.4 (Newsquawk)."
     },
     {
       "et": "Wed 30 Dec · 2:00pm",
@@ -215,7 +204,7 @@
       "event": "China official PMIs (December)",
       "impact": "neutral",
       "key": false,
-      "note": "Manufacturing: consensus 49.3 (ActionForex) or 49.4 (Trading Economics), prior 49.4. Non-manufacturing: consensus 49.7, prior 49.7 (China's statistics bureau)."
+      "note": "Manufacturing: consensus 49.4 (FXStreet, Trading Economics), prior 49.4. Non-manufacturing: consensus 49.7 (Trading Economics), prior 49.7 (China's statistics bureau)."
     },
     {
       "et": "Thu 31 Dec · 8:30am",
@@ -223,19 +212,19 @@
       "event": "US weekly jobless claims",
       "impact": "neutral",
       "key": false,
-      "note": "Consensus 189,000 (ActionForex). Prior: 181,000 (week to 19 Dec), unchanged (StockAnalysis)."
+      "note": "Consensus 185,000 (FXStreet). Prior 181,000; the four-week average of 184,500 is the lowest since 1969 (StockAnalysis)."
     },
     {
       "et": "Thu 31 Dec · 2:00pm",
       "bkk": "Fri 1 Jan · 02:00",
-      "event": "US bond market closes early; bond market shut on New Year's Day",
+      "event": "US bond market closes early; markets shut on New Year's Day",
       "impact": "neutral",
       "key": false,
       "note": "SIFMA recommends a 2pm ET US bond-market close on 31 Dec and a full close on Fri 1 Jan."
     },
     {
-      "et": "Wed 27 Jan 2027 · 2:00pm",
-      "bkk": "Thu 28 Jan · 02:00",
+      "et": "Wed 27 Jan 2027",
+      "bkk": "Wed 27 – Thu 28 Jan",
       "event": "Next Fed decision (26-27 Jan meeting)",
       "impact": "volatile",
       "key": true,
@@ -244,8 +233,8 @@
   ],
   "breaking": [],
   "verification": {
-    "checkedAt": "2026-12-27T00:09:02Z",
-    "claimsChecked": 88,
+    "checkedAt": "2026-12-27T04:15:11Z",
+    "claimsChecked": 148,
     "claimsRemoved": 7,
     "rounds": 2,
     "method": "Independent source check: every claim re-opened at its cited URL"

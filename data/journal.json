@@ -3,6 +3,18 @@
   "entries": [
     {
       "date": "2026-12-27",
+      "title": "10:52 desk update: unlock re-check of 22 rows, 3 new shortable unlocks (ZETA, ZORA, MAV), news led by the Coinbase bug loss",
+      "did": "Re-researched and independently re-checked 22 upcoming unlocks (all next-7-day rows plus rows under 60 confidence; KNTQ and CARDS skipped as can't-short). Scouted new unlocks over 1% of circulating or $5M with a confirmed USDT perp: researched 6, added ZETA (1 Jan), ZORA (30 Dec) and MAV (1 Jan); XDC and AVAX turned out to be early-February dates and VANA's amount could not be confirmed, so they were not added. Rewrote news.json (3 stories, 7 briefs, 12 calendar rows) and ran two rounds of independent claim checks.",
+      "found": "B2 (28 vs 30 Dec) and SIGN 28 Dec (50M vs 161.1M) are contradicted between trackers and now grade Unverified; HBAR's 3.83B on 31 Dec appears only in the Tokenomist feed and past forecasts became far smaller actual releases (Unverified); Q and PENGU also fall to Unverified. SIGN 15 Jan, H and XPL rise to Good. HYPE's 9.92M is a ceiling, not an observed release. News: 148 claims checked, 7 removed (unsupported), 2 corrected.",
+      "decided": "Kept HBAR as a low-confidence row rather than delete it, because a quarterly release does happen but its size is unconfirmed. Did not add XDC/AVAX until their dates fall inside 30 days.",
+      "files": [
+        "data/news.json",
+        "data/unlocks.json",
+        "data/journal.json"
+      ]
+    },
+    {
+      "date": "2026-12-27",
       "title": "Weekly past-unlock research: 16 tokens checked, 5 added (KGEN, LYN, ON, TRUST, XRP: 48 unlocks, 4 first insider unlocks)",
       "did": "Researched the first 12 pending tokens in the past-unlock queue (VELVET, ARIA, UB, EVAA, LYN, KGEN, EUL, CLO, ON, TRUST, UAI, CLANKER) plus 4 tokens in the upcoming list that were in neither the track record nor the queue (DGAI, HBAR, SOL, XRP), for dated unlocks between 2025-12-27 and 2026-12-12, with 2 researchers and 1 independent checker for the first insider unlocks. Merged with scripts/merge_past_research.py and pushed; the track-record workflow prices and grades them.",
       "found": "Added KGEN (12 unlocks), LYN (2), ON (10), TRUST (12) and XRP (12 monthly 1B escrow releases, about 700M re-locked each month): 48 unlocks, 4 first insider unlocks. KGEN 2026-10-07 and LYN 2026-04-06 are lumps; ON 2026-01-24 and TRUST 2026-12-05 are the start of a stream (the checker changed ON from lump to stream). All four re-checked tokens are marked partial: amounts come from tracker schedules (tokenomics.com, CoinLaunch) and the project's Blockworks filing for TRUST, not from post-event reports; KGEN's block size is open (42.25M per tokenomics.com, about half that on CoinGlass's model). XRP was not re-checked (no insider unlock). No dated unlock: DGAI (insiders locked until Aug 2027), HBAR (quarterly totals only, no unlock day), EUL (fully unlocked per three trackers), CLO (no vesting terms found), CLANKER (fair launch), SOL (estate unlocks exist but sources disagree on the day), UAI (2026-11-06 investor unlock has no amount and no proof it happened; the checker marked it contradicted). VELVET, ARIA, UB and EVAA were again already in the track record from the daily harvest, so the merge script skipped them and they are still pending in the queue, as on 20 Dec; US, MAGMA and ESP are in the same position.",
