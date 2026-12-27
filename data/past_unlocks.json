@@ -30268,6 +30268,492 @@
    "addedAt": "2026-11-17T06:29:11Z"
   },
   {
+   "token": "KGEN",
+   "name": "KGeN",
+   "coingeckoId": "kgen",
+   "maxSupply": 1000000000,
+   "maxSupplyBasis": "max at launch (CoinGecko now shows total and max 978M, after burns)",
+   "listed": "2025-10",
+   "events": [
+    {
+     "date": "2026-01-07",
+     "timeUTC": null,
+     "amountTokens": 4250000,
+     "amountHow": "derived and approximate (about 4.25M): tokenomics.com shows each tranche as a share of previously unlocked vesting supply (Jun 14.3%, Jul 12.5%, Aug 11.1%, Sep 10.0% = 1/7, 1/8, 1/9, 1/10), i.e. equal monthly tranches since Nov 2025; back-solving from the 7 Oct 2026 tranche (42.25M = 90.4%) gives about 4.25M, which matches that tranche's Community (8.1%) plus Treasury share. Date not shown individually; implied by the equal-tranche pattern (7 tranches before June).",
+     "type": "linear-monthly",
+     "shape": "unknown",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.805,
+      "ecosystem": 0.195,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com KGeN unlocks (TGE 7 Oct 2025, 120 monthly events on the 7th; dated rows Jun-Dec 2026 with % of unlocked; next 7 Jan 2027 = 4,583,333; per-bucket terms)",
+       "url": "https://app.tokenomics.com/tokenomics/kgen/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients",
+        "vesting terms"
+       ]
+      },
+      {
+       "label": "Bitrue: KGEN token unlock October 2026 (7 Oct 2026: 42.25M; Foundation 42.2%, Private Investors 37.9%, Insiders 11.8%, Community 8.1%; cites tokenomics.com)",
+       "url": "https://www.bitrue.com/blog/kgen-token-unlock",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": "Amount and split are back-solved, not stated (Community about 3.42M, Treasury about 0.83M). No insiders in this tranche."
+    },
+    {
+     "date": "2026-02-07",
+     "timeUTC": null,
+     "amountTokens": 4250000,
+     "amountHow": "derived and approximate (about 4.25M): tokenomics.com shows each tranche as a share of previously unlocked vesting supply (Jun 14.3%, Jul 12.5%, Aug 11.1%, Sep 10.0% = 1/7, 1/8, 1/9, 1/10), i.e. equal monthly tranches since Nov 2025; back-solving from the 7 Oct 2026 tranche (42.25M = 90.4%) gives about 4.25M, which matches that tranche's Community (8.1%) plus Treasury share. Date not shown individually; implied by the equal-tranche pattern (7 tranches before June).",
+     "type": "linear-monthly",
+     "shape": "unknown",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.805,
+      "ecosystem": 0.195,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com KGeN unlocks (TGE 7 Oct 2025, 120 monthly events on the 7th; dated rows Jun-Dec 2026 with % of unlocked; next 7 Jan 2027 = 4,583,333; per-bucket terms)",
+       "url": "https://app.tokenomics.com/tokenomics/kgen/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients",
+        "vesting terms"
+       ]
+      },
+      {
+       "label": "Bitrue: KGEN token unlock October 2026 (7 Oct 2026: 42.25M; Foundation 42.2%, Private Investors 37.9%, Insiders 11.8%, Community 8.1%; cites tokenomics.com)",
+       "url": "https://www.bitrue.com/blog/kgen-token-unlock",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": "Amount and split are back-solved, not stated (Community about 3.42M, Treasury about 0.83M). No insiders in this tranche."
+    },
+    {
+     "date": "2026-03-07",
+     "timeUTC": null,
+     "amountTokens": 4250000,
+     "amountHow": "derived and approximate (about 4.25M): tokenomics.com shows each tranche as a share of previously unlocked vesting supply (Jun 14.3%, Jul 12.5%, Aug 11.1%, Sep 10.0% = 1/7, 1/8, 1/9, 1/10), i.e. equal monthly tranches since Nov 2025; back-solving from the 7 Oct 2026 tranche (42.25M = 90.4%) gives about 4.25M, which matches that tranche's Community (8.1%) plus Treasury share. Date not shown individually; implied by the equal-tranche pattern (7 tranches before June).",
+     "type": "linear-monthly",
+     "shape": "unknown",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.805,
+      "ecosystem": 0.195,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com KGeN unlocks (TGE 7 Oct 2025, 120 monthly events on the 7th; dated rows Jun-Dec 2026 with % of unlocked; next 7 Jan 2027 = 4,583,333; per-bucket terms)",
+       "url": "https://app.tokenomics.com/tokenomics/kgen/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients",
+        "vesting terms"
+       ]
+      },
+      {
+       "label": "Bitrue: KGEN token unlock October 2026 (7 Oct 2026: 42.25M; Foundation 42.2%, Private Investors 37.9%, Insiders 11.8%, Community 8.1%; cites tokenomics.com)",
+       "url": "https://www.bitrue.com/blog/kgen-token-unlock",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": "Amount and split are back-solved, not stated (Community about 3.42M, Treasury about 0.83M). No insiders in this tranche."
+    },
+    {
+     "date": "2026-04-07",
+     "timeUTC": null,
+     "amountTokens": 4250000,
+     "amountHow": "derived and approximate (about 4.25M): tokenomics.com shows each tranche as a share of previously unlocked vesting supply (Jun 14.3%, Jul 12.5%, Aug 11.1%, Sep 10.0% = 1/7, 1/8, 1/9, 1/10), i.e. equal monthly tranches since Nov 2025; back-solving from the 7 Oct 2026 tranche (42.25M = 90.4%) gives about 4.25M, which matches that tranche's Community (8.1%) plus Treasury share. Date not shown individually; implied by the equal-tranche pattern (7 tranches before June).",
+     "type": "linear-monthly",
+     "shape": "unknown",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.805,
+      "ecosystem": 0.195,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com KGeN unlocks (TGE 7 Oct 2025, 120 monthly events on the 7th; dated rows Jun-Dec 2026 with % of unlocked; next 7 Jan 2027 = 4,583,333; per-bucket terms)",
+       "url": "https://app.tokenomics.com/tokenomics/kgen/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients",
+        "vesting terms"
+       ]
+      },
+      {
+       "label": "Bitrue: KGEN token unlock October 2026 (7 Oct 2026: 42.25M; Foundation 42.2%, Private Investors 37.9%, Insiders 11.8%, Community 8.1%; cites tokenomics.com)",
+       "url": "https://www.bitrue.com/blog/kgen-token-unlock",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": "Amount and split are back-solved, not stated (Community about 3.42M, Treasury about 0.83M). No insiders in this tranche."
+    },
+    {
+     "date": "2026-05-07",
+     "timeUTC": null,
+     "amountTokens": 4250000,
+     "amountHow": "derived and approximate (about 4.25M): tokenomics.com shows each tranche as a share of previously unlocked vesting supply (Jun 14.3%, Jul 12.5%, Aug 11.1%, Sep 10.0% = 1/7, 1/8, 1/9, 1/10), i.e. equal monthly tranches since Nov 2025; back-solving from the 7 Oct 2026 tranche (42.25M = 90.4%) gives about 4.25M, which matches that tranche's Community (8.1%) plus Treasury share. Date not shown individually; implied by the equal-tranche pattern (7 tranches before June).",
+     "type": "linear-monthly",
+     "shape": "unknown",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.805,
+      "ecosystem": 0.195,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com KGeN unlocks (TGE 7 Oct 2025, 120 monthly events on the 7th; dated rows Jun-Dec 2026 with % of unlocked; next 7 Jan 2027 = 4,583,333; per-bucket terms)",
+       "url": "https://app.tokenomics.com/tokenomics/kgen/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients",
+        "vesting terms"
+       ]
+      },
+      {
+       "label": "Bitrue: KGEN token unlock October 2026 (7 Oct 2026: 42.25M; Foundation 42.2%, Private Investors 37.9%, Insiders 11.8%, Community 8.1%; cites tokenomics.com)",
+       "url": "https://www.bitrue.com/blog/kgen-token-unlock",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": "Amount and split are back-solved, not stated (Community about 3.42M, Treasury about 0.83M). No insiders in this tranche."
+    },
+    {
+     "date": "2026-06-07",
+     "timeUTC": null,
+     "amountTokens": 4250000,
+     "amountHow": "derived and approximate (about 4.25M): tokenomics.com shows each tranche as a share of previously unlocked vesting supply (Jun 14.3%, Jul 12.5%, Aug 11.1%, Sep 10.0% = 1/7, 1/8, 1/9, 1/10), i.e. equal monthly tranches since Nov 2025; back-solving from the 7 Oct 2026 tranche (42.25M = 90.4%) gives about 4.25M, which matches that tranche's Community (8.1%) plus Treasury share. Date shown on tokenomics.com.",
+     "type": "linear-monthly",
+     "shape": "unknown",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.805,
+      "ecosystem": 0.195,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com KGeN unlocks (TGE 7 Oct 2025, 120 monthly events on the 7th; dated rows Jun-Dec 2026 with % of unlocked; next 7 Jan 2027 = 4,583,333; per-bucket terms)",
+       "url": "https://app.tokenomics.com/tokenomics/kgen/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients",
+        "vesting terms"
+       ]
+      },
+      {
+       "label": "Bitrue: KGEN token unlock October 2026 (7 Oct 2026: 42.25M; Foundation 42.2%, Private Investors 37.9%, Insiders 11.8%, Community 8.1%; cites tokenomics.com)",
+       "url": "https://www.bitrue.com/blog/kgen-token-unlock",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": "Amount and split are back-solved, not stated (Community about 3.42M, Treasury about 0.83M). No insiders in this tranche."
+    },
+    {
+     "date": "2026-07-07",
+     "timeUTC": null,
+     "amountTokens": 4250000,
+     "amountHow": "derived and approximate (about 4.25M): tokenomics.com shows each tranche as a share of previously unlocked vesting supply (Jun 14.3%, Jul 12.5%, Aug 11.1%, Sep 10.0% = 1/7, 1/8, 1/9, 1/10), i.e. equal monthly tranches since Nov 2025; back-solving from the 7 Oct 2026 tranche (42.25M = 90.4%) gives about 4.25M, which matches that tranche's Community (8.1%) plus Treasury share. Date shown on tokenomics.com.",
+     "type": "linear-monthly",
+     "shape": "unknown",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.805,
+      "ecosystem": 0.195,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com KGeN unlocks (TGE 7 Oct 2025, 120 monthly events on the 7th; dated rows Jun-Dec 2026 with % of unlocked; next 7 Jan 2027 = 4,583,333; per-bucket terms)",
+       "url": "https://app.tokenomics.com/tokenomics/kgen/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients",
+        "vesting terms"
+       ]
+      },
+      {
+       "label": "Bitrue: KGEN token unlock October 2026 (7 Oct 2026: 42.25M; Foundation 42.2%, Private Investors 37.9%, Insiders 11.8%, Community 8.1%; cites tokenomics.com)",
+       "url": "https://www.bitrue.com/blog/kgen-token-unlock",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": "Amount and split are back-solved, not stated (Community about 3.42M, Treasury about 0.83M). No insiders in this tranche."
+    },
+    {
+     "date": "2026-08-07",
+     "timeUTC": null,
+     "amountTokens": 4250000,
+     "amountHow": "derived and approximate (about 4.25M): tokenomics.com shows each tranche as a share of previously unlocked vesting supply (Jun 14.3%, Jul 12.5%, Aug 11.1%, Sep 10.0% = 1/7, 1/8, 1/9, 1/10), i.e. equal monthly tranches since Nov 2025; back-solving from the 7 Oct 2026 tranche (42.25M = 90.4%) gives about 4.25M, which matches that tranche's Community (8.1%) plus Treasury share. Date shown on tokenomics.com.",
+     "type": "linear-monthly",
+     "shape": "unknown",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.805,
+      "ecosystem": 0.195,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com KGeN unlocks (TGE 7 Oct 2025, 120 monthly events on the 7th; dated rows Jun-Dec 2026 with % of unlocked; next 7 Jan 2027 = 4,583,333; per-bucket terms)",
+       "url": "https://app.tokenomics.com/tokenomics/kgen/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients",
+        "vesting terms"
+       ]
+      },
+      {
+       "label": "Bitrue: KGEN token unlock October 2026 (7 Oct 2026: 42.25M; Foundation 42.2%, Private Investors 37.9%, Insiders 11.8%, Community 8.1%; cites tokenomics.com)",
+       "url": "https://www.bitrue.com/blog/kgen-token-unlock",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": "Amount and split are back-solved, not stated (Community about 3.42M, Treasury about 0.83M). No insiders in this tranche."
+    },
+    {
+     "date": "2026-09-07",
+     "timeUTC": null,
+     "amountTokens": 4250000,
+     "amountHow": "derived and approximate (about 4.25M): tokenomics.com shows each tranche as a share of previously unlocked vesting supply (Jun 14.3%, Jul 12.5%, Aug 11.1%, Sep 10.0% = 1/7, 1/8, 1/9, 1/10), i.e. equal monthly tranches since Nov 2025; back-solving from the 7 Oct 2026 tranche (42.25M = 90.4%) gives about 4.25M, which matches that tranche's Community (8.1%) plus Treasury share. Date shown on tokenomics.com.",
+     "type": "linear-monthly",
+     "shape": "unknown",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.805,
+      "ecosystem": 0.195,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com KGeN unlocks (TGE 7 Oct 2025, 120 monthly events on the 7th; dated rows Jun-Dec 2026 with % of unlocked; next 7 Jan 2027 = 4,583,333; per-bucket terms)",
+       "url": "https://app.tokenomics.com/tokenomics/kgen/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients",
+        "vesting terms"
+       ]
+      },
+      {
+       "label": "Bitrue: KGEN token unlock October 2026 (7 Oct 2026: 42.25M; Foundation 42.2%, Private Investors 37.9%, Insiders 11.8%, Community 8.1%; cites tokenomics.com)",
+       "url": "https://www.bitrue.com/blog/kgen-token-unlock",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": "Amount and split are back-solved, not stated (Community about 3.42M, Treasury about 0.83M). No insiders in this tranche."
+    },
+    {
+     "date": "2026-10-07",
+     "timeUTC": null,
+     "amountTokens": 42250000,
+     "amountHow": "stated by Bitrue (citing tokenomics.com): 42.25M, 4.2% of total supply",
+     "type": "cliff",
+     "shape": "lump",
+     "firstInsiderUnlock": true,
+     "recipientsMix": {
+      "team": 0.5204,
+      "investors": 0.379,
+      "community": 0.081,
+      "ecosystem": 0.0196,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Bitrue: KGEN token unlock October 2026 (7 Oct 2026: 42.25M; Foundation 42.2%, Private Investors 37.9%, Insiders 11.8%, Community 8.1%; cites tokenomics.com)",
+       "url": "https://www.bitrue.com/blog/kgen-token-unlock",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com KGeN unlocks (TGE 7 Oct 2025, 120 monthly events on the 7th; dated rows Jun-Dec 2026 with % of unlocked; next 7 Jan 2027 = 4,583,333; per-bucket terms)",
+       "url": "https://app.tokenomics.com/tokenomics/kgen/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients",
+        "vesting terms"
+       ]
+      }
+     ],
+     "gaps": "End of the 12-month cliff: 10% of Private Investors (16M), of Team & Advisors (17M) and of the 5% Insiders bucket (5M) released as a block (back-loaded 10/20/30/40% yearly per tokenomics.com). Stated split is Foundation 42.2 / Private Investors 37.9 / Insiders 11.8 / Community 8.1; I moved the Team & Advisors part of 'Foundation' (17M) into team, leaving treasury 0.83M as ecosystem. How the remaining insider tokens release after this date (yearly blocks vs monthly) is not stated."
+    },
+    {
+     "date": "2026-11-07",
+     "timeUTC": null,
+     "amountTokens": 4583333,
+     "amountHow": "derived: tokenomics.com and CoinGecko state 4,583,333 for the next tranche (7 Jan 2027: Community 3M + Treasury 1.58M); tokenomics.com's Nov/Dec/Jan shares (5.1/4.9/4.7% of unlocked) fit the same size",
+     "type": "linear-monthly",
+     "shape": "unknown",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.655,
+      "ecosystem": 0.345,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com KGeN unlocks (TGE 7 Oct 2025, 120 monthly events on the 7th; dated rows Jun-Dec 2026 with % of unlocked; next 7 Jan 2027 = 4,583,333; per-bucket terms)",
+       "url": "https://app.tokenomics.com/tokenomics/kgen/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients",
+        "vesting terms"
+       ]
+      },
+      {
+       "label": "CoinGecko KGeN (API id kgen; next unlock 7 Jan: 4.58M = Community 3M + Treasury 1.58M; total/max 978M)",
+       "url": "https://www.coingecko.com/en/coins/kgen",
+       "kind": "aggregator",
+       "confirms": [
+        "day-7 cadence",
+        "tranche size",
+        "coingeckoId"
+       ]
+      }
+     ],
+     "gaps": "Amount for this date is not stated directly; split is the one stated for the Jan 2027 tranche. Only 2 recipient groups: no insider tokens."
+    },
+    {
+     "date": "2026-12-07",
+     "timeUTC": null,
+     "amountTokens": 4583333,
+     "amountHow": "derived: tokenomics.com and CoinGecko state 4,583,333 for the next tranche (7 Jan 2027: Community 3M + Treasury 1.58M); tokenomics.com's Nov/Dec/Jan shares (5.1/4.9/4.7% of unlocked) fit the same size",
+     "type": "linear-monthly",
+     "shape": "unknown",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.655,
+      "ecosystem": 0.345,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com KGeN unlocks (TGE 7 Oct 2025, 120 monthly events on the 7th; dated rows Jun-Dec 2026 with % of unlocked; next 7 Jan 2027 = 4,583,333; per-bucket terms)",
+       "url": "https://app.tokenomics.com/tokenomics/kgen/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients",
+        "vesting terms"
+       ]
+      },
+      {
+       "label": "CoinGecko KGeN (API id kgen; next unlock 7 Jan: 4.58M = Community 3M + Treasury 1.58M; total/max 978M)",
+       "url": "https://www.coingecko.com/en/coins/kgen",
+       "kind": "aggregator",
+       "confirms": [
+        "day-7 cadence",
+        "tranche size",
+        "coingeckoId"
+       ]
+      }
+     ],
+     "gaps": "Amount for this date is not stated directly; split is the one stated for the Jan 2027 tranche. Only 2 recipient groups: no insider tokens."
+    }
+   ],
+   "continuous": null,
+   "gaps": "No primary vesting document opened (Tokenomist's KGEN pages returned 404). Only the 7 Oct 2026 cliff has a stated amount; the monthly Community/Treasury tranches are back-solved from tokenomics.com percentages and are approximate. tokenomics.com's own page is internally inconsistent (FAQ places the biggest unlock on 7 Oct 2027).",
+   "verify": {
+    "status": "partial",
+    "notes": "Date holds (12-month cliff from the 7 Oct 2025 TGE; tokenomics.com shows 7 Oct 2026 as a 4-recipient event at 90.4% of market cap against 2-recipient events of about 5% in Nov and Dec). The 42.25M amount is NOT independently confirmed: Bitrue only repeats tokenomics.com, whose model releases 10% of the three insider buckets as a yearly block (16M + 17M + 5M). CoinGlass, an independent tracker, instead models Team & Advisors and Seed as quarterly tranches of about 19.0M (7 Jan and 7 Apr 2027: 24.46M vs 5.46M in other months), which implies a smaller block on 7 Oct 2026 and contradicts tokenomics.com showing no insiders on 7 Jan 2027. A pre-TGE BingX guide says 12-month lock then 36-month linear, with different allocation percentages, so it is likely outdated. Both current trackers show a block on the cliff day, hence lump, but its size (38M insider vs roughly 19M) is open. Project docs (kgen.gitbook.io/kgen/tokenomics/r-kgen) were blocked; the schedule is published as an image. Also: 22M KGEN were burned in June 2026 (The Defiant), CoinGlass uses 978M supply.",
+    "checkedAt": "2026-12-27T03:07:49Z"
+   },
+   "addedAt": "2026-12-27T03:07:49Z"
+  },
+  {
    "token": "KITE",
    "name": "Kite AI",
    "coingeckoId": "kite-2",
@@ -31867,6 +32353,91 @@
    }
   },
   {
+   "token": "LISTA",
+   "name": "Lista DAO",
+   "coingeckoId": "lista",
+   "events": [
+    {
+     "date": "2026-12-20",
+     "timeUTC": null,
+     "amountTokens": 33440000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.065,
+      "investors": 0.673,
+      "community": 0,
+      "ecosystem": 0.262,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinGecko Lista unlock widget (= Tokenomist, read 19 Dec 23:31 UTC): 20 Dec, 33.44M ($3.26M; investors & advisors 22.5M, DAO treasury 5M, ecosystem 3.75M, team 2.19M), '9 hours away'",
+       "url": "https://www.coingecko.com/en/coins/lista-dao",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com Lista unlocks (read 19 Dec 12:23 UTC): 20 Dec 2026, 32,094,368 LISTA; Private Investors 70.1% (~22.5M), Foundation 15.6%, Community 7.5%, Insiders 6.8%",
+       "url": "https://app.tokenomics.com/tokenomics/lista-dao/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DefiLlama Lista unlocks (read 19 Dec 05:42 UTC): 20 Dec 02:31 UTC, only 3.13M to DAO Treasury; notes Aug 2025 20% burn cut community/treasury/investor/team allocations",
+       "url": "https://defillama.com/protocol/unlocks/lista-dao",
+       "kind": "aggregator",
+       "confirms": [
+        "date"
+       ]
+      },
+      {
+       "label": "KuCoin flash (13 Dec 2026): LISTA 20 Dec 15:00 UTC+3, $3.02M, 8.46% of market value",
+       "url": "https://www.kucoin.com/news/flash/major-token-unlocks-scheduled-for-18-altcoins-this-week",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "time"
+       ]
+      },
+      {
+       "label": "Lista DAO Medium unlocking schedule (previous pass, not re-opened: blocked): investors 180M over 8 quarters to Mar 2027 = 22.5M/quarter",
+       "url": "https://medium.com/listadao/product-update-lista-unlocking-schedule-99a65d77204c",
+       "kind": "primary",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinLaunch Lista vesting (previous pass, not re-opened): 20 Dec 2026, 33M",
+       "url": "https://coinlaunch.space/projects/lista-dao/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 2.67,
+      "confidence": 75,
+      "scoredAt": "2026-12-21T04:17:15Z"
+     }
+    }
+   ],
+   "harvested": true
+  },
+  {
    "token": "LIT",
    "name": "Lighter",
    "coingeckoId": null,
@@ -31874,6 +32445,115 @@
    "listed": "2025-12",
    "events": [],
    "gaps": "No qualifying unlock found in the window. Tokenomist's Lighter page: total supply 1B (Team 26%, Ecosystem 25%, Airdrop 25%, Investor 24%) and circulating 250,000,000 (25%), which is just the TGE airdrop. So no Team/Investor/Ecosystem tokens unlocked between TGE and late Oct 2026. Tokenomist's Oct 2026 digests mention LIT only for buybacks and a 12 Oct 2026 burn of 2,452,017 LIT, not unlocks. The Team/Investor cliff falls in Dec 2026 (Tokenomist research title 'the December 2026 cliff'; earlier desk research gives 27-30 Dec 2026), outside the window. The TGE/listing (30 Dec 2025 per earlier desk research, not re-verified) is a launch, not an unlock, so it is not listed. Ticker check: this assumes LIT = Lighter. Litentry's old LIT ticker was rebranded and is not covered. No Ecosystem (25%) release schedule was found, so discretionary ecosystem distributions in the window cannot be ruled out. coingeckoId unconfirmed (likely 'lighter')."
+  },
+  {
+   "token": "LYN",
+   "name": "Everlyn",
+   "coingeckoId": "everlyn",
+   "maxSupply": 1000000000,
+   "maxSupplyBasis": "total (CoinGecko shows max supply as unlimited; Tokenomist projects 1B by 2035)",
+   "listed": "2025-10",
+   "events": [
+    {
+     "date": "2026-04-06",
+     "timeUTC": null,
+     "amountTokens": 71500000,
+     "amountHow": "stated by CoinLaunch FAQ (71.5M total); equals 33% of Early Supporters Pre+Seed (48.51M) + 33% of Series A (22.77M) at the end of their 6-month cliff, plus the first day of Node Rewards (218.58K)",
+     "type": "cliff",
+     "shape": "lump",
+     "firstInsiderUnlock": true,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0.9969,
+      "community": 0.0031,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinLaunch Everlyn vesting (per-round terms, cliff dates and cliff amounts; FAQ total 71.5M on 6 Apr 2026; TGE 6 Oct 2025)",
+       "url": "https://coinlaunch.space/projects/everlyn/vesting/",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinLaunch Everlyn past unlocks (266 daily rows, 839.84K LYN/day across 5 rounds in Dec 2026)",
+       "url": "https://coinlaunch.space/projects/everlyn/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "daily stream size",
+        "per-round daily amounts"
+       ]
+      }
+     ],
+     "gaps": "Single aggregator; the dated row itself (oldest of 266) was not opened, the date comes from the 6-month cliff after the 6 Oct 2025 TGE as shown in CoinLaunch's schedule table. That table also prints 57.92M against Node Rewards on this date, which is the cumulative unlocked to date, not a one-day release. Daily linear vesting of the remaining 67% starts the next day."
+    },
+    {
+     "date": "2026-10-06",
+     "timeUTC": null,
+     "amountTokens": 65340000,
+     "amountHow": "stated by CoinLaunch: 33% of Initial Core Contributors (198M) at the end of the 1-year cliff. Excludes the same day's ordinary daily stream (about 0.66M).",
+     "type": "cliff",
+     "shape": "lump",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 1,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinLaunch Everlyn vesting (per-round terms, cliff dates and cliff amounts; FAQ total 71.5M on 6 Apr 2026; TGE 6 Oct 2025)",
+       "url": "https://coinlaunch.space/projects/everlyn/vesting/",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "gaps": "First TEAM unlock, but not the first insider unlock (investors unlocked 6 Apr 2026). Single aggregator; CoinLaunch's column for this date is not explicitly labelled, the date follows from the 1-year cliff."
+    }
+   ],
+   "continuous": {
+    "type": "continuous",
+    "amountTokens": null,
+    "note": "Daily linear release, no single unlock day: about 839.84K LYN/day in Dec 2026 across Node Rewards (218.58K), R&D & Ecosystem (241.8K), Pre+Seed (134.73K), Series A (63.24K) and Core Contributors (181.48K), per CoinLaunch; Tokenomist shows 25.2M over the next 30 days.",
+    "sources": [
+     {
+      "label": "CoinLaunch Everlyn past unlocks (266 daily rows, 839.84K LYN/day across 5 rounds in Dec 2026)",
+      "url": "https://coinlaunch.space/projects/everlyn/vesting/?timeStatus=past",
+      "kind": "aggregator",
+      "confirms": [
+       "daily stream size",
+       "per-round daily amounts"
+      ]
+     },
+     {
+      "label": "Tokenomist Everlyn (allocations; 'most allocations release via cliff', R&D & Ecosystem linear; 25.2M linear over next 30 days)",
+      "url": "https://tokenomist.ai/everlyn",
+      "kind": "aggregator",
+      "confirms": [
+       "allocations",
+       "stream size"
+      ]
+     }
+    ]
+   },
+   "gaps": "Both lump events rest on one aggregator (CoinLaunch); Tokenomist's event table did not load and no Everlyn primary vesting document was opened. CoinGecko's page carries a mid-December 2026 headline that Binance will settle and delist the LYN perpetual, so LYNUSDT may no longer trade on Binance Futures.",
+   "verify": {
+    "status": "partial",
+    "notes": "Still a single source (CoinLaunch); no second source found and the project whitepaper (lynlabs.gitbook.io/lyn) was blocked in this run. CoinLaunch terms: TGE 6 Oct 2025, Early Supporters Pre+Seed and Series A have a 6-month cliff with a 33% cliff unlock (48.51M + 22.77M) on 6 Apr 2026, then the remaining 67% vests daily; FAQ total 71.5M including 218.58K first-day Node Rewards. Internally consistent: daily rates 134.73K and 63.24K times the days since 7 Apr reproduce the 35.57M and 16.7M shown as linearly unlocked. Shape lump (a 33% block on the cliff day). It is the first investor unlock; the team (Initial Core Contributors) cliff came later, 6 Oct 2026. The dated 6 Apr 2026 row itself was not reachable (past list shows only the newest 15 of 266 rows).",
+    "checkedAt": "2026-12-27T03:07:49Z"
+   },
+   "addedAt": "2026-12-27T03:07:49Z"
   },
   {
    "token": "M",
@@ -38724,6 +39404,420 @@
    "addedAt": "2026-12-06T03:05:06Z"
   },
   {
+   "token": "ON",
+   "name": "Orochi Network",
+   "coingeckoId": "orochi-network",
+   "maxSupply": 1000000000,
+   "maxSupplyBasis": "max (CoinGecko total supply 700M)",
+   "listed": "2025-10",
+   "events": [
+    {
+     "date": "2026-01-24",
+     "timeUTC": null,
+     "amountTokens": 24603445,
+     "amountHow": "Derived, not stated: tokenomics.com gives token counts only for 2026-12-24 (12,353,445 ON = Private Investors 54% + Community/Ecosystem 46%), which matches its terms (Investors 80M: 3-month cliff then 12-month linear = 6,666,667/mo; Ecosystem 216M: 5% TGE then 36-month linear = ~5.69M/mo). Quarterly Foundation step added (150M, 2% at TGE, then 12 quarterly periods = 12,250,000). This month's row is NOT shown on the page (it lists only the last 7 past unlocks); included because the vesting terms imply it.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": true,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0.271,
+      "community": 0,
+      "ecosystem": 0.729,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Orochi Network unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/orochi-network/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients",
+        "vesting terms"
+       ]
+      },
+      {
+       "label": "tokenomics.com Orochi Network",
+       "url": "https://app.tokenomics.com/tokenomics/orochi-network",
+       "kind": "aggregator",
+       "confirms": [
+        "vesting terms",
+        "TGE date"
+       ]
+      }
+     ],
+     "gaps": "First investor tranche (3-month cliff from 2025-10-24 TGE) and first quarterly Foundation tranche; both inferred from terms (investor stream must start 2026-01-24 for 12 tranches to end 2026-12-24, the last month investors appear). Not confirmed by a second source."
+    },
+    {
+     "date": "2026-02-24",
+     "timeUTC": null,
+     "amountTokens": 12353445,
+     "amountHow": "Derived, not stated: tokenomics.com gives token counts only for 2026-12-24 (12,353,445 ON = Private Investors 54% + Community/Ecosystem 46%), which matches its terms (Investors 80M: 3-month cliff then 12-month linear = 6,666,667/mo; Ecosystem 216M: 5% TGE then 36-month linear = ~5.69M/mo). This month's row is NOT shown on the page (it lists only the last 7 past unlocks); included because the vesting terms imply it.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0.54,
+      "community": 0,
+      "ecosystem": 0.46,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Orochi Network unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/orochi-network/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients",
+        "vesting terms"
+       ]
+      },
+      {
+       "label": "tokenomics.com Orochi Network",
+       "url": "https://app.tokenomics.com/tokenomics/orochi-network",
+       "kind": "aggregator",
+       "confirms": [
+        "vesting terms",
+        "TGE date"
+       ]
+      }
+     ],
+     "gaps": null
+    },
+    {
+     "date": "2026-03-24",
+     "timeUTC": null,
+     "amountTokens": 12353445,
+     "amountHow": "Derived, not stated: tokenomics.com gives token counts only for 2026-12-24 (12,353,445 ON = Private Investors 54% + Community/Ecosystem 46%), which matches its terms (Investors 80M: 3-month cliff then 12-month linear = 6,666,667/mo; Ecosystem 216M: 5% TGE then 36-month linear = ~5.69M/mo). This month's row is NOT shown on the page (it lists only the last 7 past unlocks); included because the vesting terms imply it.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0.54,
+      "community": 0,
+      "ecosystem": 0.46,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Orochi Network unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/orochi-network/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients",
+        "vesting terms"
+       ]
+      },
+      {
+       "label": "tokenomics.com Orochi Network",
+       "url": "https://app.tokenomics.com/tokenomics/orochi-network",
+       "kind": "aggregator",
+       "confirms": [
+        "vesting terms",
+        "TGE date"
+       ]
+      }
+     ],
+     "gaps": null
+    },
+    {
+     "date": "2026-04-24",
+     "timeUTC": null,
+     "amountTokens": 24603445,
+     "amountHow": "Derived, not stated: tokenomics.com gives token counts only for 2026-12-24 (12,353,445 ON = Private Investors 54% + Community/Ecosystem 46%), which matches its terms (Investors 80M: 3-month cliff then 12-month linear = 6,666,667/mo; Ecosystem 216M: 5% TGE then 36-month linear = ~5.69M/mo). Quarterly Foundation step added (150M, 2% at TGE, then 12 quarterly periods = 12,250,000). This month's row is NOT shown on the page (it lists only the last 7 past unlocks); included because the vesting terms imply it.",
+     "type": "linear-monthly",
+     "shape": "lump",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0.271,
+      "community": 0,
+      "ecosystem": 0.729,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Orochi Network unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/orochi-network/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients",
+        "vesting terms"
+       ]
+      },
+      {
+       "label": "tokenomics.com Orochi Network",
+       "url": "https://app.tokenomics.com/tokenomics/orochi-network",
+       "kind": "aggregator",
+       "confirms": [
+        "vesting terms",
+        "TGE date"
+       ]
+      }
+     ],
+     "gaps": null
+    },
+    {
+     "date": "2026-05-24",
+     "timeUTC": null,
+     "amountTokens": 12353445,
+     "amountHow": "Derived, not stated: tokenomics.com gives token counts only for 2026-12-24 (12,353,445 ON = Private Investors 54% + Community/Ecosystem 46%), which matches its terms (Investors 80M: 3-month cliff then 12-month linear = 6,666,667/mo; Ecosystem 216M: 5% TGE then 36-month linear = ~5.69M/mo). This month's row is NOT shown on the page (it lists only the last 7 past unlocks); included because the vesting terms imply it.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0.54,
+      "community": 0,
+      "ecosystem": 0.46,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Orochi Network unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/orochi-network/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients",
+        "vesting terms"
+       ]
+      },
+      {
+       "label": "tokenomics.com Orochi Network",
+       "url": "https://app.tokenomics.com/tokenomics/orochi-network",
+       "kind": "aggregator",
+       "confirms": [
+        "vesting terms",
+        "TGE date"
+       ]
+      }
+     ],
+     "gaps": null
+    },
+    {
+     "date": "2026-06-24",
+     "timeUTC": null,
+     "amountTokens": 12353445,
+     "amountHow": "Derived, not stated: tokenomics.com gives token counts only for 2026-12-24 (12,353,445 ON = Private Investors 54% + Community/Ecosystem 46%), which matches its terms (Investors 80M: 3-month cliff then 12-month linear = 6,666,667/mo; Ecosystem 216M: 5% TGE then 36-month linear = ~5.69M/mo). This date is shown on the page as a past unlock (5.10% of MCAP, 2 recipients) without a token count.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0.54,
+      "community": 0,
+      "ecosystem": 0.46,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Orochi Network unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/orochi-network/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients",
+        "vesting terms"
+       ]
+      },
+      {
+       "label": "tokenomics.com Orochi Network",
+       "url": "https://app.tokenomics.com/tokenomics/orochi-network",
+       "kind": "aggregator",
+       "confirms": [
+        "vesting terms",
+        "TGE date"
+       ]
+      }
+     ],
+     "gaps": null
+    },
+    {
+     "date": "2026-07-24",
+     "timeUTC": null,
+     "amountTokens": 24603445,
+     "amountHow": "Derived, not stated: tokenomics.com gives token counts only for 2026-12-24 (12,353,445 ON = Private Investors 54% + Community/Ecosystem 46%), which matches its terms (Investors 80M: 3-month cliff then 12-month linear = 6,666,667/mo; Ecosystem 216M: 5% TGE then 36-month linear = ~5.69M/mo). Quarterly Foundation step added (150M, 2% at TGE, then 12 quarterly periods = 12,250,000). This date is shown on the page as a past unlock (9.70% of MCAP, 3 recipients) without a token count.",
+     "type": "linear-monthly",
+     "shape": "lump",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0.271,
+      "community": 0,
+      "ecosystem": 0.729,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Orochi Network unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/orochi-network/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients",
+        "vesting terms"
+       ]
+      },
+      {
+       "label": "tokenomics.com Orochi Network",
+       "url": "https://app.tokenomics.com/tokenomics/orochi-network",
+       "kind": "aggregator",
+       "confirms": [
+        "vesting terms",
+        "TGE date"
+       ]
+      }
+     ],
+     "gaps": null
+    },
+    {
+     "date": "2026-08-24",
+     "timeUTC": null,
+     "amountTokens": 12353445,
+     "amountHow": "Derived, not stated: tokenomics.com gives token counts only for 2026-12-24 (12,353,445 ON = Private Investors 54% + Community/Ecosystem 46%), which matches its terms (Investors 80M: 3-month cliff then 12-month linear = 6,666,667/mo; Ecosystem 216M: 5% TGE then 36-month linear = ~5.69M/mo). This date is shown on the page as a past unlock (4.40% of MCAP, 2 recipients) without a token count.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0.54,
+      "community": 0,
+      "ecosystem": 0.46,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Orochi Network unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/orochi-network/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients",
+        "vesting terms"
+       ]
+      },
+      {
+       "label": "tokenomics.com Orochi Network",
+       "url": "https://app.tokenomics.com/tokenomics/orochi-network",
+       "kind": "aggregator",
+       "confirms": [
+        "vesting terms",
+        "TGE date"
+       ]
+      }
+     ],
+     "gaps": null
+    },
+    {
+     "date": "2026-09-24",
+     "timeUTC": null,
+     "amountTokens": 12353445,
+     "amountHow": "Derived, not stated: tokenomics.com gives token counts only for 2026-12-24 (12,353,445 ON = Private Investors 54% + Community/Ecosystem 46%), which matches its terms (Investors 80M: 3-month cliff then 12-month linear = 6,666,667/mo; Ecosystem 216M: 5% TGE then 36-month linear = ~5.69M/mo). This date is shown on the page as a past unlock (4.20% of MCAP, 2 recipients) without a token count.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0.54,
+      "community": 0,
+      "ecosystem": 0.46,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Orochi Network unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/orochi-network/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients",
+        "vesting terms"
+       ]
+      },
+      {
+       "label": "tokenomics.com Orochi Network",
+       "url": "https://app.tokenomics.com/tokenomics/orochi-network",
+       "kind": "aggregator",
+       "confirms": [
+        "vesting terms",
+        "TGE date"
+       ]
+      }
+     ],
+     "gaps": null
+    },
+    {
+     "date": "2026-11-24",
+     "timeUTC": null,
+     "amountTokens": 12353445,
+     "amountHow": "Derived, not stated: tokenomics.com gives token counts only for 2026-12-24 (12,353,445 ON = Private Investors 54% + Community/Ecosystem 46%), which matches its terms (Investors 80M: 3-month cliff then 12-month linear = 6,666,667/mo; Ecosystem 216M: 5% TGE then 36-month linear = ~5.69M/mo). This date is shown on the page as a past unlock (3.50% of MCAP, 2 recipients) without a token count.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0.54,
+      "community": 0,
+      "ecosystem": 0.46,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Orochi Network unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/orochi-network/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients",
+        "vesting terms"
+       ]
+      },
+      {
+       "label": "tokenomics.com Orochi Network",
+       "url": "https://app.tokenomics.com/tokenomics/orochi-network",
+       "kind": "aggregator",
+       "confirms": [
+        "vesting terms",
+        "TGE date"
+       ]
+      }
+     ],
+     "gaps": null
+    }
+   ],
+   "continuous": {
+    "type": "continuous",
+    "date": null,
+    "note": "Network Emissions pool (30% of supply): tokenomics.com gives no vesting info ('undisclosed'); 5-year emission schedule mentioned. Treated as undated."
+   },
+   "gaps": "Single-source: every ON event rests on tokenomics.com (aggregator); project docs, Tokenomist, CryptoRank and DropsTab pages for ON were not found by search. Token amounts are derived from vesting terms, except the Dec 24 composition used as the template. Quarterly months are marked 'lump' because a whole quarterly Foundation tranche lands with the monthly steps. Tokenomics.com buckets the Ecosystem pool under 'Community'; it is put in the ecosystem bucket here. Airdrop pool (3.8%, 36.8% at TGE): remaining schedule not given (page also shows it 100% released) - any airdrop tranches in the window are missing. Team (10%) first unlock is 2027-01-24, outside the window. 'listed' = TGE month 2025-10-24 per tokenomics.com.",
+   "tokenSources": [
+    {
+     "label": "CoinGecko Orochi Network",
+     "url": "https://www.coingecko.com/en/coins/orochi-network",
+     "kind": "aggregator",
+     "confirms": [
+      "coingeckoId",
+      "supply",
+      "Binance futures ONUSDT"
+     ]
+    }
+   ],
+   "verify": {
+    "status": "partial",
+    "notes": "Still tokenomics.com only; docs.orochi.network and a second aggregator were blocked in this run. The derivation checks out against the page's stated numbers: 24 Dec 2026 = 12,353,445 with Private Investors 54% = 6.67M (80M over 12 months) and no investors in the 24 Jan 2027 tranche, so the 12 investor steps ran 24 Jan - 24 Dec 2026; 24 Jan 2027 shows Foundation 47% of 26.3M = about 12.3M, matching a 12.25M quarterly Foundation step in Jan/Apr/Jul/Oct. Shape should be stream, not lump: the insider (investor) part is the first of 12 equal monthly steps of 6.67M after a 3-month cliff, with no cliff block; the larger piece that day is the recurring quarterly Foundation tranche, which is not an insider block. Team's first unlock is later (15-month cliff, 24 Jan 2027). The 24 Jan 2026 row is not shown by any source and the 24,603,445 total is derived.",
+    "checkedAt": "2026-12-27T03:07:49Z"
+   },
+   "addedAt": "2026-12-27T03:07:49Z"
+  },
+  {
    "token": "ONDO",
    "name": "Ondo",
    "coingeckoId": null,
@@ -44827,6 +45921,73 @@
     }
    ],
    "gaps": "No events listed. SEI appears to have monthly unlocks around the 13th-15th, but no source opened this run confirms any in-window tranche, and the aggregators read for the desk on 21-26 Oct 2026 disagree on amount, date and recipients (Nov 2026 example: 111.53M to investors/insiders/community per tokenomics.com on the 15th; 55.56M to Team per the CoinGecko/Tokenomist widget on the 15th; 22.08M staking rewards + strategic on the 13th 00:52 UTC per DefiLlama). Official Sei vesting docs could not be opened. This run's web-search budget ran out before SEI-specific sources could be found, and tokenomics.com/Tokenomist/DefiLlama SEI pages were not on the fetch allowlist. Needs a follow-up pass. Listed month 2023-08 from earlier desk notes (CoinGecko), not re-checked."
+  },
+  {
+   "token": "SENT",
+   "name": "Sentient",
+   "coingeckoId": "sentient",
+   "events": [
+    {
+     "date": "2026-12-22",
+     "timeUTC": null,
+     "amountTokens": 318436034,
+     "amountHow": "from the live page's researched row",
+     "type": "linear-monthly",
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.6923,
+      "ecosystem": 0.3077,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com Sentient unlocks: 22 Dec 2026 ('Unlock Today'), 318.4M SENT, 3.10% of mcap, Community 100%",
+       "url": "https://app.tokenomics.com/tokenomics/sentient/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinLaunch Sentient vesting: 318.44M SENT on the 22nd of each month Feb-Nov 2026 (2 rounds); Jan 2027 split Community 220.47M + Ecosystem 97.96M + Team 104.99M + Investors 89.12M",
+       "url": "https://coinlaunch.space/projects/sentient/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Bitrue blog (15 Sep 2026): 318.4M SENT monthly Oct-Dec 2026 to Community Initiatives & Airdrop and Ecosystem & R&D; team (~105.0M) and investors (~89.1M) first unlock 22 Jan 2027 (modelled)",
+       "url": "https://www.bitrue.com/blog/sentient-sent-token-unlock-dates-market-impact",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Blockworks Token Transparency filing: Community 44% and Ecosystem 19.55% each 30% at TGE then 70% linear over 4 years; Team 22% and Investors 12.45% 1-year cliff",
+       "url": "https://blockworks.com/token-transparency/filing/sentient",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 3.04,
+      "confidence": 62,
+      "scoredAt": "2026-12-23T04:29:57Z"
+     }
+    }
+   ],
+   "harvested": true
   },
   {
    "token": "SIGN",
@@ -51278,6 +52439,510 @@
    }
   },
   {
+   "token": "TRUST",
+   "name": "Intuition",
+   "coingeckoId": "intuition",
+   "maxSupply": 1000000000,
+   "maxSupplyBasis": "total (genesis supply; CoinGecko shows max supply as infinite)",
+   "listed": "2025-11",
+   "events": [
+    {
+     "date": "2026-01-05",
+     "timeUTC": null,
+     "amountTokens": 4423202,
+     "amountHow": "Derived from the Blockworks filing's per-allocation terms: CoinList sale 833,333 + Legion sale 347,222 + Foundation/treasury 3,242,647 per month (months 1-12 after the 2025-11-05 TGE). Date not shown individually on tokenomics.com (it lists only the last 7 of 14 past unlocks); the 5th-of-month cadence is taken from the rows it does show.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.267,
+      "ecosystem": 0.733,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Blockworks token transparency filing: Intuition",
+       "url": "https://blockworks.com/token-transparency/filing/intuition",
+       "kind": "primary",
+       "confirms": [
+        "vesting terms",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com Intuition unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/intuition/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "monthly cadence on the 5th"
+       ]
+      }
+     ],
+     "gaps": "tokenomics.com models this month differently: Community only (Community Distributions 20% with 77.3% at TGE then 24-month linear + Ecosystem Incentives 48-month linear = ~3.54M TRUST) and Treasury under a 12-month cliff. Amount and mix follow the project filing."
+    },
+    {
+     "date": "2026-02-05",
+     "timeUTC": null,
+     "amountTokens": 4423202,
+     "amountHow": "Derived from the Blockworks filing's per-allocation terms: CoinList sale 833,333 + Legion sale 347,222 + Foundation/treasury 3,242,647 per month (months 1-12 after the 2025-11-05 TGE). Date not shown individually on tokenomics.com (it lists only the last 7 of 14 past unlocks); the 5th-of-month cadence is taken from the rows it does show.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.267,
+      "ecosystem": 0.733,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Blockworks token transparency filing: Intuition",
+       "url": "https://blockworks.com/token-transparency/filing/intuition",
+       "kind": "primary",
+       "confirms": [
+        "vesting terms",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com Intuition unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/intuition/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "monthly cadence on the 5th"
+       ]
+      }
+     ],
+     "gaps": "tokenomics.com models this month differently: Community only (Community Distributions 20% with 77.3% at TGE then 24-month linear + Ecosystem Incentives 48-month linear = ~3.54M TRUST) and Treasury under a 12-month cliff. Amount and mix follow the project filing."
+    },
+    {
+     "date": "2026-03-05",
+     "timeUTC": null,
+     "amountTokens": 4423202,
+     "amountHow": "Derived from the Blockworks filing's per-allocation terms: CoinList sale 833,333 + Legion sale 347,222 + Foundation/treasury 3,242,647 per month (months 1-12 after the 2025-11-05 TGE). Date not shown individually on tokenomics.com (it lists only the last 7 of 14 past unlocks); the 5th-of-month cadence is taken from the rows it does show.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.267,
+      "ecosystem": 0.733,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Blockworks token transparency filing: Intuition",
+       "url": "https://blockworks.com/token-transparency/filing/intuition",
+       "kind": "primary",
+       "confirms": [
+        "vesting terms",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com Intuition unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/intuition/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "monthly cadence on the 5th"
+       ]
+      }
+     ],
+     "gaps": "tokenomics.com models this month differently: Community only (Community Distributions 20% with 77.3% at TGE then 24-month linear + Ecosystem Incentives 48-month linear = ~3.54M TRUST) and Treasury under a 12-month cliff. Amount and mix follow the project filing."
+    },
+    {
+     "date": "2026-04-05",
+     "timeUTC": null,
+     "amountTokens": 4423202,
+     "amountHow": "Derived from the Blockworks filing's per-allocation terms: CoinList sale 833,333 + Legion sale 347,222 + Foundation/treasury 3,242,647 per month (months 1-12 after the 2025-11-05 TGE). Date not shown individually on tokenomics.com (it lists only the last 7 of 14 past unlocks); the 5th-of-month cadence is taken from the rows it does show.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.267,
+      "ecosystem": 0.733,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Blockworks token transparency filing: Intuition",
+       "url": "https://blockworks.com/token-transparency/filing/intuition",
+       "kind": "primary",
+       "confirms": [
+        "vesting terms",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com Intuition unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/intuition/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "monthly cadence on the 5th"
+       ]
+      }
+     ],
+     "gaps": "tokenomics.com models this month differently: Community only (Community Distributions 20% with 77.3% at TGE then 24-month linear + Ecosystem Incentives 48-month linear = ~3.54M TRUST) and Treasury under a 12-month cliff. Amount and mix follow the project filing."
+    },
+    {
+     "date": "2026-05-05",
+     "timeUTC": null,
+     "amountTokens": 4423202,
+     "amountHow": "Derived from the Blockworks filing's per-allocation terms: CoinList sale 833,333 + Legion sale 347,222 + Foundation/treasury 3,242,647 per month (months 1-12 after the 2025-11-05 TGE). Date not shown individually on tokenomics.com (it lists only the last 7 of 14 past unlocks); the 5th-of-month cadence is taken from the rows it does show.",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.267,
+      "ecosystem": 0.733,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Blockworks token transparency filing: Intuition",
+       "url": "https://blockworks.com/token-transparency/filing/intuition",
+       "kind": "primary",
+       "confirms": [
+        "vesting terms",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com Intuition unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/intuition/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "monthly cadence on the 5th"
+       ]
+      }
+     ],
+     "gaps": "tokenomics.com models this month differently: Community only (Community Distributions 20% with 77.3% at TGE then 24-month linear + Ecosystem Incentives 48-month linear = ~3.54M TRUST) and Treasury under a 12-month cliff. Amount and mix follow the project filing."
+    },
+    {
+     "date": "2026-06-05",
+     "timeUTC": null,
+     "amountTokens": 4423202,
+     "amountHow": "Derived from the Blockworks filing's per-allocation terms: CoinList sale 833,333 + Legion sale 347,222 + Foundation/treasury 3,242,647 per month (months 1-12 after the 2025-11-05 TGE). Date shown on tokenomics.com as a past unlock (1.80% of MCAP).",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.267,
+      "ecosystem": 0.733,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Blockworks token transparency filing: Intuition",
+       "url": "https://blockworks.com/token-transparency/filing/intuition",
+       "kind": "primary",
+       "confirms": [
+        "vesting terms",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com Intuition unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/intuition/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "monthly cadence on the 5th"
+       ]
+      }
+     ],
+     "gaps": "tokenomics.com models this month differently: Community only (Community Distributions 20% with 77.3% at TGE then 24-month linear + Ecosystem Incentives 48-month linear = ~3.54M TRUST) and Treasury under a 12-month cliff. Amount and mix follow the project filing."
+    },
+    {
+     "date": "2026-07-05",
+     "timeUTC": null,
+     "amountTokens": 4423202,
+     "amountHow": "Derived from the Blockworks filing's per-allocation terms: CoinList sale 833,333 + Legion sale 347,222 + Foundation/treasury 3,242,647 per month (months 1-12 after the 2025-11-05 TGE). Date shown on tokenomics.com as a past unlock (1.70% of MCAP).",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.267,
+      "ecosystem": 0.733,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Blockworks token transparency filing: Intuition",
+       "url": "https://blockworks.com/token-transparency/filing/intuition",
+       "kind": "primary",
+       "confirms": [
+        "vesting terms",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com Intuition unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/intuition/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "monthly cadence on the 5th"
+       ]
+      }
+     ],
+     "gaps": "tokenomics.com models this month differently: Community only (Community Distributions 20% with 77.3% at TGE then 24-month linear + Ecosystem Incentives 48-month linear = ~3.54M TRUST) and Treasury under a 12-month cliff. Amount and mix follow the project filing."
+    },
+    {
+     "date": "2026-08-05",
+     "timeUTC": null,
+     "amountTokens": 4423202,
+     "amountHow": "Derived from the Blockworks filing's per-allocation terms: CoinList sale 833,333 + Legion sale 347,222 + Foundation/treasury 3,242,647 per month (months 1-12 after the 2025-11-05 TGE). Date shown on tokenomics.com as a past unlock (1.70% of MCAP).",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.267,
+      "ecosystem": 0.733,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Blockworks token transparency filing: Intuition",
+       "url": "https://blockworks.com/token-transparency/filing/intuition",
+       "kind": "primary",
+       "confirms": [
+        "vesting terms",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com Intuition unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/intuition/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "monthly cadence on the 5th"
+       ]
+      }
+     ],
+     "gaps": "tokenomics.com models this month differently: Community only (Community Distributions 20% with 77.3% at TGE then 24-month linear + Ecosystem Incentives 48-month linear = ~3.54M TRUST) and Treasury under a 12-month cliff. Amount and mix follow the project filing."
+    },
+    {
+     "date": "2026-09-05",
+     "timeUTC": null,
+     "amountTokens": 4423202,
+     "amountHow": "Derived from the Blockworks filing's per-allocation terms: CoinList sale 833,333 + Legion sale 347,222 + Foundation/treasury 3,242,647 per month (months 1-12 after the 2025-11-05 TGE). Date shown on tokenomics.com as a past unlock (1.70% of MCAP).",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.267,
+      "ecosystem": 0.733,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Blockworks token transparency filing: Intuition",
+       "url": "https://blockworks.com/token-transparency/filing/intuition",
+       "kind": "primary",
+       "confirms": [
+        "vesting terms",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com Intuition unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/intuition/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "monthly cadence on the 5th"
+       ]
+      }
+     ],
+     "gaps": "tokenomics.com models this month differently: Community only (Community Distributions 20% with 77.3% at TGE then 24-month linear + Ecosystem Incentives 48-month linear = ~3.54M TRUST) and Treasury under a 12-month cliff. Amount and mix follow the project filing."
+    },
+    {
+     "date": "2026-10-05",
+     "timeUTC": null,
+     "amountTokens": 4423202,
+     "amountHow": "Derived from the Blockworks filing's per-allocation terms: CoinList sale 833,333 + Legion sale 347,222 + Foundation/treasury 3,242,647 per month (months 1-12 after the 2025-11-05 TGE). Date shown on tokenomics.com as a past unlock (1.60% of MCAP).",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.267,
+      "ecosystem": 0.733,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Blockworks token transparency filing: Intuition",
+       "url": "https://blockworks.com/token-transparency/filing/intuition",
+       "kind": "primary",
+       "confirms": [
+        "vesting terms",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com Intuition unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/intuition/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "monthly cadence on the 5th"
+       ]
+      }
+     ],
+     "gaps": "tokenomics.com models this month differently: Community only (Community Distributions 20% with 77.3% at TGE then 24-month linear + Ecosystem Incentives 48-month linear = ~3.54M TRUST) and Treasury under a 12-month cliff. Amount and mix follow the project filing."
+    },
+    {
+     "date": "2026-11-05",
+     "timeUTC": null,
+     "amountTokens": 4423202,
+     "amountHow": "Derived from the Blockworks filing's per-allocation terms: CoinList sale 833,333 + Legion sale 347,222 + Foundation/treasury 3,242,647 per month (months 1-12 after the 2025-11-05 TGE). Date shown on tokenomics.com as a past unlock (11.80% of MCAP).",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0.267,
+      "ecosystem": 0.733,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Blockworks token transparency filing: Intuition",
+       "url": "https://blockworks.com/token-transparency/filing/intuition",
+       "kind": "primary",
+       "confirms": [
+        "vesting terms",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com Intuition unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/intuition/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "monthly cadence on the 5th"
+       ]
+      },
+      {
+       "label": "CoinLaunch Intuition vesting (past)",
+       "url": "https://coinlaunch.space/projects/intuition-systems/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "first investor/contributor unlock 2026-12-05"
+       ]
+      }
+     ],
+     "gaps": "DISPUTED DATE FOR THE CLIFF END: tokenomics.com shows 4 recipient groups and 11.8% of MCAP on 2026-11-05, i.e. it starts insider/investor vesting here (~25.7M TRUST). The Blockworks filing ('months 13-36') and CoinLaunch (first Investors + Core Contributors unlock 2026-12-05) put the first insider tranche one month later. Entered here as the last pre-cliff tranche per the filing; treat the first-insider date as 2026-11-05 or 2026-12-05 until checked on-chain."
+    },
+    {
+     "date": "2026-12-05",
+     "timeUTC": null,
+     "amountTokens": 24753214,
+     "amountHow": "Derived from the Blockworks filing (month 13, first step after the 12-month cliff): SAFT pre-seed 2,969,456 + SAFT seed 4,761,905 + KOL 807,917 + Team 3,888,889 + Advisor 555,556 + Protocol development 2,605,361 + Ecosystem/community 2,632,654 + Foundation 3,242,647 + airdrop 50% tranche 2,941,607 + Legion 347,222. Other trackers differ: tokenomics.com implies ~25.71M per post-cliff month (25,712,917 stated for 2027-01-05); CoinLaunch lists 12.43M (Investors 8.54M + Core Contributors 3.89M only).",
+     "type": "linear-monthly",
+     "shape": "stream",
+     "firstInsiderUnlock": true,
+     "recipientsMix": {
+      "team": 0.18,
+      "investors": 0.345,
+      "community": 0.133,
+      "ecosystem": 0.342,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Blockworks token transparency filing: Intuition",
+       "url": "https://blockworks.com/token-transparency/filing/intuition",
+       "kind": "primary",
+       "confirms": [
+        "vesting terms",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinLaunch Intuition vesting (past)",
+       "url": "https://coinlaunch.space/projects/intuition-systems/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "first investor/contributor unlock 2026-12-05"
+       ]
+      },
+      {
+       "label": "tokenomics.com Intuition unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/intuition/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "monthly cadence on the 5th"
+       ]
+      }
+     ],
+     "gaps": "First insider unlock per the filing and CoinLaunch; tokenomics.com puts it on 2026-11-05 (see that event). No block at the cliff: 12-month cliff then monthly linear, so this is the start of a stream (the airdrop 50% tranche is spread over months 13-18). 'Protocol development' is bucketed as ecosystem. Three sources give three sizes (24.75M / 25.71M / 12.43M)."
+    }
+   ],
+   "continuous": null,
+   "gaps": "Sources disagree on both size and the cliff-end date. Amounts follow the project's Blockworks filing; dates (5th of each month) follow tokenomics.com/CoinLaunch. No time of day published. Whether vesting is paid in monthly steps or accrues continuously is not stated by the project. Two airdrop tranches are listed with date null. Tokenomist and CryptoRank vesting pages were not reachable. 'listed' = TGE month (2025-11-05).",
+   "tokenSources": [
+    {
+     "label": "CoinGecko Intuition",
+     "url": "https://www.coingecko.com/en/coins/intuition",
+     "kind": "aggregator",
+     "confirms": [
+      "coingeckoId",
+      "supply",
+      "Binance futures TRUSTUSDT"
+     ]
+    }
+   ],
+   "verify": {
+    "status": "partial",
+    "notes": "2026-12-05 is the better-supported date. The Blockworks filing (project disclosure) puts Team, Advisor, SAFT and KOL linear vesting in months 13-36/13-48 with nothing at month 12, and month 12 carries only CoinList 833,333 + Legion 347,222 + Foundation 3,242,647 (about 4.42M); since the CoinList 12-month linear runs months 1-12 after the 5 Nov 2025 TGE, month 13 is 5 Dec 2026. CoinLaunch independently lists the first Investors + Core Contributors row on 5 Dec 2026 and shows exactly one step unlocked (4.17% = 1/24, 2.78% = 1/36). tokenomics.com's 5 Nov 2026 comes from a model that contradicts the filing (it gives Treasury a 12-month cliff, the filing has Foundation unlocking monthly from TGE). The three sizes reconcile: 24.75M is the whole month-13 day per the filing; 12.43M (CoinLaunch) is only its investor 8.54M + team 3.89M subset, and the same 8.54M equals the filing's SAFT 0 + SAFT 1 + KOL; 25.71M is tokenomics.com's different model. Insider part per the filing is about 12.99M (investors 8.54M, team 3.89M, advisors 0.56M). Shape stream: 12-month cliff with 0% at the cliff, then equal monthly steps. Unconfirmed: the filing's month-to-calendar mapping is my reading (the redirected Blockworks page and Intuition docs were blocked), and no on-chain or post-event report was found.",
+    "checkedAt": "2026-12-27T03:07:49Z"
+   },
+   "addedAt": "2026-12-27T03:07:49Z"
+  },
+  {
    "token": "TURTLE",
    "name": "Turtle",
    "coingeckoId": "turtle-4",
@@ -55645,6 +57310,505 @@
     "notes": "Odaily (official terms) confirms ecosystem 3.2B/36 = 88.89M monthly on the 25th, and team and investors each releasing 1/3 one year after mainnet beta and then monthly for two years. PANews confirms 25 Nov 2025 (88.89M), Phemex and BeInCrypto confirm 25 May 2026 (88.89M), and CryptoRank gives 1.75B on 25 Sep (Tokenomist: $152.88M, 63.2% of 2.78B). The 28 Jul US public-sale amount is unknown. The 25 Oct step (227.78M) is a monthly vesting step, not a cliff.",
     "checkedAt": "2026-10-26T11:51:16Z"
    }
+  },
+  {
+   "token": "XRP",
+   "name": "XRP",
+   "coingeckoId": "ripple",
+   "maxSupply": 100000000000,
+   "maxSupplyBasis": "max",
+   "listed": null,
+   "events": [
+    {
+     "date": "2026-01-01",
+     "timeUTC": null,
+     "amountTokens": 1000000000,
+     "amountHow": "Stated: 1,000,000,000 XRP released from escrow (gross). CryptoSlate reports all 12 monthly cycles of 2026 as 1B completed and 700M placed in new escrows, i.e. about 300M net. ",
+     "type": "cliff",
+     "shape": "lump",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 1
+     },
+     "sources": [
+      {
+       "label": "CryptoSlate (2026-12-17): Ripple released 3.6 billion XRP in 2026",
+       "url": "https://cryptoslate.com/ripple-released-3-6-billion-xrp-during-one-of-the-tokens-toughest-years/",
+       "kind": "news",
+       "confirms": [
+        "amount: each of 12 monthly cycles 1B released, 700M re-escrowed"
+       ]
+      },
+      {
+       "label": "crypto.news (2026-07-06): how Ripple's XRP escrow works",
+       "url": "https://crypto.news/how-ripples-xrp-escrow-works-monthly-unlock-explained/",
+       "kind": "news",
+       "confirms": [
+        "date: first day of every month",
+        "amount"
+       ]
+      },
+      {
+       "label": "BeInCrypto (2025-12-31): 1B XRP unlock on January 1, 2026",
+       "url": "https://beincrypto.com/ripple-xrp-unlock-one-billion-january-2026",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      }
+     ],
+     "gaps": "Net addition to float is about 300M XRP (~0.47% of 63.7B circulating), not the gross 1B; the relocked 700M is the year-level figure from CryptoSlate and from Coinpaprika for Jan-Mar, not an on-chain check for this month. Recipient is Ripple (the company), bucketed as other. Time of day not published."
+    },
+    {
+     "date": "2026-02-01",
+     "timeUTC": null,
+     "amountTokens": 1000000000,
+     "amountHow": "Stated: 1,000,000,000 XRP released from escrow (gross). CryptoSlate reports all 12 monthly cycles of 2026 as 1B completed and 700M placed in new escrows, i.e. about 300M net. No article specific to this month was opened; the date follows from the escrow mechanism (first day of every month, crypto.news) and CryptoSlate's count of 12 cycles.",
+     "type": "cliff",
+     "shape": "lump",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 1
+     },
+     "sources": [
+      {
+       "label": "CryptoSlate (2026-12-17): Ripple released 3.6 billion XRP in 2026",
+       "url": "https://cryptoslate.com/ripple-released-3-6-billion-xrp-during-one-of-the-tokens-toughest-years/",
+       "kind": "news",
+       "confirms": [
+        "amount: each of 12 monthly cycles 1B released, 700M re-escrowed"
+       ]
+      },
+      {
+       "label": "crypto.news (2026-07-06): how Ripple's XRP escrow works",
+       "url": "https://crypto.news/how-ripples-xrp-escrow-works-monthly-unlock-explained/",
+       "kind": "news",
+       "confirms": [
+        "date: first day of every month",
+        "amount"
+       ]
+      }
+     ],
+     "gaps": "Net addition to float is about 300M XRP (~0.47% of 63.7B circulating), not the gross 1B; the relocked 700M is the year-level figure from CryptoSlate and from Coinpaprika for Jan-Mar, not an on-chain check for this month. Recipient is Ripple (the company), bucketed as other. Time of day not published."
+    },
+    {
+     "date": "2026-03-01",
+     "timeUTC": null,
+     "amountTokens": 1000000000,
+     "amountHow": "Stated: 1,000,000,000 XRP released from escrow (gross). CryptoSlate reports all 12 monthly cycles of 2026 as 1B completed and 700M placed in new escrows, i.e. about 300M net. No article specific to this month was opened; the date follows from the escrow mechanism (first day of every month, crypto.news) and CryptoSlate's count of 12 cycles.",
+     "type": "cliff",
+     "shape": "lump",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 1
+     },
+     "sources": [
+      {
+       "label": "CryptoSlate (2026-12-17): Ripple released 3.6 billion XRP in 2026",
+       "url": "https://cryptoslate.com/ripple-released-3-6-billion-xrp-during-one-of-the-tokens-toughest-years/",
+       "kind": "news",
+       "confirms": [
+        "amount: each of 12 monthly cycles 1B released, 700M re-escrowed"
+       ]
+      },
+      {
+       "label": "crypto.news (2026-07-06): how Ripple's XRP escrow works",
+       "url": "https://crypto.news/how-ripples-xrp-escrow-works-monthly-unlock-explained/",
+       "kind": "news",
+       "confirms": [
+        "date: first day of every month",
+        "amount"
+       ]
+      }
+     ],
+     "gaps": "Net addition to float is about 300M XRP (~0.47% of 63.7B circulating), not the gross 1B; the relocked 700M is the year-level figure from CryptoSlate and from Coinpaprika for Jan-Mar, not an on-chain check for this month. Recipient is Ripple (the company), bucketed as other. Time of day not published."
+    },
+    {
+     "date": "2026-04-01",
+     "timeUTC": null,
+     "amountTokens": 1000000000,
+     "amountHow": "Stated: 1,000,000,000 XRP released from escrow (gross). CryptoSlate reports all 12 monthly cycles of 2026 as 1B completed and 700M placed in new escrows, i.e. about 300M net. ",
+     "type": "cliff",
+     "shape": "lump",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 1
+     },
+     "sources": [
+      {
+       "label": "CryptoSlate (2026-12-17): Ripple released 3.6 billion XRP in 2026",
+       "url": "https://cryptoslate.com/ripple-released-3-6-billion-xrp-during-one-of-the-tokens-toughest-years/",
+       "kind": "news",
+       "confirms": [
+        "amount: each of 12 monthly cycles 1B released, 700M re-escrowed"
+       ]
+      },
+      {
+       "label": "crypto.news (2026-07-06): how Ripple's XRP escrow works",
+       "url": "https://crypto.news/how-ripples-xrp-escrow-works-monthly-unlock-explained/",
+       "kind": "news",
+       "confirms": [
+        "date: first day of every month",
+        "amount"
+       ]
+      },
+      {
+       "label": "Coinpaprika (2026-03-31): Ripple unlocks 1B XRP on April 1",
+       "url": "https://coinpaprika.com/news/ripple-unlocks-1-billion-xrp-escrow-april-1/",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount",
+        "Jan-Mar relock ~700M each"
+       ]
+      }
+     ],
+     "gaps": "Net addition to float is about 300M XRP (~0.47% of 63.7B circulating), not the gross 1B; the relocked 700M is the year-level figure from CryptoSlate, not an on-chain check for this month. Recipient is Ripple (the company), bucketed as other. Time of day not published."
+    },
+    {
+     "date": "2026-05-01",
+     "timeUTC": null,
+     "amountTokens": 1000000000,
+     "amountHow": "Stated: 1,000,000,000 XRP released from escrow (gross). CryptoSlate reports all 12 monthly cycles of 2026 as 1B completed and 700M placed in new escrows, i.e. about 300M net. No article specific to this month was opened; the date follows from the escrow mechanism (first day of every month, crypto.news) and CryptoSlate's count of 12 cycles.",
+     "type": "cliff",
+     "shape": "lump",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 1
+     },
+     "sources": [
+      {
+       "label": "CryptoSlate (2026-12-17): Ripple released 3.6 billion XRP in 2026",
+       "url": "https://cryptoslate.com/ripple-released-3-6-billion-xrp-during-one-of-the-tokens-toughest-years/",
+       "kind": "news",
+       "confirms": [
+        "amount: each of 12 monthly cycles 1B released, 700M re-escrowed"
+       ]
+      },
+      {
+       "label": "crypto.news (2026-07-06): how Ripple's XRP escrow works",
+       "url": "https://crypto.news/how-ripples-xrp-escrow-works-monthly-unlock-explained/",
+       "kind": "news",
+       "confirms": [
+        "date: first day of every month",
+        "amount"
+       ]
+      }
+     ],
+     "gaps": "Net addition to float is about 300M XRP (~0.47% of 63.7B circulating), not the gross 1B; the relocked 700M is the year-level figure from CryptoSlate, not an on-chain check for this month. Recipient is Ripple (the company), bucketed as other. Time of day not published."
+    },
+    {
+     "date": "2026-06-01",
+     "timeUTC": null,
+     "amountTokens": 1000000000,
+     "amountHow": "Stated: 1,000,000,000 XRP released from escrow (gross). CryptoSlate reports all 12 monthly cycles of 2026 as 1B completed and 700M placed in new escrows, i.e. about 300M net. No article specific to this month was opened; the date follows from the escrow mechanism (first day of every month, crypto.news) and CryptoSlate's count of 12 cycles.",
+     "type": "cliff",
+     "shape": "lump",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 1
+     },
+     "sources": [
+      {
+       "label": "CryptoSlate (2026-12-17): Ripple released 3.6 billion XRP in 2026",
+       "url": "https://cryptoslate.com/ripple-released-3-6-billion-xrp-during-one-of-the-tokens-toughest-years/",
+       "kind": "news",
+       "confirms": [
+        "amount: each of 12 monthly cycles 1B released, 700M re-escrowed"
+       ]
+      },
+      {
+       "label": "crypto.news (2026-07-06): how Ripple's XRP escrow works",
+       "url": "https://crypto.news/how-ripples-xrp-escrow-works-monthly-unlock-explained/",
+       "kind": "news",
+       "confirms": [
+        "date: first day of every month",
+        "amount"
+       ]
+      }
+     ],
+     "gaps": "Net addition to float is about 300M XRP (~0.47% of 63.7B circulating), not the gross 1B; the relocked 700M is the year-level figure from CryptoSlate, not an on-chain check for this month. Recipient is Ripple (the company), bucketed as other. Time of day not published."
+    },
+    {
+     "date": "2026-07-01",
+     "timeUTC": null,
+     "amountTokens": 1000000000,
+     "amountHow": "Stated: 1,000,000,000 XRP released from escrow (gross). CryptoSlate reports all 12 monthly cycles of 2026 as 1B completed and 700M placed in new escrows, i.e. about 300M net. crypto.news details this release as three transfers of 200M, 300M and 500M XRP. ",
+     "type": "cliff",
+     "shape": "lump",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 1
+     },
+     "sources": [
+      {
+       "label": "CryptoSlate (2026-12-17): Ripple released 3.6 billion XRP in 2026",
+       "url": "https://cryptoslate.com/ripple-released-3-6-billion-xrp-during-one-of-the-tokens-toughest-years/",
+       "kind": "news",
+       "confirms": [
+        "amount: each of 12 monthly cycles 1B released, 700M re-escrowed"
+       ]
+      },
+      {
+       "label": "crypto.news (2026-07-06): how Ripple's XRP escrow works",
+       "url": "https://crypto.news/how-ripples-xrp-escrow-works-monthly-unlock-explained/",
+       "kind": "news",
+       "confirms": [
+        "date: first day of every month",
+        "amount"
+       ]
+      }
+     ],
+     "gaps": "Net addition to float is about 300M XRP (~0.47% of 63.7B circulating), not the gross 1B; the relocked 700M is the year-level figure from CryptoSlate, not an on-chain check for this month. Recipient is Ripple (the company), bucketed as other. Time of day not published."
+    },
+    {
+     "date": "2026-08-01",
+     "timeUTC": null,
+     "amountTokens": 1000000000,
+     "amountHow": "Stated: 1,000,000,000 XRP released from escrow (gross). CryptoSlate reports all 12 monthly cycles of 2026 as 1B completed and 700M placed in new escrows, i.e. about 300M net. No article specific to this month was opened; the date follows from the escrow mechanism (first day of every month, crypto.news) and CryptoSlate's count of 12 cycles.",
+     "type": "cliff",
+     "shape": "lump",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 1
+     },
+     "sources": [
+      {
+       "label": "CryptoSlate (2026-12-17): Ripple released 3.6 billion XRP in 2026",
+       "url": "https://cryptoslate.com/ripple-released-3-6-billion-xrp-during-one-of-the-tokens-toughest-years/",
+       "kind": "news",
+       "confirms": [
+        "amount: each of 12 monthly cycles 1B released, 700M re-escrowed"
+       ]
+      },
+      {
+       "label": "crypto.news (2026-07-06): how Ripple's XRP escrow works",
+       "url": "https://crypto.news/how-ripples-xrp-escrow-works-monthly-unlock-explained/",
+       "kind": "news",
+       "confirms": [
+        "date: first day of every month",
+        "amount"
+       ]
+      }
+     ],
+     "gaps": "Net addition to float is about 300M XRP (~0.47% of 63.7B circulating), not the gross 1B; the relocked 700M is the year-level figure from CryptoSlate, not an on-chain check for this month. Recipient is Ripple (the company), bucketed as other. Time of day not published."
+    },
+    {
+     "date": "2026-09-01",
+     "timeUTC": null,
+     "amountTokens": 1000000000,
+     "amountHow": "Stated: 1,000,000,000 XRP released from escrow (gross). CryptoSlate reports all 12 monthly cycles of 2026 as 1B completed and 700M placed in new escrows, i.e. about 300M net. ",
+     "type": "cliff",
+     "shape": "lump",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 1
+     },
+     "sources": [
+      {
+       "label": "CryptoSlate (2026-12-17): Ripple released 3.6 billion XRP in 2026",
+       "url": "https://cryptoslate.com/ripple-released-3-6-billion-xrp-during-one-of-the-tokens-toughest-years/",
+       "kind": "news",
+       "confirms": [
+        "amount: each of 12 monthly cycles 1B released, 700M re-escrowed"
+       ]
+      },
+      {
+       "label": "crypto.news (2026-07-06): how Ripple's XRP escrow works",
+       "url": "https://crypto.news/how-ripples-xrp-escrow-works-monthly-unlock-explained/",
+       "kind": "news",
+       "confirms": [
+        "date: first day of every month",
+        "amount"
+       ]
+      },
+      {
+       "label": "KuCoin flash (2026-09-13): Ripple approaches 10th escrow unlock of 2026",
+       "url": "https://www.kucoin.com/news/flash/ripple-approaches-10th-xrp-escrow-unlock-of-2026",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount",
+        "three escrow transactions"
+       ]
+      }
+     ],
+     "gaps": "Net addition to float is about 300M XRP (~0.47% of 63.7B circulating), not the gross 1B; the relocked 700M is the year-level figure from CryptoSlate, not an on-chain check for this month. Recipient is Ripple (the company), bucketed as other. Time of day not published."
+    },
+    {
+     "date": "2026-10-01",
+     "timeUTC": null,
+     "amountTokens": 1000000000,
+     "amountHow": "Stated: 1,000,000,000 XRP released from escrow (gross). CryptoSlate reports all 12 monthly cycles of 2026 as 1B completed and 700M placed in new escrows, i.e. about 300M net. ",
+     "type": "cliff",
+     "shape": "lump",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 1
+     },
+     "sources": [
+      {
+       "label": "CryptoSlate (2026-12-17): Ripple released 3.6 billion XRP in 2026",
+       "url": "https://cryptoslate.com/ripple-released-3-6-billion-xrp-during-one-of-the-tokens-toughest-years/",
+       "kind": "news",
+       "confirms": [
+        "amount: each of 12 monthly cycles 1B released, 700M re-escrowed"
+       ]
+      },
+      {
+       "label": "crypto.news (2026-07-06): how Ripple's XRP escrow works",
+       "url": "https://crypto.news/how-ripples-xrp-escrow-works-monthly-unlock-explained/",
+       "kind": "news",
+       "confirms": [
+        "date: first day of every month",
+        "amount"
+       ]
+      },
+      {
+       "label": "KuCoin flash (2026-09-13): Ripple approaches 10th escrow unlock of 2026",
+       "url": "https://www.kucoin.com/news/flash/ripple-approaches-10th-xrp-escrow-unlock-of-2026",
+       "kind": "news",
+       "confirms": [
+        "date (scheduled)",
+        "amount"
+       ]
+      }
+     ],
+     "gaps": "Net addition to float is about 300M XRP (~0.47% of 63.7B circulating), not the gross 1B; the relocked 700M is the year-level figure from CryptoSlate, not an on-chain check for this month. Recipient is Ripple (the company), bucketed as other. Time of day not published."
+    },
+    {
+     "date": "2026-11-01",
+     "timeUTC": null,
+     "amountTokens": 1000000000,
+     "amountHow": "Stated: 1,000,000,000 XRP released from escrow (gross). CryptoSlate reports all 12 monthly cycles of 2026 as 1B completed and 700M placed in new escrows, i.e. about 300M net. No article specific to this month was opened; the date follows from the escrow mechanism (first day of every month, crypto.news) and CryptoSlate's count of 12 cycles.",
+     "type": "cliff",
+     "shape": "lump",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 1
+     },
+     "sources": [
+      {
+       "label": "CryptoSlate (2026-12-17): Ripple released 3.6 billion XRP in 2026",
+       "url": "https://cryptoslate.com/ripple-released-3-6-billion-xrp-during-one-of-the-tokens-toughest-years/",
+       "kind": "news",
+       "confirms": [
+        "amount: each of 12 monthly cycles 1B released, 700M re-escrowed"
+       ]
+      },
+      {
+       "label": "crypto.news (2026-07-06): how Ripple's XRP escrow works",
+       "url": "https://crypto.news/how-ripples-xrp-escrow-works-monthly-unlock-explained/",
+       "kind": "news",
+       "confirms": [
+        "date: first day of every month",
+        "amount"
+       ]
+      }
+     ],
+     "gaps": "Net addition to float is about 300M XRP (~0.47% of 63.7B circulating), not the gross 1B; the relocked 700M is the year-level figure from CryptoSlate, not an on-chain check for this month. Recipient is Ripple (the company), bucketed as other. Time of day not published."
+    },
+    {
+     "date": "2026-12-01",
+     "timeUTC": null,
+     "amountTokens": 1000000000,
+     "amountHow": "Stated: 1,000,000,000 XRP released from escrow (gross). CryptoSlate reports all 12 monthly cycles of 2026 as 1B completed and 700M placed in new escrows, i.e. about 300M net. No article specific to this month was opened; the date follows from the escrow mechanism (first day of every month, crypto.news) and CryptoSlate's count of 12 cycles.",
+     "type": "cliff",
+     "shape": "lump",
+     "firstInsiderUnlock": false,
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 1
+     },
+     "sources": [
+      {
+       "label": "CryptoSlate (2026-12-17): Ripple released 3.6 billion XRP in 2026",
+       "url": "https://cryptoslate.com/ripple-released-3-6-billion-xrp-during-one-of-the-tokens-toughest-years/",
+       "kind": "news",
+       "confirms": [
+        "amount: each of 12 monthly cycles 1B released, 700M re-escrowed"
+       ]
+      },
+      {
+       "label": "crypto.news (2026-07-06): how Ripple's XRP escrow works",
+       "url": "https://crypto.news/how-ripples-xrp-escrow-works-monthly-unlock-explained/",
+       "kind": "news",
+       "confirms": [
+        "date: first day of every month",
+        "amount"
+       ]
+      }
+     ],
+     "gaps": "Net addition to float is about 300M XRP (~0.47% of 63.7B circulating), not the gross 1B; the relocked 700M is the year-level figure from CryptoSlate, not an on-chain check for this month. Recipient is Ripple (the company), bucketed as other. Time of day not published."
+    }
+   ],
+   "continuous": null,
+   "gaps": "Events are Ripple escrow expiries, not vesting: gross 1B on the 1st of each month, about 700M re-escrowed, about 300M net. Months without a dedicated article opened (Feb, Mar, May, Jun, Aug, Nov, Dec) rest on the escrow mechanism plus CryptoSlate's 12-cycle year summary. No on-chain/XRPL primary source was opened; no timestamps. 'listed' not confirmed from a source opened in this run. No Tokenomist/CryptoRank page opened for XRP.",
+   "tokenSources": [
+    {
+     "label": "CoinGecko XRP",
+     "url": "https://www.coingecko.com/en/coins/xrp",
+     "kind": "aggregator",
+     "confirms": [
+      "coingeckoId",
+      "supply"
+     ]
+    }
+   ],
+   "verify": {
+    "status": "unchecked",
+    "checkedAt": "2026-12-27T03:07:49Z",
+    "notes": "Routine tranche dates come from tracker schedules and were not independently re-checked."
+   },
+   "addedAt": "2026-12-27T03:07:49Z"
   },
   {
    "token": "YB",
@@ -60282,158 +62446,6 @@
     "notes": "The monthly rhythm on the 20th is confirmed: PANews 25.71M on 20 Dec 2025 at 11:00 UTC, and BeInCrypto/Coinotag 25.71M on 20 Sep 2026 with the 13.42/10.63/1.67 split, which fills the missing Sep amount. LayerZero's own blog says the Sep 2025 buyback cut the Strategic Partner monthly unlock from 15M to 12.7M, so 25.71M is a tracker figure that may be about 2.4M too high. The blog also says the repurchased FTX tokens were returned to Strategic Partners, so that 1.67M belongs in investors, not other.",
     "checkedAt": "2026-10-26T11:51:16Z"
    }
-  },
-  {
-   "token": "LISTA",
-   "name": "Lista DAO",
-   "coingeckoId": "lista",
-   "events": [
-    {
-     "date": "2026-12-20",
-     "timeUTC": null,
-     "amountTokens": 33440000,
-     "amountHow": "from the live page's researched row",
-     "type": "cliff",
-     "recipientsMix": {
-      "team": 0.065,
-      "investors": 0.673,
-      "community": 0,
-      "ecosystem": 0.262,
-      "other": 0
-     },
-     "sources": [
-      {
-       "label": "CoinGecko Lista unlock widget (= Tokenomist, read 19 Dec 23:31 UTC): 20 Dec, 33.44M ($3.26M; investors & advisors 22.5M, DAO treasury 5M, ecosystem 3.75M, team 2.19M), '9 hours away'",
-       "url": "https://www.coingecko.com/en/coins/lista-dao",
-       "kind": "aggregator",
-       "confirms": [
-        "date",
-        "amount",
-        "recipients"
-       ]
-      },
-      {
-       "label": "tokenomics.com Lista unlocks (read 19 Dec 12:23 UTC): 20 Dec 2026, 32,094,368 LISTA; Private Investors 70.1% (~22.5M), Foundation 15.6%, Community 7.5%, Insiders 6.8%",
-       "url": "https://app.tokenomics.com/tokenomics/lista-dao/unlocks",
-       "kind": "aggregator",
-       "confirms": [
-        "date",
-        "amount",
-        "recipients"
-       ]
-      },
-      {
-       "label": "DefiLlama Lista unlocks (read 19 Dec 05:42 UTC): 20 Dec 02:31 UTC, only 3.13M to DAO Treasury; notes Aug 2025 20% burn cut community/treasury/investor/team allocations",
-       "url": "https://defillama.com/protocol/unlocks/lista-dao",
-       "kind": "aggregator",
-       "confirms": [
-        "date"
-       ]
-      },
-      {
-       "label": "KuCoin flash (13 Dec 2026): LISTA 20 Dec 15:00 UTC+3, $3.02M, 8.46% of market value",
-       "url": "https://www.kucoin.com/news/flash/major-token-unlocks-scheduled-for-18-altcoins-this-week",
-       "kind": "news",
-       "confirms": [
-        "date",
-        "time"
-       ]
-      },
-      {
-       "label": "Lista DAO Medium unlocking schedule (previous pass, not re-opened: blocked): investors 180M over 8 quarters to Mar 2027 = 22.5M/quarter",
-       "url": "https://medium.com/listadao/product-update-lista-unlocking-schedule-99a65d77204c",
-       "kind": "primary",
-       "confirms": [
-        "amount",
-        "recipients"
-       ]
-      },
-      {
-       "label": "CoinLaunch Lista vesting (previous pass, not re-opened): 20 Dec 2026, 33M",
-       "url": "https://coinlaunch.space/projects/lista-dao/vesting/?timeStatus=past",
-       "kind": "aggregator",
-       "confirms": [
-        "date",
-        "amount"
-       ]
-      }
-     ],
-     "predicted": {
-      "grade": "High",
-      "points": 2.67,
-      "confidence": 75,
-      "scoredAt": "2026-12-21T04:17:15Z"
-     }
-    }
-   ],
-   "harvested": true
-  },
-  {
-   "token": "SENT",
-   "name": "Sentient",
-   "coingeckoId": "sentient",
-   "events": [
-    {
-     "date": "2026-12-22",
-     "timeUTC": null,
-     "amountTokens": 318436034,
-     "amountHow": "from the live page's researched row",
-     "type": "linear-monthly",
-     "recipientsMix": {
-      "team": 0,
-      "investors": 0,
-      "community": 0.6923,
-      "ecosystem": 0.3077,
-      "other": 0
-     },
-     "sources": [
-      {
-       "label": "tokenomics.com Sentient unlocks: 22 Dec 2026 ('Unlock Today'), 318.4M SENT, 3.10% of mcap, Community 100%",
-       "url": "https://app.tokenomics.com/tokenomics/sentient/unlocks",
-       "kind": "aggregator",
-       "confirms": [
-        "date",
-        "amount",
-        "recipients"
-       ]
-      },
-      {
-       "label": "CoinLaunch Sentient vesting: 318.44M SENT on the 22nd of each month Feb-Nov 2026 (2 rounds); Jan 2027 split Community 220.47M + Ecosystem 97.96M + Team 104.99M + Investors 89.12M",
-       "url": "https://coinlaunch.space/projects/sentient/vesting/?timeStatus=past",
-       "kind": "aggregator",
-       "confirms": [
-        "amount",
-        "recipients"
-       ]
-      },
-      {
-       "label": "Bitrue blog (15 Sep 2026): 318.4M SENT monthly Oct-Dec 2026 to Community Initiatives & Airdrop and Ecosystem & R&D; team (~105.0M) and investors (~89.1M) first unlock 22 Jan 2027 (modelled)",
-       "url": "https://www.bitrue.com/blog/sentient-sent-token-unlock-dates-market-impact",
-       "kind": "news",
-       "confirms": [
-        "date",
-        "amount",
-        "recipients"
-       ]
-      },
-      {
-       "label": "Blockworks Token Transparency filing: Community 44% and Ecosystem 19.55% each 30% at TGE then 70% linear over 4 years; Team 22% and Investors 12.45% 1-year cliff",
-       "url": "https://blockworks.com/token-transparency/filing/sentient",
-       "kind": "aggregator",
-       "confirms": [
-        "recipients"
-       ]
-      }
-     ],
-     "predicted": {
-      "grade": "High",
-      "points": 3.04,
-      "confidence": 62,
-      "scoredAt": "2026-12-23T04:29:57Z"
-     }
-    }
-   ],
-   "harvested": true
   }
  ],
  "dropped": [

@@ -873,28 +873,44 @@
    "status": "pending"
   },
   "LYN": {
-   "status": "pending"
+   "status": "added",
+   "checkedAt": "2026-12-27T03:07:49Z",
+   "events": 2
   },
   "KGEN": {
-   "status": "pending"
+   "status": "added",
+   "checkedAt": "2026-12-27T03:07:49Z",
+   "events": 12
   },
   "EUL": {
-   "status": "pending"
+   "status": "no_events",
+   "checkedAt": "2026-12-27T03:07:49Z",
+   "why": "No confirmed discrete unlock in the window. Sources conflict: Tokenomist (unlock schedule 'ended in 2025', fully unlocked; event table paywalled), DropsTab (last unlock 2025-10-26, 0 locked) and DefiLlama (100% unlocked) all show nothing in 2026. Only tokenomics.com shows a monthly series on the 26th (62 events, TGE 2021-11-25 to 2026-12-26; rows visible for 2026-05-26 .. 2026-11-26 at 1.5-1.6% of"
   },
   "CLO": {
-   "status": "pending"
+   "status": "no_events",
+   "checkedAt": "2026-12-27T03:07:49Z",
+   "why": "No dated unlock could be confirmed: no source opened gives CLO allocations, cliffs or vesting terms (CoinGecko, DefiLlama token page, RootData, Coin Edition TGE press release, CMC updates, Zerion all lack them). RootData/CoinGecko show 398,944,444 circulating (39.9%) and ~601M locked, so unlocks probably exist but are undocumented in what was reachable. One known mechanism: airdrop claimers could "
   },
   "ON": {
-   "status": "pending"
+   "status": "added",
+   "checkedAt": "2026-12-27T03:07:49Z",
+   "events": 10
   },
   "TRUST": {
-   "status": "pending"
+   "status": "added",
+   "checkedAt": "2026-12-27T03:07:49Z",
+   "events": 12
   },
   "UAI": {
-   "status": "pending"
+   "status": "no_events",
+   "checkedAt": "2026-12-27T03:07:49Z",
+   "why": "Re-check: left out. Not disproven, but not verifiable and not fixable, so it should stay out of the track record. The only source for a 6 Nov 2026 investor unlock is the Bittime article (published 5 Nov, updated 10 Nov 2026), which says the date has passed and that the number of tokens could not be confirmed; it gives no vesting terms and mixes in the Nov 2025 airdrop claim window. No source opene"
   },
   "CLANKER": {
-   "status": "pending"
+   "status": "no_events",
+   "checkedAt": "2026-12-27T03:07:49Z",
+   "why": "No unlocks exist in the window: TokenRadar documents a fair launch with 100% of the 1,000,000 supply released on 2024-11-08 into a Uniswap V3 pool, no vault, vesting or further mint. CoinGecko shows 986,276 circulating of 1M max. Only two sources (TokenRadar, CoinGecko); the project's own docs were not opened for the token itself. TokenRadar notes the team placed ~7% of supply in a one-sided liqui"
   },
   "POWER": {
    "status": "pending"
@@ -1141,6 +1157,26 @@
    "status": "added",
    "checkedAt": "2026-12-13T03:03:30Z",
    "events": 11
+  },
+  "DGAI": {
+   "status": "no_events",
+   "checkedAt": "2026-12-27T03:07:49Z",
+   "why": "No dated unlock inside the window could be confirmed. The token only launched on 24 Aug 2026; team and investor allocations are locked for 12 months (first insider unlock not before about Aug 2027). The only tracked releases are node emissions, and no opened source dates any of them between 24 Aug and 12 Dec 2026 (Tokenomist's event table is paywalled). The Community bucket's lock length is not gi"
+  },
+  "HBAR": {
+   "status": "no_events",
+   "checkedAt": "2026-12-27T03:07:49Z",
+   "why": "No dated unlock: Hedera publishes only quarterly totals of HBAR moved out of Council-controlled accounts, and a release is a transfer (often to the Hedera Foundation), not necessarily tokens reaching the market. The tracker dates (1 Jan 2026, 31 Dec 2026) are placeholders for a quarter, so they are not listed as events. Recipient category per quarter is only given for the Q4 2026 forecast. coingec"
+  },
+  "SOL": {
+   "status": "no_events",
+   "checkedAt": "2026-12-27T03:07:49Z",
+   "why": "Monthly unlocks of bankruptcy-estate SOL do exist but no source opened gives their dates inside the window, and the sources disagree on the day, so none were entered. DropsTab: 'Alameda & FTX Bankruptcy' 472,602 SOL and 'Alameda Bankruptcy' 164,383 SOL per step (cliff then 72-month linear; 24.58M of 34.52M and 10.52M of 12.00M unlocked), shown only as 'in 11 days' / 'in 15 days' on a copy of unkno"
+  },
+  "XRP": {
+   "status": "added",
+   "checkedAt": "2026-12-27T03:07:49Z",
+   "events": 12
   }
  },
  "note": "Binance USDT-perpetual tokens to check for dated unlocks. status: pending (not researched yet), added (in the track record), no_events (researched: no dated unlock in the window)."
