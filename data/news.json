@@ -1,60 +1,90 @@
 {
   "date": "2026-12-27",
-  "updated": "2026-12-26T20:12:34Z",
-  "headline": "Coinbase still has not said how much company cash was taken through a Christmas Day bug, Antarctic Wallet's hack is put at $2.4 million or more, and US bitcoin ETFs head for their first year of net outflows.",
+  "updated": "2026-12-27T00:09:02Z",
+  "headline": "Coinbase still has not said how much company cash a bug let attackers take, Turkish exchange Paribu details a $13.58 million hack, and the Antarctic Wallet attacker keeps moving funds.",
   "market": {
-    "asOf": "Prices from Binance.US price pages, fetched by this desk at about 20:00 UTC Sat 26 Dec (CoinMarketCap's page showed bitcoin at $49,478, +0.09%, at the same time). Use the live prices on this page for the current level.",
+    "asOf": "Read by this desk at about 00:00 UTC Sun 27 Dec. Bitcoin from CoinGecko's live page (CoinMarketCap showed $49,251.75, down 1.32%, at the same time). Ether and Solana are from CoinGecko page copies from 22:06 UTC and 18:30 UTC Sat 26 Dec. Use the live prices on this page for the current level.",
     "btc": {
-      "price": 49470.39,
-      "chg24h": 0.11
+      "price": 49258.09,
+      "chg24h": -1.3
     },
     "eth": {
-      "price": 1580.22,
-      "chg24h": 0.26
+      "price": 1576.54,
+      "chg24h": -1.2
     },
     "sol": {
-      "price": 60.27,
-      "chg24h": -1.18
+      "price": 60.3,
+      "chg24h": -1.3
     },
-    "fearGreed": "Extreme fear: CoinMarketCap's Fear & Greed index read 13 ('Extreme Fear') at 03:08 UTC on 26 Dec, up from 12 a day earlier. CoinGecko's own index read 22 ('Extreme Fear') on a page copy from 04:23 UTC on 26 Dec, its 43rd day in a row of Extreme Fear."
+    "fearGreed": "Extreme fear: CoinMarketCap's Fear & Greed index read 13 ('Extreme Fear') at 03:08 UTC on 26 Dec, up from 12 a day earlier. CoinGecko's own index read 22 ('Extreme Fear'), its 43rd day in a row of Extreme Fear."
   },
   "stories": [
     {
-      "title": "Coinbase still has not given a figure for the company cash taken through a bug; trackers put it at $80-86 million",
+      "title": "Coinbase still has not given a figure for the company cash taken through a bug; on-chain trackers put it near $86 million",
       "mood": "bearish",
-      "summary": "Coinbase says 'a small amount of Coinbase corporate cash was taken through a bug in the platform' and that no company systems or accounts were accessed. Security chief Jeff Lunglhofer said: 'We're now pursuing the individuals responsible, and working to recover the funds' (Cryptopolitan). Coinbase has not confirmed any dollar figure, recovery amount or root cause (FinanceFeeds).",
+      "summary": "Coinbase says 'a small amount of Coinbase corporate cash was taken through a bug in the platform', that the bug is patched and that 'there's no impact to customer funds' (Security Affairs). Coinbase 'did not provide any further information on the amount withdrawn in the incident' and pointed to its earlier statements (Reuters via Investing.com).",
       "points": [
-        "Trackers disagree on the size: Lookonchain about $85.6 million (Cryptopolitan, Cryptoticker) or about $86 million (FinanceFeeds); MLM about $80 million (Cryptoticker).",
-        "Most of the money was swapped into about 42,454 ETH and 18.68 million DAI (Cryptopolitan).",
-        "Bybit froze about 604,095 USDC, roughly 0.7% of Lookonchain's estimate; neither Bybit nor Coinbase has confirmed the freeze (Cryptopolitan).",
-        "Scale: $86 million would be about 1% of Coinbase's cash but roughly 26% of its third-quarter adjusted EBITDA, FinanceFeeds calculates; no regulatory filing has been announced.",
-        "Why it matters: Coinbase says customer funds were not hit, but the size of the loss is still unconfirmed."
+        "Security chief Jeff Lunglhofer: 'We're now pursuing the individuals responsible, and working to recover the funds' (Reuters via Investing.com).",
+        "On-chain tracker OnchainLens counts 80 linked addresses with transfers totalling $86.01 million; the tracked wallets hold about $86.41 million, including 42,454 ETH and 18.68 million DAI (Lookonchain).",
+        "Lookonchain says the attacker 'has begun moving funds to new wallets in preparation for money laundering' (Lookonchain).",
+        "Bybit froze about 604,095 USDC across six deposit addresses (Coin Turk).",
+        "Why it matters: Coinbase is the largest US exchange, and the size of its loss is still unconfirmed while the money moves."
       ],
       "sources": [
         {
-          "label": "Cryptopolitan",
-          "url": "https://www.cryptopolitan.com/bybit-helps-freeze-coinbase-exploit-funds/"
+          "label": "Reuters via Investing.com",
+          "url": "https://investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104169"
         },
         {
-          "label": "FinanceFeeds",
-          "url": "https://financefeeds.com/coinbase-confirms-deposit-processing-exploit-as-on-chain-estimates-put-losses-at-86-million/"
+          "label": "Security Affairs",
+          "url": "https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html"
         },
         {
-          "label": "Cryptoticker",
-          "url": "https://cryptoticker.io/en/crypto-market-december-26-2026/"
+          "label": "Lookonchain",
+          "url": "https://www.lookonchain.com/feeds/87672"
+        },
+        {
+          "label": "Coin Turk",
+          "url": "https://en.coin-turk.com/coinbase-reports-86-million-outflow-after-bug-defi-exploits-spread/"
         }
       ]
     },
     {
-      "title": "Antarctic Wallet hack put at $2.4 million or more across eight networks; the company promises full compensation",
+      "title": "Turkish exchange Paribu says a $13.58 million hack began with a flaw in a security vendor's product",
+      "mood": "bearish",
+      "summary": "On 22 Dec, 39 unauthorized withdrawals left Paribu's hot wallets. Its preliminary report says an SQL injection flaw in a third-party security product gave first access, and that product's log held an employee's GitHub session cookie, which let the attacker push and run their own code (ShiftDelete).",
+      "points": [
+        "Paribu says there is 'reasonable suspicion' that uncensored AI models or an AI-based attack tool were used (ShiftDelete).",
+        "Customer account access and the custody system's private keys were not affected; Paribu has refilled more than 50% of the shortfall from its own funds (TokenPost).",
+        "A prosecutor's investigation is under way, and the stolen assets had not moved since 23 Dec (TokenPost).",
+        "Paribu offered the attacker 20% to return 80% within 48 hours; about 6,718 ETH sat in 17 wallets, and CEO Yasin Oral says Paribu will cover the whole loss (ShiftDelete).",
+        "Why it matters: the attack came in through a security tool, not the exchange's own code."
+      ],
+      "sources": [
+        {
+          "label": "ShiftDelete",
+          "url": "https://shiftdelete.net/en/paribu-preliminary-report-attack-ai-sql-injection-github-cookie"
+        },
+        {
+          "label": "TokenPost",
+          "url": "https://www.tokenpost.com/news/technology/82487"
+        },
+        {
+          "label": "ShiftDelete (bounty)",
+          "url": "https://shiftdelete.net/en/paribu-hack-white-hat-bounty-20-percent-on-chain-offer"
+        }
+      ]
+    },
+    {
+      "title": "Antarctic Wallet hack put at $2.4 million or more; the attacker keeps moving funds before a 05:00 UTC bounty deadline",
       "mood": "bearish",
       "summary": "Antarctic Wallet first told users of a 'technical failure', then its CEO confirmed a hack. Blockchain data firm Bitquery counted at least $2.4 million taken across eight networks; the company has not released an official loss figure (The Crypto Times).",
       "points": [
         "PublicAML puts the main attacker address at about 1,565 ETH (about $2.5 million) (The Crypto Times).",
-        "Timeline from PublicAML: first transfers on TRON at 04:59 UTC Saturday, the 'technical failure' notice at 07:26 UTC and the CEO's hack confirmation at 11:12 UTC (The Crypto Times).",
-        "The company pledged to 'fully compensate all financial losses caused by the incident from its corporate reserve account' and shut its servers (PANews).",
-        "An on-chain bounty offer to the attacker runs until 05:00 UTC on Sun 27 Dec; users are told not to deposit (The Crypto Times).",
-        "Why it matters: it follows the Coinbase bug and the Lido operator breach in the same holiday week."
+        "At least 555 ETH went to the Relay bridge between 15:24 and 18:19 UTC Saturday; the main address fell from 651.2 ETH to 390.1 ETH (The Crypto Times).",
+        "Earlier outflows went to Bybit (about 127 ETH), HitBTC (97), HTX (27) and THORChain (229) (The Crypto Times).",
+        "The company says it will 'cover all financial consequences in full from its reserve account'; it gave no amount, no user count and no date for users to regain access (Startup Fortune, The Crypto Times).",
+        "An on-chain bounty offer to the attacker runs until 05:00 UTC on Sun 27 Dec (The Crypto Times)."
       ],
       "sources": [
         {
@@ -62,57 +92,51 @@
           "url": "https://www.cryptotimes.io/2026/12/27/antarctic-wallet-hacked-over-2-4m-drained-across-multiple-chains-firm-vows-full-compensation/"
         },
         {
+          "label": "Startup Fortune",
+          "url": "https://startupfortune.com/antarctic-wallet-says-a-hack-took-it-offline-and-pledges-to-cover-losses/"
+        },
+        {
           "label": "PANews",
           "url": "https://panews.io/articles/01a2b24f-00d0-773c-bf7c-b07b51ca13a2"
-        }
-      ]
-    },
-    {
-      "title": "US bitcoin ETFs head for their first year of net outflows as bitcoin stays under $50,000",
-      "mood": "bearish",
-      "summary": "Investors pulled a net $7.45 billion from US spot bitcoin ETFs in 2026 through Thu 24 Dec, after inflows of $35.25 billion in 2024 and $21.35 billion in 2025 (Cryptonews, Farside data). Bitcoin was near $49,340 at about 15:20 UTC Saturday, in a 24-hour range of $48,698 to $50,169 (newstodayworld).",
-      "points": [
-        "November's $6.20 billion outflow was the biggest month on record; December so far is about -$1.70 billion; ether ETFs are -$1.71 billion for 2026 (Cryptonews).",
-        "The holiday week ended only $7.6 million net positive, despite $281.7 million in on 24 Dec (Techi).",
-        "Deribit's Christmas Day options expiry settled at $49,697.15 (Techi).",
-        "Over 11 years bitcoin gained an average of 6.4% in the Christmas window, but the median was just 0.2%, and it would need about 19% to get back to November's close near $59,540 (CoinDesk).",
-        "Why it matters: US markets and the ETFs reopen on Monday 28 Dec with four trading days left in the year."
-      ],
-      "sources": [
-        {
-          "label": "Cryptonews",
-          "url": "https://cryptonews.com/news/us-spot-bitcoin-etfs-first-annual-net-outflow-2026"
-        },
-        {
-          "label": "CoinDesk",
-          "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds"
-        },
-        {
-          "label": "Techi",
-          "url": "https://www.techi.com/bitcoin-below-50000-ether-leads-crypto-recovery/"
-        },
-        {
-          "label": "newstodayworld",
-          "url": "https://newstodayworld.org/entertainment-news/2026/12/26/daily-crypto-news-december-26-2026/"
         }
       ]
     }
   ],
   "briefs": [
     {
-      "title": "Lido moves stakers' ETH away from Launchnodes after a breach",
-      "summary": "Lido is exiting Launchnodes' validators over about 20 days after the operator disclosed a security breach; it says there is no sign validator keys were accessed and stETH holders need do nothing. Penalties and missed rewards were estimated at 48 ETH as of 4:16pm UTC Friday, rising about 19 ETH a day (Cointelegraph).",
-      "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach"
+      "title": "US bitcoin ETFs on track for their first year of net outflows",
+      "summary": "Crypto Briefing counted $7.55 billion of net outflows from US spot bitcoin ETFs in 2026 in a report published 19 Dec, including $6.2 billion in November; assets were about $52.51 billion versus $113.29 billion at the end of 2025.",
+      "url": "https://cryptobriefing.com/spot-bitcoin-etfs-net-outflows-2026/"
     },
     {
-      "title": "Sifi exploit drains about $320,000 through old token approvals",
-      "summary": "Attackers used unlimited approvals left on the Sifi Diamond contract across Ethereum, Polygon, Optimism and Arbitrum; Revoke.cash estimates about $320,000, Blockaid's early count about $235,000. Users with old Sifi approvals should revoke them (TronWeekly).",
-      "url": "https://www.tronweekly.com/sifi-exploit-drains-320k-across-four/"
+      "title": "Crypto's 2026 scoreboard with five days left",
+      "summary": "At 18:10 UTC Saturday bitcoin was at $49,596, down 43.4% for the year; ether -46.6%, XRP -56.2% and Solana -51.6% (FinanceFeeds).",
+      "url": "https://financefeeds.com/crypto-market-2026-scoreboard-bitcoin-down-43-ether-47-xrp-56-with-five-days-left/"
     },
     {
-      "title": "Attacker drains 11,125 tokenized Boss Info AG shares on Ethereum",
-      "summary": "Security firm ExVul says one payment was turned into 50 purchases and the shares sold for 23.4167 ETH (Coinotag).",
-      "url": "https://en.coinotag.com/attacker-drains-11125-boss-tokenized-shares-ethereum-eth"
+      "title": "Lido's cost estimate for the Launchnodes breach rises to about 421 ETH",
+      "summary": "In a scenario where affected validators stay offline for the whole move, Lido puts the impact at about 421 ETH and will settle the final figure before asking Launchnodes to reimburse it. 1,144 validators holding 259,596 ETH are exiting over about 17 days; stETH holders need do nothing (TokenPost).",
+      "url": "https://www.tokenpost.com/news/technology/82543"
+    },
+    {
+      "title": "WSJ: North Korean hackers breached Binance staff before October's hack",
+      "summary": "Bitcoin.com, citing the Wall Street Journal, says at least five Binance employees were breached, including a computer holding institutional custody keys; no losses were directly linked and Binance found no evidence institutional client assets were put at risk.",
+      "url": "https://news.bitcoin.com/security/wsj-uncovers-undisclosed-binance-breaches-before-6-3b-heist"
+    },
+    {
+      "title": "Manta Pacific network halted for hours, then restarted",
+      "summary": "Blocks on the Ethereum layer 2 stopped at 01:36 UTC Saturday; co-founder Victor Ji blamed a 'highly anomalous block'. Bithumb paused MANTA deposits and withdrawals (Startup Fortune).",
+      "url": "https://startupfortune.com/manta-pacific-restarts-after-a-halt-froze-its-ethereum-layer-2-for-hours/"
+    },
+    {
+      "title": "A run of smaller DeFi exploits this week",
+      "summary": "Blockonomi lists Sifi ($235,000-$320,000), o2 Exchange on Fuel ($497,000, trading and bridge suspended), a Curve pool (about $55,000) and Aktionariat (about $37,000).",
+      "url": "https://blockonomi.com/crypto-security-crisis-86m-coinbase-outflow-leads-wave-of-defi-exploits/"
+    },
+    {
+      "title": "Looputo loses 301.786 WETH through a stolen keeper key",
+      "summary": "About $438,000 was drained on 21 Dec; Looputo said the key sat on a server in a hot environment, and its bounty deadline passed with no confirmed return (CoinGabbar).",
+      "url": "https://www.coingabbar.com/en/looputo-hack-stolen-keeper-key-drains-438k-weth"
     },
     {
       "title": "SEC scraps two old stock-trading rules, easing tokenized trading",
@@ -146,12 +170,20 @@
       "note": "Consensus -$145.7 billion (ActionForex). Prior (October): $150.3 billion deficit as revised by the BEA; Census's advance reading was $149.5 billion. Advance wholesale inventories at the same time: consensus +0.5%, prior +1.0% (ActionForex)."
     },
     {
+      "et": "Mon 28 Dec · 10:30am",
+      "bkk": "Mon 28 · 22:30",
+      "event": "Dallas Fed manufacturing survey (December)",
+      "impact": "neutral",
+      "key": false,
+      "note": "Prior (November): general business activity 6.8, down from 13.4 in October (Dallas Fed). No consensus published. The services survey follows Tue 29 at 10:30am ET."
+    },
+    {
       "et": "Mon 28 – Tue 29 Dec",
       "bkk": "Mon 28 – Wed 30 Dec",
       "event": "US Treasury note auctions: 2-year ($69 billion) and 5-year ($70 billion) on Mon 28, 7-year ($44 billion) on Tue 29",
       "impact": "neutral",
       "key": false,
-      "note": "Dates from the Treasury's auction schedule; sizes from Newsquawk. All settle 31 Dec."
+      "note": "Sizes and dates from RTTNews; eOption lists the auctions at 1:00pm ET."
     },
     {
       "et": "Tue 29 Dec · 9:00am",
@@ -196,14 +228,14 @@
     {
       "et": "Thu 31 Dec · 2:00pm",
       "bkk": "Fri 1 Jan · 02:00",
-      "event": "US bond market closes early; markets shut on New Year's Day",
+      "event": "US bond market closes early; bond market shut on New Year's Day",
       "impact": "neutral",
       "key": false,
-      "note": "SIFMA recommends a 2pm ET US bond-market close on 31 Dec and a full close on Fri 1 Jan. Crypto trades through the holiday."
+      "note": "SIFMA recommends a 2pm ET US bond-market close on 31 Dec and a full close on Fri 1 Jan."
     },
     {
-      "et": "Wed 27 Jan 2027",
-      "bkk": "Wed 27 – Thu 28 Jan",
+      "et": "Wed 27 Jan 2027 · 2:00pm",
+      "bkk": "Thu 28 Jan · 02:00",
       "event": "Next Fed decision (26-27 Jan meeting)",
       "impact": "volatile",
       "key": true,
@@ -212,9 +244,9 @@
   ],
   "breaking": [],
   "verification": {
-    "checkedAt": "2026-12-26T20:12:34Z",
-    "claimsChecked": 144,
-    "claimsRemoved": 11,
+    "checkedAt": "2026-12-27T00:09:02Z",
+    "claimsChecked": 88,
+    "claimsRemoved": 7,
     "rounds": 2,
     "method": "Independent source check: every claim re-opened at its cited URL"
   }
