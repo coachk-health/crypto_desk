@@ -45212,6 +45212,81 @@
       "confidence": 30,
       "scoredAt": "2026-10-27T04:33:01Z"
      }
+    },
+    {
+     "date": "2026-12-26",
+     "timeUTC": null,
+     "amountTokens": null,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": null,
+     "sources": [
+      {
+       "label": "Sahara AI blog 'Introducing $SAHARA': team/advisors/backers 4-year schedule, 1-year cliff, 25% at 12 months then 36 monthly; team 15%, early backers 19.75%; founder/core team/advisor unlocks pushed back 6 months to 26 Dec 2026, investors 3 months to 26 Sep 2026",
+       "url": "https://saharaai.com/blog/sahara-token",
+       "kind": "primary",
+       "confirms": [
+        "date",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Sahara docs tokenomics: same allocation and 25%-at-12-months terms; no delay note",
+       "url": "https://docs.saharaai.com/tokenomics",
+       "kind": "primary",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinGecko Sahara page (Tokenomist widget, read ~25-26 Dec, '8 hours away'): 26 Dec, 156.66M = Community 31.25M, Core Team 31.25M, Early Backers 41.15M, Ecosystem 53.02M; a news headline on the page says ~59.5M",
+       "url": "https://coingecko.com/coins/sahara-ai",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DropsTab vesting: next unlock 162.13M SAHARA (1.62%), countdown inconsistent, no calendar date",
+       "url": "https://dropstab.com/coins/sahara-ai/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount"
+       ]
+      },
+      {
+       "label": "CoinMarketCap AI updates (stored 25 Dec): founder, core team and adviser unlocks pushed to 26 Dec; amount estimates differ across reports",
+       "url": "https://coinmarketcap.com/cmc-ai/sahara-ai/latest-updates/",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Bitrue blog: 26 Dec 2026 is the Core Team & Contributors first cliff, monthly from Jan 2027; 26 Sep 2026 ~157M first investor cliff at 12:00 UTC",
+       "url": "https://www.bitrue.com/blog/sahara-token-unlock",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinLaunch vesting (stored 25 Dec): no 26 Dec 2026 row; 70.44M monthly 26 Aug-26 Nov 2026; next 26 Jan 2027 70.44M (Core Team 30.41M + Early Backers 40.03M); TGE 26 Jun 2025",
+       "url": "https://coinlaunch.space/projects/sahara-ai/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": []
+      }
+     ],
+     "predicted": {
+      "grade": "Not enough data",
+      "points": 0,
+      "confidence": 70,
+      "scoredAt": "2026-12-27T00:09:02Z"
+     }
     }
    ],
    "gaps": "10 monthly events on the 26th (Dec 2025-Sep 2026). Main gaps: the Dec 2025-May 2026 totals are unconfirmed (base 84.27M, plus possible Knowledge Drop and Binance airdrop steps), and so is the size of the delayed 26 Sep 2026 Early Backers cliff. No official Sahara vesting document was found; terms are from tokenomics.com and Tokenomist. Tokenomist has not logged a schedule revision (its updates page shows only 'Version 1'), so its insider figures for June-October may ignore the delays. Day: tokenomics.com, BeInCrypto and Bitrue use the 26th; PANews/Tokenomist gave 27 Nov 2025 00:00 UTC for the November step. Max supply 10B per CoinGecko; TGE 25 Jun 2025 per tokenomics.com.",
