@@ -3,6 +3,18 @@
   "entries": [
     {
       "date": "2026-12-27",
+      "title": "Weekly past-unlock research: 16 tokens checked, 5 added (KGEN, LYN, ON, TRUST, XRP: 48 unlocks, 4 first insider unlocks)",
+      "did": "Researched the first 12 pending tokens in the past-unlock queue (VELVET, ARIA, UB, EVAA, LYN, KGEN, EUL, CLO, ON, TRUST, UAI, CLANKER) plus 4 tokens in the upcoming list that were in neither the track record nor the queue (DGAI, HBAR, SOL, XRP), for dated unlocks between 2025-12-27 and 2026-12-12, with 2 researchers and 1 independent checker for the first insider unlocks. Merged with scripts/merge_past_research.py and pushed; the track-record workflow prices and grades them.",
+      "found": "Added KGEN (12 unlocks), LYN (2), ON (10), TRUST (12) and XRP (12 monthly 1B escrow releases, about 700M re-locked each month): 48 unlocks, 4 first insider unlocks. KGEN 2026-10-07 and LYN 2026-04-06 are lumps; ON 2026-01-24 and TRUST 2026-12-05 are the start of a stream (the checker changed ON from lump to stream). All four re-checked tokens are marked partial: amounts come from tracker schedules (tokenomics.com, CoinLaunch) and the project's Blockworks filing for TRUST, not from post-event reports; KGEN's block size is open (42.25M per tokenomics.com, about half that on CoinGlass's model). XRP was not re-checked (no insider unlock). No dated unlock: DGAI (insiders locked until Aug 2027), HBAR (quarterly totals only, no unlock day), EUL (fully unlocked per three trackers), CLO (no vesting terms found), CLANKER (fair launch), SOL (estate unlocks exist but sources disagree on the day), UAI (2026-11-06 investor unlock has no amount and no proof it happened; the checker marked it contradicted). VELVET, ARIA, UB and EVAA were again already in the track record from the daily harvest, so the merge script skipped them and they are still pending in the queue, as on 20 Dec; US, MAGMA and ESP are in the same position.",
+      "decided": "Left UAI and the SOL estate unlocks out rather than guess. Dropped TRUST's two undated airdrop tranches and ON's 2026-10-24 row (amount unclear). No rule changes. Open for Coach K: the queue keeps re-serving tokens the daily harvest already added (7 of the 71 pending), which uses up a third of each weekly run.",
+      "files": [
+        "data/past_unlocks.json",
+        "data/past_queue.json",
+        "data/journal.json"
+      ]
+    },
+    {
+      "date": "2026-12-27",
       "title": "Desk update 06:52: Coinbase still gives no loss figure; Paribu details $13.58M hack; Antarctic Wallet attacker keeps moving funds",
       "did": "Refreshed news, market and calendar. Unlock check skipped (last checked 04:17 UTC 26 Dec, under 24h); scores re-run. Independent check: 88 claims, 2 rounds.",
       "found": "OnchainLens tracks 80 Coinbase-attacker addresses with $86.01M of transfers; Coinbase still gives no figure (Reuters via Investing.com). Paribu's preliminary report: SQL injection in a third-party security product led to a GitHub session cookie and live code; possible AI-assisted attack (ShiftDelete). Lido's Launchnodes impact estimate up to ~421 ETH (TokenPost). Added Dallas Fed survey (Mon 28) to the calendar.",
