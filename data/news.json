@@ -1,166 +1,108 @@
 {
   "date": "2026-12-27",
-  "updated": "2026-12-27T12:01:42Z",
-  "headline": "A quiet holiday Sunday: bitcoin sits just under $50,000 in 'extreme fear', Coinbase still has not said how much its Christmas Day bug cost, and a wave of smaller wallet hacks hits ordinary users.",
+  "updated": "2026-12-27T16:12:05Z",
+  "headline": "A quiet holiday Sunday night: bitcoin sits just under $50,000 in 'extreme fear', Coinbase has still not said how much its Christmas Day bug cost before its shares trade on Monday, and Turkish exchange Paribu says AI-assisted hackers took $13.58 million.",
   "market": {
-    "asOf": "Read by this desk between 11:55 and 12:00 UTC Sun 27 Dec. Bitcoin and Ether from Binance's price pages (last updated 11:44 and 11:04 UTC), Solana from Binance.US's price page. Use the live prices on this page for the current level.",
+    "asOf": "Read by this desk at about 16:05 UTC Sun 27 Dec from CoinGecko (prices carry no timestamp there). Use the live prices on this page for the current level.",
     "btc": {
-      "price": 49810.88,
-      "chg24h": 1.21
+      "price": 49916.73,
+      "chg24h": 1.2
     },
     "eth": {
-      "price": 1594.64,
-      "chg24h": 1.32
+      "price": 1598.49,
+      "chg24h": 1.4
     },
     "sol": {
-      "price": 60.44,
-      "chg24h": 0.75
+      "price": 60.73,
+      "chg24h": 1.0
     },
-    "fearGreed": "Extreme fear on every index: CoinMarketCap's Fear & Greed read 13 ('Extreme Fear', updated 02:53 UTC Sun 27 Dec); CoinGecko's read 18 ('Extreme Fear'), its 44th day in a row of Extreme Fear."
+    "fearGreed": "Extreme fear on both indexes we read: CoinGecko's Fear & Greed showed 18 ('Extreme Fear') at about 16:05 UTC Sun 27 Dec; CoinMarketCap's read 13 ('Extreme Fear', updated 02:53 UTC Sun 27 Dec)."
   },
   "stories": [
     {
-      "title": "Coinbase still won't say how much company cash a Christmas Day bug cost it; independent on-chain estimates range from about $84.6 million to $87.5 million",
+      "title": "Coinbase still won't say how much company cash a Christmas Day bug cost it; trackers put it at about $80 million to $86 million",
       "mood": "bearish",
-      "summary": "Attackers used a deposit-processing bug at Coinbase to take company money on 25 Dec. Coinbase says customer funds were not affected, but it 'declined to comment on the amount taken' (Bloomberg via Business Standard). Coinbase shares trade on Monday for the first time since the news.",
+      "summary": "Coinbase's security chief Jeff Lunglhofer says 'a deposit processing bug' was 'exploited to take a small amount of our corporate cash' on 25 Dec, and Coinbase says customer funds were not affected. 'The company did not say how much was taken' (StockAnalysis). Coinbase shares trade again on Monday 28 Dec, the first session since the theft.",
       "points": [
-        "The Block counts 43 wallets that withdrew $81.4 million in USDC and $5 million in cbBTC (cited by Bloomberg via Business Standard).",
-        "Other estimates: more than $84.6 million (Bitcoin.com) and about $87.5 million (Cointegrity's preliminary report, which found no confirmed deposit to a mixer or exchange).",
-        "Security chief Jeff Lunglhofer called it a 'small amount' of corporate cash and said Coinbase is 'pursuing the individuals responsible, and working to recover the funds' (Bloomberg via Business Standard).",
-        "An investigator says 604,095 USDC sent to Bybit deposit addresses was frozen with Bybit's help; Bybit has yet to publicly confirm the freeze (Stocktwits via Yahoo Finance; TheCryptoBasic).",
-        "Why it matters: the size of the loss at the biggest US exchange is still not officially confirmed; an online '$800 million' claim remains unsupported (Shattered.io)."
+        "Estimates: analysts tracking the withdrawals on the blockchain put the loss at about $80 million, and the tracker Lookonchain at about $86 million (both as reported by CoinDesk, via StockAnalysis).",
+        "Lunglhofer: 'We've patched the bug. We're now pursuing the individuals responsible, and working to recover the funds' (StockAnalysis; Yahoo Finance).",
+        "An investigator says 604,095 USDC was sent to six Bybit deposit addresses, and about $604,000 linked to the attack has been frozen with Bybit's help (Stocktwits via Yahoo Finance).",
+        "COIN fell 0.8% in after-hours trading after Thursday's session and is down about 55% this year (Stocktwits via Yahoo Finance). Sources differ on Thursday's gain: 3% (Stocktwits) or 3.6% (StockAnalysis).",
+        "Why it matters: if the $80 million estimate holds, the loss is about the size of Coinbase's $77.7 million adjusted net income in the third quarter (StockAnalysis). Chainalysis says 2026 hack losses at crypto exchanges and services have topped $8.96 billion (Yahoo Finance)."
       ],
       "sources": [
         {
-          "label": "Bloomberg via Business Standard",
-          "url": "https://www.business-standard.com/amp/world-news/coinbase-hit-by-hack-as-attackers-steal-small-amount-of-corporate-cash-126122700094_1.html"
-        },
-        {
-          "label": "Bitcoin.com",
-          "url": "https://news.bitcoin.com/security/coinbase-confirms-christmas-day-exploit-after-84-6m-drain/"
-        },
-        {
-          "label": "Cointegrity",
-          "url": "https://cointegrity.substack.com/p/the-coinbase-christmas-hack-what"
+          "label": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/coinbase-bug-corporate-cash-theft/"
         },
         {
           "label": "Stocktwits via Yahoo Finance",
           "url": "https://finance.yahoo.com/markets/crypto/articles/coin-stock-face-first-trading-071032995.html"
-        },
-        {
-          "label": "TheCryptoBasic",
-          "url": "https://thecryptobasic.com/2026/12/26/tcb-daily-edition-what-happened-in-crypto-on-december-26-2026/"
-        },
-        {
-          "label": "Shattered.io",
-          "url": "https://shattered.io/coinbase-christmas-hack-800m-rumour-86m-flagged-corporate-cash-dec-27/"
         }
       ]
     },
     {
-      "title": "Bitcoin holds just under $50,000 in 'extreme fear' as a small, put-heavy options expiry and a January Fed rate rise loom",
+      "title": "Bitcoin holds just under $50,000 in 'extreme fear' as a small, put-heavy options expiry and the Fed's meeting minutes loom",
       "mood": "bearish",
-      "summary": "Bitcoin was around $49,680 on Sunday, up 1.78% over 24 hours (Finwire). It is up for the week but heading for a big monthly loss, and markets are pricing in another Federal Reserve rate rise in January: CME FedWatch showed an 85% chance as of 23 Dec (CEO Economy).",
+      "summary": "Bitcoin was around $49,800 on Sunday afternoon UTC, up about 1% over 24 hours (TokenPost, 13:07 UTC). Markets are pricing in another Federal Reserve rate rise in January: CME FedWatch showed about 85% as of 24 Dec (Kalkine).",
       "points": [
-        "Over the week bitcoin rose 4.7% to $49,282 and ether 0.9% to $1,579; bitcoin's weekly range on Coinbase was $44,425 to $50,681 (CryptoTicker).",
-        "Bitcoin is down 17% for December and 44% for the year, citing Investing France (World Today News).",
+        "Sentiment: CoinGecko's Fear & Greed index read 18 and CoinMarketCap's 13, both 'Extreme Fear'.",
         "The 1 Jan options expiry holds 17,441 BTC, about $860 million, with a put-call ratio of 1.33, meaning more bets on a fall than a rise (CryptoTicker).",
-        "US spot bitcoin ETFs took in $281.7 million on 24 Dec, their best day since 8 Dec, but December is still about $1.7 billion in net outflows (PANews).",
+        "The Fed raised rates to 4.00-4.25% at its December meeting; the minutes of that meeting come out Wed 30 Dec at 2pm ET (Kalkine).",
         "Why it matters: prices are steady but sentiment is near the bottom of the scale, and higher US rates weigh on bitcoin."
       ],
       "sources": [
         {
-          "label": "Finwire",
-          "url": "https://finwire.io/news/crypto-news/bitcoin-price-eyes-50k-ethereum-approaches-1600-as-pieverse-rallies-market-watch"
+          "label": "TokenPost",
+          "url": "https://www.tokenpost.com/news/investing/82663"
         },
         {
-          "label": "CryptoTicker (week 52)",
-          "url": "https://cryptoticker.io/en/crypto-market-week-52-2026/"
+          "label": "Kalkine",
+          "url": "https://kalkine.com/news/general-news/how-will-markets-read-the-fed-minutes-on-december-30-with-january-hike-odds-near-85"
         },
         {
           "label": "CryptoTicker (options)",
           "url": "https://cryptoticker.io/en/new-year-options-put-skew-bitcoin-price-49300/"
         },
         {
-          "label": "World Today News",
-          "url": "https://www.world-today-news.com/bitcoin-traded-49-241-40-down-17-december/"
+          "label": "CoinGecko",
+          "url": "https://www.coingecko.com/en"
         },
         {
-          "label": "PANews",
-          "url": "https://panews.io/articles/01a2b6ca-fffe-760e-ba1e-f20c77241e96"
-        },
-        {
-          "label": "CEO Economy",
-          "url": "https://ceoeconomy.com/article/fed-rate-hike-odds-for-january-surge-to-85-88-after-hot-inflation-stro"
+          "label": "CoinMarketCap Fear & Greed",
+          "url": "https://coinmarketcap.com/charts/fear-and-greed-index/"
         }
       ]
     },
     {
-      "title": "Holiday hacks reach everyday wallets: Antarctic Wallet loses more than $2.4 million and a nine-chain wallet drain passes $1.43 million",
+      "title": "Turkish exchange Paribu says AI-assisted hackers took $13.58 million, and it will cover the whole loss",
       "mood": "bearish",
-      "summary": "Antarctic Wallet, a custodial wallet (the company holds users' keys), confirmed a breach on 26 Dec and promised to cover user losses. Separately, wallets on nine blockchains were emptied from the evening of 26 Dec, with part of the money sent to the Tornado Cash mixer (PANews).",
+      "summary": "Paribu's investigation into the 22 Dec theft from its hot wallet (the online wallet an exchange uses for withdrawals) says the attackers used advanced AI. Paribu says users will not lose money (crypto.news).",
       "points": [
-        "Bitquery counts more than $2.4 million taken from Antarctic Wallet across eight networks; the firm offered the attacker a reward with a deadline of 05:00 UTC on 27 Dec (The Crypto Times). No result of that deadline has been reported.",
-        "Antarctic Wallet says it will 'fully compensate all financial losses caused by the incident from its corporate reserve account' (PANews).",
-        "In the separate drain, traced losses exceed $1.43 million and 800 ETH (about $1.261 million) has gone to Tornado Cash; victims had used the OKX plugin, Phantom and TronLink wallets, and the cause is unknown (PANews).",
-        "Why it matters: these hit ordinary users, not just big platforms. Revoking old token approvals (permissions you once gave apps to move your tokens) is a basic safety step."
+        "The attacker completed 39 unauthorized withdrawals; about 6,718 ETH across 17 wallets is being pursued.",
+        "Investigators traced the first break-in to an SQL injection flaw in a third-party security product the exchange used.",
+        "Founder and CEO Yasin Oral: 'Testing and analysis that used to take months have now been reduced to minutes.'",
+        "Paribu has already replaced more than half of the missing assets with its own funds.",
+        "Why it matters: if attackers use AI to find weak spots faster, smaller exchanges and the tools they rely on are under more pressure."
       ],
       "sources": [
         {
-          "label": "The Crypto Times",
-          "url": "https://www.cryptotimes.io/2026/12/27/antarctic-wallet-hacked-over-2-4m-drained-across-multiple-chains-firm-vows-full-compensation/"
-        },
-        {
-          "label": "PANews (Antarctic)",
-          "url": "https://panews.io/articles/01a2b24f-00d0-773c-bf7c-b07b51ca13a2"
-        },
-        {
-          "label": "PANews (nine-chain drain)",
-          "url": "https://panews.io/articles/01a2b5d1-a876-7196-965a-27839da93126"
+          "label": "crypto.news",
+          "url": "https://crypto.news/paribu-crypto-hack-13m-advanced-ai-investigation/"
         }
       ]
     }
   ],
   "briefs": [
     {
-      "title": "Butter Network exploit: about $3.2 million",
-      "summary": "An old Router V3 contract was drained through leftover token approvals across five blockchains. Users are urged to revoke old approvals; there is no reimbursement plan yet.",
-      "url": "https://www.crowdfundinsider.com/2026/12/332296-butter-network-smart-contract-exploit-drains-3-2-million-across-five-blockchains-users-urged-to-revoke-old-token-approvals/"
+      "title": "Lido operator Launchnodes exits its validators after a breach",
+      "summary": "Launchnodes, which runs validators for Lido, began exiting all of its Lido validators after a security breach; the move to other operators takes about 20 days. Lido says stETH holders do not need to take any action.",
+      "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach"
     },
     {
-      "title": "Manta Pacific stops producing blocks",
-      "summary": "The Ethereum layer-2 network halted after a 'block-building anomaly', and Bithumb paused MANTA deposits and withdrawals. Manta says there are 'no signs of an exploit affecting user funds.'",
-      "url": "https://crypto.news/manta-pacific-halts-block-production-bithumb/"
-    },
-    {
-      "title": "Binance moves some users to a Bhutan entity on 1 January",
-      "summary": "Accounts held with Binance's Abu Dhabi companies will move to Binance Asia in Gelephu, Bhutan. Binance says that entity's in-principle approval 'is not a full license.'",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/binance-move-user-accounts-bhutan-123659835.html"
-    },
-    {
-      "title": "Russia moves to jail unregistered miners",
-      "summary": "Russia's upper house approved prison terms of up to 5 years for aggravated cases of unregistered crypto mining. It still needs Putin's signature to become law.",
-      "url": "https://cryptobriefing.com/russia-prison-terms-unregistered-bitcoin-miners/"
-    },
-    {
-      "title": "Initia to be delisted in Korea on 25 January",
-      "summary": "Bithumb and Coinone are dropping INIT after three exploit-linked chain halts since October.",
-      "url": "https://crypto.news/initia-delisting-bithumb-coinone-january-25"
-    },
-    {
-      "title": "Onyx (XCN) attack mostly blocked",
-      "summary": "An attacker moved more than 6 billion XCN, but Onyx says about 99.85% was blocked and only about $29,200 reached Ethereum.",
-      "url": "https://shattered.io/onyx-xcn-exploit-99-85-percent-blocked-29200-validator-flaw-dec-27/"
-    },
-    {
-      "title": "zkLink Nova to shut down on 25 January",
-      "summary": "zkLink Nova will shut down on 25 January 2027, citing costs and recurring security threats.",
-      "url": "https://en.coin-turk.com/coinbase-reports-86-million-outflow-after-bug-defi-exploits-spread/"
-    },
-    {
-      "title": "Zcash leads the week",
-      "summary": "ZEC rose 19.3% over seven days, the best performer of the week; Dogecoin was the weakest top-10 coin at -2.9%.",
-      "url": "https://cryptoticker.io/en/crypto-market-week-52-2026/"
+      "title": "Sifi users told to revoke approvals",
+      "summary": "An approval exploit at DEX aggregator Sifi drained about $235,000 (Blockaid) to $300,000 (TraceFast) across Polygon, Optimism and Ethereum. The same contract runs on seven chains.",
+      "url": "https://cryptonews.com/news/sifi-users-revoke-approvals-exploit/"
     }
   ],
   "calendar": [
@@ -178,7 +120,7 @@
       "event": "US advance goods trade balance (November)",
       "impact": "neutral",
       "key": false,
-      "note": "Consensus -$145.7 billion (ActionForex). Prior: October was first reported at -$149.5 billion (StockAnalysis); calendars now show it revised to -$150.3 billion (ActionForex)."
+      "note": "Consensus -$145.7 billion (PrimeXBT); Finviz shows -$145.8 billion. Prior: -$149.5 billion (PrimeXBT); Finviz shows -$149.7 billion."
     },
     {
       "et": "Mon 28 Dec · 10:30am",
@@ -186,15 +128,7 @@
       "event": "Dallas Fed manufacturing survey (December)",
       "impact": "neutral",
       "key": false,
-      "note": "Prior (November) 6.8, down from 13.4 (Dallas Fed)."
-    },
-    {
-      "et": "Mon 28 Dec · 6:50pm",
-      "bkk": "Tue 29 · 06:50",
-      "event": "Japan November retail sales and industrial production; Bank of Japan Summary of Opinions",
-      "impact": "neutral",
-      "key": false,
-      "note": "Retail sales: consensus +2.7% from a year earlier, prior +3.6% (ActionForex; Newsquawk). Industrial production: consensus +1.3% on the month, prior -1.4% (ActionForex)."
+      "note": "Prior (November) 6.8 (Finviz)."
     },
     {
       "et": "Tue 29 Dec · 9:00am",
@@ -202,7 +136,7 @@
       "event": "US house prices: Case-Shiller and FHFA",
       "impact": "neutral",
       "key": false,
-      "note": "Case-Shiller 20-city from a year earlier: consensus +2.4%, prior +2.6% (Economic Weekly). FHFA month-on-month: consensus +0.1% (ActionForex), prior 0.0%."
+      "note": "Case-Shiller from a year earlier: consensus +2.4%, prior +2.6% (Finviz). FHFA month-on-month: consensus +0.1% (Global-View) or -0.1% (Finviz); prior 0.0%."
     },
     {
       "et": "Wed 30 Dec · 9:45am",
@@ -210,7 +144,7 @@
       "event": "Chicago PMI (December)",
       "impact": "neutral",
       "key": false,
-      "note": "Consensus 56.1 (ActionForex). Prior 57.4 (Newsquawk)."
+      "note": "Consensus 56.1 (Global-View) or 56.6 (Finviz). Prior 57.4."
     },
     {
       "et": "Wed 30 Dec · 2:00pm",
@@ -218,15 +152,7 @@
       "event": "Minutes of the Fed's December meeting",
       "impact": "volatile",
       "key": true,
-      "note": "At the 8-9 Dec meeting the Fed raised rates by a quarter point to 4.00-4.25% in a unanimous decision (Newsquawk). CME FedWatch showed an 85% chance of another rise in January as of 23 Dec; Kalshi showed 88% (CEO Economy)."
-    },
-    {
-      "et": "Wed 30 Dec · 8:30pm",
-      "bkk": "Thu 31 · 08:30",
-      "event": "China official PMIs (December)",
-      "impact": "neutral",
-      "key": false,
-      "note": "Manufacturing: consensus 49.3 (ActionForex), prior 49.4. Non-manufacturing: consensus 49.7 (ActionForex), prior 49.7."
+      "note": "At the 8-9 Dec meeting the Fed raised rates by a quarter point to 4.00-4.25% (Kalkine). CME FedWatch showed about an 85% chance of another rise in January as of 24 Dec (Kalkine)."
     },
     {
       "et": "Thu 31 Dec · 8:30am",
@@ -234,7 +160,7 @@
       "event": "US weekly jobless claims",
       "impact": "neutral",
       "key": false,
-      "note": "Consensus 189,000 (ActionForex). Prior 181,000, unchanged on the week (StockAnalysis)."
+      "note": "Consensus 185,000 (Finviz); Global-View gives 185,000-189,000. Prior 181,000."
     },
     {
       "et": "Thu 31 Dec · 2:00pm",
@@ -242,15 +168,15 @@
       "event": "US bond market closes early; markets shut on New Year's Day",
       "impact": "neutral",
       "key": false,
-      "note": "SIFMA recommends a 2pm ET US bond-market close on 31 Dec and a full close on Fri 1 Jan."
+      "note": "SIFMA recommends a 2pm ET US bond-market close on 31 Dec; 1 Jan is the New Year's Day holiday."
     },
     {
-      "et": "Fri 1 Jan",
-      "bkk": "Fri 1 Jan",
+      "et": "Fri 1 Jan · 3:00am",
+      "bkk": "Fri 1 Jan · 15:00",
       "event": "Bitcoin options expiry (1 Jan)",
       "impact": "volatile",
       "key": false,
-      "note": "A small expiry: about 17,441 BTC, around $860 million (CryptoTicker); Perpfinder shows $859.4 million with a put-call ratio of 1.33. The big year-end expiry already happened on 25 Dec."
+      "note": "Deribit expiry at 08:00 UTC. A small one: about 17,441 BTC, around $860 million, with a put-call ratio of 1.33 (CryptoTicker). The big year-end expiry already happened on 25 Dec."
     },
     {
       "et": "Wed 27 Jan 2027",
@@ -258,14 +184,14 @@
       "event": "Next Fed decision (26-27 Jan meeting)",
       "impact": "volatile",
       "key": true,
-      "note": "Meeting dates from the Federal Reserve. The rate now stands at 4.00-4.25% after the December rise (Newsquawk)."
+      "note": "Meeting dates from the Federal Reserve. The rate now stands at 4.00-4.25% after the December rise (Kalkine)."
     }
   ],
   "breaking": [],
   "verification": {
-    "checkedAt": "2026-12-27T12:01:42Z",
-    "claimsChecked": 131,
-    "claimsRemoved": 4,
+    "checkedAt": "2026-12-27T16:12:05Z",
+    "claimsChecked": 96,
+    "claimsRemoved": 35,
     "rounds": 2,
     "method": "Independent source check: every claim re-opened at its cited URL"
   }
