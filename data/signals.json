@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T08:49:00Z",
+ "generatedAt": "2026-12-28T09:53:18Z",
  "playbook": {
   "entry": -7,
   "exit": 7,
@@ -2847,7 +2847,7 @@
     "7": 12.55,
     "14": -5.76
    },
-   "edgeVsRandom": 7.43,
+   "edgeVsRandom": 7.48,
    "priceSource": "binance-futures",
    "live": true,
    "check": null,
@@ -2890,7 +2890,7 @@
     "7": 32.72,
     "14": 30.19
    },
-   "edgeVsRandom": 29.34,
+   "edgeVsRandom": 29.39,
    "priceSource": "binance-futures",
    "live": true,
    "check": null,
@@ -2933,7 +2933,7 @@
     "7": 43.56,
     "14": 47.85
    },
-   "edgeVsRandom": 38.44,
+   "edgeVsRandom": 38.37,
    "priceSource": "binance-futures",
    "live": true,
    "check": null,
@@ -2976,7 +2976,7 @@
     "7": 0.97,
     "14": 0.79
    },
-   "edgeVsRandom": 2.04,
+   "edgeVsRandom": 2.0,
    "priceSource": "coingecko",
    "live": true,
    "check": null,
@@ -3013,7 +3013,7 @@
     "7": -72.94,
     "14": -40.28
    },
-   "edgeVsRandom": -73.82,
+   "edgeVsRandom": -73.76,
    "priceSource": "binance-futures",
    "live": false,
    "check": "partial",
@@ -3056,7 +3056,7 @@
     "7": 83.88,
     "14": 81.87
    },
-   "edgeVsRandom": 77.51,
+   "edgeVsRandom": 77.43,
    "priceSource": "binance-futures",
    "live": true,
    "check": null,
@@ -3099,7 +3099,7 @@
     "7": -16.52,
     "14": -36.87
    },
-   "edgeVsRandom": -21.03,
+   "edgeVsRandom": -20.98,
    "priceSource": "binance-futures",
    "live": false,
    "check": "partial",
@@ -3142,7 +3142,7 @@
     "7": 7.5,
     "14": 7.76
    },
-   "edgeVsRandom": 8.58,
+   "edgeVsRandom": 8.54,
    "priceSource": "coingecko",
    "live": true,
    "check": null,
@@ -3178,7 +3178,7 @@
     "7": 0.42,
     "14": -10.17
    },
-   "edgeVsRandom": -0.17,
+   "edgeVsRandom": -0.24,
    "priceSource": "binance-futures",
    "live": true,
    "check": null,
@@ -3221,7 +3221,7 @@
     "7": 10.22,
     "14": 19.09
    },
-   "edgeVsRandom": 0.29,
+   "edgeVsRandom": 0.24,
    "priceSource": "binance-futures",
    "live": false,
    "check": "unchecked",
@@ -4726,7 +4726,7 @@
     "7": 42.73,
     "14": 37.79
    },
-   "edgeVsRandom": 45.99,
+   "edgeVsRandom": 45.98,
    "priceSource": "binance-futures",
    "live": false,
    "check": "partial",
@@ -5908,7 +5908,7 @@
     "7": 65.73,
     "14": 66.34
    },
-   "edgeVsRandom": 59.9,
+   "edgeVsRandom": 59.87,
    "priceSource": "binance-futures",
    "live": false,
    "check": "partial",
@@ -8435,7 +8435,7 @@
     "7": -5.93,
     "14": -20.31
    },
-   "edgeVsRandom": -9.14,
+   "edgeVsRandom": -9.18,
    "priceSource": "binance-futures",
    "live": false,
    "check": "partial",
@@ -16289,7 +16289,9 @@
   "ZK": "zksync",
   "ZKC": "boundless",
   "ZORA": "zora",
-  "ZRO": "layerzero"
+  "ZRO": "layerzero",
+  "KNTQ": "kinetiq",
+  "VVV": "venice-token"
  },
  "method": "Fixed playbook applied to every past unlock in the track record. Entry and exit use CoinGecko daily prices at 00:00 UTC; day 0 is the unlock date. Profit is for a short: positive when the price fell. Costs assumed: 0.10% fees for the round trip and 0.03% funding per day held. The 'with stop' version covers at the first daily close 20% above entry, so a real stop-loss order could fill earlier or later. The account curve books $1,000 per trade on its exit date. Trades are skipped when the token rose 30% or more from 30 days before the unlock to the entry day; that guard was chosen after seeing the worst losses, so results are shown with and without it. Rules were chosen from published research and this same year of data, so the first-half and second-half results and the live-tracked trades are the fairer test."
 }
