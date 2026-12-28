@@ -1,34 +1,59 @@
 {
   "date": "2026-12-28",
-  "updated": "2026-12-28T04:27:50Z",
-  "headline": "Bitcoin has slipped back to about $48,500, below the average price its holders paid, as Coinbase shares face their first trading session since a Christmas Day theft the exchange still has not put a number on.",
+  "updated": "2026-12-28T08:01:08Z",
+  "headline": "Wallets tied to the collapsed exchange Mt. Gox moved about $1.66 billion in bitcoin overnight, their first transfer since June, as bitcoin slid to just under $48,000 in 'extreme fear' ahead of Coinbase's first stock-market session since its Christmas Day theft.",
   "market": {
-    "asOf": "BTC from the price ticker on Cointelegraph's Mon 28 Dec market report (read about 04:00 UTC); ETH from a CoinGecko page copy from 01:03 UTC. This desk could not confirm a fresh SOL reading. Use the live prices on this page for the current level.",
+    "asOf": "BTC and SOL read from CoinMarketCap at about 07:55 UTC Mon 28 Dec (14:55 Bangkok); this desk could not confirm a fresh ETH reading. Use the live prices on this page for the current level.",
     "btc": {
-      "price": 48522.43,
-      "chg24h": null
+      "price": 47811.06,
+      "chg24h": -3.47
     },
     "eth": {
-      "price": 1574.87,
-      "chg24h": -0.1
-    },
-    "sol": {
       "price": null,
       "chg24h": null
     },
-    "fearGreed": "Extreme fear: CoinMarketCap's Fear & Greed Index read 12 ('Extreme Fear', updated 02:53 UTC Mon 28 Dec), down from 13 a day earlier. KuCoin's daily market report put the Fear & Greed reading at 13 as of 00:00 UTC Monday."
+    "sol": {
+      "price": 58.18,
+      "chg24h": -3.46
+    },
+    "fearGreed": "Extreme fear: CoinMarketCap's Fear & Greed Index read 12 ('Extreme Fear', updated 07:38 UTC Mon 28 Dec), down from 13 a day earlier. KuCoin's daily market report put the Fear & Greed reading at 13 as of 00:00 UTC Monday."
   },
   "stories": [
     {
+      "title": "Mt. Gox wallets move about $1.66 billion in bitcoin, their first transfer since June",
+      "mood": "volatile",
+      "summary": "Wallets tied to Mt. Gox, the exchange that collapsed in 2014 and is still repaying customers, moved about 34,358 BTC (around $1.66 billion) to new, unlabeled addresses late Sunday US time. It is not yet clear whether the trustee still controls the coins or whether they went to creditors or a buyer. So far no exchange deposit has been seen.",
+      "points": [
+        "Two transfers: about 24,051.8 BTC (around $1.16 billion) and about 10,306.3 BTC (around $498 million), starting around 11:27pm ET Sunday (The Block).",
+        "If the coins left Mt. Gox's control, it would hold 'just 28.813 BTC, worth $1.39 million' (The Block).",
+        "Neither main receiving address 'carried an exchange label in Arkham's records at the time of writing' (crypto.news). The last move was on 2 June: about $739 million according to The Block, $730.79 million according to crypto.news.",
+        "The repayment deadline has been extended to 31 Oct 2027 (The Block).",
+        "Why it matters: Mt. Gox coins arriving at an exchange could be sold. So far none has been seen arriving at one."
+      ],
+      "sources": [
+        {
+          "label": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896"
+        },
+        {
+          "label": "crypto.news",
+          "url": "https://crypto.news/mt-gox-bitcoin-transfers-move-1-66b-after-nearly-7-months-of-inactivity/"
+        },
+        {
+          "label": "The Crypto Times",
+          "url": "https://www.cryptotimes.io/2026/12/28/mt-gox-linked-wallets-move-1-66b-worth-of-bitcoin-in-two-transfers/"
+        }
+      ]
+    },
+    {
       "title": "Coinbase shares face their first trading session since a Christmas Day bug cost it company cash; the amount is still undisclosed",
       "mood": "bearish",
-      "summary": "Coinbase says hackers exploited 'a deposit processing bug' to take 'a small amount of our corporate cash' on Christmas Day. It says customer funds were not affected and the bug is patched, but it has not said how much was taken. On-chain analysts estimate about $80 million to $86 million. COIN shares trade on Monday 28 Dec for the first time since the theft.",
+      "summary": "Coinbase says hackers exploited 'a deposit processing bug' to take 'a small amount of our corporate cash' on Christmas Day. It says customer funds were not affected and the bug is patched, but it has not said how much was taken. On-chain trackers estimate about $86 million. COIN shares trade on Monday 28 Dec for the first time since the theft.",
       "points": [
         "Coinbase security chief Jeff Lunglhofer: 'We've patched the bug. We're now pursuing the individuals responsible, and working to recover the funds' (Stocktwits).",
-        "Estimates, none confirmed by Coinbase: analyst MLM about $80 million; Lookonchain about $85.6 million (BeInCrypto via Yahoo Finance). Reuters says Coinbase 'did not provide any further information on the amount withdrawn'.",
-        "If the estimate is right, the loss would be about 39% more than Coinbase's $61.7 million operating profit last quarter (BeInCrypto via Yahoo Finance).",
-        "The attacker swapped most of it into about 38,000 ETH and 18.7 million DAI (Cointelegraph). About 604,095 USDC sent to Bybit was frozen, under 1% of the total; neither Bybit nor Coinbase has publicly confirmed the freeze (Forexcrunch).",
-        "COIN closed 3% higher on Thursday, the last session before the theft, then slipped 0.8% after hours (Stocktwits)."
+        "Estimates, none confirmed by Coinbase: Lookonchain about $86 million; KuCoin's daily report breaks it down as about $81.4 million in USDC plus about $5 million in cbBTC. Social-media claims of $800 million have no support (shattered.io).",
+        "About 604,095 USDC sent to Bybit deposit addresses was frozen, says the security firm Salus, under 1% of the estimate; neither Bybit nor Coinbase has confirmed it publicly (Stocktwits).",
+        "COIN closed 3% higher on Thursday, the last session before the theft, then slipped 0.8% after hours; it is down about 55% this year (Stocktwits)."
       ],
       "sources": [
         {
@@ -36,92 +61,88 @@
           "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
         },
         {
-          "label": "BeInCrypto via Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-hacked-christmas-day-loss-160237940.html"
-        },
-        {
-          "label": "Reuters via Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104169"
-        },
-        {
-          "label": "Forexcrunch",
-          "url": "https://www.forexcrunch.com/blog/2026/12/28/bybit-freezes-coinbase-exploit-usdc/"
-        },
-        {
           "label": "Stocktwits",
           "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/coin-stock-first-trading-test-since-christmas-attack-bybit/cNdAEiXRaBl"
+        },
+        {
+          "label": "KuCoin daily report",
+          "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-28-2026"
+        },
+        {
+          "label": "shattered.io",
+          "url": "https://shattered.io/coinbase-christmas-hack-800m-rumour-86m-flagged-corporate-cash-dec-27/"
         }
       ]
     },
     {
-      "title": "Bitcoin slips back to about $48,500 in 'extreme fear' as US bitcoin ETFs head for their first year of net outflows",
+      "title": "Bitcoin slides below $48,000 in 'extreme fear'; ETFs took in money over Christmas but are still set for a year of outflows",
       "mood": "volatile",
-      "summary": "Bitcoin rose as much as 2.2% to above $50,000 on Sunday, then slipped to around $48,500 early Monday (Cointelegraph, 03:28 UTC). That is below its 'realized price' of about $49,490, roughly the average price at which all coins last moved, so the average holder is now at a loss. US spot bitcoin ETFs have four trading days left in what is set to be their first year of net outflows.",
+      "summary": "Bitcoin rose above $50,000 on Christmas Day, peaking at $50,681 on Coinbase, then gave back part of the gain on Saturday (Archynewsy). CoinMarketCap showed about $47,800, down about 3.5% in 24 hours, at 07:55 UTC Monday. That is below its 'realized price' of about $49,490, roughly the average price at which all coins last moved, so the average holder is at a loss. US spot bitcoin ETFs had a small net inflow in Christmas week but are still down for the year.",
       "points": [
-        "Bitcoin is about 4% below its Christmas Day high of $50,681 on Coinbase (Cointelegraph).",
-        "Bitcoin has fallen between Christmas and New Year's in 7 of the past 10 years, with a median drop of 2% (Cointelegraph).",
-        "Spot bitcoin ETFs took in $281.7 million on Christmas Eve and ended the week $7.6 million up, but are down $1.7 billion so far in December (Cointelegraph).",
-        "Investors pulled a net $7.45 billion from the funds this year through 24 Dec, against inflows of $35.25 billion in 2024 and $21.35 billion in 2025 (Farside data via Yahoo Finance)."
+        "US spot bitcoin ETFs took in $281.7 million on Christmas Eve, with BlackRock's IBIT taking $135.7 million (The Block).",
+        "For the week of 21-24 Dec, bitcoin ETFs took in a net $7.44 million and ether ETFs $16.80 million (PANews, SoSoValue data). For 2026, bitcoin ETFs have lost about $7.54 billion and ether ETFs about $1.72 billion (The Block).",
+        "Saturday saw over $100 million in futures liquidations, mostly bets on a rise (Archynewsy).",
+        "Bitcoin has fallen between Christmas and New Year's in 7 of the past 10 years (Archynewsy)."
       ],
       "sources": [
         {
-          "label": "Cointelegraph (price)",
-          "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam"
+          "label": "CoinMarketCap",
+          "url": "https://coinmarketcap.com/currencies/bitcoin/"
         },
         {
-          "label": "Yahoo Finance (Sunday move)",
-          "url": "https://sg.finance.yahoo.com/news/asian-stocks-set-cautious-start-151310369.html"
+          "label": "Archynewsy",
+          "url": "https://www.archynewsy.com/bitcoin-falls-below-50-000-monday-christmas/"
         },
         {
-          "label": "Cointelegraph (ETF flows)",
-          "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses"
+          "label": "The Block (ETF flows)",
+          "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874"
         },
         {
-          "label": "Yahoo Finance (ETF year)",
-          "url": "https://finance.yahoo.com/markets/crypto/articles/us-spot-bitcoin-etfs-head-162950203.html"
-        }
-      ]
-    },
-    {
-      "title": "Bitcoin mining difficulty is on track for a yearly fall",
-      "mood": "bearish",
-      "summary": "Bitcoin's mining difficulty, which adjusts so blocks keep coming about every 10 minutes, was cut 5.94% on 27 Dec. That leaves it on track to fall over 2026: Cointelegraph calls it the first-ever calendar-year decline, while Crypto Briefing says it would be the first year-end decline since 2010.",
-      "points": [
-        "Difficulty is now 126.67T, down from 148.26T at the start of 2026 (Crypto Briefing).",
-        "Cointelegraph puts the fall since the start of the year at 14.6%, and says the seven-day average hashrate is down about 19% from a year ago.",
-        "Why it matters: falling hashrate means some miners have switched machines off, a sign of squeezed mining profits. China is also consulting on a wider mining ban (see briefs)."
-      ],
-      "sources": [
-        {
-          "label": "Crypto Briefing",
-          "url": "https://cryptobriefing.com/bitcoin-mining-difficulty-2026-first-annual-decline/"
-        },
-        {
-          "label": "Cointelegraph",
-          "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam"
+          "label": "PANews",
+          "url": "https://panews.io/articles/01a2bae3-ad76-71a1-8136-e58bee173d81"
         }
       ]
     }
   ],
   "briefs": [
     {
+      "title": "Bitcoin mining difficulty set for its first yearly fall",
+      "summary": "Difficulty was cut 5.9% on 27 Dec, putting 2026 on track to be the first year it fell. Hashrate, the computing power securing the network, is about 20% below a year ago (The Block).",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880"
+    },
+    {
+      "title": "At least 13 crypto projects hacked over Christmas",
+      "summary": "More than $8 million was lost across at least 13 projects between 24 and 26 Dec, not counting Coinbase; Butter Network lost about $4.05-4.32 million and Antarctic Wallet about $2.65 million (shattered.io).",
+      "url": "https://shattered.io/crypto-christmas-hacks-13-projects-8-million-losses-defillama-record-dec-28/"
+    },
+    {
       "title": "China drafts a wider mining ban covering machines and mining pools",
       "summary": "A draft from China's economic planning agency would cover making, selling and repairing mining machines and running mining pools. Public comment closes 21 Jan 2027; it is not yet law.",
-      "url": "https://cryptonews.com/news/china-ndrc-draft-mining-ban-rigs-pools/"
+      "url": "https://tangem.com/en/news/regulation/55360-china-expands-crypto-mining-ban-to-equipment-and-pools/"
     },
     {
       "title": "Crypto theft hit a record in 2026, two trackers say",
-      "summary": "Chainalysis puts this year's crypto theft at a record $10 billion, with North Korea taking nearly $8 billion (Cointelegraph). TRM Labs puts it at nearly $9 billion (Bloomberg Government).",
-      "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis"
+      "summary": "Chainalysis puts this year's crypto theft at a record of over $10 billion, with North Korea taking nearly $8 billion (Decrypt). TRM Labs puts it at nearly $9 billion (Bloomberg Government).",
+      "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea"
     },
     {
-      "title": "UAE royal-backed firm gives away its 49% stake in Trump-backed World Liberty Financial",
-      "summary": "Aryam Investment 1, backed by Sheikh Tahnoon, is giving the stake to a US charitable trust overseen by former Senator Tom Harkin (Decrypt).",
-      "url": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-i?amp=1"
+      "title": "Israeli reserve officer charged over Polymarket bets",
+      "summary": "An Israeli Air Force reserve major was indicted for allegedly using classified information to bet on Polymarket about strikes on Iran, winning more than $52,000 (World Israel News).",
+      "url": "https://worldisraelnews.com/air-force-major-indicted-after-using-classified-information-to-win-52000-on-polymarket/"
+    },
+    {
+      "title": "US buyers stay weak: Coinbase premium negative for 95 days",
+      "summary": "The Coinbase Premium Index has been negative for 95 straight days, and bitcoin order-book depth within 1% of the price fell about 29% in December (KuCoin daily report).",
+      "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-28-2026"
+    },
+    {
+      "title": "Zcash fund led crypto ETF inflows in Christmas week",
+      "summary": "Grayscale's Zcash fund took in $20.5 million, all on 23 Dec, the most of any category SoSoValue tracks (The Block).",
+      "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874"
     },
     {
       "title": "Jupiter halves JUP staking rewards for 2027",
-      "summary": "Jupiter's DAO voted to cut yearly staking distributions from 200 million to 100 million JUP (KuCoin daily report).",
+      "summary": "Jupiter's DAO approved a proposal to cut yearly staking distributions from 200 million to 100 million JUP (KuCoin daily report).",
       "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-28-2026"
     }
   ],
@@ -140,7 +161,7 @@
       "event": "US advance goods trade balance (November)",
       "impact": "neutral",
       "key": false,
-      "note": "Consensus -$145.8 billion (FXEmpire) or -$145.7 billion (PrimeXBT). Prior (October) -$149.5 billion (FXEmpire)."
+      "note": "Consensus -$145.8 billion (Finviz) or -$145.7 billion (PrimeXBT). Prior (October): -$149.5 billion (PrimeXBT) or -$149.7 billion (Finviz). Wholesale inventories come out at the same time."
     },
     {
       "et": "Mon 28 Dec · 1:00pm",
@@ -148,15 +169,15 @@
       "event": "US 2-year ($69 billion) and 5-year ($70 billion) note auctions",
       "impact": "neutral",
       "key": false,
-      "note": "Sizes and time from Investrade. The last 5-year auction, on 24 Nov, sold at 4.719% (InvestingLive). A $44 billion 7-year sale follows Tue 29 Dec at 1pm."
+      "note": "Sizes and 1pm time from Investrade; Finviz lists the 2-year sale at 11:30am. The previous 5-year auction sold at 4.719% (Finviz). A $44 billion 7-year sale follows Tue 29 Dec at 1pm."
     },
     {
       "et": "Tue 29 Dec · 9:00am",
       "bkk": "Tue 29 · 21:00",
-      "event": "US house prices: Case-Shiller 20-city (October)",
+      "event": "US house prices: S&P/Case-Shiller (October)",
       "impact": "neutral",
       "key": false,
-      "note": "From a year earlier: consensus +2.4%, prior +2.6% (FXEmpire; S&P's September release)."
+      "note": "From a year earlier: consensus +2.4%, prior +2.6% (Finviz). A second house price index comes out at the same time: consensus -0.1% on the month, prior 0.0% (Finviz)."
     },
     {
       "et": "Wed 30 Dec · 9:45am",
@@ -164,7 +185,7 @@
       "event": "Chicago PMI (December)",
       "impact": "neutral",
       "key": false,
-      "note": "Consensus 56.6 (FXEmpire), prior 57.4 (Newsquawk)."
+      "note": "Consensus 56.6, prior 57.4 (Finviz)."
     },
     {
       "et": "Wed 30 Dec · 2:00pm",
@@ -172,7 +193,7 @@
       "event": "Minutes of the Fed's December meeting",
       "impact": "volatile",
       "key": true,
-      "note": "At the 8-9 Dec meeting the Fed raised rates by a quarter point to 4.00-4.25%, by 12 votes to 0 (Federal Reserve). CME FedWatch showed about an 85% chance of another rise in January as of 24 Dec (Kalkine)."
+      "note": "At the 8-9 Dec meeting the Fed raised rates by a quarter point to 4.00-4.25%, by 12 votes to 0 (Federal Reserve). CME FedWatch showed an 83.8% chance of another rise in January as of 21 Dec (Coinpaper); Newsquawk says about 85%."
     },
     {
       "et": "Wed 30 Dec · 8:30pm",
@@ -180,7 +201,7 @@
       "event": "China official PMIs (December)",
       "impact": "neutral",
       "key": false,
-      "note": "Time from Thrive's calendar; no consensus found."
+      "note": "Consensus 49.4 for manufacturing and 49.7 for non-manufacturing, both unchanged from November (Trading Economics). Release at 9:30am Beijing time (China's statistics bureau)."
     },
     {
       "et": "Thu 31 Dec · 8:30am",
@@ -188,7 +209,7 @@
       "event": "US weekly jobless claims",
       "impact": "neutral",
       "key": false,
-      "note": "Prior 181,000 for the week to 19 Dec (StockAnalysis). No consensus published yet (FinanceCalendar)."
+      "note": "Week to 26 Dec. Consensus 185,000 (Finviz); prior 181,000 for the week to 19 Dec (StockAnalysis)."
     },
     {
       "et": "Thu 31 Dec · 2:00pm",
@@ -201,10 +222,10 @@
     {
       "et": "Fri 1 Jan · 3:00am",
       "bkk": "Fri 1 Jan · 15:00",
-      "event": "Bitcoin and ether options expiry (1 Jan)",
+      "event": "Bitcoin options expiry (1 Jan)",
       "impact": "volatile",
       "key": true,
-      "note": "Deribit expiry at 08:00 UTC. Trackers differ on size: CryptoTicker (27 Dec) counted about 17,441 BTC, around $860 million, put-call ratio 1.33, 'max pain' $47,000; Alertachart's live board (03:54 UTC 28 Dec) showed about $1.54 billion, put-call 1.18, max pain $48,000. Ether: about $418 million, put-call 1.64, max pain $1,500 (Alertachart). A put-call ratio above 1 means more bets on a fall than a rise."
+      "note": "Deribit expiry at 08:00 UTC. CryptoTicker (27 Dec) counted about 17,441 BTC, around $860 million, put-call ratio 1.33, 'max pain' $47,000. A put-call ratio above 1 means more bets on a fall than a rise. This desk could not confirm a current ether figure."
     },
     {
       "et": "Mon 4 Jan · 9:45am",
@@ -212,7 +233,7 @@
       "event": "S&P Global US manufacturing PMI (December, final)",
       "impact": "neutral",
       "key": false,
-      "note": "The flash reading was 52.2, against 54.0 expected and 53.8 in November (Newsquawk). ISM's manufacturing report follows on Tue 5 Jan at 10am ET (Finviz)."
+      "note": "Consensus 52.2, the same as the flash reading, which missed the 54.0 expected; November was 53.8 (Newsquawk, Forex Fundamentals). ISM's manufacturing report follows on Tue 5 Jan at 10am ET (ISM)."
     },
     {
       "et": "Wed 27 Jan 2027",
@@ -225,9 +246,9 @@
   ],
   "breaking": [],
   "verification": {
-    "checkedAt": "2026-12-28T04:27:50Z",
-    "claimsChecked": 78,
-    "claimsRemoved": 4,
+    "checkedAt": "2026-12-28T08:13:51Z",
+    "claimsChecked": 93,
+    "claimsRemoved": 6,
     "rounds": 2,
     "method": "Independent source check: every claim re-opened at its cited URL"
   }
