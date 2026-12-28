@@ -1488,10 +1488,10 @@
    "worstAgainst": 7.89,
    "note": "no price data yet",
    "mark": {
-    "date": "2026-12-26",
-    "price": 0.165262,
-    "pnl": 5.55,
-    "r": 0.44
+    "date": "2026-12-27",
+    "price": 0.158738,
+    "pnl": 9.23,
+    "r": 0.73
    }
   },
   {
@@ -1555,10 +1555,10 @@
    "worstAgainst": 8.53,
    "note": "no price data yet",
    "mark": {
-    "date": "2026-12-26",
-    "price": 0.00397989,
-    "pnl": 7.86,
-    "r": 0.62
+    "date": "2026-12-27",
+    "price": 0.00395358,
+    "pnl": 8.44,
+    "r": 0.67
    }
   },
   {
@@ -1696,6 +1696,10 @@
     {
      "at": "2026-12-26T07:27:52+00:00",
      "event": "entry: short at 0.883035 (coingecko)"
+    },
+    {
+     "at": "2026-12-28T08:23:49+00:00",
+     "event": "closed: target on 2026-12-27 at 0.573973, +34.87%"
     }
    ],
    "decision": {
@@ -1717,7 +1721,7 @@
     "pumpPct": 30.0,
     "fromSignals": "2026-12-24T08:53:11Z"
    },
-   "status": "open",
+   "status": "closed",
    "ref": 0.883035,
    "refSource": "coingecko",
    "pump": -63.1,
@@ -1734,13 +1738,14 @@
     "target": 0.573973
    },
    "worstAgainst": 5.14,
-   "mark": {
-    "date": "2026-12-26",
-    "price": 0.737497,
-    "pnl": 16.35,
-    "r": 1.29
+   "note": "no price data yet",
+   "exit": {
+    "date": "2026-12-27",
+    "price": 0.573973,
+    "why": "target"
    },
-   "note": "no price data yet"
+   "pnl": 34.87,
+   "r": 2.75
   },
   {
    "id": "UB-2027-01-12",
@@ -1855,14 +1860,14 @@
    "status": "watching"
   }
  ],
- "updatedAt": "2026-12-27T18:31:04Z",
+ "updatedAt": "2026-12-28T08:23:49Z",
  "summary": {
-  "closed": 8,
-  "won": 2,
+  "closed": 9,
+  "won": 3,
   "riskUsd": 100,
-  "rTotal": -1.7,
-  "totalUsd": -170,
-  "open": 3,
+  "rTotal": 1.05,
+  "totalUsd": 105,
+  "open": 2,
   "skipped": 9,
   "watching": 7,
   "byTag": {
@@ -1877,14 +1882,14 @@
     "rTotal": 0.3
    },
    "repeat10to25": {
-    "closed": 2,
-    "won": 0,
-    "rTotal": -2.0
+    "closed": 3,
+    "won": 1,
+    "rTotal": 0.75
    },
    "weekDown": {
-    "closed": 4,
-    "won": 1,
-    "rTotal": -0.28
+    "closed": 5,
+    "won": 2,
+    "rTotal": 2.47
    },
    "weekFlatUp": {
     "closed": 3,

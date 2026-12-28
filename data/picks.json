@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T18:34:00Z",
+ "generatedAt": "2026-12-28T08:26:59Z",
  "rules": {
   "version": "v5",
   "frozenOn": "2026-11-25",
@@ -71,39 +71,6 @@
  },
  "picks": [
   {
-   "token": "US",
-   "name": "Talus",
-   "unlockDate": "2026-12-11",
-   "entryDate": "2026-12-04",
-   "coverDate": "2026-12-25",
-   "pctCirculating": 47.42,
-   "firstInsider": true,
-   "setup": "Big unlock",
-   "recipients": "End of the 12-month cliff for investors and core contributors (their first tokens), plus community & ecosystem and foundation streams.",
-   "confidence": "confirmed",
-   "source": "https://app.tokenomics.com/tokenomics/talus-network/unlocks",
-   "where": [
-    "Binance",
-    "Bitget",
-    "Gate",
-    "KuCoin",
-    "Bybit"
-   ],
-   "alsoListed": [],
-   "venueNotes": [],
-   "venue": "binance",
-   "symbol": "USUSDT",
-   "call": "TAKE",
-   "why": "passes every rule",
-   "entry": 0.003186,
-   "stop": 0.00356832,
-   "target": 0.0020709,
-   "pump": -25.9,
-   "pumpTo": "2026-12-03",
-   "lateCall": false,
-   "practice": null
-  },
-  {
    "token": "SIGN",
    "name": "Sign",
    "unlockDate": "2027-01-15",
@@ -127,8 +94,8 @@
    "venue": "okx",
    "tradeLink": "https://www.okx.com/trade-swap/sign-usdt-swap",
    "symbol": "SIGN-USDT-SWAP",
-   "pump": 0.7,
-   "pumpTo": "2026-12-26",
+   "pump": -2.0,
+   "pumpTo": "2026-12-27",
    "call": "WATCH",
    "why": "passes so far",
    "practice": null
@@ -194,38 +161,6 @@
    "oiTo": null,
    "call": "WATCH",
    "why": "open interest not available yet",
-   "practice": null
-  },
-  {
-   "token": "CYS",
-   "name": "Cysic",
-   "unlockDate": "2026-12-11",
-   "entryDate": "2026-12-04",
-   "coverDate": "2026-12-25",
-   "pctCirculating": 18.49,
-   "firstInsider": true,
-   "setup": "First insider unlock",
-   "recipients": "First tokens for investors (~19.68M), contributors (~3.36M) and the foundation treasury (~3.33M) as their 12-month cliffs end, plus the monthly ecosystem stream. Monthly linear tranches from here on.",
-   "confidence": "confirmed",
-   "source": "https://app.tokenomics.com/tokenomics/cysic/unlocks",
-   "where": [
-    "Binance",
-    "Bitget",
-    "Gate",
-    "KuCoin",
-    "Bybit"
-   ],
-   "alsoListed": [],
-   "venueNotes": [],
-   "venue": "binance",
-   "symbol": "CYSUSDT",
-   "oiChange": 0.5,
-   "oiTo": "2026-12-03",
-   "call": "SKIP",
-   "why": "open interest +0% (needs to fall 10%+)",
-   "pump": -43.5,
-   "pumpTo": "2026-12-03",
-   "lateCall": false,
    "practice": null
   },
   {
@@ -295,7 +230,7 @@
    "alsoListed": [],
    "venueNotes": [],
    "venueCheck": {
-    "at": "2026-12-27 18:33 UTC",
+    "at": "2026-12-28 08:26 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -322,43 +257,16 @@
    "firstInsider": true,
    "setup": "First insider unlock",
    "recipients": "Team (260M total) and investors (240M total), released linearly over three years after a one-year lock.",
-   "confidence": "confirmed",
-   "source": "https://www.theblock.co/news/ecosystems/2025-12-30-lighter-native-token-lit-383940",
-   "where": [
-    "OKX",
-    "Bitget",
-    "Gate",
-    "Hyperliquid",
-    "KuCoin",
-    "Bybit"
-   ],
-   "alsoListed": [],
-   "venueNotes": [],
-   "venue": "okx",
-   "tradeLink": "https://www.okx.com/trade-swap/lit-usdt-swap",
-   "symbol": "LIT-USDT-SWAP",
+   "confidence": "disputed",
+   "source": "https://www.theblock.co/post/383940/lighter-native-token-lit",
+   "call": "SKIP",
+   "why": "no open-interest data",
    "pump": -16.7,
    "pumpTo": "2026-12-22",
    "oiChange": null,
    "oiTo": null,
-   "call": "SKIP",
-   "why": "no open-interest data",
    "lateCall": false,
-   "practice": {
-    "entries": {
-     "-14": 2.1573,
-     "-7": 2.3281
-    },
-    "exits": {},
-    "lastClose": 2.6678,
-    "asOf": "2026-12-26",
-    "shadowPartial": {
-     "status": "closed",
-     "pct": -12.6,
-     "why": "stopped",
-     "day": -5
-    }
-   }
+   "practice": null
   }
  ],
  "live": {
