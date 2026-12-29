@@ -3,6 +3,18 @@
  "entries": [
   {
    "date": "2026-12-29",
+   "title": "Desk update 14:52: bitcoin back above $49K as ETFs log a third day of inflows; Coinbase hack estimate rises to $87.6M",
+   "did": "4-hourly news update: market, news and calendar research, then two rounds of independent source checks (91 claims). Unlock loop skipped (last checked 04:20 UTC today); scores re-run.",
+   "found": "US spot bitcoin ETFs took in $147.8M on 28 Dec (third inflow day). BitOK puts Coinbase's Christmas loss at $87.56M after 19 months of attacker preparation. Two outlets disagree on 2026 ETF outflows ($7.45B Farside via Cryptonews vs $7.54B FXStreet).",
+   "decided": "Removed 11 claims that could not be confirmed (including four older briefs whose source pages could not be opened this run, and a misread Mt. Gox remaining-balance figure).",
+   "files": [
+    "data/news.json",
+    "data/unlocks.json",
+    "data/journal.json"
+   ]
+  },
+  {
+   "date": "2026-12-29",
    "title": "Desk update 10:52: bitcoin holds near $49K as Asia rises; unlock loop re-checked 32 rows, 4 new added",
    "did": "Full update with the unlock verification loop. Researched 32 unlock rows (next 7 days, stale within 30 days, confidence under 60) in 6 batches; CARDS skipped as can't-short. Searched for new unlocks with a USDT perp; 4 independent checkers re-checked 39 rows. News: market, stories and calendar researched; an independent checker re-opened every claim over 2 rounds.",
    "found": "Removed as tracker models with no scheduled transfer: HBAR 31 Dec (Hedera Council quarterly forecast; earlier quarters mostly did not move) and SOL 11 Jan (CoinGlass-only FTX estate schedule). AVAX moved from 24 Jan to 6 Feb (Tokenomist; fits the 8 Nov tranche). Added GUN 31 Dec, STO 3 Jan, MOVE 9 Jan, VANA 16 Jan, ELSA 20 Jan (first insider unlock), plus ALT/XDC refreshed; GMT and RE candidates dropped as likely modelled streams, STABLE dropped (first release Dec 2027 per Universal Lock). ZORA date contradicted (four trackers, four days). ZRO 1.67M repurchased tokens are relocked per LayerZero. Grades changed: XRP, ZETA, GRAM, ZRO High->Moderate; PUMP Moderate->High; KAITO High->Very high. Deribit 1 Jan expiry: Deribit-only ~17,972 BTC vs ~$1.58B across four exchanges. News: 111 claims checked, 6 removed or reworded, 3 price changes refreshed.",
