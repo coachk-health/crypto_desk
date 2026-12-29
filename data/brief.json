@@ -1,20 +1,15 @@
 {
- "made": "2026-12-28 23:28 UTC",
+ "made": "2026-12-29 04:54 UTC",
  "day": "2026-12-29",
  "rules": "v5, frozen 25 Nov 2026: only unlocks we can short. Short 25%+ unlocks, or first insider unlocks with open interest down 10%+; skip anything up 30%+ going in. Short the day -7 open, stop 12%, target 35%, out day +14. Short on Binance; if Binance has no perp, on OKX, Bitget, Gate, Hyperliquid or KuCoin (never MEXC), only where the price confirms it's the same token.",
  "shortable": {
-  "checkedAt": "2026-12-28 23:28 UTC",
+  "checkedAt": "2026-12-29 04:54 UTC",
   "counts": {
-   "yes": 76,
-   "no": 4,
+   "yes": 78,
+   "no": 3,
    "unknown": 0
   },
   "no": [
-   {
-    "token": "YZY",
-    "date": "2026-12-14",
-    "notes": []
-   },
    {
     "token": "SOSO",
     "date": "2026-12-24",
@@ -44,7 +39,7 @@
    "coverDate": "2027-01-29",
    "sizePct": 26.4,
    "firstInsider": false,
-   "pumpPct": -2.0,
+   "pumpPct": -2.3,
    "oiChangePct": null,
    "call": "WATCH",
    "why": "passes so far",
@@ -102,6 +97,40 @@
    "alsoListed": [],
    "venueNotes": [],
    "daysToEntry": 13
+  },
+  {
+   "id": "ELSA|2027-01-20",
+   "section": "coming",
+   "token": "ELSA",
+   "name": "HeyElsa",
+   "setup": "First insider unlock",
+   "unlockDate": "2027-01-20",
+   "entryDate": "2027-01-13",
+   "coverDate": "2027-02-03",
+   "sizePct": 7.6,
+   "firstInsider": true,
+   "pumpPct": -19.0,
+   "oiChangePct": null,
+   "call": "WATCH",
+   "why": "open interest not available yet",
+   "action": "Decided at the 13 Jan open. Needs: price not up 30%+ since 30 days before the unlock; open interest down 10%+ in the week before entry. Now: open interest not available yet.",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "chart": "https://www.tradingview.com/chart/?symbol=BINANCE:ELSAUSDT.P",
+   "chartLabel": "Chart on TradingView",
+   "lateCall": false,
+   "venue": "Binance",
+   "where": [
+    "Binance",
+    "Bitget",
+    "Gate",
+    "KuCoin",
+    "Bybit"
+   ],
+   "alsoListed": [],
+   "venueNotes": [],
+   "daysToEntry": 15
   },
   {
    "id": "SENT|2027-01-22",
