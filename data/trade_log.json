@@ -1488,10 +1488,10 @@
    "worstAgainst": 7.89,
    "note": "no price data yet",
    "mark": {
-    "date": "2026-12-27",
-    "price": 0.158738,
-    "pnl": 9.23,
-    "r": 0.73
+    "date": "2026-12-28",
+    "price": 0.157753,
+    "pnl": 9.76,
+    "r": 0.77
    }
   },
   {
@@ -1515,6 +1515,10 @@
     {
      "at": "2026-12-18T06:50:26+00:00",
      "event": "entry: short at 0.00433675 (coingecko)"
+    },
+    {
+     "at": "2026-12-29T08:30:46+00:00",
+     "event": "closed: stop on 2026-12-28 at 0.00488145, -12.96%"
     }
    ],
    "decision": {
@@ -1536,7 +1540,7 @@
     "pumpPct": 30.0,
     "fromSignals": "2026-12-16T13:47:58Z"
    },
-   "status": "open",
+   "status": "closed",
    "ref": 0.00433675,
    "refSource": "coingecko",
    "pump": -64.0,
@@ -1552,14 +1556,15 @@
     "stop": 0.00485716,
     "target": 0.00281889
    },
-   "worstAgainst": 8.53,
+   "worstAgainst": 26.16,
    "note": "no price data yet",
-   "mark": {
-    "date": "2026-12-27",
-    "price": 0.00395358,
-    "pnl": 8.44,
-    "r": 0.67
-   }
+   "exit": {
+    "date": "2026-12-28",
+    "price": 0.00488145,
+    "why": "stop"
+   },
+   "pnl": -12.96,
+   "r": -1.02
   },
   {
    "id": "KNTQ-2026-12-27",
@@ -1812,6 +1817,22 @@
    "status": "watching"
   },
   {
+   "id": "ELSA-2027-01-20",
+   "token": "ELSA",
+   "name": "HeyElsa",
+   "coingeckoId": "elsa",
+   "unlockDate": "2027-01-20",
+   "checkDate": "2027-01-12",
+   "entryDate": "2027-01-13",
+   "coverDate": "2027-02-03",
+   "rules": [
+    "first"
+   ],
+   "setup": "B",
+   "history": [],
+   "status": "watching"
+  },
+  {
    "id": "SENT-2027-01-22",
    "token": "SENT",
    "name": "Sentient",
@@ -1860,16 +1881,16 @@
    "status": "watching"
   }
  ],
- "updatedAt": "2026-12-28T23:26:44Z",
+ "updatedAt": "2026-12-29T08:30:46Z",
  "summary": {
-  "closed": 9,
+  "closed": 10,
   "won": 3,
   "riskUsd": 100,
-  "rTotal": 1.05,
-  "totalUsd": 105,
-  "open": 2,
+  "rTotal": 0.03,
+  "totalUsd": 3,
+  "open": 1,
   "skipped": 9,
-  "watching": 7,
+  "watching": 8,
   "byTag": {
    "strong": {
     "closed": 2,
@@ -1882,9 +1903,9 @@
     "rTotal": 0.3
    },
    "repeat10to25": {
-    "closed": 3,
+    "closed": 4,
     "won": 1,
-    "rTotal": 0.75
+    "rTotal": -0.27
    },
    "weekDown": {
     "closed": 5,
@@ -1892,9 +1913,9 @@
     "rTotal": 2.47
    },
    "weekFlatUp": {
-    "closed": 3,
+    "closed": 4,
     "won": 0,
-    "rTotal": -3.02
+    "rTotal": -4.04
    },
    "size25": {
     "closed": 2,

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T23:28:42Z",
+ "generatedAt": "2026-12-29T08:33:22Z",
  "rules": {
   "version": "v5",
   "frozenOn": "2026-11-25",
@@ -94,8 +94,8 @@
    "venue": "okx",
    "tradeLink": "https://www.okx.com/trade-swap/sign-usdt-swap",
    "symbol": "SIGN-USDT-SWAP",
-   "pump": -2.0,
-   "pumpTo": "2026-12-27",
+   "pump": -2.3,
+   "pumpTo": "2026-12-28",
    "call": "WATCH",
    "why": "passes so far",
    "practice": null
@@ -109,7 +109,7 @@
    "pctCirculating": 39.83,
    "firstInsider": false,
    "setup": "Big unlock",
-   "recipients": "Annual cliff: Protocol Development 825M (core contributors such as Ondo Finance, per Blockworks filing), Ecosystem Growth 792.05M, Private Sales investors 322.56M (Tokenomist split).",
+   "recipients": "Annual cliff: Protocol Development 825M (core contributors such as Ondo Finance, per Blockworks filing), Ecosystem Growth 792.05M, Private Sales (equity-round investors) 322.56M.",
    "confidence": "confirmed",
    "source": "https://blockworks.com/token-transparency/filing/ondo",
    "where": [
@@ -125,10 +125,41 @@
    "venueNotes": [],
    "venue": "binance",
    "symbol": "ONDOUSDT",
-   "pump": -29.1,
-   "pumpTo": "2026-12-27",
+   "pump": -30.3,
+   "pumpTo": "2026-12-28",
    "call": "WATCH",
    "why": "passes so far",
+   "practice": null
+  },
+  {
+   "token": "ELSA",
+   "name": "HeyElsa",
+   "unlockDate": "2027-01-20",
+   "entryDate": "2027-01-13",
+   "coverDate": "2027-02-03",
+   "pctCirculating": 7.62,
+   "firstInsider": true,
+   "setup": "First insider unlock",
+   "recipients": "The first team and investor release after the 12-month cliff (~28% of the tranche: investors ~4.2M, team ~2.8M), plus foundation (~45%) and community (~27%) pools.",
+   "confidence": "confirmed",
+   "source": "https://app.tokenomics.com/tokenomics/heyelsa/unlocks",
+   "where": [
+    "Binance",
+    "Bitget",
+    "Gate",
+    "KuCoin",
+    "Bybit"
+   ],
+   "alsoListed": [],
+   "venueNotes": [],
+   "venue": "binance",
+   "symbol": "ELSAUSDT",
+   "pump": -20.3,
+   "pumpTo": "2026-12-28",
+   "oiChange": null,
+   "oiTo": null,
+   "call": "WATCH",
+   "why": "open interest not available yet",
    "practice": null
   },
   {
@@ -140,9 +171,9 @@
    "pctCirculating": 7.08,
    "firstInsider": true,
    "setup": "First insider unlock",
-   "recipients": "End of the 1-year cliff for Team (22%, then 6-yr linear) and Investors (12.45%, then 4-yr linear), plus the routine monthly community/ecosystem tranche. Split below uses the 512.5M model.",
+   "recipients": "End of the 1-year cliff for Team (22%, then 6-yr linear) and Investors (12.45%, then 4-yr linear), plus the routine monthly community/ecosystem tranche. Mix below uses the 512.5M model.",
    "confidence": "confirmed",
-   "source": "https://www.kucoin.com/news/flash/sentient-reveals-sent-tokenomics-with-34-36-billion-total-supply-and-65-55-community-allocation",
+   "source": "https://coinlaunch.space/projects/sentient/vesting/",
    "where": [
     "Binance",
     "OKX",
@@ -230,7 +261,7 @@
    "alsoListed": [],
    "venueNotes": [],
    "venueCheck": {
-    "at": "2026-12-28 23:28 UTC",
+    "at": "2026-12-29 08:33 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -256,17 +287,45 @@
    "pctCirculating": 5.55,
    "firstInsider": true,
    "setup": "First insider unlock",
-   "recipients": "Team (260M total) and investors (240M total), released linearly over three years after a one-year lock.",
-   "confidence": "disputed",
-   "source": "https://www.theblock.co/post/383940/lighter-native-token-lit",
-   "call": "SKIP",
-   "why": "no open-interest data",
+   "recipients": "Team (260M total) and investors (240M total) begin vesting after a one-year lock; ~52% team / ~48% investors of each period's release.",
+   "confidence": "confirmed",
+   "source": "https://coinlaunch.space/projects/lighter/vesting/?timeStatus=past",
+   "where": [
+    "OKX",
+    "Bitget",
+    "Gate",
+    "Hyperliquid",
+    "KuCoin",
+    "Bybit"
+   ],
+   "alsoListed": [],
+   "venueNotes": [],
+   "venue": "okx",
+   "tradeLink": "https://www.okx.com/trade-swap/lit-usdt-swap",
+   "symbol": "LIT-USDT-SWAP",
    "pump": -16.7,
    "pumpTo": "2026-12-22",
    "oiChange": null,
    "oiTo": null,
+   "call": "SKIP",
+   "why": "no open-interest data",
    "lateCall": false,
-   "practice": null
+   "practice": {
+    "entries": {
+     "-14": 2.1573,
+     "-7": 2.3281,
+     "-3": 2.6679
+    },
+    "exits": {},
+    "lastClose": 2.536,
+    "asOf": "2026-12-28",
+    "shadowPartial": {
+     "status": "closed",
+     "pct": -12.6,
+     "why": "stopped",
+     "day": -5
+    }
+   }
   }
  ],
  "live": {
