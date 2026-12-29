@@ -6358,6 +6358,57 @@
       }
      ],
      "gaps": "Tracker-modelled monthly step of a 'linear' schedule; the two trackers differ by ~7% on size; no on-chain transfer checked."
+    },
+    {
+     "date": "2026-12-28",
+     "timeUTC": "17:41",
+     "amountTokens": 3180000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.183,
+      "investors": 0.264,
+      "community": 0.214,
+      "ecosystem": 0.339,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "DefiLlama B2 Buzz unlocks (stored 27 Dec 05:52 UTC): 28 Dec 2026 17:41 UTC cliff, ~3.18M B2 = Ecosystem Reserve ~1.08M, Investors 840,000, BEN Incentive 679,412, Team & Advisors 583,333; 7.64% of circulating; no past events listed",
+       "url": "https://defillama.com/unlocks/b2-buzz",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "time",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com BSquared unlocks: 30 Dec 2026, 3,552,201 B2 = Foundation 30.2%, Community 29.7%, Private Investors 23.6%, Insiders 16.4%; previous 30 Nov 2026 (4 recipients)",
+       "url": "https://app.tokenomics.com/tokenomics/bsquared-network/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DropsTab B2 vesting: next 3.32M B2, 'unlock in 2 days' (capture time not shown) = Ecosystem Reserve 1.05M, Investors 807,660, BEN Incentive 659,980, Team & Advisors 425,833, Staking 373,187",
+       "url": "https://dropstab.com/coins/bsquarednetwork/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Very high",
+      "points": 4.67,
+      "confidence": 54,
+      "scoredAt": "2026-12-29T08:05:45Z"
+     }
     }
    ],
    "continuous": null,
@@ -46129,6 +46180,63 @@
      ],
      "gaps": "Recipients: Community Incentives, Foundation, Backers, Ecosystem, Early Team (Tokenomist), with no split. This is the 12-month anniversary of the TGE, but it is not stated whether it was the first insider cliff (a Jan 28 tranche came before it).",
      "fixNote": "End of the 12-month Backers and Early Team cliffs (tokenomics.com). Tokenomist lists Backers and Early Team among the recipients."
+    },
+    {
+     "date": "2026-12-28",
+     "timeUTC": null,
+     "amountTokens": 50000000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": null,
+     "sources": [
+      {
+       "label": "Tokenomist SIGN overview: next unlock Dec 2026, 50.00M SIGN (~$393.9K) to Community Incentive; schedule 'Version 2' announced 27 Oct 2026, no details",
+       "url": "https://www.tokenomist.ai/sign-global",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinGecko SIGN page (stored 27 Dec 09:34 UTC), Tokenomist widget: 28 Dec, 50M SIGN (~$406.7K) to Community Incentive; same feed as Tokenomist, counted as one",
+       "url": "https://www.coingecko.com/en/coins/sign-global",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com SIGN unlocks: 28 Dec 2026, 161.1M SIGN = Private Investors 51.7%, Community 31.0%, Insiders 17.2%; previous 28 Nov 2026",
+       "url": "https://app.tokenomics.com/tokenomics/sign/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DefiLlama SIGN unlocks (stored 27 Dec 15:35 UTC): no Dec event; next 15 Jan 2027 00:00 UTC, 666.67M (Backers 500M, Early Team 166.67M)",
+       "url": "https://defillama.com/unlocks/sign",
+       "kind": "aggregator",
+       "confirms": []
+      },
+      {
+       "label": "CoinStats: trackers disagree; a late-Oct 2026 schedule revision changed vesting for backers, early team and community; no next-release amount should be treated as confirmed",
+       "url": "https://coinstats.app/news/0805e9f26426d57465d1071691c98a209ce09d404c28b25db20fe2dbf8af9519_Sign-SIGN-Tokenomics-Verify-Utility-Supply-and-Unlock-Schedule/",
+       "kind": "news",
+       "confirms": []
+      }
+     ],
+     "predicted": {
+      "grade": "Moderate",
+      "points": 2,
+      "confidence": 62,
+      "scoredAt": "2026-12-29T08:05:45Z"
+     }
     }
    ],
    "gaps": "CoinGecko (sign) confirms Sign / SIGN, max 10B. Tokenomics.com TGE 2025-04-28.",
@@ -62652,6 +62760,78 @@
       "points": 2.5,
       "confidence": 62,
       "scoredAt": "2026-12-28T08:13:51Z"
+     }
+    }
+   ],
+   "harvested": true
+  },
+  {
+   "token": "DGAI",
+   "name": "DGrid AI",
+   "coingeckoId": "dgrid-ai",
+   "events": [
+    {
+     "date": "2026-12-28",
+     "timeUTC": null,
+     "amountTokens": 2480000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 1.0,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomist DGrid AI unlock events (updated 28 Dec 2026 03:56 UTC): 28 Dec 2026, ~2.48M DGAI (~$1.77M, 1.29% of released supply) to Nodes; price $0.715; past events gated",
+       "url": "https://tokenomist.ai/dgrid-ai/unlock-events",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinGecko DGAI page (stored 27 Dec 11:15 UTC), Tokenomist widget: 28 Dec (20 hours away), 2.48M DGAI ($1.73M) for Nodes; same feed as Tokenomist, counted as one",
+       "url": "https://www.coingecko.com/en/coins/dgrid-ai",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CMC AI latest updates (stored 27 Dec): 7 Dec 2026 unlock of 2.48M DGAI to nodes (TokenPost)",
+       "url": "https://coinmarketcap.com/cmc-ai/dgrid-ai/latest-updates/",
+       "kind": "news",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "Cointelegraph press release (26 Aug 2026): trading began 24 Aug 2026 08:00 UTC; 1B supply; 15% at TGE; team and investors locked 12 months",
+       "url": "https://cointelegraph.com/press-releases/dgrid-ai-launches-dgai-token-across-major-trading-platforms",
+       "kind": "primary",
+       "confirms": []
+      },
+      {
+       "label": "CoinMarketCap DGAI page (stored 23 Dec): 50% node incentives over ten years with reductions every two years; team/investor/community lock-up then linear release",
+       "url": "https://coinmarketcap.com/currencies/dgrid-ai/",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 3.0,
+      "confidence": 47,
+      "scoredAt": "2026-12-29T08:05:45Z"
      }
     }
    ],
