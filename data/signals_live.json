@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T20:54:58Z",
+ "generatedAt": "2026-12-30T08:07:39Z",
  "pumpChecks": {
   "BLESS": {
    "id": "bless-2",
@@ -51,40 +51,48 @@
   },
   "UB": {
    "id": "unibase",
-   "rise": -14.3,
-   "to": "2026-12-29",
-   "week": -3.0,
-   "ref": 0.0748277,
+   "rise": -10.6,
+   "to": "2026-12-30",
+   "week": 1.5,
+   "ref": 0.0758912,
    "source": "binance-futures"
   },
   "SIGN": {
    "id": "sign-global",
-   "rise": 6.1,
-   "to": "2026-12-29",
-   "week": -3.1,
-   "ref": 0.00772945,
+   "rise": 2.6,
+   "to": "2026-12-30",
+   "week": -3.8,
+   "ref": 0.00797446,
    "source": "coingecko"
   },
   "ERA": {
    "id": "caldera",
-   "rise": 15.1,
-   "to": "2026-12-29",
-   "week": 0.3,
-   "ref": 0.0467894,
+   "rise": -11.3,
+   "to": "2026-12-30",
+   "week": -2.9,
+   "ref": 0.0461835,
    "source": "coingecko"
   },
   "ONDO": {
    "id": "ondo-finance",
-   "rise": -35.3,
-   "to": "2026-12-29",
-   "week": -2.0,
-   "ref": 0.144518,
+   "rise": -37.6,
+   "to": "2026-12-30",
+   "week": -8.7,
+   "ref": 0.143551,
+   "source": "binance-futures"
+  },
+  "ELSA": {
+   "id": "elsa",
+   "rise": 2.4,
+   "to": "2026-12-30",
+   "week": 6.1,
+   "ref": 0.0968163,
    "source": "binance-futures"
   }
  },
  "context": {
   "LIT": {
-   "asOf": "2026-12-29",
+   "asOf": "2026-12-30",
    "resistance": [
     {
      "price": 2.6712,
@@ -119,7 +127,7 @@
    }
   },
   "BTW": {
-   "asOf": "2026-12-29",
+   "asOf": "2026-12-30",
    "resistance": [
     {
      "price": 0.8,
@@ -140,7 +148,7 @@
     }
    ],
    "high": 4.945,
-   "low": 0.37,
+   "low": 0.38129,
    "ref": 0.5011,
    "source": "binance-futures BTWUSDT",
    "last": {
@@ -154,12 +162,12 @@
     "date": "2026-12-02",
     "basis": "researched",
     "source": "coingecko",
-    "what": "community / ecosystem (Tokenomist split); not named by edgeX",
+    "what": "community (tokenomics.com) / community + ecosystem (Tokenomist)",
     "kind": "monthly"
    }
   },
   "UB": {
-   "asOf": "2026-12-29",
+   "asOf": "2026-12-30",
    "resistance": [
     {
      "price": 0.0853,
@@ -204,7 +212,7 @@
    }
   },
   "SIGN": {
-   "asOf": "2026-12-29",
+   "asOf": "2026-12-30",
    "resistance": [
     {
      "price": 0.008486,
@@ -242,7 +250,7 @@
    }
   },
   "ERA": {
-   "asOf": "2026-12-29",
+   "asOf": "2026-12-30",
    "resistance": [
     {
      "price": 0.05092,
@@ -287,7 +295,7 @@
    }
   },
   "ONDO": {
-   "asOf": "2026-12-29",
+   "asOf": "2026-12-30",
    "resistance": [
     {
      "price": 0.226,
@@ -327,7 +335,7 @@
    }
   },
   "ELSA": {
-   "asOf": "2026-12-29",
+   "asOf": "2026-12-30",
    "resistance": [
     {
      "price": 0.09401,
@@ -367,12 +375,57 @@
     "date": "2026-12-20",
     "basis": "researched",
     "source": "binance-futures ELSAUSDT",
-    "what": "non-insider pools (foundation/community)",
+    "what": "community and Elsa AI Ltd/foundation (no insiders)",
     "kind": "monthly"
    }
   },
+  "APR": {
+   "asOf": "2026-12-30",
+   "resistance": [
+    {
+     "price": 0.02436,
+     "pct": 13.2,
+     "date": "2026-12-25"
+    },
+    {
+     "price": 0.02586,
+     "pct": 20.2,
+     "date": "2026-12-20"
+    }
+   ],
+   "support": [
+    {
+     "price": 0.01808,
+     "pct": -15.9,
+     "date": "2026-12-05"
+    },
+    {
+     "price": 0.0162,
+     "pct": -24.7,
+     "date": "2026-12-18"
+    }
+   ],
+   "high": 0.2985,
+   "low": 0.0162,
+   "ref": 0.02151,
+   "source": "binance-futures APRUSDT",
+   "last": {
+    "pre30": -82.0,
+    "pre14": -76.1,
+    "pre7": -40.8,
+    "post7": 112.2,
+    "post14": 59.5,
+    "pumpedInto": false,
+    "after": "pumped",
+    "date": "2026-10-23",
+    "basis": "researched",
+    "source": "binance-futures APRUSDT",
+    "what": "Early Backers, Core Contributors, Foundation, Community Incentives, Ecosystem Growth",
+    "kind": "quarterly"
+   }
+  },
   "SENT": {
-   "asOf": "2026-12-29",
+   "asOf": "2026-12-30",
    "resistance": [
     {
      "price": 0.02842,
@@ -398,7 +451,7 @@
     }
    ],
    "high": 0.02917,
-   "low": 0.01218,
+   "low": 0.01243,
    "ref": 0.02786,
    "source": "binance-futures SENTUSDT",
    "last": {
@@ -417,7 +470,7 @@
    }
   },
   "H": {
-   "asOf": "2026-12-29",
+   "asOf": "2026-12-30",
    "resistance": [
     {
      "price": 0.004486,
@@ -462,7 +515,7 @@
    }
   },
   "MAGMA": {
-   "asOf": "2026-12-29",
+   "asOf": "2026-12-30",
    "resistance": [],
    "support": [
     {
@@ -496,7 +549,7 @@
    }
   },
   "BR": {
-   "asOf": "2026-12-29",
+   "asOf": "2026-12-30",
    "resistance": [
     {
      "price": 0.32499,
@@ -504,9 +557,9 @@
      "date": "2026-09-09"
     },
     {
-     "price": 0.35166,
-     "pct": 13.2,
-     "date": "2026-09-03"
+     "price": 0.3663,
+     "pct": 17.9,
+     "date": "2026-12-24"
     }
    ],
    "support": [
@@ -541,7 +594,7 @@
    }
   },
   "BLESS": {
-   "asOf": "2026-12-29",
+   "asOf": "2026-12-30",
    "resistance": [
     {
      "price": 0.012938,
@@ -586,7 +639,7 @@
    }
   },
   "COAI": {
-   "asOf": "2026-12-29",
+   "asOf": "2026-12-30",
    "resistance": [
     {
      "price": 0.1906,
@@ -619,12 +672,12 @@
    }
   },
   "KNTQ": {
-   "asOf": "2026-12-29",
+   "asOf": "2026-12-30",
    "resistance": [],
    "support": [],
    "high": null,
    "low": null,
-   "ref": 0.172345,
+   "ref": 0.174495,
    "source": "coingecko",
    "last": {
     "pre30": 86.9,
@@ -642,5 +695,5 @@
    }
   }
  },
- "pumpCheckedAt": "2026-12-29T20:54:58Z"
+ "pumpCheckedAt": "2026-12-30T08:07:39Z"
 }
