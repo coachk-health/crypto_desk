@@ -3,6 +3,18 @@
  "entries": [
   {
    "date": "2026-12-30",
+   "title": "Desk update 10:52: CFTC to appeal the stock-perps ruling; bitcoin near $48K before the Fed minutes; unlock loop re-checked 23 rows",
+   "did": "4-hourly news update with three rounds of independent source checks (136 claims, 15 removed). Unlock loop ran (10:52 run): 23 rows due for re-check researched in 4 batches plus a search for new shortable unlocks, then re-checked by 3 independent agents (30 rows: 9 confirmed, 19 partial, 2 contradicted). Scores re-run.",
+   "found": "CFTC Chairman Selig says the agency will appeal Judge Schofield's 29 Dec stock-perps ruling to the Second Circuit (PYMNTS). Coinbase hack estimates: Lookonchain ~$86M (CoinDesk), BitOK $87.56M (TipRanks); BTIG cut COIN target $240 to $170. Spot BTC ETFs -$12.1M on 29 Dec (DefiLlama/Farside). ZORA's tranche already happened (DefiLlama 29 Dec 23:44 UTC); HBAR's 31 Dec 3.83B is a Tokenomist quarter-end forecast, not a scheduled transfer; the new AVAX 24 Jan lead is likely the existing 6 Feb tranche. Calendar: last edition's ISM consensus 54.7 and payrolls +95k had no current source; Admiral Markets forecasts used instead.",
+   "decided": "Removed ZORA 30 Dec, HBAR 31 Dec and AVAX 24 Jan rows. Added EDEN 30 Dec, RE 17 Jan, SOLV 17 Jan, APR 22 Jan and B2 28 Jan (perps shown on CoinGecko derivatives pages; shortable.json will mark them on its next GitHub run). Grade changes: KMNO High to Moderate, ZETA Moderate to High. Dropped NK theft and SoFi/Paxos briefs (sources could not be re-opened), Teucrium and bStocks; added Massachusetts v. Kalshi, Chainalysis $10B theft, Mt. Gox move and mining difficulty briefs. Dropped AlertaChart options figures (different expiry).",
+   "files": [
+    "data/news.json",
+    "data/unlocks.json",
+    "data/journal.json"
+   ]
+  },
+  {
+   "date": "2026-12-30",
    "title": "Desk update 06:52: judge halts stock perps at Coinbase and Kalshi; bitcoin near $48K as the 10-year ends at 5.07%",
    "did": "4-hourly news update: market, news and calendar research, then two rounds of independent source checks (126 claims, 4 removed). Unlock loop skipped (last checked 04:20 UTC 29 Dec); scores re-run.",
    "found": "Judge Schofield (SDNY) blocked the CFTC's approval of single-stock perps at Coinbase, Kalshi and Bitnomial on 29 Dec; CFTC to appeal (crypto.news, EthNews). 10-year at 5.068% at 4:17pm ET (StockTitan); weak $44B 7-year auction (The Factum). COIN closed $96.40. The 1 Jan Deribit BTC expiry is about $860M, put-call 1.33 (CryptoTicker) — the earlier $1.57B aggregate was not re-found. Several calendar consensus figures from the last edition (Kaohoon 56.6, claims 185k, ISM 55.0, JOLTS 7.75M, ADP +40k, payrolls +70k) had no source this run; TD figures used instead.",
