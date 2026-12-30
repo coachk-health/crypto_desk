@@ -1,11 +1,11 @@
 {
- "made": "2026-12-29 20:54 UTC",
+ "made": "2026-12-30 03:44 UTC",
  "day": "2026-12-30",
  "rules": "v5, frozen 25 Nov 2026: only unlocks we can short. Short 25%+ unlocks, or first insider unlocks with open interest down 10%+; skip anything up 30%+ going in. Short the day -7 open, stop 12%, target 35%, out day +14. Short on Binance; if Binance has no perp, on OKX, Bitget, Gate, Hyperliquid or KuCoin (never MEXC), only where the price confirms it's the same token.",
  "shortable": {
-  "checkedAt": "2026-12-29 20:54 UTC",
+  "checkedAt": "2026-12-30 03:44 UTC",
   "counts": {
-   "yes": 78,
+   "yes": 76,
    "no": 3,
    "unknown": 0
   },
@@ -39,7 +39,7 @@
    "coverDate": "2027-01-29",
    "sizePct": 26.4,
    "firstInsider": false,
-   "pumpPct": -2.3,
+   "pumpPct": -3.7,
    "oiChangePct": null,
    "call": "WATCH",
    "why": "passes so far",
@@ -166,36 +166,6 @@
    "alsoListed": [],
    "venueNotes": [],
    "daysToEntry": 16
-  },
-  {
-   "id": "GRVT|2026-11-29",
-   "section": "closed",
-   "token": "GRVT",
-   "name": "Grvt",
-   "setup": "Big unlock",
-   "unlockDate": "2026-11-29",
-   "entryDate": "2026-11-22",
-   "coverDate": "2026-12-13",
-   "sizePct": 30.0,
-   "firstInsider": false,
-   "pumpPct": -28.1,
-   "oiChangePct": null,
-   "call": "TAKE",
-   "why": "passes every rule",
-   "action": "Closed: target hit (called late, not counted).",
-   "entry": 0.1555,
-   "stop": 0.17416,
-   "target": 0.101075,
-   "chart": "https://www.tradingview.com/chart/?symbol=BINANCE:GRVTUSDT.P",
-   "chartLabel": "Chart on TradingView",
-   "lateCall": true,
-   "venue": "Binance",
-   "where": [
-    "Binance"
-   ],
-   "alsoListed": [],
-   "venueNotes": [],
-   "resultR": 2.74
   },
   {
    "id": "GRVT|2026-11-30",
