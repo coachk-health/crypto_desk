@@ -1,144 +1,145 @@
 {
  "date": "2026-12-30",
- "updated": "2026-12-30T04:24:10Z",
- "headline": "Bitcoin is holding near $48,000 ahead of the Fed's December minutes at 2pm ET Wednesday, while the CFTC says it will appeal a ruling that froze stock perpetual futures at Coinbase and Kalshi.",
+ "updated": "2026-12-30T08:05:40Z",
+ "headline": "Coinbase puts its Christmas Day loss at about $87.5 million and says customer funds were not affected, while bitcoin holds near $48,500 ahead of the Fed's December minutes at 2pm ET Wednesday.",
  "market": {
-  "asOf": "BTC read from Binance's bitcoin price page (last updated 04:03 UTC Wed 30 Dec, 11:03 Bangkok). ETH read from a CoinGecko page stored 22:35 UTC Tuesday and SOL from one stored 03:08 UTC Wednesday, so ETH is several hours old. Use the live prices on this page for the current level.",
+  "asOf": "BTC read from Binance's bitcoin price page (last updated 07:21 UTC Wed 30 Dec, 14:21 Bangkok). ETH from Coinbase's ethereum price page read about 08:00 UTC Wednesday (the page gives no time for the price). SOL from Binance's solana page last updated 20:16 UTC Tuesday, so it is about 12 hours old. Use the live prices on this page for the current level.",
   "btc": {
-   "price": 47850.71,
-   "chg24h": -2.49
+   "price": 48523.82,
+   "chg24h": -0.66
   },
   "eth": {
-   "price": 1538.76,
-   "chg24h": -0.9
+   "price": 1570.21,
+   "chg24h": -0.89
   },
   "sol": {
-   "price": 59.43,
-   "chg24h": -0.9
+   "price": 58.92,
+   "chg24h": -0.82
   },
-  "fearGreed": "Extreme fear: CoinMarketCap's Fear & Greed Index read 13 ('Extreme Fear') at 03:23 UTC Wed 30 Dec. CoinGecko's own index read 18 ('Extreme Fear') in a copy stored Tuesday."
+  "fearGreed": "Extreme fear: CoinGecko's Fear & Greed Index read 20 ('Extreme Fear'), its 47th straight day in Extreme Fear (page shows no time; read about 08:00 UTC Wed 30 Dec). KuCoin's 30 Dec market report gives a reading of 10 ('Extreme Fear')."
  },
  "stories": [
   {
-   "title": "Bitcoin stuck near $48,000 before Wednesday's Fed minutes, with a January rate rise priced in",
+   "title": "Coinbase confirms its Christmas Day theft cost about $87.5 million; customer funds not affected",
    "mood": "bearish",
-   "summary": "Bitcoin dipped about 2.5% in 24 hours and is holding near $48,000. The Fed's minutes from its December rate rise come out on Wednesday, and futures price a high chance of another rise in January. US bitcoin ETFs are on track for their first full year of outflows.",
+   "summary": "Coinbase published its own account of the 25 December attack. A flaw in how it checked Solana deposits let an attacker get fake deposits credited and withdraw real assets against them. Coinbase puts the loss at about $87.5 million and says customer funds were not affected.",
    "points": [
-    "On Binance, bitcoin was $47,850.71, down 2.49% in 24 hours, with a 24-hour low of $47,689.91 and high of $49,233.66 (page updated 04:03 UTC Wednesday).",
-    "The Fed raised rates at its December meeting and signalled more rises to come (AP via Boston Globe); CME FedWatch puts the chance of another rise at the 26-27 January meeting at 85% (Seoul Economic Daily).",
-    "US spot bitcoin ETFs took in $147.8 million on Monday 28 Dec and saw a small net outflow of $12.1 million on Tuesday 29 Dec (DefiLlama, using Farside data).",
-    "Investors pulled about $7.44 billion from US spot bitcoin ETFs in 2026 through 24 Dec, which would be the first full year of net outflows (Benzinga, citing CoinMarketCap).",
-    "Why it matters: with US rates rising, fewer investors reach for risky assets; the minutes may show how many more rises Fed officials expect."
+    "Coinbase put the loss at about $87.5 million, in line with earlier estimates from blockchain investigators (Cointelegraph).",
+    "The attacker made 298 fake deposits across 54 accounts; Coinbase flagged it within 8 minutes and stopped it within 34 minutes (Cointelegraph).",
+    "The loss is roughly 1% of the $8.6 billion in cash Coinbase held on 30 September; about $11 million was reversed before withdrawal and $16.2 million more was blocked (TechFlow, summarising Coinbase's post).",
+    "Security firm Salus says it worked with Bybit to freeze linked funds, about 604,095 USDC (Stocktwits).",
+    "Why it matters: Coinbase says a deposit-checking bug, not a break-in to customer accounts, caused the loss, but it comes as Coinbase shares are down about 57% this year (TIKR, 28 Dec)."
+   ],
+   "sources": [
+    {
+     "label": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit"
+    },
+    {
+     "label": "TechFlow",
+     "url": "https://www.techflowpost.com/en-US/newsletter/151686/coinbase-update-december-25-2026-incident"
+    },
+    {
+     "label": "Stocktwits",
+     "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/coin-stock-first-trading-test-since-christmas-attack-bybit/cNdAEiXRaBl"
+    },
+    {
+     "label": "TIKR",
+     "url": "https://www.tikr.com/blog/coinbase-is-down-57-in-2026-and-got-hacked-on-christmas-is-it-time-to-sell-or-load-up"
+    }
+   ]
+  },
+  {
+   "title": "Bitcoin near $48,500 before Wednesday's Fed minutes; ETFs slipped back to outflows on Tuesday",
+   "mood": "volatile",
+   "summary": "Bitcoin is moving in a narrow range just under $49,000 ahead of the minutes of the Fed's December rate rise, due at 2pm ET Wednesday (02:00 Thursday in Bangkok). US bitcoin ETFs had a small outflow on Tuesday, ending a three-day run of inflows.",
+   "points": [
+    "On Binance, bitcoin was $48,523.82, down 0.66% in 24 hours (page updated 07:21 UTC Wednesday).",
+    "The Fed raised its target range to 4.00-4.25% on 9 December, and the minutes come out at 2pm ET (CryptoTicker); CME FedWatch showed an 85% chance of another rise in January (Gate, 27 Dec).",
+    "US spot bitcoin ETFs had net outflows of $12.7 million on Tuesday 29 Dec, ending a three-day inflow streak worth $449.3 million; Fidelity's FBTC was the only fund with inflows, +$13.5 million (crypto.news).",
+    "More than $225 million of leveraged crypto trades were liquidated, $143 million of them bets on rising prices (Benzinga).",
+    "Why it matters: rising US rates make risky assets like bitcoin less attractive; the minutes may show how many more rises Fed officials expect."
    ],
    "sources": [
     {
      "label": "Binance",
-     "url": "https://www.binance.com/en/price/Bitcoin"
+     "url": "https://www.binance.com/price/bitcoin"
     },
     {
-     "label": "Seoul Economic Daily",
-     "url": "https://en.sedaily.com/world/2026/12/28/fed-seen-lifting-rates-in-january-for-first-time-in-21-years"
+     "label": "CryptoTicker",
+     "url": "https://cryptoticker.io/en/fed-minutes-rate-hike-bitcoin-price-48500/"
     },
     {
-     "label": "AP via Boston Globe",
-     "url": "https://www.bostonglobe.com/2026/12/26/business/inflation-fight-federal-reserve-holiday-shortened-week/"
+     "label": "Gate",
+     "url": "https://www.gate.com/news/detail/fed-rate-hike-odds-hit-85-for-january-2027-cme-fedwatch-shows-26528719"
     },
     {
-     "label": "DefiLlama",
-     "url": "https://defillama.com/crypto-etf/bitcoin"
+     "label": "crypto.news",
+     "url": "https://crypto.news/bitcoin-etfs-end-449m-inflow-streak-blackrock/"
     },
     {
      "label": "Benzinga",
-     "url": "https://www.benzinga.com/etfs/specialty-etfs/26/12/64479689/blackrocks-ibit-dominated-the-bitcoin-etf-boom-now-its-leading-the-7-4b-2026-exodus"
+     "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64496041/bitcoin-ethereum-xrp-dogecoin-crypto-market-15"
     }
    ]
   },
   {
-   "title": "CFTC vows to appeal the ruling that froze stock perpetual futures, as estimates of Coinbase's Christmas hack grow",
+   "title": "Report says the DEATH BETS Act was signed, as details of well-timed Polymarket bets on Cuba grow",
    "mood": "bearish",
-   "summary": "A federal judge on Tuesday 29 Dec blocked the CFTC's approval of 'perpetual' futures on single US stocks at Coinbase, Kalshi and Bitnomial. The CFTC's chairman says the agency will take the case to the appeals court. Separately, outside trackers now put Coinbase's Christmas Day theft at about $86-88 million; Coinbase has not given a figure.",
+   "summary": "CiberCuba reports that the President signed the DEATH BETS Act on Monday 28 December, which bars US-registered markets from listing contracts on war, terrorism and assassinations; the signing is reported here from that one outlet. New details show dozens of fresh Polymarket accounts profited from bets on a US strike on Cuba.",
    "points": [
-    "CFTC Chairman Michael Selig said the agency \"looks forward to taking these issues to the Second Circuit\" (PYMNTS); no appeal filing has been reported yet.",
-    "Judge Lorna Schofield's ruling sets no deadline for traders to close open positions, and Coinbase, Kalshi and Bitnomial have made no public statement (Startup Fortune).",
-    "Lookonchain estimates the Coinbase theft at about $86 million, more than Coinbase's $61.7 million operating profit for the September quarter (CoinDesk); analytics firm BitOK puts it at $87.56 million (TipRanks).",
-    "Broker BTIG cut its Coinbase price target from $240 to $170 and kept a Buy rating (Benzinga). Why it matters: Coinbase is losing a new product and facing questions about a hack in the same week."
+    "CiberCuba, citing a White House post, says the bill was signed on Monday 28 December along with 21 other laws.",
+    "Research firm BETINT found 61 accounts that together bet about $17,000 and were in line to collect about $143,000 (Military.com).",
+    "One account turned $5,000 into $51,670; the odds were about 13% just before the strike was announced (Military.com).",
+    "Why it matters: the law would limit what prediction markets may offer, and insider-trading worries could bring more rules."
    ],
    "sources": [
     {
-     "label": "PYMNTS",
-     "url": "https://www.pymnts.com/legal/2026/cftc-chairman-michael-selig-vows-appeal-after-judge-blocks-perpetual-contracts/"
+     "label": "CiberCuba",
+     "url": "https://en.cibercuba.com/noticias/2026-12-30-u1-e199894-s27061-nid349613-trump-firma-death-bets-act-ley-prohibe-apostar"
     },
     {
-     "label": "Startup Fortune",
-     "url": "https://startupfortune.com/judge-pauses-coinbase-and-kalshi-stock-perpetuals-as-cftc-vows-to-appeal"
-    },
-    {
-     "label": "CoinDesk",
-     "url": "https://www.coindesk.com/markets/2026/12/28/coinbase-s-estimated-usd86-million-christmas-theft-topped-its-quarterly-operating-earnings"
-    },
-    {
-     "label": "TipRanks",
-     "url": "https://www.tipranks.com/news/coinbase-87-56m-christmas-theft-followed-19-months-of-tests-across-rival-platforms"
-    },
-    {
-     "label": "Benzinga",
-     "url": "https://www.benzinga.com/watch/coinbase-hack-and-btig-price-target-cut-land-crypto-theft-hits-record-10-billion-64482465"
-    }
-   ]
-  },
-  {
-   "title": "Well-timed Polymarket bets on the US strike on Cuba add pressure for a ban on war bets",
-   "mood": "bearish",
-   "summary": "A research firm flagged dozens of brand-new Polymarket accounts that bet on a US strike on Cuba shortly before it happened. The sponsor of the DEATH BETS Act, which Congress has passed, is urging the President to sign it.",
-   "points": [
-    "Research firm BetInt flagged at least 61 new Polymarket accounts that bet almost only on a US strike on Cuba (OPB/NPR).",
-    "One account bet $5,000 on 23 Dec and made nearly $50,000 (OPB/NPR).",
-    "Polymarket, the Justice Department and the CFTC declined to say whether they are investigating (OPB/NPR).",
-    "Rep. Mike Levin, who sponsored the DEATH BETS Act, called the research firm's report \"deeply troubling\" and urged the President to sign the bill; it was still unsigned in the latest reports (Common Dreams).",
-    "Why it matters: insider-trading worries could speed up the first federal limits on what prediction markets may offer."
-   ],
-   "sources": [
-    {
-     "label": "OPB (NPR)",
-     "url": "https://www.opb.org/article/2026/12/29/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading/"
-    },
-    {
-     "label": "Common Dreams",
-     "url": "https://www.commondreams.org/news/polymarket-cuba"
+     "label": "Military.com",
+     "url": "https://military.com/dozens-of-new-polymarket-accounts-bet-on-a-us-strike-on-cuba-before-trump-announced-it"
     }
    ]
   }
  ],
  "briefs": [
   {
-   "title": "Massachusetts judge lets the state's case against Kalshi go ahead",
-   "summary": "A state court refused to dismiss Massachusetts' lawsuit saying Kalshi runs unlicensed sports betting; Kalshi argues federal CFTC oversight overrides state gambling law (Crypto Briefing).",
-   "url": "https://cryptobriefing.com/massachusetts-judge-kalshi-lawsuit-proceeds/"
+   "title": "Stock perpetual futures: CFTC must comply with court order by 5 January",
+   "summary": "The CFTC chair still says the agency plans to appeal the ruling that blocked stock 'perps' at Coinbase, Kalshi and Bitnomial; no appeal filing has been reported, and the court set a 5 January 2027 compliance date (CoinGabbar).",
+   "url": "https://www.coingabbar.com/en/stock-perps-cftc-court-appeal"
   },
   {
-   "title": "Crypto theft tops a record $10 billion in 2026",
-   "summary": "Chainalysis counts more than $10 billion stolen from January to early December, over twice 2025's $4.34 billion; October's Binance hack is about 65% of it (Benzinga).",
-   "url": "https://www.benzinga.com/watch/coinbase-hack-and-btig-price-target-cut-land-crypto-theft-hits-record-10-billion-64482465"
+   "title": "Seoul says North Korea stole a record $7 billion in crypto in 2026",
+   "summary": "South Korea's spy agency said on 29 Dec that North Korea took about $7 billion this year, including more than $6 billion from October's Binance hack (Dimsum Daily).",
+   "url": "https://dimsumdaily.hk/north-korea-stole-record-us7-billion-in-cryptocurrency-in-2026-says-seouls-spy-agency"
   },
   {
-   "title": "Mt. Gox wallets move about 34,358 BTC",
-   "summary": "Wallets of the collapsed exchange moved about $1.66 billion of bitcoin to new addresses (GTokenTool digest).",
-   "url": "https://www.gtokentool.com/en/news/digest/2026-12-29"
+   "title": "Christmas hacking spree hit 13 crypto projects",
+   "summary": "At least 13 projects were hit over 24-26 Dec with losses of nearly $8 million, a figure that leaves out Coinbase's loss; Butter Network and Antarctic Wallet were the largest (CoinLive).",
+   "url": "https://www.coinlive.com/news/crypto-suffers-record-christmas-hacking-spree-as-13-platforms-lose"
   },
   {
-   "title": "Bitcoin mining difficulty set for its first yearly fall",
-   "summary": "Difficulty dropped 5.94% to 126.67T, making 2026 the first year on record that it fell (GTokenTool digest).",
-   "url": "https://www.gtokentool.com/en/news/digest/2026-12-29"
+   "title": "Strategy paused its bitcoin buying",
+   "summary": "Strategy's SEC filing says it made no bitcoin purchases or sales in the week of 21-27 Dec; it sold $300 million of MSTR stock to buy back $242.6 million of STRC preferred shares (SEC).",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526509243/mstr-20261228.htm"
   },
   {
-   "title": "EU sanctions hit Kyrgyzstan crypto providers",
-   "summary": "The EU's 22nd Russia sanctions package bans business with all Kyrgyzstan-based crypto providers from 7 Jan 2027, targeting the network around the ruble-pegged A7A5 stablecoin (CryptoTicker).",
-   "url": "https://cryptoticker.io/en/crypto-market-december-29-2026/"
+   "title": "Zcash outperforms",
+   "summary": "ZEC rose and US spot Zcash ETFs took in $17.93 million in a day (KuCoin market report).",
+   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-30-2026"
   },
   {
-   "title": "Initia shuts its blockchain after three exploits",
-   "summary": "Initia is closing its Layer 1 after exploits from October to December cost about $6.8 million; INIT moves to Ethereum 1:1, with claims opening late January (The Crypto Basic).",
-   "url": "https://thecryptobasic.com/2026/12/29/tcb-daily-edition-what-happened-in-crypto-on-december-29-2026/"
+   "title": "Ethereum upgrade set for 7 January",
+   "summary": "A consensus-layer upgrade on 7 January 2027 will suspend automatic attester slashing (KuCoin market report).",
+   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-30-2026"
+  },
+  {
+   "title": "ICON Network shuts down on 31 December",
+   "summary": "ICON's successor is SODAX, which spans 26 chains (FXStreet).",
+   "url": "https://fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-ripple-bitcoin-ethereum-asian-wrap-30-december-202612300520"
   }
  ],
  "calendar": [
@@ -156,7 +157,7 @@
    "event": "Chicago PMI (December)",
    "impact": "neutral",
    "key": false,
-   "note": "Consensus 56.1 (Action Forex) or 56.6 (Kaohoon); prior 57.4."
+   "note": "Consensus 56.1 (Action Forex); Thrive in Markets gives a range of 56.1 to 56.6; prior 57.4."
   },
   {
    "et": "Wed 30 Dec · 2:00pm",
@@ -164,7 +165,7 @@
    "event": "Minutes of the Fed's December meeting",
    "impact": "volatile",
    "key": true,
-   "note": "Minutes of the 8-9 Dec meeting (Fed calendar), at which the Fed raised rates and signalled more rises (AP via Boston Globe). No Fed speeches are listed for 28-31 Dec."
+   "note": "Minutes of the 8-9 Dec meeting, at which the Fed raised its target range to 4.00-4.25% (Fed statement; Newsquawk and TD Economics for the time). No other Fed speakers found this week."
   },
   {
    "et": "Wed 30 Dec · 8:30pm",
@@ -180,7 +181,7 @@
    "event": "US weekly jobless claims",
    "impact": "neutral",
    "key": false,
-   "note": "Consensus 189,000 (Action Forex) or 185,000 (Kaohoon); prior 181,000, and the 4-week average of 184,500 is the lowest since 1969 (StockAnalysis)."
+   "note": "Consensus 189,000 (Action Forex) or 190,000 (TD Economics); prior 181,000 (StockAnalysis)."
   },
   {
    "et": "Thu 31 Dec · 2:00pm",
@@ -188,7 +189,7 @@
    "event": "US bond market closes early; markets shut on New Year's Day",
    "impact": "neutral",
    "key": false,
-   "note": "SIFMA recommends a 2pm ET bond close on 31 Dec; stocks trade a full day to 4pm, and US stocks and bonds are closed Fri 1 Jan (SIFMA, FinanceFeeds)."
+   "note": "SIFMA recommends a 2pm ET bond close on 31 Dec and a full close on Fri 1 Jan; global markets are closed on New Year's Day (Newsquawk)."
   },
   {
    "et": "Fri 1 Jan · 3:00am",
@@ -196,7 +197,15 @@
    "event": "Bitcoin options expiry",
    "impact": "volatile",
    "key": false,
-   "note": "At 08:00 UTC Fri 1 Jan. Deribit: about 17,441 BTC (about $860 million), put-call ratio 1.33, and 'max pain' of $47,000 by CryptoTicker's own calculation (CryptoTicker, 27 Dec). A put-call ratio above 1 means more bets on a fall than a rise."
+   "note": "At 08:00 UTC Fri 1 Jan. Deribit: about 17,441 BTC (about $860 million), put-call ratio 1.33, and 'max pain' of $47,000 (CryptoTicker, 27 Dec). A put-call ratio above 1 means more bets on a fall than a rise."
+  },
+  {
+   "et": "Mon 4 Jan · 9:45am",
+   "bkk": "Mon 4 · 21:45",
+   "event": "S&P Global US manufacturing PMI (December); construction spending at 10am",
+   "impact": "neutral",
+   "key": false,
+   "note": "PMI prior 52.2 (TD Economics). Construction spending prior 1.7% (Finviz)."
   },
   {
    "et": "Tue 5 Jan · 10:00am",
@@ -204,15 +213,15 @@
    "event": "ISM manufacturing (December) and JOLTS job openings (November)",
    "impact": "neutral",
    "key": false,
-   "note": "ISM prior 55.4, forecast 55.0 (Admiral Markets); JOLTS prior 7.739 million (CME/Econoday), forecast 7.75 million (Admiral Markets). The December jobs report follows Fri 8 Jan at 8:30am ET: prior -6,000; no consensus is published yet (Admiral Markets)."
+   "note": "ISM consensus 54.7, prior 55.4 (TD Economics). JOLTS prior 7.739 million (Finviz); no consensus found. The December jobs report follows Fri 8 Jan at 8:30am ET: consensus 95,000 vs prior -6,000 (TD Economics)."
   },
   {
    "et": "Wed 6 Jan · 8:15am",
    "bkk": "Wed 6 · 20:15",
-   "event": "ADP private payrolls (December); Fed's Barkin speaks at 8:30am",
+   "event": "ADP private payrolls (December); S&P Global services PMI at 9:45am",
    "impact": "neutral",
    "key": false,
-   "note": "ADP prior +76,000, forecast +40,000 (Admiral Markets). Richmond Fed President Barkin speaks at the Raleigh Chamber's 2027 forecast event (Richmond Fed)."
+   "note": "ADP prior +76,000 (TD Economics, Finviz); no consensus published yet. Services PMI prior 51.7 (TD Economics)."
   },
   {
    "et": "Wed 27 Jan 2027 · 2:00pm",
@@ -220,15 +229,15 @@
    "event": "Next Fed decision (26-27 Jan meeting)",
    "impact": "volatile",
    "key": true,
-   "note": "Meeting dates from the Fed's calendar. CME FedWatch shows an 85% chance of a rate rise (Seoul Economic Daily, 28 Dec)."
+   "note": "Statement at 2pm ET, press conference expected 2:30pm (Reuters diary via Tiger). CME FedWatch showed an 85% chance of a rate rise (Gate, 27 Dec)."
   }
  ],
  "breaking": [],
  "verification": {
-  "checkedAt": "2026-12-30T04:24:10Z",
-  "claimsChecked": 136,
-  "claimsRemoved": 15,
-  "rounds": 3,
+  "checkedAt": "2026-12-30T08:05:40Z",
+  "claimsChecked": 111,
+  "claimsRemoved": 10,
+  "rounds": 2,
   "method": "Independent source check: every claim re-opened at its cited URL"
  }
 }
