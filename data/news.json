@@ -1,113 +1,139 @@
 {
  "date": "2026-12-30",
- "updated": "2026-12-30T12:06:25Z",
- "headline": "Bittensor halts its blockchain after a suspected exploit and Coinbase pauses TAO trading, while bitcoin waits near $48,700 for the Fed's December minutes at 2pm ET Wednesday.",
+ "updated": "2026-12-30T16:05:46Z",
+ "headline": "Bittensor's blockchain is still stopped after a suspected exploit, with a restart planned for 17:30 UTC, while bitcoin waits near $48,800 for the Fed's December minutes at 2pm ET.",
  "market": {
-  "asOf": "BTC from Binance's bitcoin page (updated 11:16 UTC Wed 30 Dec, 18:16 Bangkok). ETH from Binance's ethereum page (updated 11:33 UTC). SOL from CoinMarketCap's solana page as saved at 03:07 UTC, so it is about 9 hours old. Use the live prices on this page for the current level.",
+  "asOf": "BTC and SOL from Binance.US price pages, read about 15:57 UTC Wed 30 Dec (22:57 Bangkok); the pages show the date but no exact time. ETH from CoinGecko's ethereum page as saved at 13:10 UTC, so about 3 hours old. Use the live prices on this page for the current level.",
   "btc": {
-   "price": 48724.3,
-   "chg24h": 1.03
+   "price": 48863.23,
+   "chg24h": 1.39
   },
   "eth": {
-   "price": 1583.17,
-   "chg24h": 2.23
+   "price": 1575.16,
+   "chg24h": 1.6
   },
   "sol": {
-   "price": 59.38,
-   "chg24h": -0.95
+   "price": 59.99,
+   "chg24h": 0.65
   },
-  "fearGreed": "Extreme fear: CoinMarketCap's Fear & Greed Index read 13 ('Extreme Fear', updated 03:23 UTC Wed 30 Dec); CoinGecko's index read 20 ('Extreme Fear'), its 47th straight day in Extreme Fear (page as saved 09:23 UTC)."
+  "fearGreed": "Extreme fear: CoinMarketCap's Fear & Greed Index read 13 ('Extreme Fear', updated 03:23 UTC Wed 30 Dec); CoinGecko's index read 20 ('Extreme Fear'), its 47th straight day in Extreme Fear (page as saved 09:23 UTC). The two indexes are built differently."
  },
  "stories": [
   {
-   "title": "Bittensor stops its blockchain after a suspected exploit; Coinbase pauses TAO trading",
+   "title": "Bittensor still halted after a suspected exploit; founder blames an outside code library and promises repayment",
    "mood": "bearish",
-   "summary": "Bittensor, the network behind the AI-themed TAO coin, stopped producing new blocks early Wednesday after a large amount of TAO moved out of several accounts. Several big exchanges paused TAO, so holders may not be able to trade or move it for now.",
+   "summary": "Bittensor, the network behind the AI-themed TAO coin, has produced no new blocks since early Wednesday after about 230,000 TAO was moved out of accounts. Co-founder Const says the flaw was in RISC Zero, outside software Bittensor uses, and says affected users will be repaid in TAO. A restart was pushed back to 17:30 UTC (12:30pm ET, 00:30 Thursday in Bangkok).",
    "points": [
-    "The chain stopped at 06:22 UTC (1:22am ET) Wednesday, at block 9,833,943; tracing firm TraceFast put the outflow at about 229,000 TAO from five accounts (Unchained via Yahoo Finance). CoinAlertNews counts about 195,000 TAO, roughly $32 million, from four wallets.",
-    "One wallet sold 19,049 TAO plus wrapped TAO (wTAO) for 7,871 ETH, about $12.36 million, per Lookonchain (Unchained via Yahoo Finance).",
-    "Coinbase disabled TAO trading and staking; Upbit and Bithumb suspended TAO deposits and withdrawals (Coin Insider).",
-    "wTAO, the version traded on Ethereum, was $128.48, down 27.4%, at the time of Unchained's report (Unchained via Yahoo Finance).",
-    "Why it matters: if you hold TAO you may not be able to sell or move it until the network restarts and exchanges reopen."
+    "No block since 06:22:48 UTC Wednesday; the planned 12:49 UTC restart was moved to 17:30 UTC (Cryptonews). TokenPost says the update gave no reason for the delay.",
+    "About 230,000 TAO, worth about $36 million, was moved; about 91,000 TAO has reportedly been recovered (CoinDesk). Cryptonews says about 159,000 TAO left over bridges.",
+    "Const says the evidence points to a RISC Zero flaw that RISC Zero had fixed on 15 Dec, not Bittensor's core code (Cryptonews, TokenPost). Users 'would be made whole in TAO over the coming weeks' (CoinDesk).",
+    "Upbit and Bithumb have put TAO on an investment warning list; Bithumb will decide between 25 and 29 Jan whether to keep supporting it (KuCoin News).",
+    "Why it matters: TAO holders on Coinbase and Korean exchanges cannot trade or move it freely until the chain restarts and exchanges reopen, and a restart time can slip again."
    ],
    "sources": [
     {
-     "label": "Unchained (Yahoo Finance)",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/suspected-exploit-prompts-bittensor-halt-111037237.html"
+     "label": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack"
     },
     {
-     "label": "Coin Insider",
-     "url": "https://www.coininsider.org/news/bittensor-block-halt-tao-exchange-restrictions/"
+     "label": "Cryptonews",
+     "url": "https://cryptonews.com/news/bittensor-tao-exploit-chain-halt-risc-zero/"
     },
     {
-     "label": "CoinAlertNews",
-     "url": "https://coinalertnews.com/news/2026/12/30/bittensor-32m-exploit-exchange-halts"
+     "label": "TokenPost",
+     "url": "https://www.tokenpost.com/news/technology/84214"
+    },
+    {
+     "label": "TokenPost (delay)",
+     "url": "https://www.tokenpost.com/news/technology/84149"
+    },
+    {
+     "label": "KuCoin News",
+     "url": "https://www.kucoin.com/news/flash/bithumb-and-upbit-list-tao-as-investment-warning-target"
     }
    ]
   },
   {
-   "title": "Bitcoin near $48,700 before Wednesday's Fed minutes, with bond yields above 5%",
+   "title": "Bitcoin near $48,800, down about 44% this year, before the Fed's minutes at 2pm ET",
    "mood": "volatile",
-   "summary": "Bitcoin is moving in a narrow range in 'extreme fear' ahead of the minutes of the Fed's December rate rise, due at 2pm ET Wednesday (02:00 Thursday in Bangkok). US bitcoin ETFs had a small outflow on Tuesday.",
+   "summary": "Bitcoin is near $48,600-48,900 ahead of the minutes of the Fed's December rate rise, due at 2pm ET Wednesday (02:00 Thursday in Bangkok). US bitcoin ETFs are heading for their first full year of net outflows, and a Chicago business survey came in weaker than expected.",
    "points": [
-    "On Binance, bitcoin was $48,724.30, up 1.03% in 24 hours (page updated 11:16 UTC Wednesday).",
-    "The Fed raised its target range to 4.00-4.25% at its 8-9 December meeting; the minutes come out at 2pm ET Wednesday (Newsquawk).",
-    "US spot bitcoin ETFs had net outflows of $12.62 million on Tuesday 29 Dec, ending a three-day inflow run worth $449.3 million (crypto.news).",
-    "The US 10-year Treasury yield briefly hit 5.10% (crypto.news).",
-    "Why it matters: when safe government bonds pay over 5% and the Fed is raising rates, fewer investors want risky assets like bitcoin; the minutes may show how many more rises officials expect."
+    "Coinbase spot was $48,576.34 at 8:32am ET, down 44.5% from the year's open of $87,497.95 (Bitcoin Magazine).",
+    "US spot bitcoin ETFs had about $7.3 billion of net outflows in 2026 through 29 Dec, based on Farside data (MLQ); Farside shows a $12.7 million outflow on 29 Dec.",
+    "The Fed raised its range to 4.00-4.25% on 9 Dec (Admiral Markets); the minutes of the 8-9 Dec meeting are at 2pm ET (Federal Reserve). CME FedWatch shows about an 85% chance of another rise in January (Longbridge).",
+    "The Chicago business barometer fell to 53.9 in December from 57.4, below the 56.4 forecast in a WSJ poll (SSBCrack).",
+    "Why it matters: futures price about an 85% chance of another Fed rate rise at the 26-27 Jan meeting (Longbridge), so the minutes will be watched for hints on that."
    ],
    "sources": [
     {
-     "label": "Binance",
-     "url": "https://www.binance.com/en/price/bitcoin"
+     "label": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600"
     },
     {
-     "label": "Newsquawk",
-     "url": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est"
+     "label": "MLQ",
+     "url": "https://mlq.ai/news/bitcoin-heads-for-a-44-annual-drop-as-us-spot-etfs-log-73b-of-outflows/"
     },
     {
-     "label": "crypto.news",
-     "url": "https://crypto.news/why-bitcoin-price-down-today/"
+     "label": "Farside",
+     "url": "https://farside.co.uk/bitcoin-etf-flow-all-data/"
     },
     {
-     "label": "CryptoTicker",
-     "url": "https://cryptoticker.io/en/crypto-market-december-30-2026/"
+     "label": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    },
+    {
+     "label": "Longbridge",
+     "url": "https://longbridge.com/en/news/310090941"
+    },
+    {
+     "label": "Admiral Markets",
+     "url": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
     }
    ]
   },
   {
-   "title": "CFTC says it will appeal ruling that blocks stock perpetual futures at Coinbase, Kalshi and Bitnomial",
+   "title": "Stock perpetual futures at Coinbase and Kalshi face a 5 January stop; no CFTC appeal filed yet",
    "mood": "bearish",
-   "summary": "A federal judge in Manhattan on Tuesday suspended the CFTC's approvals for single-stock 'perpetual futures' at Kalshi, Bitnomial and Coinbase, finding the agency wrongly classified them as stock futures. The CFTC chair says the agency will appeal.",
+   "summary": "A federal judge in Manhattan suspended the CFTC's approvals for single-stock 'perpetual futures' at Kalshi, Bitnomial and Coinbase. CFTC Chair Michael Selig has said the agency will appeal, but no notice of appeal was on the docket as of Tuesday afternoon.",
    "points": [
-    "Judge Lorna Schofield found the CFTC had misclassified single-stock perpetuals as stock futures and approved them without explanation (Reuters via The Star).",
-    "The case was brought by the Capital Markets Alliance Association, a group backed by Cboe, Citadel Securities and the Healthy Markets Association (Reuters via The Star).",
-    "CFTC Chair Michael Selig said the agency will appeal to the Second Circuit (CoinCodex).",
-    "Trading must stop by 5 January 2027 unless the ruling is paused (CoinCodex).",
-    "Why it matters: US traders could lose access to leveraged single-stock bets on Coinbase and Kalshi next week."
+    "Judge Lorna G. Schofield of the Southern District of New York ruled; the CFTC must comply by 5 Jan 2027 (Bitcoin Magazine).",
+    "Selig: 'The CFTC is disappointed with the District Court's decision'; the docket showed no notice of appeal as of 3:43pm ET Tuesday (Bitcoin Magazine).",
+    "Kalshi reported $66.4 million in open equity-perpetual positions on Tuesday afternoon (CTOL).",
+    "The case was brought by the Capital Markets Alliance Association (CTOL).",
+    "Why it matters: US traders holding these positions may have to close them within a few trading days unless a court pauses the ruling."
    ],
    "sources": [
     {
-     "label": "Reuters (The Star)",
-     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/30/us-judge-blocks-kalshi-coinnbase-stock-perpetuals"
+     "label": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/news/cftc-chairman-michael-selig-vows-to-appeal"
     },
     {
-     "label": "CoinCodex",
-     "url": "https://coincodex.com/article/97705/cftc-to-appeal-court-ruling-blocking-stock-perpetuals-on-kalshi-coinbase/"
+     "label": "CTOL",
+     "url": "https://www.ctol.digital/news/us-court-stock-perpetual-futures-kalshi-coinbase-bitnomial-cftc-injunction/"
     }
    ]
   }
  ],
  "briefs": [
   {
-   "title": "CEX.IO pauses deposits and withdrawals",
-   "summary": "On 29 Dec the exchange paused crypto and card deposits and withdrawals after 'unusual activity on one system'; trading and logins still work and it says customer funds are safe. No reopening time given (The Defiant).",
-   "url": "https://thedefiant.io/news/cefi/cex-io-halts-withdrawals-after-detecting-unusual-activity"
+   "title": "CEX.IO still has transfers paused",
+   "summary": "After 'unusual activity on one of its systems on December 29', the exchange paused crypto and fiat withdrawals; trading still works and no restoration time has been given (The Crypto Times).",
+   "url": "https://www.cryptotimes.io/2026/12/30/cex-io-pauses-fiat-crypto-transactions-after-unusual-activity/"
   },
   {
-   "title": "Coinbase: Christmas theft cost about $87.5 million, no customer funds hit",
-   "summary": "Coinbase says the loss came from fake Solana deposits across 54 accounts; it blocked $16.2 million, reversed $11 million and is working with law enforcement (BleepingComputer).",
-   "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/"
+   "title": "2026 was a record year for crypto hacks",
+   "summary": "DefiLlama counts about $9.04 billion lost across more than 462 incidents through early December. The biggest was a Binance hack on 29 Oct, which TRM Labs and Chainalysis put at about $6.36 billion (The Block).",
+   "url": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701"
+  },
+  {
+   "title": "Coinbase confirms about $87.5 million Christmas loss",
+   "summary": "The attacker used a flaw in how Coinbase verified Solana deposits, across 54 accounts (Cointelegraph).",
+   "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit"
+  },
+  {
+   "title": "Aave clears $83.7 million of bad debt",
+   "summary": "Aave V3's Ethereum market cleared bad debt left by the April Kelp DAO exploit, after a DAO vote (crypto.news).",
+   "url": "https://crypto.news/aave-v3-clears-83-7-million-in-bad-debt-eight-months-after-kelp-hack/"
   },
   {
    "title": "Ethereum solo stakers must update before 7 January",
@@ -118,16 +144,6 @@
    "title": "US demand on Coinbase stays weak",
    "summary": "The Coinbase Premium Index has been negative for a record 98 straight days, meaning bitcoin has been cheaper on Coinbase than on global exchanges (KuCoin market report).",
    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-30-2026"
-  },
-  {
-   "title": "Crypto ETF closures pile up",
-   "summary": "21Shares will close six US funds including its 2x HYPE, SUI and DOGE ETFs, with last trading on 4 Jan; ProShares is closing BETE and BETH (Cryptonomist).",
-   "url": "https://en.cryptonomist.ch/2026/12/28/crypto-etf-closures/"
-  },
-  {
-   "title": "More small DeFi projects shut down",
-   "summary": "Initia announced a shutdown citing security costs, after about $6.8 million in cumulative losses from a series of recent exploits; Solana lender Save is also closing (KuCoin market report).",
-   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-30-2026"
   }
  ],
  "calendar": [
@@ -137,15 +153,15 @@
    "event": "Token unlocks: LIT, KMNO, EDEN, GUN, XRP, ZETA, SUI, EIGEN, MAV, BTW, Q, KITE, STO, ENA, GRAM, HYPE",
    "impact": "bearish",
    "key": true,
-   "note": "LIT, KMNO and EDEN on Wed 30; GUN on Thu 31; XRP, ZETA, SUI, EIGEN and MAV on Fri 1 Jan; BTW and Q on Sat 2 Jan; KITE and STO on Sun 3 Jan; ENA and GRAM on Tue 5 Jan; HYPE on Wed 6 Jan. EDEN, SUI, KITE and HYPE have confidence scores under 60, and several dates differ by a day between trackers. See the unlock table on this page for sizes and confidence. (Dates are UTC days from this desk's unlock data.)"
+   "note": "LIT, KMNO and EDEN are due Wed 30 (UTC); GUN on Thu 31; XRP, ZETA, SUI, EIGEN and MAV on Fri 1 Jan; BTW and Q on Sat 2 Jan; KITE and STO on Sun 3 Jan; ENA and GRAM on Tue 5 Jan; HYPE on Wed 6 Jan. EDEN, SUI, KITE and HYPE have confidence scores under 60, and several dates differ by a day between trackers. See the unlock table on this page for sizes and confidence. (Dates are UTC days from this desk's unlock data.)"
   },
   {
-   "et": "Wed 30 Dec · 9:45am",
-   "bkk": "Wed 30 · 21:45",
-   "event": "Chicago PMI (December)",
-   "impact": "neutral",
-   "key": false,
-   "note": "Consensus 56.1 to 56.6 (FXEmpire says 56.6; Thrive in Markets gives the range); prior 57.4 (Newsquawk)."
+   "et": "Wed 30 Dec · 12:30pm",
+   "bkk": "Thu 31 · 00:30",
+   "event": "Bittensor (TAO) chain restart planned (17:30 UTC)",
+   "impact": "volatile",
+   "key": true,
+   "note": "Moved from 12:49 UTC; no reason given (Cryptonews, TokenPost). Exchanges may take longer to reopen TAO."
   },
   {
    "et": "Wed 30 Dec · 2:00pm",
@@ -153,7 +169,7 @@
    "event": "Minutes of the Fed's December meeting",
    "impact": "volatile",
    "key": true,
-   "note": "Minutes of the 8-9 Dec meeting, at which the Fed raised its target range to 4.00-4.25% (Fed statement; Newsquawk and TD Economics for the time). No other Fed speakers found this week."
+   "note": "Minutes of the 8-9 Dec meeting, at which the Fed raised its target range to 4.00-4.25% (Admiral Markets; time from the Federal Reserve calendar). Earlier today the Chicago PMI came in at 53.9 vs 56.4 expected (WSJ poll) and 57.4 prior (SSBCrack). No Fed speakers found this week."
   },
   {
    "et": "Wed 30 Dec · 8:30pm",
@@ -161,7 +177,7 @@
    "event": "China official PMIs (December)",
    "impact": "neutral",
    "key": false,
-   "note": "Manufacturing: consensus 49.4, prior 49.4; non-manufacturing: consensus 49.7, prior 49.7 (Trading Economics for consensus, NBS for the priors)."
+   "note": "Manufacturing: consensus 49.3 (Action Forex) or 49.4 (Trading Economics), prior 49.4; non-manufacturing: consensus 49.7, prior 49.7."
   },
   {
    "et": "Thu 31 Dec · 8:30am",
@@ -169,7 +185,7 @@
    "event": "US weekly jobless claims",
    "impact": "neutral",
    "key": false,
-   "note": "Week to 26 Dec. Consensus 190,000, prior 181,000 (TD Economics)."
+   "note": "Consensus 189,000 (Action Forex), prior 181,000."
   },
   {
    "et": "Thu 31 Dec · 2:00pm",
@@ -177,23 +193,23 @@
    "event": "US bond market closes early; markets shut on New Year's Day",
    "impact": "neutral",
    "key": false,
-   "note": "SIFMA recommends a 2pm ET bond close on 31 Dec and a full close on Fri 1 Jan (SIFMA); global markets are closed on New Year's Day (Newsquawk)."
+   "note": "SIFMA recommends a 2pm ET bond close on 31 Dec and a full close on Fri 1 Jan. NYSE and Nasdaq trade a full day on 31 Dec; CME futures close 5pm ET Thu 31 Dec and reopen 6pm ET Sun 3 Jan (FinanceFeeds)."
   },
   {
    "et": "Fri 1 Jan · 3:00am",
    "bkk": "Fri 1 Jan · 15:00",
-   "event": "Bitcoin weekly options expiry",
+   "event": "Deribit bitcoin and ether options expiry",
    "impact": "volatile",
    "key": false,
-   "note": "Weekly expiry at 08:00 UTC Fri 1 Jan. Across four exchanges, about $1.66 billion of bitcoin options, put-call ratio 1.16, and 'max pain' of $48,000 (AlertaChart tracker, data as of 11:42 UTC 30 Dec). A put-call ratio above 1 means more bets on a fall than a rise."
+   "note": "08:00 UTC. Bitcoin: about $874.6 million notional, put-call ratio 1.30, 'max pain' $48,000 (Castle Labs, data of 29 Dec); bitcoinbasis.de gives about $870 million, put-call 1.35 and max pain $47,000. A put-call ratio above 1 means more bets on a fall than a rise."
   },
   {
-   "et": "Mon 4 Jan · 9:45am",
-   "bkk": "Mon 4 · 21:45",
-   "event": "S&P Global US manufacturing PMI (December); construction spending at 10am",
+   "et": "Mon 4 Jan · 10:00am",
+   "bkk": "Mon 4 · 22:00",
+   "event": "US construction spending (November)",
    "impact": "neutral",
    "key": false,
-   "note": "PMI prior 52.2 (TD Economics). Construction spending prior 1.7% (Finviz)."
+   "note": "Consensus +0.5%, prior +1.7% (Admiral Markets)."
   },
   {
    "et": "Tue 5 Jan · 10:00am",
@@ -201,15 +217,15 @@
    "event": "ISM manufacturing (December) and JOLTS job openings (November)",
    "impact": "neutral",
    "key": false,
-   "note": "ISM consensus 54.7, prior 55.4 (TD Economics). JOLTS prior 7.74 million (Finviz); no consensus found."
+   "note": "ISM consensus 55.0, prior 55.4; JOLTS consensus 7.75 million, prior 7.739 million (Admiral Markets)."
   },
   {
    "et": "Wed 6 Jan · 8:15am",
    "bkk": "Wed 6 · 20:15",
-   "event": "ADP private payrolls (December); S&P Global services PMI at 9:45am",
+   "event": "ADP private payrolls (December)",
    "impact": "neutral",
    "key": false,
-   "note": "ADP prior +76,000 (TD Economics, Finviz); no consensus found. Services PMI prior 51.7 (TD Economics). ISM services follows Thu 7 Jan at 10am. The December jobs report is Fri 8 Jan at 8:30am ET: consensus +95,000 vs prior -6,000 (TD Economics)."
+   "note": "Consensus +40,000, prior +76,000 (Admiral Markets). ISM services follows Thu 7 Jan at 10am (FinanceCalendar). December jobs report Fri 8 Jan at 8:30am ET: consensus +70,000 vs prior -6,000 (Admiral Markets)."
   },
   {
    "et": "Thu 7 Jan · 1:27am",
@@ -217,22 +233,22 @@
    "event": "Ethereum slashing change takes effect (06:27 UTC)",
    "impact": "neutral",
    "key": false,
-   "note": "Updated nodes stop accepting or relaying automatic attester slashings; solo stakers must update their software first (CryptoTicker). Ethereum's larger Glamsterdam upgrade is tentatively set for 26 Jan (Coinranking)."
+   "note": "Updated nodes stop accepting or relaying automatic attester slashings; solo stakers must update their software first (CryptoTicker)."
   },
   {
    "et": "Wed 27 Jan 2027 · 2:00pm",
    "bkk": "Thu 28 Jan · 02:00",
    "event": "Next Fed decision (26-27 Jan meeting)",
    "impact": "volatile",
-   "key": true,
-   "note": "Statement at 2pm ET, press conference expected 2:30pm (Reuters diary via Tiger). CME FedWatch showed an 83.8% chance of a rate rise on 21 Dec (Coinpaper); Newsquawk puts market pricing near 85%."
+   "key": false,
+   "note": "Meeting dates from the Fed's calendar. CME FedWatch shows about an 85% chance of a rate rise (Longbridge, 30 Dec)."
   }
  ],
  "breaking": [],
  "verification": {
-  "checkedAt": "2026-12-30T12:06:25Z",
-  "claimsChecked": 124,
-  "claimsRemoved": 16,
+  "checkedAt": "2026-12-30T16:05:46Z",
+  "claimsChecked": 105,
+  "claimsRemoved": 11,
   "rounds": 2,
   "method": "Independent source check: every claim re-opened at its cited URL"
  }
