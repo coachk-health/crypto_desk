@@ -10928,6 +10928,75 @@
       "confidence": 62,
       "scoredAt": "2026-11-30T08:16:04Z"
      }
+    },
+    {
+     "date": "2026-12-29",
+     "timeUTC": null,
+     "amountTokens": 59260000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.667,
+      "investors": 0.087,
+      "community": 0.246,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinGecko CARDS (Tokenomist widget, stored 24 Dec 07:21 UTC): 29 Dec, 59.26M = Team 32.5M, Community 14.58M, Advisors 7.01M, Seed 5.16M; API ID collector-crypt",
+       "url": "https://coingecko.com/en/coins/collector-crypt",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist unlock-events: next unlock 29 Dec 2026, 59.26M to Team, Community, Advisors, Seed (same feed as CoinGecko widget)",
+       "url": "https://tokenomist.ai/collector-crypt/unlock-events",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CMC AI latest updates (20 Dec 2026): next unlock 29 Dec 2026, scheduled; monthly unlocks through July 2027 for team, advisor, seed",
+       "url": "https://coinmarketcap.com/cmc-ai/collector-crypt/latest-updates",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "recipients"
+       ]
+      },
+      {
+       "label": "OurCryptoTalk (30 Oct 2026): project tokenomics schedule lists ~44.59M per month (team 32.87M, advisors 6.79M, seed 4.93M), next ~29 Nov and ~29 Dec 2026; trackers count 59.26M incl. community",
+       "url": "https://ourcryptotalk.com/news/why-collector-crypt-cards-is-down-16-14-today",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "BeInCrypto (Oct 2026): 29 Oct 59.26M same split; Tokenomist marked CARDS figures 'pending verification'",
+       "url": "https://beincrypto.com/token-unlocks-final-week-of-october-2026/",
+       "kind": "news",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Very high",
+      "points": 6.67,
+      "confidence": 57,
+      "scoredAt": "2026-12-31T08:03:55Z"
+     }
     }
    ],
    "harvested": true
@@ -14507,6 +14576,62 @@
       }
      ],
      "gaps": "Low confidence: single aggregator for the date, no news or primary source for the day. The Early Adopters release follows the 'Holder Bonus' mechanism, which may have let holders claim progressively before this date. tokenomics.com's 96.5M total for the day also counts team tokens (locked until Jan 2027, so wrong) and an ecosystem release that Tokenomist does not count; only the 54M Early Adopters part is recorded here."
+    },
+    {
+     "date": "2026-12-30",
+     "timeUTC": null,
+     "amountTokens": 20000000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.416,
+      "investors": 0.318,
+      "community": 0,
+      "ecosystem": 0.266,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "tokenomics.com OpenEden unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/openeden/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CryptoRank token unlock calendar",
+       "url": "https://cryptorank.io/token-unlock",
+       "kind": "aggregator",
+       "confirms": [
+        "amount"
+       ]
+      },
+      {
+       "label": "OpenEden docs: EDEN token distribution",
+       "url": "https://docs.openeden.com/openeden-foundation/eden/eden-token-distribution",
+       "kind": "primary",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "Cryptopolitan: OpenEden team commits to January 2027 lockup",
+       "url": "https://www.cryptopolitan.com/openeden-team-commits-to-january-2027-lockup/",
+       "kind": "news",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Moderate",
+      "points": 2.02,
+      "confidence": 54,
+      "scoredAt": "2026-12-31T08:03:55Z"
+     }
     }
    ],
    "continuous": {
@@ -18794,6 +18919,82 @@
       "points": 3.73,
       "confidence": 30,
       "scoredAt": "2026-11-30T08:16:04Z"
+     }
+    },
+    {
+     "date": "2026-12-29",
+     "timeUTC": "08:50",
+     "amountTokens": 208860000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.274,
+      "investors": 0.062,
+      "community": 0,
+      "ecosystem": 0.664,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinGecko FF page, Tokenomist unlock widget (read 28 Dec 04:54 UTC): 29 Dec, 208.86M FF = Ecosystems 77.14M, Foundation 61.71M, Team 57.14M, Investors 12.86M",
+       "url": "https://coingecko.com/en/coins/falcon-finance-ff",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com FF unlocks (read 28 Dec 04:00 UTC): 29 Dec 2026, 211,388,889 FF = Community 39.4%, Foundation 28.4%, Insiders 26.3%, Private Investors 5.9%; monthly series on the 29th",
+       "url": "https://app.tokenomics.com/tokenomics/falcon-finance/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DefiLlama unlocks (read 28 Dec 14:48 UTC): 29 Dec 2026 08:50 UTC, 75M FF, Ecosystem slice only",
+       "url": "https://defillama.com/unlocks/falcon-finance",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "time"
+       ]
+      },
+      {
+       "label": "DropsTab vesting (read 28 Dec 09:54 UTC): next unlock 'tomorrow', 197.53M FF",
+       "url": "https://dropstab.com/coins/falcon-stable/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      },
+      {
+       "label": "Coinranking news: 29 Nov tranche ~210M split ecosystem/foundation/team/investors; team and investors 1-year cliff + 3-year monthly vest; similar December release listed",
+       "url": "https://coinranking.com/news/falcon-finance-vesting-release-unlocks-about-210-million-ff",
+       "kind": "news",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "CryptoTicker (20 Oct 2026): Oct tranche 203.06M split ecosystem 75M / foundation 60M / team 55.56M / investors 12.5M; first team/investor instalment 29 Sep 2026",
+       "url": "https://cryptoticker.io/en/falcon-ff-unlock-lock-up-expiry/",
+       "kind": "news",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 3.28,
+      "confidence": 67,
+      "scoredAt": "2026-12-31T08:03:55Z"
      }
     }
    ],
@@ -31429,6 +31630,73 @@
       "confidence": 62,
       "scoredAt": "2026-12-01T16:08:50Z"
      }
+    },
+    {
+     "date": "2026-12-30",
+     "timeUTC": null,
+     "amountTokens": 229170000,
+     "amountHow": "from the live page's researched row",
+     "type": "linear-monthly",
+     "recipientsMix": {
+      "team": 0.364,
+      "investors": 0.636,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinGecko Kamino page, Tokenomist widget (stored 29 Dec 2026 23:07 UTC): 30 Dec, 229.17M KMNO = Core Contributors 83.33M + Key Stakeholders & Advisors 145.83M",
+       "url": "https://www.coingecko.com/en/coins/kamino",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com (stored 29 Dec 04:51 UTC): 30 Dec 2026, 229,166,667 KMNO, Insiders 100%; monthly on the 30th; previous 30 Nov 2026",
+       "url": "https://app.tokenomics.com/tokenomics/kamino/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DefiLlama (stored 29 Dec 04:10 UTC): no discrete upcoming event; Core Contributors and Key Stakeholders & Advisors released continuously ~52.71M/week; last cliff Season 5 100M on 9 Feb 2026",
+       "url": "https://defillama.com/unlocks/kamino",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "Blockworks Token Transparency filing: Key Stakeholders & Advisors 35% and Core Contributors 20%, each 12-month lockup then 24-month linear vest starting May 2025",
+       "url": "https://blockworks.com/token-transparency/filing/kamino",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "Crypto-Economy (30 Nov 2026): 229.17M KMNO on 30 Dec, ~$5.13M, 3.75% of circulating (likely copies Tokenomist)",
+       "url": "https://crypto-economy.com/december-2026-solana-token-unlocks-which-projects-could-move-the-market/",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Moderate",
+      "points": 1.86,
+      "confidence": 62,
+      "scoredAt": "2026-12-31T08:03:55Z"
+     }
     }
    ],
    "gaps": "No Kamino primary tokenomics page could be opened. First insider unlock was 30 Apr 2025 (outside window), so all window tranches are routine. Only Jan 2026 has a printed amount and time; Dec 2025 and Feb 2026 rows rest on vesting terms (Feb day unknown). Airdrop Seasons 4/5 timing and size unconfirmed. Recipient split inside 'Key Stakeholders & Advisors' not published, so recipientsMix is null throughout.",
@@ -32491,10 +32759,84 @@
   {
    "token": "LIT",
    "name": "Lighter",
-   "coingeckoId": null,
+   "coingeckoId": "lighter",
    "maxSupply": 1000000000,
    "listed": "2025-12",
-   "events": [],
+   "events": [
+    {
+     "date": "2026-12-30",
+     "timeUTC": null,
+     "amountTokens": 13890000,
+     "amountHow": "from the live page's researched row",
+     "type": "linear-monthly",
+     "recipientsMix": {
+      "team": 0.52,
+      "investors": 0.48,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinLaunch vesting (stored 29 Dec 2026 03:59 UTC): next unlock 30 Dec 2026, 13.89M LIT = Team 7.22M + Investors 6.67M; 1-year cliff then linear; same 13.89M on 30 Jan 2027 (page internally inconsistent on dates)",
+       "url": "https://coinlaunch.space/projects/lighter/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist research (18 Jul 2026): Team 260M + Investors 240M, one-year cliff ends 27 Dec 2026, then 3-year linear at ~3.2M LIT/week combined",
+       "url": "https://tokenomist.ai/research/lighter-lit-tokenomics-robinhood-hype-a-real-burn-and-the-december-2026-cliff-2",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "TokenRadar tokenomics: next unlock 30-31 Dec 2026 (modeled), ~456K-912K LIT first day; Jan 2027 Team 7.4M + Investors 6.8M; amounts and dates are modeled from rules",
+       "url": "https://tokenradar.ai/tokens/lighter/tokenomics",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients"
+       ]
+      },
+      {
+       "label": "The Block (30 Dec 2025): team 26%, investors 24%, both one-year lock then three-year linear vest; trading launched 30 Dec 2025",
+       "url": "https://www.theblock.co/post/383940/lighter-native-token-lit",
+       "kind": "news",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "Binance Square post (undated, stored 29 Dec 2026): insider lock-up ends 30 Dec; ~13.89M LIT per month for 36 months from the 500M team/investor pool",
+       "url": "https://www.binance.com/ar/square/post/402835259999987",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Binance Square post (~25 Dec 2026): lock-up said to end 30 Dec, 13.89M/month; but CEO reportedly told investors in Oct there is no cliff and the first tokens come 29 Jan 2027; trackers range 27 Dec - 29 Jan",
+       "url": "https://www.binance.com/de/square/post/402472124826460",
+       "kind": "news",
+       "confirms": []
+      }
+     ],
+     "predicted": {
+      "grade": "Very high",
+      "points": 5.02,
+      "confidence": 62,
+      "scoredAt": "2026-12-31T08:03:55Z"
+     }
+    }
+   ],
    "gaps": "No qualifying unlock found in the window. Tokenomist's Lighter page: total supply 1B (Team 26%, Ecosystem 25%, Airdrop 25%, Investor 24%) and circulating 250,000,000 (25%), which is just the TGE airdrop. So no Team/Investor/Ecosystem tokens unlocked between TGE and late Oct 2026. Tokenomist's Oct 2026 digests mention LIT only for buybacks and a 12 Oct 2026 burn of 2,452,017 LIT, not unlocks. The Team/Investor cliff falls in Dec 2026 (Tokenomist research title 'the December 2026 cliff'; earlier desk research gives 27-30 Dec 2026), outside the window. The TGE/listing (30 Dec 2025 per earlier desk research, not re-verified) is a launch, not an unlock, so it is not listed. Ticker check: this assumes LIT = Lighter. Litentry's old LIT ticker was rebranded and is not covered. No Ecosystem (25%) release schedule was found, so discretionary ecosystem distributions in the window cannot be ruled out. coingeckoId unconfirmed (likely 'lighter')."
   },
   {
