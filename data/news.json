@@ -1,150 +1,140 @@
 {
  "date": "2026-12-31",
- "updated": "2026-12-31T00:13:55Z",
- "headline": "Bitcoin jumped to just under $50,000 late Wednesday despite hawkish Fed minutes, Bittensor's chain is running again, and stock perpetuals at Coinbase and Kalshi still face a 5 January deadline.",
+ "updated": "2026-12-31T04:19:50Z",
+ "headline": "Bitcoin briefly topped $51,000 overnight as bets on a fall were forced closed, the CFTC has until 5 January to comply with the stock-perpetuals ruling, and Bittensor's TAO is still not fully back on some big exchanges.",
  "market": {
-  "asOf": "Read about 23:56-23:58 UTC Wed 30 Dec (06:56-06:58 Thu Bangkok): BTC from CoinGecko, ETH and SOL from Binance.US's price page; the pages show no exact time. Fear & Greed from alternative.me as saved at 19:34 UTC Wed 30 Dec. Use the live prices on this page for the current level.",
+  "asOf": "BTC from CoinGecko (copy of about 01:05 UTC Thu 31 Dec = 08:05 Bangkok); ETH from Cryptoticker at 01:06 UTC; SOL from CoinMarketCap read about 03:58 UTC. The pages show no exact time of their own. Use the live prices on this page for the current level.",
   "btc": {
-   "price": 49956.38,
-   "chg24h": 3.9
+   "price": 51465.78,
+   "chg24h": 7.2
   },
   "eth": {
-   "price": 1584.4,
-   "chg24h": 3.16
+   "price": 1644,
+   "chg24h": 6.8
   },
   "sol": {
-   "price": 60.02,
-   "chg24h": 1.23
+   "price": 61.22,
+   "chg24h": 3.34
   },
-  "fearGreed": "Extreme fear: alternative.me's Crypto Fear & Greed Index read 10 ('Extreme Fear'), down from 12 the day before (page as saved 19:34 UTC Wed 30 Dec; no fresher copy could be opened this run)."
+  "fearGreed": "Extreme fear: the Crypto Fear & Greed Index rose from 10 to 19 (Cryptoticker), still 'extreme fear' (Trendingtopics, 02:15 UTC Thu 31 Dec). CoinGecko's own separate index read 20 'Extreme Fear' in a copy from 09:23 UTC Wed 30 Dec."
  },
  "stories": [
   {
-   "title": "Bitcoin jumps to just under $50,000 after hawkish Fed minutes",
+   "title": "Bitcoin briefly tops $51,000 as $350 million of bets on a fall are forced closed",
    "mood": "volatile",
-   "summary": "Minutes of the Fed's December meeting, out Wednesday, showed nearly all officials expect more rate rises. Bitcoin first slipped to about $48,100, then rallied late in the US afternoon to $49,946 at 5:11pm ET. Reports say the cause of the jump was not clear.",
+   "summary": "Bitcoin kept climbing early Thursday and briefly went above $51,000 before easing back. Forced buying by traders who had bet on a fall sped up the climb; no confirmed trigger has emerged. Bitcoin developers also moved closer to agreeing a plan to protect bitcoin from future quantum computers.",
    "points": [
-    "Bitcoin's low was $48,128.43 at 1:14pm ET; it peaked at $49,946.35 at 5:11pm ET, about 3.8% higher (Bitcoin Magazine).",
-    "About $32.3 million of bets on a fall (shorts) were forced closed, against $1.4 million of bets on a rise (Bitcoin Magazine).",
-    "'Almost all participants viewed inflation risks as elevated and tilted to the upside' (CoinDesk, quoting the minutes); a couple said rises bigger than a quarter point could become appropriate (Cointelegraph).",
-    "US stocks fell for a third day: S&P 500 -0.8%, Nasdaq -0.8%, Dow -1%; Coinbase -3.2% (TokenPost).",
-    "Why it matters: the Fed's range is 4.00-4.25% and the minutes point to more rises, not cuts. Higher rates usually weigh on risky assets like crypto. The next decision is 27 Jan."
+    "Cointelegraph puts the high at $51,629 (CoinMarketCap data); Cryptoticker puts it at about $51,657 on Coinbase. When Cointelegraph published at 02:14 UTC it was $50,649.",
+    "Nearly $350 million of bitcoin shorts (bets on a fall) were forced closed in 24 hours, 82.4% of $424.8 million in bitcoin liquidations (Cointelegraph, citing CoinGlass).",
+    "Quantum plan: developer Matt Corallo said the 'Waystone' proposal dropped its rule that every key in the new address type must also use a stronger scheme; there is still no activation date (Bitcoin Magazine).",
+    "Separately, US officials listed the encryption most at risk from recent AI-lab discoveries: DSA, some outdated Diffie-Hellman and pairing-based cryptography first; P-256 and Ed25519 should also be phased out quickly, while P-384 and P-521 were not seen as at risk (Nextgov).",
+    "Why it matters: forced buying helped the move in a market still in 'extreme fear', so big swings either way are possible. For 2026, bitcoin was down about 45% before the rally (Bloomingbit, 30 Dec) and about 41% after it (Cryptoticker)."
    ],
    "sources": [
     {
-     "label": "Bitcoin Magazine",
-     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000"
-    },
-    {
-     "label": "TokenPost",
-     "url": "https://www.tokenpost.com/news/investing/84380"
-    },
-    {
-     "label": "CoinDesk",
-     "url": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low"
-    },
-    {
      "label": "Cointelegraph",
-     "url": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls"
+     "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated"
+    },
+    {
+     "label": "Cryptoticker",
+     "url": "https://cryptoticker.io/en/bitcoin-short-squeeze-crypto-news-51000-dollars/"
+    },
+    {
+     "label": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade"
+    },
+    {
+     "label": "Nextgov",
+     "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/"
+    },
+    {
+     "label": "Bloomingbit",
+     "url": "https://en.bloomingbit.io/feed/news/127725"
     }
    ]
   },
   {
-   "title": "Bittensor's chain is running again after the TAO exploit; Coinbase reopens TAO",
-   "mood": "volatile",
-   "summary": "Bittensor, the network behind the AI-themed TAO coin, is producing blocks again on a patched version of its software after about 230,000 TAO was moved out of accounts. Coinbase switched TAO trading back on at 18:21 UTC Wednesday; some other exchanges had not yet reopened.",
+   "title": "Stock perpetual futures at Coinbase and Kalshi: CFTC promises an appeal, 5 January deadline stands",
+   "mood": "bearish",
+   "summary": "A federal judge in Manhattan suspended the CFTC's approvals that let Kalshi, Coinbase Derivatives and Bitnomial list single-stock 'perpetual futures' (futures with no expiry date). CFTC Chair Michael Selig says the agency will take the case to the appeals court; an appeal on its own does not pause the 5 January deadline.",
    "points": [
-    "The chain was back running on 'Runtime 607', which removes six bad account links the attack created; earlier Runtime 606 switched off the feature used in the attack (cryptonews.net).",
-    "Coinbase re-enabled TAO trading and staking at 18:21 UTC and sends and receives at 18:46 UTC; Binance, Bithumb and Kraken had not yet reopened, per the same report (cryptonews.net).",
-    "About 230,000 TAO (about $36 million) was moved; about 91,000 was recovered and about 159,000 left over bridges (Cryptonews).",
-    "Co-founder Jacob Steeves ('Const'): 'personally committed to a path which ensures all affected users be restituted in TAO denominated terms' (Cryptonews).",
-    "Why it matters: US users can trade TAO on Coinbase again, but the flaw sat in outside software (RISC Zero), and several big exchanges had not yet reopened TAO."
+    "Judge Lorna Schofield (Southern District of New York) ruled on 29 Dec that the products are likely security-based swaps, which the SEC oversees (InvestingLive).",
+    "Selig on X: 'The Commission looks forward to taking these issues to the Second Circuit' (CoinCodex).",
+    "The CFTC must comply by 5 January 2027; only a court-granted stay, not an appeal alone, would pause that (CTOL).",
+    "Kalshi's stock perps traded about $10.8 billion in November, their first month; Bitnomial had $2.2 million of open positions across 10 contracts (InvestingLive).",
+    "Bitcoin perpetuals are not covered by the order (CTOL)."
    ],
    "sources": [
+    {
+     "label": "CoinCodex",
+     "url": "https://coincodex.com/article/97705/cftc-to-appeal-court-ruling-blocking-stock-perpetuals-on-kalshi-coinbase/"
+    },
+    {
+     "label": "CTOL",
+     "url": "https://www.ctol.digital/news/us-court-stock-perpetual-futures-kalshi-coinbase-bitnomial-cftc-injunction/"
+    },
+    {
+     "label": "InvestingLive",
+     "url": "https://investinglive.com/education/stock-perps-halted-at-coinbase-and-kalshi-what-us-traders-need-to-know/"
+    },
+    {
+     "label": "LeapRate",
+     "url": "https://www.leaprate.com/regulation/federal-judge-temporarily-blocks-cftc-approval-of-single-stock-perpetuals"
+    }
+   ]
+  },
+  {
+   "title": "Bittensor's TAO is back on Coinbase, but recovery is partial and some exchanges were still closed",
+   "mood": "bearish",
+   "summary": "Bittensor, the network behind the AI-themed TAO coin, is running again on new software ('Runtime 607') after about 230,000 TAO was moved out in an attack. Coinbase reopened TAO on Wednesday; as of the latest report found, Binance and Bithumb still had TAO deposits and withdrawals switched off.",
+   "points": [
+    "Founder Const: about 230,000 TAO was moved; about 91,000 has been recovered and about 159,000 left the network (PANews; the reported figures do not add up exactly).",
+    "The chain was producing and finalizing blocks again on 'Runtime 607' by 19:46 UTC Wednesday (cryptonews.net).",
+    "Coinbase re-enabled TAO trading and staking at 18:21 UTC and sends and receives at 18:46 UTC; Kraken still listed funding delays (cryptonews.net, 21:43 UTC Wed).",
+    "TAO was $152.10, down 11.9% in 24 hours, at 21:43 UTC Wednesday (CoinGecko data via cryptonews.net).",
+    "Why it matters: most of the moved TAO is not recovered, and the founder's promise to repay users is a personal pledge, not a protocol guarantee."
+   ],
+   "sources": [
+    {
+     "label": "PANews",
+     "url": "https://panews.io/articles/01a2c6ee-a0d8-743b-8b31-8b939af0e159"
+    },
     {
      "label": "cryptonews.net",
      "url": "https://cryptonews.net/news/altcoins/33968071/"
     },
     {
-     "label": "Cryptonews",
-     "url": "https://cryptonews.com/news/bittensor-tao-exploit-chain-halt-risc-zero/"
-    },
-    {
      "label": "CoinDesk",
      "url": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack"
-    },
-    {
-     "label": "Phemex",
-     "url": "https://phemex.com/news/article/bittensor-delays-network-unshield-to-dec-31-following-security-incident-108049"
-    }
-   ]
-  },
-  {
-   "title": "Stock perpetual futures at Coinbase and Kalshi: 5 January deadline, no appeal filed yet",
-   "mood": "bearish",
-   "summary": "A federal judge in Manhattan blocked the CFTC's approvals of single-stock 'perpetual futures' (futures with no expiry date) at Kalshi, Coinbase Derivatives and Bitnomial. CFTC Chair Michael Selig says the agency will appeal, but the court docket showed no notice of appeal as of Tuesday afternoon.",
-   "points": [
-    "Judge Lorna Schofield of the Southern District of New York ruled on 29 Dec; the CFTC has 'seven days—until January 5, 2027—to comply' (CTOL).",
-    "'The public CourtListener docket showed no CFTC notice of appeal as of its Tuesday update at 3:43 p.m. ET' (KuCoin News).",
-    "Exchanges are working around it: Coinbase 'certified 107 alternative contracts expiring in December 2036' (CTOL).",
-    "Why it matters: Coinbase and Kalshi users who hold these contracts should watch their exchange's notices before the 5 Jan deadline."
-   ],
-   "sources": [
-    {
-     "label": "KuCoin News",
-     "url": "https://www.kucoin.com/news/flash/cftc-vows-to-appeal-court-order-halting-single-stock-perpetuals-at-major-exchanges"
-    },
-    {
-     "label": "CTOL",
-     "url": "https://www.ctol.digital/news/court-halts-single-stock-perpetual-futures-coinbase-kalshi-bitnomial/"
-    },
-    {
-     "label": "The Block",
-     "url": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004"
     }
    ]
   }
  ],
  "briefs": [
   {
-   "title": "Trump signs the DEATH BETS Act",
-   "summary": "The law bars CFTC-registered prediction markets from listing contracts on war, US military actions, assassination, terrorism or a person's death (The Block).",
-   "url": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058"
+   "title": "Coinbase puts its Christmas Solana bug loss at $87.5 million",
+   "summary": "Coinbase says a Solana deposit bug hit on 25 Dec cost $87.5 million of its own corporate cash through 298 fake deposits across 54 accounts, and that no customer funds were affected (Cryptonews).",
+   "url": "https://cryptonews.com/news/coinbase-87-5-million-solana-deposit-exploit"
   },
   {
-   "title": "Bitcoin quantum-upgrade plan nears 'rough consensus'",
-   "summary": "Developers updated the Waystone proposal; no activation date is set, and it would not freeze coins (CoinDesk).",
-   "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal"
+   "title": "Bitcoin ETFs: 30 December figures still incomplete",
+   "summary": "Farside showed only +$2.2 million for 30 Dec with most funds, including IBIT, not yet reported; 29 Dec was a $12.7 million outflow (Farside).",
+   "url": "https://farside.co.uk/btc/"
   },
   {
-   "title": "Researcher claims a faster attack on two encryption curves",
-   "summary": "Ethereum Foundation researcher Antonio Sanso says an AI-assisted method beats the standard attack on curves P-521 and P-384 and is withholding details; his post did not cover secp256k1, the curve bitcoin and Ethereum wallets use (The Block).",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042"
-  },
-  {
-   "title": "Bitcoin ETFs: small outflow on 29 December",
-   "summary": "US spot bitcoin ETFs had a net outflow of $12.7 million on 29 Dec (Farside data via KuCoin News); no 30 Dec figure could be opened this run.",
-   "url": "https://www.kucoin.com/news/flash/bitcoin-and-ethereum-etfs-recorded-net-outflows-of-12-7m-and-20m-respectively-on-dec-29"
-  },
-  {
-   "title": "EU users face exchange limits from 1 January over tax details",
-   "summary": "Under the EU's DAC8 tax rules, exchanges including Bitvavo, Bybit EU and OKX Europe warn of limits for users who have not given tax details; this affects EU accounts, not US ones (CoinDesk).",
+   "title": "EU users face exchange limits over missing tax details",
+   "summary": "Under the EU's DAC8 tax rules, exchanges including Bitvavo, Bitonic, Bybit EU and OKX Europe warn they will restrict EU users who have not given tax details; this affects EU accounts, not US ones (CoinDesk).",
    "url": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms"
   },
   {
-   "title": "Chainalysis: more than $10 billion stolen in 2026",
-   "summary": "Thefts topped $10 billion from January to early December, against $4.34 billion in 2025; North Korea-linked groups took nearly $8 billion (ForkLog, citing Chainalysis).",
-   "url": "https://forklog.com/en/news/hackers-stole-record-10-billion-in-cryptocurrency-in-2026"
+   "title": "A record year for crypto theft",
+   "summary": "A record $10 billion was stolen in crypto in 2026, with AI and social-engineering attacks playing a part (American Banker).",
+   "url": "https://www.americanbanker.com/news/coinbase-hack-part-of-10-billion-crypto-theft-surge-in-2026"
   },
   {
-   "title": "Satoshi's stash may be bigger than trackers show",
-   "summary": "Coinbase's Conor Grogan attributes 1,116,702 BTC to Satoshi, about 20,000 more than Arkham's 1,096,354 (The Block).",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033"
-  },
-  {
-   "title": "Bitcoin's year so far",
-   "summary": "As of Wednesday morning bitcoin was down about 44.5% for 2026; its high was $97,963.62 on 14 Jan and its low $40,787.96 on 5 Dec (Bitcoin Magazine).",
-   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600"
+   "title": "Bitcoin heads for a second losing year in a row",
+   "summary": "Bitcoin is down about 45% in 2026 after about -6% in 2025, which would be its first back-to-back yearly loss (Bloomingbit, citing Yahoo Finance).",
+   "url": "https://en.bloomingbit.io/feed/news/127725"
   }
  ],
  "calendar": [
@@ -154,15 +144,15 @@
    "event": "Token unlocks: GUN, XRP, ZETA, SUI, EIGEN, MAV, BTW, Q, KITE, STO, ENA, GRAM, HYPE",
    "impact": "bearish",
    "key": true,
-   "note": "GUN on Thu 31; XRP, ZETA, SUI, EIGEN and MAV on Fri 1 Jan; BTW and Q on Sat 2 Jan; KITE and STO on Sun 3 Jan; ENA and GRAM on Tue 5 Jan; HYPE on Wed 6 Jan. SUI, KITE and HYPE have confidence scores under 60. See the unlock table on this page for sizes and confidence. (Dates are UTC days from this desk's unlock data.)"
+   "note": "GUN on Thu 31 (DefiLlama no longer shows a December GUN tranche, so it may already have happened); XRP, ZETA, SUI, EIGEN and MAV on Fri 1 Jan; BTW and Q on Sat 2 Jan; KITE and STO on Sun 3 Jan (some trackers say 2 Jan for STO); ENA and GRAM on Tue 5 Jan; HYPE on Wed 6 Jan. SUI, KITE and HYPE have confidence scores under 60. Trackers also disagree on two later dates: DefiLlama puts MemeCore (M) on 1 Jan rather than 12 Jan, and XDC on 1 Jan rather than 5 Feb. See the unlock table for sizes and confidence. (Dates are UTC days from this desk's unlock data.)"
   },
   {
    "et": "Wed 30 Dec · 8:30pm",
    "bkk": "Thu 31 · 08:30",
-   "event": "China official PMIs (December)",
+   "event": "China official PMIs (December): released",
    "impact": "neutral",
    "key": false,
-   "note": "Manufacturing: consensus 49.5 (Reuters poll, via InvestingLive), prior 49.4; non-manufacturing prior 49.7 (NBS)."
+   "note": "Actual: manufacturing 49.5, in line with the Reuters poll (prior 49.4); non-manufacturing 50.0 (prior 49.7) (Dimsum Daily)."
   },
   {
    "et": "Thu 31 Dec · 8:30am",
@@ -170,7 +160,7 @@
    "event": "US weekly jobless claims",
    "impact": "neutral",
    "key": false,
-   "note": "Consensus 190,000, prior 181,000 (TD Economics)."
+   "note": "Forecast 188,000 (Investing.com); prior 181,000."
   },
   {
    "et": "Thu 31 Dec · 2:00pm",
@@ -186,15 +176,7 @@
    "event": "Deribit bitcoin options expiry",
    "impact": "volatile",
    "key": true,
-   "note": "08:00 UTC. Sources differ: CryptoTicker (27 Dec data) puts it at about 17,441 BTC (about $860 million), put-call ratio 1.33, 'max pain' $47,000; FinanceFeeds puts it at about $0.7 billion, put-call 1.24, max pain $46,000. A put-call ratio above 1 means more bets on a fall than a rise."
-  },
-  {
-   "et": "Mon 4 Jan · 10:00am",
-   "bkk": "Mon 4 · 22:00",
-   "event": "US construction spending (November)",
-   "impact": "neutral",
-   "key": false,
-   "note": "Prior +1.7% (Finviz); no consensus found."
+   "note": "08:00 UTC. About 17,441 BTC (about $860 million), put-call ratio 1.33, 'max pain' $47,000, using 27 Dec data (Cryptoticker). A put-call ratio above 1 means more bets on a fall than a rise. The much bigger year-end expiry was on 25 Dec."
   },
   {
    "et": "Tue 5 Jan · 10:00am",
@@ -202,7 +184,7 @@
    "event": "ISM manufacturing (December) and JOLTS job openings (November)",
    "impact": "neutral",
    "key": false,
-   "note": "ISM consensus 54.7, prior 55.4 (TD Economics); ISM moved it to Tuesday for the holiday. JOLTS prior 7.739 million, no consensus found (Finviz)."
+   "note": "ISM forecast 55.0, prior 55.4; JOLTS forecast 7.75 million, prior 7.739 million (early readings from the TradingView calendar via Admirals, 25 Dec; not a poll)."
   },
   {
    "et": "Tue 5 Jan",
@@ -210,7 +192,7 @@
    "event": "Deadline for the CFTC to comply with the stock-perpetuals ruling",
    "impact": "volatile",
    "key": false,
-   "note": "Single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial. LeapRate: the injunction 'lasts until final judgment, unless the court dissolves or modifies it'."
+   "note": "Single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial. Bitcoin perpetuals are not covered (CTOL)."
   },
   {
    "et": "Wed 6 Jan · 8:15am",
@@ -218,15 +200,15 @@
    "event": "ADP private payrolls (December)",
    "impact": "neutral",
    "key": false,
-   "note": "Prior +76,000; no consensus found (TD Economics)."
+   "note": "Forecast +40,000, prior +76,000 (TradingView calendar via Admirals)."
   },
   {
    "et": "Thu 7 Jan · 1:27am",
    "bkk": "Thu 7 · 13:27",
-   "event": "Ethereum attester-slashing pause takes effect (06:27:35 UTC)",
+   "event": "Ethereum attester-slashing pause takes effect (06:27 UTC)",
    "impact": "neutral",
    "key": false,
-   "note": "EIP-8560; operators must run updated client software first (Ethereum Foundation brief)."
+   "note": "Solo stakers must update their beacon node and validator client first; exchange stakers need do nothing (Cryptoticker, citing the Ethereum Foundation)."
   },
   {
    "et": "Thu 7 Jan · 10:00am",
@@ -234,7 +216,7 @@
    "event": "ISM services (December)",
    "impact": "neutral",
    "key": false,
-   "note": "Prior 55.8, no consensus found (TD Economics). The December jobs report follows Fri 8 Jan at 8:30am ET: TD consensus +95,000, prior -6,000; unemployment consensus 4.1%, prior 4.0%."
+   "note": "Forecast 55.3, prior 55.8 (TradingView calendar via Admirals). The December jobs report follows Fri 8 Jan at 8:30am ET: the same calendar shows +70,000 jobs and 4.1% unemployment; prior -6,000 and 4.0%."
   },
   {
    "et": "Wed 27 Jan 2027",
@@ -242,15 +224,15 @@
    "event": "Next Fed decision (26-27 Jan meeting)",
    "impact": "volatile",
    "key": true,
-   "note": "On the Fed's 2027 calendar (dates are tentative until confirmed at the meeting before). CME FedWatch showed an 85% chance of another quarter-point rise (Cointelegraph)."
+   "note": "On the Fed's 2027 calendar. The Fed's range is 4.00-4.25% after a December rise; markets expect another quarter-point rise (Antigua.news put the odds at 85% as of 23 Dec)."
   }
  ],
  "breaking": [],
  "verification": {
-  "checkedAt": "2026-12-31T00:13:55Z",
-  "claimsChecked": 121,
-  "claimsRemoved": 7,
-  "rounds": 2,
+  "checkedAt": "2026-12-31T04:19:50Z",
+  "claimsChecked": 123,
+  "claimsRemoved": 13,
+  "rounds": 3,
   "method": "Independent source check: every claim re-opened at its cited URL"
  }
 }
