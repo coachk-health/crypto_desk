@@ -1,209 +1,223 @@
 {
-  "date": "2026-12-31",
-  "updated": "2026-12-31T16:06:57Z",
-  "headline": "Bitcoin has eased back to about $50,000 after an overnight short squeeze on the last day of a losing year, five US agencies urge a faster move away from weaker encryption, and the Bittensor attacker is now tied to 19 incidents.",
-  "market": {
-    "asOf": "CoinGecko homepage, read about 15:57 UTC Thu 31 Dec (22:57 Bangkok); the page shows no exact time of its own. Use the live prices on this page for the current level.",
-    "btc": {
-      "price": 50285.95,
-      "chg24h": 3.7
-    },
-    "eth": {
-      "price": 1627.1,
-      "chg24h": 3.2
-    },
-    "sol": {
-      "price": 60.63,
-      "chg24h": 1.7
-    },
-    "fearGreed": "Extreme fear: CoinGecko's index 28, 'Extreme Fear' (CoinGecko homepage, read about 15:57 UTC Thu 31 Dec); the Crypto Fear & Greed Index is 19, up from 10 (Zeitblatt, 15:38 UTC 31 Dec)."
+ "date": "2027-01-01",
+ "updated": "2026-12-31T20:04:24Z",
+ "headline": "Bitcoin slipped back under $50,000 on New Year's Eve after giving up most of an overnight short squeeze, closing a year down roughly 42%; 2026 also set a record for crypto theft and US bitcoin ETFs headed for their first year of net outflows.",
+ "market": {
+  "asOf": "Deribit index prices on AlertaChart's options pages, read about 19:50 UTC Thu 31 Dec (02:50 Bangkok Fri 1 Jan). CoinGecko and the Fear & Greed page could not be opened this run, so 24-hour changes and SOL are left blank. Use the live prices on this page for the current level.",
+  "btc": {
+   "price": 49243,
+   "chg24h": null
   },
-  "stories": [
+  "eth": {
+   "price": 1588,
+   "chg24h": null
+  },
+  "sol": {
+   "price": null,
+   "chg24h": null
+  },
+  "fearGreed": "Crypto Fear & Greed Index (alternative.me) 19, up from 10, as reported by CryptoTicker on 31 Dec. A newer reading could not be opened this run."
+ },
+ "stories": [
+  {
+   "title": "Bitcoin slips back under $50,000 after giving up most of its New Year's Eve squeeze",
+   "mood": "volatile",
+   "summary": "An overnight jump, helped by traders who had bet on a fall being forced to buy back, faded later on 31 Dec. Bitcoin ends 2026 down about 42%.",
+   "points": [
+    "The rally began about 35 minutes after Bitcoin developer Matt Corallo announced a revision to 'Waystone', a proposed upgrade against future quantum computers; it ran from about $48,200 to a high of $51,657 (CryptoSlate). The timing alone does not prove the revision caused the move.",
+    "On Bitstamp, a one-hour drop to $50,398.66 at 15:15 UTC erased about 74% of the day's gain; bitcoin then dipped below $50,000, to $49,996 on OKX (CryptoSlate, PANews).",
+    "CoinGlass, via Cointelegraph, counted $424.8 million of bitcoin positions liquidated in 24 hours, 82.4% of them shorts (bets on a fall) (CryptoTicker).",
+    "The Company Chronicle: at $50,858 (8:08am ET) bitcoin was down 41.9% for 2026 from the 2025 close of $87,498; ether was down 44.9% at $1,635."
+   ],
+   "sources": [
     {
-      "title": "Bitcoin ends 2026 near $50,500 after giving back part of an overnight short squeeze",
-      "mood": "volatile",
-      "summary": "Bitcoin jumped overnight when traders who had bet on a fall were forced to buy back, then eased. It is set to finish the year roughly 42% lower, and fear readings are still extreme.",
-      "points": [
-        "Zeitblatt (15:38 UTC): BTC $50,456, up 3.24% in 24 hours, after a 24-hour range of $48,181 to $51,577; about $600 million of short positions were liquidated.",
-        "Sources differ on the overnight move: crypto.news says $343 million of $413 million in bitcoin liquidations were shorts (bets on a fall); The Company Chronicle puts the high at $51,657 on Coinbase.",
-        "The Company Chronicle: bitcoin is down 41.9% for 2026 from the 2025 close of $87,498; ETH is down 44.9% and SOL 49.9%.",
-        "The same source says bitcoin's 7-day average of daily active addresses is 573,500, the lowest since January 2019.",
-        "Why it matters: the late bounce came from forced buying, not new money, so big swings either way are possible into the new year."
-      ],
-      "sources": [
-        {
-          "label": "Zeitblatt",
-          "url": "https://zeitblatt.com/bitcoin-at-50456-usd-zcash-up-7-74-percent-above-1000-usd-and-the-waystone-compromise-the-crypto-day-on-december-31-2026"
-        },
-        {
-          "label": "The Company Chronicle",
-          "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-31-2026"
-        },
-        {
-          "label": "crypto.news",
-          "url": "https://crypto.news/bitcoin-price-rally-quantum-upgrade-short-liquidations/"
-        }
-      ]
+     "label": "CryptoSlate (17:15 UTC)",
+     "url": "https://cryptoslate.com/bitcoin-gave-up-two-thirds-of-its-rally-after-developers-revised-their-quantum-plan/"
     },
     {
-      "title": "Five US agencies urge a faster move away from weaker encryption; crypto networks are exposed",
-      "mood": "bearish",
-      "summary": "ODNI, ONCD, NSA, CISA and NIST said on 30 Dec that some widely used kinds of cryptography need replacing sooner than planned. Several of them are used by blockchains to protect wallets and validators.",
-      "points": [
-        "The statement names pairing-based cryptography, DSA and older Diffie-Hellman groups for immediate attention (CoinDesk).",
-        "CoinDesk: P-256 and Ed25519 are to be phased out by 31 Dec 2027; P-384, P-521 and Ed448 stay acceptable only through 2028; the wider phase-out starts in 2028 with use disallowed by 2032, earlier than the old 2030 and 2035 dates.",
-        "Bitcoin developer Matt Corallo is standing by the 'Waystone' compromise, which keeps today's signature system as an option (Cointelegraph).",
-        "Why it matters: it adds pressure on blockchains to upgrade their security."
-      ],
-      "sources": [
-        {
-          "label": "CoinDesk",
-          "url": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out"
-        },
-        {
-          "label": "Cointelegraph",
-          "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances"
-        },
-        {
-          "label": "Cointelegraph (Waystone)",
-          "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning"
-        }
-      ]
+     "label": "CryptoSlate (18:15 UTC)",
+     "url": "https://cryptoslate.com/bitcoin-erases-74-of-its-new-years-eve-rally-with-50000-barely-holding/"
     },
     {
-      "title": "Bittensor attacker tied to 19 incidents as 2026 closes as a record year for crypto theft",
-      "mood": "bearish",
-      "summary": "The attacker who drained TAO from Bittensor accounts on 30 Dec has now been linked to many earlier attacks, and year-end counts confirm 2026 as the worst year on record for crypto hacks.",
-      "points": [
-        "About 229,000 TAO was taken from five accounts; the Opentensor Foundation says nearly half has been repaid (ICOBench).",
-        "Arisk links the attacker's wallets to 19 incidents across at least 12 blockchains (KuCoin News).",
-        "Upbit and Bithumb put TAO on a warning list, with a review in the week of 25-29 Jan 2027 (ICOBench).",
-        "Counts of 2026 theft differ: Chainalysis says over $10 billion, TRM Labs close to $9 billion, DefiLlama $9.06 billion (Quartz).",
-        "Why it matters: if you keep coins on a platform or in DeFi, how secure it is matters as much as the price."
-      ],
-      "sources": [
-        {
-          "label": "KuCoin News",
-          "url": "https://www.kucoin.com/news/flash/bittensor-hack-wallets-linked-to-19-incidents-across-12-blockchains"
-        },
-        {
-          "label": "ICOBench",
-          "url": "https://icobench.com/news/bittensor-tao-upbit-bithumb-warning-exploit-repaid/"
-        },
-        {
-          "label": "Quartz",
-          "url": "https://qz.com/crypto-hack-losses-record-binance-heist-2026-123126"
-        }
-      ]
+     "label": "PANews",
+     "url": "https://panews.io/articles/01a2cccd-ac56-71e9-ad50-bcf54443ca0e"
+    },
+    {
+     "label": "CryptoTicker",
+     "url": "https://cryptoticker.io/en/crypto-market-december-31-2026/"
+    },
+    {
+     "label": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-31-2026"
     }
-  ],
-  "briefs": [
+   ]
+  },
+  {
+   "title": "2026 ends as a record year for crypto theft; the Bittensor attacker is tied to 19 incidents",
+   "mood": "bearish",
+   "summary": "Year-end tallies from three trackers all show record losses, led by the October Binance hack. The attacker behind this week's Bittensor drain is linked to a run of earlier hacks.",
+   "points": [
+    "Trackers differ on the total: TRM Labs about $9 billion (up 210% on 2025); Chainalysis more than $10 billion from January to early December; DefiLlama $9.06 billion against $2.72 billion in 2025 (Quartz).",
+    "The 29 Oct Binance hack took $6.36 billion; TRM attributes it to North Korea, which denies it. Binance covered users and froze or intercepted about $2.85 billion (Quartz).",
+    "Bittensor (TAO): a $39 million exploit, with the attacker linked to 19 incidents since September across at least 12 blockchains; the network has resumed and co-founder Steeves pledged to repay victims (Cointelegraph).",
+    "Why it matters: where you keep coins, and which apps you connect a wallet to, matters more than ever."
+   ],
+   "sources": [
     {
-      "title": "Trump signs a ban on prediction-market bets on war and death",
-      "summary": "US-regulated prediction markets can no longer list contracts on war, terrorism, assassination or death under the DEATH BETS Act (Cointelegraph).",
-      "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report"
+     "label": "Quartz",
+     "url": "https://qz.com/crypto-hack-losses-record-binance-heist-2026-123126"
     },
     {
-      "title": "Fed minutes: some officials floated bigger hikes",
-      "summary": "Minutes of the 8-9 Dec meeting say increases 'larger than 25 basis points could become appropriate'; CME FedWatch showed an 85% chance of a January hike (Cointelegraph).",
-      "url": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls"
-    },
-    {
-      "title": "Judge freezes stock perpetual futures",
-      "summary": "Judge Lorna Schofield stayed the CFTC's approval of single-stock perpetual futures on Kalshi, Bitnomial and Coinbase, finding they are probably security-based swaps; the CFTC has 7 days to comply (Decrypt).",
-      "url": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase"
-    },
-    {
-      "title": "Zcash tops $1,000",
-      "summary": "ZEC crossed $1,000 for the first time since 12 Nov, reaching $1,033.31, up 7.74% (Zeitblatt, 15:38 UTC).",
-      "url": "https://zeitblatt.com/bitcoin-at-50456-usd-zcash-up-7-74-percent-above-1000-usd-and-the-waystone-compromise-the-crypto-day-on-december-31-2026"
-    },
-    {
-      "title": "EU exchanges face a tax-residency deadline",
-      "summary": "By 1 Jan, EU exchanges must collect tax-residency details from customers who joined before 2026; countries begin sharing crypto transaction data automatically by 30 Sep 2027 (Cointelegraph).",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today"
+     "label": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents"
     }
-  ],
-  "calendar": [
+   ]
+  },
+  {
+   "title": "Year-end scorecard: US bitcoin ETFs head for their first year of outflows and crypto stocks slump",
+   "mood": "bearish",
+   "summary": "Investors pulled money out of US spot bitcoin funds in 2026, and many crypto-linked shares fell 50% or more.",
+   "points": [
+    "US spot bitcoin ETFs had about $7.3 billion of net outflows in 2026 (Farside data through 29 Dec), after about $35.2 billion of inflows in 2024 and $21.3 billion in 2025; November (-$6.2 billion) was the worst month (mlq.ai).",
+    "Wednesday brought a $53 million net inflow, leaving the year at -$7.34 billion (The Company Chronicle).",
+    "2026 share moves: Coinbase -60%, Strategy (MSTR) more than -60%, MARA -55%, Circle about -48%, Gemini more than -90%; Riot Platforms +20% was a rare gain (The Block)."
+   ],
+   "sources": [
     {
-      "et": "Thu 31 Dec – Wed 6 Jan",
-      "bkk": "Thu 31 Dec – Wed 6 Jan",
-      "event": "Token unlocks: GUN, XRP, ZETA, SUI, EIGEN, MAV, BTW, Q, KITE, STO, ENA, GRAM, HYPE",
-      "impact": "bearish",
-      "key": true,
-      "note": "GUN on Thu 31 (DefiLlama no longer shows a December GUN tranche, so it may already have happened); XRP, ZETA, SUI, EIGEN and MAV on Fri 1 Jan; BTW and Q on Sat 2 Jan; KITE and STO on Sun 3 Jan (some trackers say 2 Jan for STO); ENA and GRAM on Tue 5 Jan; HYPE on Wed 6 Jan. SUI, KITE and HYPE have confidence scores under 60. Trackers also disagree on two later dates: DefiLlama puts MemeCore (M) on 1 Jan rather than 12 Jan, and XDC on 1 Jan rather than 5 Feb. See the unlock table for sizes and confidence. (Dates are UTC days from this desk's unlock data.)"
+     "label": "mlq.ai",
+     "url": "https://mlq.ai/news/bitcoin-heads-for-a-44-annual-drop-as-us-spot-etfs-log-73b-of-outflows/"
     },
     {
-      "et": "Thu 31 Dec",
-      "bkk": "Thu 31",
-      "event": "US weekly jobless claims",
-      "impact": "neutral",
-      "key": false,
-      "note": "Released: 188,000, against a 190,000 consensus; prior revised to 182,000 (Yahoo Finance). Mississippi reported zero claims after a cyberattack, so the figure is less reliable than usual."
+     "label": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332"
     },
     {
-      "et": "Thu 31 Dec · 2:00pm",
-      "bkk": "Fri 1 Jan · 02:00",
-      "event": "US bond market closes early; NYSE and bonds shut on New Year's Day",
-      "impact": "neutral",
-      "key": false,
-      "note": "SIFMA early close for bonds at 2pm ET on 31 Dec; stocks trade a full day. The NYSE is closed and SIFMA recommends a full bond-market close on Fri 1 Jan (FourWeekMBA)."
-    },
-    {
-      "et": "Fri 1 Jan · 3:00am",
-      "bkk": "Fri 1 Jan · 15:00",
-      "event": "Bitcoin and ether options expiry",
-      "impact": "volatile",
-      "key": true,
-      "note": "08:00 UTC. Across Deribit, OKX, Bybit and Binance, AlertaChart showed $1.99 billion of bitcoin options, put-call ratio 1.25, 'max pain' $49,000 (read 15:47 UTC 31 Dec). Deribit alone: 17,441 BTC, put-call 1.33, max pain $47,000 (Cryptoticker, figures from 27 Dec). A put-call ratio above 1 means more bets on a fall than a rise."
-    },
-    {
-      "et": "Tue 5 Jan",
-      "bkk": "Tue 5 – Wed 6",
-      "event": "Deadline for the CFTC to comply with the stock-perpetuals ruling",
-      "impact": "volatile",
-      "key": false,
-      "note": "Court order staying approvals for single-stock perpetual futures at Kalshi, Bitnomial and Coinbase; the CFTC has 7 days from the 29 Dec ruling to comply (Decrypt)."
-    },
-    {
-      "et": "Tue 5 Jan · 10:00am",
-      "bkk": "Tue 5 · 22:00",
-      "event": "ISM manufacturing (December) and JOLTS job openings (November)",
-      "impact": "neutral",
-      "key": false,
-      "note": "ISM forecast 54.7 (Bloomberg/TD Economics table) or 55.0 (Admirals), prior 55.4; JOLTS forecast 7.75 million (Admirals), prior 7.74 million."
-    },
-    {
-      "et": "Wed 6 Jan · 8:15am",
-      "bkk": "Wed 6 · 20:15",
-      "event": "ADP private payrolls (December)",
-      "impact": "neutral",
-      "key": false,
-      "note": "Forecast +40,000 (Admirals), prior +76,000."
-    },
-    {
-      "et": "Thu 7 Jan · 10:00am",
-      "bkk": "Thu 7 · 22:00",
-      "event": "ISM services (December)",
-      "impact": "neutral",
-      "key": false,
-      "note": "Forecast 55.3 (Admirals), prior 55.8. The December jobs report follows Fri 8 Jan at 8:30am ET: forecasts +70,000 (Admirals) or +95,000 (Bloomberg/TD Economics table), unemployment 4.1%; prior -6,000 and 4.0%."
-    },
-    {
-      "et": "Wed 27 Jan 2027",
-      "bkk": "Wed 27 – Thu 28 Jan",
-      "event": "Next Fed decision (26-27 Jan meeting)",
-      "impact": "volatile",
-      "key": true,
-      "note": "The range is 4.00-4.25% after a rise on 9 Dec. FedWatch put the odds of another quarter-point rise at 85% after the Fed minutes (Seoul Economic Daily, 31 Dec)."
+     "label": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-31-2026"
     }
-  ],
-  "breaking": [],
-  "verification": {
-    "checkedAt": "2026-12-31T16:06:57Z",
-    "claimsChecked": 120,
-    "claimsRemoved": 15,
-    "rounds": 2,
-    "method": "Independent source check: every claim re-opened at its cited URL"
+   ]
   }
+ ],
+ "briefs": [
+  {
+   "title": "New York finalizes its stablecoin rules",
+   "summary": "NYDFS adopted rules that take effect 18 Jan 2027, the day the federal GENIUS Act becomes operative; they cap how much of a reserve can sit with one custodian, and existing issuers get a year to comply (Crowdfund Insider).",
+   "url": "https://www.crowdfundinsider.com/2026/12/333442-new-york-dfs-finalizes-stablecoin-rules-aligned-with-the-genius-act-ahead-of-2027-federal-effective-date/"
+  },
+  {
+   "title": "Crypto.com warns some user data may be exposed",
+   "summary": "An intruder accessed its database vendor ScyllaDB between 16 and 19 Dec. Crypto.com says customer funds 'are safe and were never at risk' but has not said how many users are affected (Cyber Security News).",
+   "url": "https://cybersecuritynews.com/crypto-com-scylladb-hack/"
+  },
+  {
+   "title": "Fed minutes stay hawkish",
+   "summary": "Minutes of the December meeting, which raised rates to 4.00-4.25%, signal at least two more rises in 2027; the 10-year Treasury yield is above 5% (CoinDesk).",
+   "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
+  },
+  {
+   "title": "Privacy coins lead the year-end bounce",
+   "summary": "Zcash traded near $1,000 and DASH rose more than 20% to about $36 (CoinDesk).",
+   "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
+  },
+  {
+   "title": "Court freeze on stock perpetual futures still stands",
+   "summary": "A federal judge in Manhattan stayed the CFTC's approval of single-stock perpetual futures at Kalshi, Bitnomial and Coinbase on 29 Dec and gave the CFTC seven days to comply. (Decrypt).",
+   "url": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase"
+  },
+  {
+   "title": "Brazil's 24-hour hold on big crypto withdrawals starts 1 Jan",
+   "summary": "Central bank Resolution BCB 584/2026 adds an automatic 24-hour hold on transfers over $10,000 from Brazilian exchanges to self-custody wallets or foreign exchanges (Crypto Briefing).",
+   "url": "https://cryptobriefing.com/brazil-crypto-transfer-delay-2027/"
+  }
+ ],
+ "calendar": [
+  {
+   "et": "Fri 1 Jan · 3:00am",
+   "bkk": "Fri 1 Jan · 15:00",
+   "event": "Bitcoin and ether options expiry",
+   "impact": "volatile",
+   "key": true,
+   "note": "08:00 UTC. Across Deribit, OKX, Bybit and Binance, AlertaChart showed $2.04 billion of bitcoin options, put-call ratio 1.21, 'max pain' $49,000 (read 19:49 UTC 31 Dec); BasisCharts showed $1.95 billion and 1.25 earlier in the day. Ether: $605 million, put-call 1.32, max pain $1,560 (AlertaChart). A put-call ratio above 1 means more bets on a fall than a rise."
+  },
+  {
+   "et": "Fri 1 Jan",
+   "bkk": "Fri 1 Jan",
+   "event": "New Year's Day: NYSE closed; Brazil's 24-hour crypto withdrawal hold begins",
+   "impact": "neutral",
+   "key": false,
+   "note": "US stock market closed for the holiday (NYSE/ICE calendar). Brazil's BCB 584/2026 rule on transfers over $10,000 takes effect (Crypto Briefing)."
+  },
+  {
+   "et": "Fri 1 Jan – Wed 6 Jan",
+   "bkk": "Fri 1 Jan – Wed 6 Jan",
+   "event": "Token unlocks: XRP, ZETA, SUI, EIGEN, MAV, BTW, Q, KITE, STO, ENA, GRAM, HYPE",
+   "impact": "bearish",
+   "key": true,
+   "note": "XRP, ZETA, SUI, EIGEN and MAV on Fri 1 Jan; BTW and Q on Sat 2 Jan; KITE and STO on Sun 3 Jan; ENA and GRAM on Tue 5 Jan; HYPE on Wed 6 Jan. SUI, KITE and HYPE have confidence scores under 60. See the unlock table for sizes and confidence. (Dates are UTC days from this desk's unlock data.)"
+  },
+  {
+   "et": "Mon 4 Jan · 10:00am",
+   "bkk": "Mon 4 · 22:00",
+   "event": "US construction spending (November); final manufacturing PMI at 9:45am",
+   "impact": "neutral",
+   "key": false,
+   "note": "Construction spending forecast +0.5% (Admirals), prior +1.7%. S&P Global manufacturing PMI prior 52.2 (TD Economics table)."
+  },
+  {
+   "et": "Tue 5 Jan · 10:00am",
+   "bkk": "Tue 5 · 22:00",
+   "event": "ISM manufacturing (December) and JOLTS job openings (November)",
+   "impact": "neutral",
+   "key": false,
+   "note": "ISM forecast 54.7 (TD Economics), 55.0 (Admirals) or 55.1 (Finviz), prior 55.4; ISM confirms the 5 Jan date. JOLTS forecast 7.75 million (Finviz, Admirals), prior 7.739 million."
+  },
+  {
+   "et": "Tue 5 Jan",
+   "bkk": "Tue 5 – Wed 6",
+   "event": "CFTC's date to comply with the stock-perpetuals court order",
+   "impact": "volatile",
+   "key": false,
+   "note": "The 29 Dec order stays approvals of single-stock perpetual futures at Kalshi, Coinbase and Bitnomial; the CFTC had 7 days to comply (Decrypt). Watch each exchange for notices on existing positions."
+  },
+  {
+   "et": "Wed 6 Jan · 8:15am",
+   "bkk": "Wed 6 · 20:15",
+   "event": "ADP private payrolls (December); Richmond Fed's Barkin speaks at 8:30am",
+   "impact": "neutral",
+   "key": false,
+   "note": "ADP forecast +40,000 (Admirals) or +45,000 (Finviz), prior +76,000. Barkin gives an 'Economic Forecast 2027' talk in Raleigh with audience Q&A (Richmond Fed)."
+  },
+  {
+   "et": "Thu 7 Jan · 10:00am",
+   "bkk": "Thu 7 · 22:00",
+   "event": "ISM services (December); jobless claims and trade balance at 8:30am",
+   "impact": "neutral",
+   "key": false,
+   "note": "ISM services forecast 55.3 (Finviz, Admirals), prior 55.8; ISM confirms the 7 Jan date. Trade balance forecast -$117.5 billion (Finviz) or -$118.4 billion (Admirals), prior -$120.3 billion."
+  },
+  {
+   "et": "Fri 8 Jan · 8:30am",
+   "bkk": "Fri 8 · 20:30",
+   "event": "US jobs report (December)",
+   "impact": "volatile",
+   "key": true,
+   "note": "Payrolls forecast +70,000 (Finviz, Admirals) or +95,000 (TD Economics); prior -6,000. Unemployment forecast 4.1%, prior 4.0%. University of Michigan sentiment follows at 10:00am."
+  },
+  {
+   "et": "Wed 27 Jan 2027 · 2:00pm",
+   "bkk": "Thu 28 Jan · 02:00",
+   "event": "Next Fed decision (26-27 Jan meeting)",
+   "impact": "volatile",
+   "key": true,
+   "note": "The range is 4.00-4.25% after a 12-0 quarter-point rise on 9 Dec (Regards of Wall Street). CME FedWatch put the odds of another quarter-point rise in January at about 85% (CoinLive/Reuters via Longbridge, 28 Dec)."
+  }
+ ],
+ "breaking": [],
+ "verification": {
+  "checkedAt": "2026-12-31T20:04:24Z",
+  "claimsChecked": 85,
+  "claimsRemoved": 10,
+  "rounds": 2,
+  "method": "Independent source check: every claim re-opened at its cited URL"
+ }
 }
