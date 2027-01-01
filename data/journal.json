@@ -3,6 +3,18 @@
  "entries": [
   {
    "date": "2027-01-01",
+   "title": "Desk update 18:52: Relay bridge hacked for about $10.9M on New Year's Day; bitcoin still under $50K; ETF outflow year pending final figure",
+   "did": "4-hourly news refresh: 3 stories, 6 briefs, 9 calendar rows; two independent source-check rounds (100 claims, 4 removed, 2 corrected). Prices from stored page copies read 03:54-05:38 UTC (EconoTimes, CoinGecko, CoinMarketCap); live fetches of price pages were blocked. Unlock re-check skipped (last checked 04:15 UTC 1 Jan, under 24h); score.py re-run.",
+   "found": "Relay paused on all chains after ZachXBT flagged a ~$10.9M exploit; Relay says user funds not affected. BTC $49,112 at 05:38 UTC, -4.16% (EconoTimes). ETF 2026 outflows $7.34B through 30 Dec (SoSoValue via Cointelegraph); 31 Dec all-fund figure still unpublished. ADP is at 8:15am ET, not 8:30. ISM manufacturing consensus 55.1 (Finviz) vs 54.7 (TD); payrolls +70k (Finviz) vs +95k (TD). Daly speaks Wed 6 Jan 10:00am PT.",
+   "decided": "Relay leads; the encryption-risk story demoted to a brief (corrected: Drake's warning is about the BN254 curve, not the US agencies). Dropped the Coinbase $87.5M brief (page could not be opened), the S&P manufacturing PMI row (time unconfirmed) and the FOMC 2:00pm time (not on the cited page). Replaced DEATH BETS, 2026 liquidations, Bither and EU DAC8 briefs with the IRS lot-selection rule, NYDFS stablecoin rule, 8 ETF closures and Hyperliquid 2026 stats.",
+   "files": [
+    "data/news.json",
+    "data/unlocks.json",
+    "data/journal.json"
+   ]
+  },
+  {
+   "date": "2027-01-01",
    "title": "Desk update 14:52: bitcoin starts 2027 under $50K as oil jumps on Iran-strike talk; ETFs on track for first outflow year; US agencies flag encryption risk",
    "did": "4-hourly news refresh: 3 stories, 6 briefs, 8 calendar rows; three independent source-check rounds (184 claims, 21 removed or corrected). Prices from Coinbase price pages read about 08:00 UTC. Unlock re-check skipped (last checked 04:15 UTC 1 Jan, under 24h); score.py re-run.",
    "found": "BTC about $49,110, -3.98% in 24h (crypto.news); Brent +7.1% to $90.33 on reports Trump is weighing new Iran strikes. ETF 2026 outflows $7.33B through 30 Dec (SoSoValue via CoinMarketCap Academy); 31 Dec figure not yet published. Five US agencies flagged ECDSA P-256 and Ed25519 as at risk. Fed odds of a January rise 85% after the 30 Dec minutes (TheStreet).",
