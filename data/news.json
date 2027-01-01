@@ -1,223 +1,249 @@
 {
- "date": "2027-01-01",
- "updated": "2026-12-31T20:04:24Z",
- "headline": "Bitcoin slipped back under $50,000 on New Year's Eve after giving up most of an overnight short squeeze, closing a year down roughly 42%; 2026 also set a record for crypto theft and US bitcoin ETFs headed for their first year of net outflows.",
- "market": {
-  "asOf": "Deribit index prices on AlertaChart's options pages, read about 19:50 UTC Thu 31 Dec (02:50 Bangkok Fri 1 Jan). CoinGecko and the Fear & Greed page could not be opened this run, so 24-hour changes and SOL are left blank. Use the live prices on this page for the current level.",
-  "btc": {
-   "price": 49243,
-   "chg24h": null
+  "date": "2027-01-01",
+  "updated": "2026-12-31T23:59:04Z",
+  "headline": "Bitcoin spent the last hours of 2026 just under $50,000, down about 42% for the year, as US bitcoin ETFs headed for their first year of net outflows; new tax-reporting and transfer rules start today in the US, Brazil and Hong Kong.",
+  "market": {
+    "asOf": "Binance price pages, read about 23:50 UTC Thu 31 Dec (06:50 Bangkok Fri 1 Jan). The BTC page was updated 23:28 UTC, SOL 22:34 UTC and ETH 19:45 UTC, so ETH is several hours old. Use the live prices on this page for the current level.",
+    "btc": {
+      "price": 49237,
+      "chg24h": -1.04
+    },
+    "eth": {
+      "price": 1587,
+      "chg24h": 1.87
+    },
+    "sol": {
+      "price": 60.31,
+      "chg24h": 0.65
+    },
+    "fearGreed": "Crypto Fear & Greed Index (alternative.me) 19, 'Extreme Fear', up from 10 the day before (31 Dec reading). CoinGecko's own fear and greed index showed 28, also 'Extreme Fear'."
   },
-  "eth": {
-   "price": 1588,
-   "chg24h": null
-  },
-  "sol": {
-   "price": null,
-   "chg24h": null
-  },
-  "fearGreed": "Crypto Fear & Greed Index (alternative.me) 19, up from 10, as reported by CryptoTicker on 31 Dec. A newer reading could not be opened this run."
- },
- "stories": [
-  {
-   "title": "Bitcoin slips back under $50,000 after giving up most of its New Year's Eve squeeze",
-   "mood": "volatile",
-   "summary": "An overnight jump, helped by traders who had bet on a fall being forced to buy back, faded later on 31 Dec. Bitcoin ends 2026 down about 42%.",
-   "points": [
-    "The rally began about 35 minutes after Bitcoin developer Matt Corallo announced a revision to 'Waystone', a proposed upgrade against future quantum computers; it ran from about $48,200 to a high of $51,657 (CryptoSlate). The timing alone does not prove the revision caused the move.",
-    "On Bitstamp, a one-hour drop to $50,398.66 at 15:15 UTC erased about 74% of the day's gain; bitcoin then dipped below $50,000, to $49,996 on OKX (CryptoSlate, PANews).",
-    "CoinGlass, via Cointelegraph, counted $424.8 million of bitcoin positions liquidated in 24 hours, 82.4% of them shorts (bets on a fall) (CryptoTicker).",
-    "The Company Chronicle: at $50,858 (8:08am ET) bitcoin was down 41.9% for 2026 from the 2025 close of $87,498; ether was down 44.9% at $1,635."
-   ],
-   "sources": [
+  "stories": [
     {
-     "label": "CryptoSlate (17:15 UTC)",
-     "url": "https://cryptoslate.com/bitcoin-gave-up-two-thirds-of-its-rally-after-developers-revised-their-quantum-plan/"
+      "title": "Bitcoin ends 2026 just under $50,000, down about 42% for the year",
+      "mood": "bearish",
+      "summary": "A New Year's Eve jump above $51,000 faded during the day, leaving bitcoin just below $50,000 in the year's final hours. Bitcoin had already closed 2025 lower, and it has never before had two losing years in a row.",
+      "points": [
+        "Bitcoin opened 31 Dec at $49,963.07 and climbed to $51,648.12 shortly after 01:00 UTC; by 15:15 UTC it had erased roughly 74% of those gains (CryptoSlate). Coinbase's high was $51,656.60 (Crypto Reporter).",
+        "Motley Fool put bitcoin at $49,213.78 (-1.46%) on the evening of 31 Dec, and said reports of possible US military strikes on Iran sent oil prices sharply higher, raising fresh inflation worries.",
+        "Cointelegraph: bitcoin was headed for a 2026 loss of around 42% after falling 15% in December, when its low was $40,800.",
+        "AirdropAlert: bitcoin has never printed two red years in a row before; 2025 closed about 6% down."
+      ],
+      "sources": [
+        {
+          "label": "CryptoSlate",
+          "url": "https://cryptoslate.com/bitcoin-erases-74-of-its-new-years-eve-rally-with-50000-barely-holding/"
+        },
+        {
+          "label": "Crypto Reporter",
+          "url": "https://www.crypto-reporter.com/news/bitcoin-briefly-tops-51000-with-us-spot-etfs-logging-53-2-million-in-net-inflows-134962/"
+        },
+        {
+          "label": "Motley Fool",
+          "url": "https://fool.com/coverage/stock-market-today/2026/12/31/crypto-market-today-dec-31-bitcoin-s-rally-fizzles-as-prices-slip-below-usd50-000-can-crypto-rebound-in-2027"
+        },
+        {
+          "label": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session"
+        },
+        {
+          "label": "AirdropAlert",
+          "url": "https://airdropalert.com/blogs/bitcoin-yearly-close/"
+        }
+      ]
     },
     {
-     "label": "CryptoSlate (18:15 UTC)",
-     "url": "https://cryptoslate.com/bitcoin-erases-74-of-its-new-years-eve-rally-with-50000-barely-holding/"
+      "title": "Year-end scorecard: US bitcoin ETFs head for their first year of net outflows",
+      "mood": "bearish",
+      "summary": "Investors pulled money out of US spot bitcoin funds in 2026 for the first calendar year since they launched, even with a small inflow on 30 Dec. Figures for 31 Dec are not out yet.",
+      "points": [
+        "US spot bitcoin ETFs took in a net $53.2 million on 30 Dec, according to Farside Investors; that leaves 2026 at -$7,260.4 million before 31 Dec, including -$6,203.6 million in November and -$1,510.7 million in December so far (Crypto Reporter).",
+        "SoSoValue data put the year on track for net outflows of $7.34 billion; Fidelity's FBTC led 30 Dec with +$56.7 million (FinanceFeeds).",
+        "The funds' net assets fell nearly 48%, from $107 billion at the end of January to $56.1 billion (Cointelegraph, 29 Dec)."
+      ],
+      "sources": [
+        {
+          "label": "Crypto Reporter",
+          "url": "https://www.crypto-reporter.com/news/bitcoin-briefly-tops-51000-with-us-spot-etfs-logging-53-2-million-in-net-inflows-134962/"
+        },
+        {
+          "label": "FinanceFeeds",
+          "url": "https://financefeeds.com/bitcoin-etfs-pull-in-53m-but-face-first-year/"
+        },
+        {
+          "label": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/bitcoin-etf-inflow-streak-449-million-three-day"
+        }
+      ]
     },
     {
-     "label": "PANews",
-     "url": "https://panews.io/articles/01a2cccd-ac56-71e9-ad50-bcf54443ca0e"
-    },
-    {
-     "label": "CryptoTicker",
-     "url": "https://cryptoticker.io/en/crypto-market-december-31-2026/"
-    },
-    {
-     "label": "The Company Chronicle",
-     "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-31-2026"
+      "title": "New crypto rules start on 1 Jan: US backup withholding, Brazil's transfer hold, Hong Kong tax reporting",
+      "mood": "neutral",
+      "summary": "Several rules that touch ordinary users switch on with the new year. For US readers the main one is tax withholding on sales at exchanges that do not have a verified W-9 form on file.",
+      "points": [
+        "US: from 1 Jan 2027, an exchange without a verified W-9 for you can withhold 24% federal backup withholding on the gross proceeds of sales reported on Form 1099-DA, including crypto-to-crypto swaps; IRS Notice 2025-33 had given brokers relief through 2026 (CryptoBriefing).",
+        "Coinbase told users to verify their W-9 by that date and plans to block trades that don't comply; some states may add their own withholding, for a combined rate of up to 31.2% (CryptoBriefing).",
+        "Brazil: under central bank Resolution 584/2026, transfers of more than $10,000 in crypto to self-custody wallets or foreign exchanges must wait 24 hours, starting 1 Jan 2027 (CryptoBriefing, KuCoin).",
+        "Hong Kong: new crypto tax reporting rules take effect 1 Jan 2027; exchanges must collect each customer's country of tax residency, and Hong Kong will share the data with foreign tax authorities from 2028 (CoinGape)."
+      ],
+      "sources": [
+        {
+          "label": "CryptoBriefing (US withholding)",
+          "url": "https://cryptobriefing.com/us-exchanges-24-percent-withholding-w9-2027/"
+        },
+        {
+          "label": "CryptoBriefing (Brazil)",
+          "url": "https://cryptobriefing.com/brazil-crypto-transfer-delay-2027/"
+        },
+        {
+          "label": "KuCoin News",
+          "url": "https://www.kucoin.com/news/flash/brazil-to-impose-24-hour-hold-on-large-crypto-transfers-starting-2027"
+        },
+        {
+          "label": "CoinGape",
+          "url": "https://coingape.com/hong-kong-crypto-tax-rules-take-effect-january-1-making-transaction-reporting-mandatory/"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "title": "2026 ends as a record year for crypto theft; the Bittensor attacker is tied to 19 incidents",
-   "mood": "bearish",
-   "summary": "Year-end tallies from three trackers all show record losses, led by the October Binance hack. The attacker behind this week's Bittensor drain is linked to a run of earlier hacks.",
-   "points": [
-    "Trackers differ on the total: TRM Labs about $9 billion (up 210% on 2025); Chainalysis more than $10 billion from January to early December; DefiLlama $9.06 billion against $2.72 billion in 2025 (Quartz).",
-    "The 29 Oct Binance hack took $6.36 billion; TRM attributes it to North Korea, which denies it. Binance covered users and froze or intercepted about $2.85 billion (Quartz).",
-    "Bittensor (TAO): a $39 million exploit, with the attacker linked to 19 incidents since September across at least 12 blockchains; the network has resumed and co-founder Steeves pledged to repay victims (Cointelegraph).",
-    "Why it matters: where you keep coins, and which apps you connect a wallet to, matters more than ever."
-   ],
-   "sources": [
+  ],
+  "briefs": [
     {
-     "label": "Quartz",
-     "url": "https://qz.com/crypto-hack-losses-record-binance-heist-2026-123126"
+      "title": "Coinbase refiles its stock perpetual futures after the court freeze",
+      "summary": "On 31 Dec Coinbase Derivatives self-certified a CFTC filing (No. 2026-140) adding a December 2036 expiry to 58 equity and ETF perpetual contracts, effective 1 Jan 2027, after a 29 Dec court order stayed the CFTC's approvals for Coinbase, Kalshi and Bitnomial (The Crypto Times).",
+      "url": "https://www.cryptotimes.io/2027/01/01/coinbase-files-new-rule-after-court-blocks-equity-perpetual-trading/"
     },
     {
-     "label": "Cointelegraph",
-     "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents"
+      "title": "Crypto.com warns some transaction data may be exposed",
+      "summary": "The cause is a security incident at outside provider ScyllaDB; Crypto.com says customer funds are safe and were never at risk, and affected users are being contacted (The Crypto Times).",
+      "url": "https://www.cryptotimes.io/2026/12/31/crypto-com-warns-users-after-scylladb-reports-cloud-security-breach/"
+    },
+    {
+      "title": "New York finalizes its stablecoin rules",
+      "summary": "NYDFS rules take effect 18 Jan 2027, the day the federal GENIUS Act becomes operative; existing issuers get a one-year transition (Crowdfund Insider).",
+      "url": "https://www.crowdfundinsider.com/2026/12/333442-new-york-dfs-finalizes-stablecoin-rules-aligned-with-the-genius-act-ahead-of-2027-federal-effective-date/"
+    },
+    {
+      "title": "2026 was a record year for crypto theft",
+      "summary": "Chainalysis says thefts exceeded $10 billion from January to early December 2026; the largest was the 29 Oct Binance hot-wallet hack, estimated at $6.4 billion and linked by the FBI to North Korea (ForkLog).",
+      "url": "https://forklog.com/en/news/hackers-stole-record-10-billion-in-cryptocurrency-in-2026"
+    },
+    {
+      "title": "Bittensor exploit drains about $39 million in TAO",
+      "summary": "91,000 TAO (about $14.3 million) has been secured and TAO fell about 14% to around $154; the co-founder says he will personally repay affected users (CryptoTicker).",
+      "url": "https://cryptoticker.io/en/crypto-market-december-31-2026/"
+    },
+    {
+      "title": "Privacy coins led the year-end bounce",
+      "summary": "On 31 Dec DASH gained more than 20% to $36, and Zcash traded near $1,000 after a 12% jump the day before (CoinDesk).",
+      "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
+    },
+    {
+      "title": "Fed backdrop stays hawkish",
+      "summary": "The Fed raised rates a quarter point to 4.00-4.25% on 9 Dec, and its projections point to another 50 basis points of tightening in 2027 (CryptoBriefing).",
+      "url": "https://cryptobriefing.com/fed-signals-rate-hikes-2027/"
+    },
+    {
+      "title": "Bitcoin mining difficulty falls for the year",
+      "summary": "Difficulty is down 14.6% in 2026, from 148.26T to 126.67T, its first yearly fall; the next adjustment is due around 10 Jan (StalkChain).",
+      "url": "https://stalkchain.com/news/bitcoin-first-back-to-back-losing-years-etf-outflows-difficulty"
     }
-   ]
-  },
-  {
-   "title": "Year-end scorecard: US bitcoin ETFs head for their first year of outflows and crypto stocks slump",
-   "mood": "bearish",
-   "summary": "Investors pulled money out of US spot bitcoin funds in 2026, and many crypto-linked shares fell 50% or more.",
-   "points": [
-    "US spot bitcoin ETFs had about $7.3 billion of net outflows in 2026 (Farside data through 29 Dec), after about $35.2 billion of inflows in 2024 and $21.3 billion in 2025; November (-$6.2 billion) was the worst month (mlq.ai).",
-    "Wednesday brought a $53 million net inflow, leaving the year at -$7.34 billion (The Company Chronicle).",
-    "2026 share moves: Coinbase -60%, Strategy (MSTR) more than -60%, MARA -55%, Circle about -48%, Gemini more than -90%; Riot Platforms +20% was a rare gain (The Block)."
-   ],
-   "sources": [
+  ],
+  "calendar": [
     {
-     "label": "mlq.ai",
-     "url": "https://mlq.ai/news/bitcoin-heads-for-a-44-annual-drop-as-us-spot-etfs-log-73b-of-outflows/"
+      "et": "Fri 1 Jan · 3:00am",
+      "bkk": "Fri 1 Jan · 15:00",
+      "event": "Bitcoin and ether options expiry",
+      "impact": "volatile",
+      "key": true,
+      "note": "08:00 UTC. Bitcoin: AlertaChart showed $2.06 billion, put-call ratio 1.22, 'max pain' $49,000 (read 23:47 UTC 31 Dec); BasisCharts showed $1.95 billion of open interest and 1.25 earlier on 31 Dec. Ether: BasisCharts showed $589.2 million of open interest, put-call 1.50, max pain $1,570. A put-call ratio above 1 means more bets on a fall than a rise."
     },
     {
-     "label": "The Block",
-     "url": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332"
+      "et": "Fri 1 Jan",
+      "bkk": "Fri 1 Jan",
+      "event": "New Year's Day: NYSE closed; new crypto rules start in the US, Brazil and Hong Kong",
+      "impact": "neutral",
+      "key": false,
+      "note": "US stock market closed (NYSE calendar). US 24% backup withholding for exchange users without a verified W-9 (CryptoBriefing); Brazil's 24-hour hold on transfers over $10,000 (CryptoBriefing); Hong Kong tax reporting (CoinGape)."
     },
     {
-     "label": "The Company Chronicle",
-     "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-31-2026"
+      "et": "Fri 1 Jan – Wed 6 Jan",
+      "bkk": "Fri 1 Jan – Wed 6 Jan",
+      "event": "Token unlocks: XRP, ZETA, SUI, EIGEN, MAV, BTW, Q, KITE, STO, ENA, GRAM, HYPE",
+      "impact": "bearish",
+      "key": true,
+      "note": "XRP, ZETA, SUI, EIGEN and MAV on Fri 1 Jan; BTW and Q on Sat 2 Jan; KITE and STO on Sun 3 Jan; ENA and GRAM on Tue 5 Jan; HYPE on Wed 6 Jan. SUI, KITE and HYPE have confidence scores under 60. See the unlock table for sizes and confidence. (Dates are UTC days from this desk's unlock data.)"
+    },
+    {
+      "et": "Mon 4 Jan · 9:45am",
+      "bkk": "Mon 4 · 21:45",
+      "event": "S&P Global manufacturing PMI (final, December); construction spending (November) at 10:00am",
+      "impact": "neutral",
+      "key": false,
+      "note": "PMI forecast 52.2, prior 53.8 (Forex Fundamentals). Construction spending forecast +0.5% (Admirals), prior +1.7%. Fed Governor Barr speaks at 8:00am on AI and productivity (Fed speaker calendar)."
+    },
+    {
+      "et": "Tue 5 Jan · 10:00am",
+      "bkk": "Tue 5 · 22:00",
+      "event": "ISM manufacturing (December) and JOLTS job openings (November)",
+      "impact": "neutral",
+      "key": false,
+      "note": "ISM forecast 55.1 (Finviz) or 55.0 (Admirals), prior 55.4; ISM confirms the 5 Jan date. JOLTS forecast 7.75 million (Finviz, Admirals), prior 7.739 million; BLS confirms the date."
+    },
+    {
+      "et": "Tue 5 Jan",
+      "bkk": "Tue 5 – Wed 6",
+      "event": "About when the CFTC must comply with the stock-perpetuals court order",
+      "impact": "volatile",
+      "key": false,
+      "note": "The 29 Dec order stays approvals of single-stock perpetual futures at Kalshi, Coinbase and Bitnomial and gives the CFTC seven days to comply (Decrypt); 5 Jan is this desk's count, not a date the sources state. Coinbase has refiled its contracts (The Crypto Times)."
+    },
+    {
+      "et": "Wed 6 Jan · 8:15am",
+      "bkk": "Wed 6 · 20:15",
+      "event": "ADP private payrolls (December)",
+      "impact": "neutral",
+      "key": false,
+      "note": "Forecast +45,000 (Finviz) or +40,000 (Admirals), prior +76,000. Fed Vice Chair Jefferson gives welcoming remarks at 9:25am (Fed speaker calendar)."
+    },
+    {
+      "et": "Thu 7 Jan · 10:00am",
+      "bkk": "Thu 7 · 22:00",
+      "event": "ISM services (December); jobless claims and trade balance at 8:30am",
+      "impact": "neutral",
+      "key": false,
+      "note": "ISM services forecast 55.3 (Finviz, Admirals), prior 55.8; ISM confirms the 7 Jan date. Trade balance forecast -$117.5 billion (Finviz) or -$118.4 billion (Admirals), prior -$120.3 billion."
+    },
+    {
+      "et": "Fri 8 Jan · 3:00am",
+      "bkk": "Fri 8 · 15:00",
+      "event": "Weekly bitcoin and ether options expiry",
+      "impact": "volatile",
+      "key": false,
+      "note": "Bitcoin: $1.10 billion, put-call 1.00, max pain $49,000 (AlertaChart). Ether: $259.7 million, put-call 1.26, max pain $1,550 (BasisCharts)."
+    },
+    {
+      "et": "Fri 8 Jan · 8:30am",
+      "bkk": "Fri 8 · 20:30",
+      "event": "US jobs report (December)",
+      "impact": "volatile",
+      "key": true,
+      "note": "BLS confirms the date. Payrolls forecast +70,000 (Finviz, Admirals) or +67,000 (LSEG poll via Reuters); prior -6,000. Unemployment forecast 4.1%, prior 4.0%. University of Michigan sentiment follows at 10:00am."
+    },
+    {
+      "et": "Wed 27 Jan 2027 · 2:00pm",
+      "bkk": "Thu 28 Jan · 02:00",
+      "event": "Next Fed decision (26-27 Jan meeting)",
+      "impact": "volatile",
+      "key": true,
+      "note": "The range is 4.00-4.25% after a 12-0 quarter-point rise on 9 Dec (Admirals). CME FedWatch put the odds of another quarter-point rise in January at roughly 85% (Yahoo Finance, 31 Dec)."
     }
-   ]
+  ],
+  "breaking": [],
+  "verification": {
+    "checkedAt": "2027-01-01T00:08:18Z",
+    "claimsChecked": 129,
+    "claimsRemoved": 7,
+    "rounds": 1,
+    "method": "Independent source check: every claim re-opened at its cited URL"
   }
- ],
- "briefs": [
-  {
-   "title": "New York finalizes its stablecoin rules",
-   "summary": "NYDFS adopted rules that take effect 18 Jan 2027, the day the federal GENIUS Act becomes operative; they cap how much of a reserve can sit with one custodian, and existing issuers get a year to comply (Crowdfund Insider).",
-   "url": "https://www.crowdfundinsider.com/2026/12/333442-new-york-dfs-finalizes-stablecoin-rules-aligned-with-the-genius-act-ahead-of-2027-federal-effective-date/"
-  },
-  {
-   "title": "Crypto.com warns some user data may be exposed",
-   "summary": "An intruder accessed its database vendor ScyllaDB between 16 and 19 Dec. Crypto.com says customer funds 'are safe and were never at risk' but has not said how many users are affected (Cyber Security News).",
-   "url": "https://cybersecuritynews.com/crypto-com-scylladb-hack/"
-  },
-  {
-   "title": "Fed minutes stay hawkish",
-   "summary": "Minutes of the December meeting, which raised rates to 4.00-4.25%, signal at least two more rises in 2027; the 10-year Treasury yield is above 5% (CoinDesk).",
-   "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
-  },
-  {
-   "title": "Privacy coins lead the year-end bounce",
-   "summary": "Zcash traded near $1,000 and DASH rose more than 20% to about $36 (CoinDesk).",
-   "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
-  },
-  {
-   "title": "Court freeze on stock perpetual futures still stands",
-   "summary": "A federal judge in Manhattan stayed the CFTC's approval of single-stock perpetual futures at Kalshi, Bitnomial and Coinbase on 29 Dec and gave the CFTC seven days to comply. (Decrypt).",
-   "url": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase"
-  },
-  {
-   "title": "Brazil's 24-hour hold on big crypto withdrawals starts 1 Jan",
-   "summary": "Central bank Resolution BCB 584/2026 adds an automatic 24-hour hold on transfers over $10,000 from Brazilian exchanges to self-custody wallets or foreign exchanges (Crypto Briefing).",
-   "url": "https://cryptobriefing.com/brazil-crypto-transfer-delay-2027/"
-  }
- ],
- "calendar": [
-  {
-   "et": "Fri 1 Jan · 3:00am",
-   "bkk": "Fri 1 Jan · 15:00",
-   "event": "Bitcoin and ether options expiry",
-   "impact": "volatile",
-   "key": true,
-   "note": "08:00 UTC. Across Deribit, OKX, Bybit and Binance, AlertaChart showed $2.04 billion of bitcoin options, put-call ratio 1.21, 'max pain' $49,000 (read 19:49 UTC 31 Dec); BasisCharts showed $1.95 billion and 1.25 earlier in the day. Ether: $605 million, put-call 1.32, max pain $1,560 (AlertaChart). A put-call ratio above 1 means more bets on a fall than a rise."
-  },
-  {
-   "et": "Fri 1 Jan",
-   "bkk": "Fri 1 Jan",
-   "event": "New Year's Day: NYSE closed; Brazil's 24-hour crypto withdrawal hold begins",
-   "impact": "neutral",
-   "key": false,
-   "note": "US stock market closed for the holiday (NYSE/ICE calendar). Brazil's BCB 584/2026 rule on transfers over $10,000 takes effect (Crypto Briefing)."
-  },
-  {
-   "et": "Fri 1 Jan – Wed 6 Jan",
-   "bkk": "Fri 1 Jan – Wed 6 Jan",
-   "event": "Token unlocks: XRP, ZETA, SUI, EIGEN, MAV, BTW, Q, KITE, STO, ENA, GRAM, HYPE",
-   "impact": "bearish",
-   "key": true,
-   "note": "XRP, ZETA, SUI, EIGEN and MAV on Fri 1 Jan; BTW and Q on Sat 2 Jan; KITE and STO on Sun 3 Jan; ENA and GRAM on Tue 5 Jan; HYPE on Wed 6 Jan. SUI, KITE and HYPE have confidence scores under 60. See the unlock table for sizes and confidence. (Dates are UTC days from this desk's unlock data.)"
-  },
-  {
-   "et": "Mon 4 Jan · 10:00am",
-   "bkk": "Mon 4 · 22:00",
-   "event": "US construction spending (November); final manufacturing PMI at 9:45am",
-   "impact": "neutral",
-   "key": false,
-   "note": "Construction spending forecast +0.5% (Admirals), prior +1.7%. S&P Global manufacturing PMI prior 52.2 (TD Economics table)."
-  },
-  {
-   "et": "Tue 5 Jan · 10:00am",
-   "bkk": "Tue 5 · 22:00",
-   "event": "ISM manufacturing (December) and JOLTS job openings (November)",
-   "impact": "neutral",
-   "key": false,
-   "note": "ISM forecast 54.7 (TD Economics), 55.0 (Admirals) or 55.1 (Finviz), prior 55.4; ISM confirms the 5 Jan date. JOLTS forecast 7.75 million (Finviz, Admirals), prior 7.739 million."
-  },
-  {
-   "et": "Tue 5 Jan",
-   "bkk": "Tue 5 – Wed 6",
-   "event": "CFTC's date to comply with the stock-perpetuals court order",
-   "impact": "volatile",
-   "key": false,
-   "note": "The 29 Dec order stays approvals of single-stock perpetual futures at Kalshi, Coinbase and Bitnomial; the CFTC had 7 days to comply (Decrypt). Watch each exchange for notices on existing positions."
-  },
-  {
-   "et": "Wed 6 Jan · 8:15am",
-   "bkk": "Wed 6 · 20:15",
-   "event": "ADP private payrolls (December); Richmond Fed's Barkin speaks at 8:30am",
-   "impact": "neutral",
-   "key": false,
-   "note": "ADP forecast +40,000 (Admirals) or +45,000 (Finviz), prior +76,000. Barkin gives an 'Economic Forecast 2027' talk in Raleigh with audience Q&A (Richmond Fed)."
-  },
-  {
-   "et": "Thu 7 Jan · 10:00am",
-   "bkk": "Thu 7 · 22:00",
-   "event": "ISM services (December); jobless claims and trade balance at 8:30am",
-   "impact": "neutral",
-   "key": false,
-   "note": "ISM services forecast 55.3 (Finviz, Admirals), prior 55.8; ISM confirms the 7 Jan date. Trade balance forecast -$117.5 billion (Finviz) or -$118.4 billion (Admirals), prior -$120.3 billion."
-  },
-  {
-   "et": "Fri 8 Jan · 8:30am",
-   "bkk": "Fri 8 · 20:30",
-   "event": "US jobs report (December)",
-   "impact": "volatile",
-   "key": true,
-   "note": "Payrolls forecast +70,000 (Finviz, Admirals) or +95,000 (TD Economics); prior -6,000. Unemployment forecast 4.1%, prior 4.0%. University of Michigan sentiment follows at 10:00am."
-  },
-  {
-   "et": "Wed 27 Jan 2027 · 2:00pm",
-   "bkk": "Thu 28 Jan · 02:00",
-   "event": "Next Fed decision (26-27 Jan meeting)",
-   "impact": "volatile",
-   "key": true,
-   "note": "The range is 4.00-4.25% after a 12-0 quarter-point rise on 9 Dec (Regards of Wall Street). CME FedWatch put the odds of another quarter-point rise in January at about 85% (CoinLive/Reuters via Longbridge, 28 Dec)."
-  }
- ],
- "breaking": [],
- "verification": {
-  "checkedAt": "2026-12-31T20:04:24Z",
-  "claimsChecked": 85,
-  "claimsRemoved": 10,
-  "rounds": 2,
-  "method": "Independent source check: every claim re-opened at its cited URL"
- }
 }

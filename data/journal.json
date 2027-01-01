@@ -3,6 +3,18 @@
  "entries": [
   {
    "date": "2027-01-01",
+   "title": "Desk update 06:52: bitcoin ends 2026 just under $50K, first ETF outflow year, new 1 Jan tax and transfer rules",
+   "did": "4-hourly news refresh: 3 stories, 8 briefs, 11 calendar rows; one independent source-check round (129 claims, 7 removed). Prices from Binance price pages (BTC updated 23:28 UTC, SOL 22:34, ETH 19:45 UTC). Unlock re-check skipped (last checked 04:15 UTC 31 Dec, under 24h); score.py re-run.",
+   "found": "BTC about $49,237 late on 31 Dec, 2026 down about 42% and bitcoin's first back-to-back losing years (AirdropAlert). US spot bitcoin ETFs +$53.2M on 30 Dec, -$7,260.4M for 2026 before 31 Dec (Farside via Crypto Reporter). New on 1 Jan: US 24% backup withholding without a verified W-9, Brazil's 24-hour transfer hold, Hong Kong crypto tax reporting. Coinbase refiled 58 stock/ETF perpetuals with a 2036 expiry after the 29 Dec court stay.",
+   "decided": "Dropped the crypto-stock year moves (The Block page could not be opened by the checker) and the 'heaviest months' wording; dropped the unverifiable Bittensor '19 incidents' line; theft moved from a story to a brief; new 1 Jan rules became story 3.",
+   "files": [
+    "data/news.json",
+    "data/unlocks.json",
+    "data/journal.json"
+   ]
+  },
+  {
+   "date": "2027-01-01",
    "title": "Desk update 02:52: bitcoin back under $50K as the squeeze fades; record year for crypto theft; first ETF outflow year",
    "did": "4-hourly news refresh: 3 stories, 6 briefs, 10 calendar rows; two independent source-check rounds. CoinGecko and alternative.me could not be opened this run, so the price snapshot uses Deribit index prices from AlertaChart (BTC $49,243, ETH $1,588, about 19:50 UTC) with no 24h change or SOL; the page's live prices are unaffected. Unlock re-check skipped (last checked 04:15 UTC 31 Dec, under 24h); score.py re-run.",
    "found": "BTC gave back about 74% of its New Year's Eve gain and dipped below $50,000; 2026 down about 42%. TRM, Chainalysis and DefiLlama all put 2026 theft at $9-10B+. US spot bitcoin ETFs about -$7.3B for 2026 (Farside to 29 Dec). 1 Jan options expiry: $2.04B BTC, put-call 1.21, max pain $49,000 (AlertaChart). ISM confirms ISM manufacturing on Tue 5 Jan and services on Thu 7 Jan.",
