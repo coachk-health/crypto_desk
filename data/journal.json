@@ -3,6 +3,18 @@
  "entries": [
   {
    "date": "2027-01-01",
+   "title": "Desk update 10:52: bitcoin closes 2026 at $49,310 (-43.6%); ETFs on track for first outflow year; daily unlock re-check of 19 rows",
+   "did": "4-hourly news update plus the daily unlock loop. 17 unlocks researched (3 batches) and 2 new ones added (FF 29 Jan, TRUTH 1 Jan) from a new-unlock search; all 19 independently re-checked (2 batches: 6 confirmed, 12 partial, 1 contradicted). 0 skipped as can't-short (none in the window marked 'no'). News: two independent source-check rounds (126 claims, 9 removed or reworded, 1 credit corrected). Prices from Binance.US (BTC, SOL) and CryptoSlate (ETH) pages dated 1 Jan; Fear & Greed from CoinMarketCap (14, 03:23 UTC).",
+   "found": "Bitcoin's 2026 close was $49,310.01 on Coinbase, down 43.6% (The Defiant), not 'about 42%'. US spot bitcoin ETFs -$7.33B/-$7.34B for 2026 with one session left (SoSoValue); 31 Dec flows not yet on Farside. MemeCore's 12 Jan unlock is contradicted on the day: DefiLlama shows the same tranche on 1 Jan 20:42 UTC. EIGEN's January tranche may have been dated 31 Dec/30 Jan by other trackers. PLAY (31 Jan) found but not added: the date is only inferred. ADI and WPAY January unlocks have no perp we can find.",
+   "decided": "Dropped the Coinbase refile and Crypto.com briefs (cited pages could not be opened by the checker), the Barr and Jefferson speaker rows (unconfirmed), the 8 Jan options row and the 1 Jan expiry figures (no fresh figures). Added VC funding, year-end movers, ETH ETF flow, Polymarket-Cuba briefs and Barkin 6 Jan. Grade changes: SUI Moderate -> Low, EIGEN High -> Moderate, ZK High -> Moderate, Q High -> Very high.",
+   "files": [
+    "data/news.json",
+    "data/unlocks.json",
+    "data/journal.json"
+   ]
+  },
+  {
+   "date": "2027-01-01",
    "title": "Desk update 06:52: bitcoin ends 2026 just under $50K, first ETF outflow year, new 1 Jan tax and transfer rules",
    "did": "4-hourly news refresh: 3 stories, 8 briefs, 11 calendar rows; one independent source-check round (129 claims, 7 removed). Prices from Binance price pages (BTC updated 23:28 UTC, SOL 22:34, ETH 19:45 UTC). Unlock re-check skipped (last checked 04:15 UTC 31 Dec, under 24h); score.py re-run.",
    "found": "BTC about $49,237 late on 31 Dec, 2026 down about 42% and bitcoin's first back-to-back losing years (AirdropAlert). US spot bitcoin ETFs +$53.2M on 30 Dec, -$7,260.4M for 2026 before 31 Dec (Farside via Crypto Reporter). New on 1 Jan: US 24% backup withholding without a verified W-9, Brazil's 24-hour transfer hold, Hong Kong crypto tax reporting. Coinbase refiled 58 stock/ETF perpetuals with a 2036 expiry after the 29 Dec court stay.",
