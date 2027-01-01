@@ -3,6 +3,18 @@
  "entries": [
   {
    "date": "2027-01-01",
+   "title": "Desk update 22:52: Relay hack traced to Relay's own wallets, not users; bitcoin under $50K; ETFs close 2026 with first yearly outflow",
+   "did": "4-hourly news refresh: 3 stories, 6 briefs, 9 calendar rows; two independent source-check rounds (110 claims, 8 removed, 3 corrected). Prices from TradingView read shortly after 16:00 UTC. Unlock re-check skipped (last checked 04:15 UTC 1 Jan, under 24h); score.py re-run.",
+   "found": "Revoke.cash found no user wallets drained in the Relay hack; funds came from Relay's deposit contract and solver wallet; PeckShield says 6,662.8 ETH (~$10.77M). Spot BTC ETFs lost $32.34M on 31 Dec (SoSoValue) / $32.4M (Farside); Farside's 2026 count through 30 Dec is -$7.26B. Five carried-over briefs (IRS, NYDFS, 21Shares/ProShares, Drake BN254, Hyperliquid) dropped because their pages could not be re-opened this run.",
+   "decided": "Kept the same three lead stories with updated facts; added Coinbase delistings, Strategy 2026 stock drop and Chainalysis 2026 theft briefs.",
+   "files": [
+    "data/news.json",
+    "data/unlocks.json",
+    "data/journal.json"
+   ]
+  },
+  {
+   "date": "2027-01-01",
    "title": "Desk update 18:52: Relay bridge hacked for about $10.9M on New Year's Day; bitcoin still under $50K; ETF outflow year pending final figure",
    "did": "4-hourly news refresh: 3 stories, 6 briefs, 9 calendar rows; two independent source-check rounds (100 claims, 4 removed, 2 corrected). Prices from stored page copies read 03:54-05:38 UTC (EconoTimes, CoinGecko, CoinMarketCap); live fetches of price pages were blocked. Unlock re-check skipped (last checked 04:15 UTC 1 Jan, under 24h); score.py re-run.",
    "found": "Relay paused on all chains after ZachXBT flagged a ~$10.9M exploit; Relay says user funds not affected. BTC $49,112 at 05:38 UTC, -4.16% (EconoTimes). ETF 2026 outflows $7.34B through 30 Dec (SoSoValue via Cointelegraph); 31 Dec all-fund figure still unpublished. ADP is at 8:15am ET, not 8:30. ISM manufacturing consensus 55.1 (Finviz) vs 54.7 (TD); payrolls +70k (Finviz) vs +95k (TD). Daly speaks Wed 6 Jan 10:00am PT.",
