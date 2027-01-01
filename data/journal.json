@@ -3,6 +3,18 @@
  "entries": [
   {
    "date": "2027-01-01",
+   "title": "Desk update 14:52: bitcoin starts 2027 under $50K as oil jumps on Iran-strike talk; ETFs on track for first outflow year; US agencies flag encryption risk",
+   "did": "4-hourly news refresh: 3 stories, 6 briefs, 8 calendar rows; three independent source-check rounds (184 claims, 21 removed or corrected). Prices from Coinbase price pages read about 08:00 UTC. Unlock re-check skipped (last checked 04:15 UTC 1 Jan, under 24h); score.py re-run.",
+   "found": "BTC about $49,110, -3.98% in 24h (crypto.news); Brent +7.1% to $90.33 on reports Trump is weighing new Iran strikes. ETF 2026 outflows $7.33B through 30 Dec (SoSoValue via CoinMarketCap Academy); 31 Dec figure not yet published. Five US agencies flagged ECDSA P-256 and Ed25519 as at risk. Fed odds of a January rise 85% after the 30 Dec minutes (TheStreet).",
+   "decided": "Dropped the 1 Jan rules story and the record-theft brief: The Defiant, Crypto Briefing, Ledger Insights, Hong Kong IRD, Decrypt and NYSE pages could not be opened by the checker this run. Dropped TD and Admirals consensus figures that could not be re-confirmed; Deribit 1 Jan expiry row removed as it settled at 08:00 UTC.",
+   "files": [
+    "data/news.json",
+    "data/unlocks.json",
+    "data/journal.json"
+   ]
+  },
+  {
+   "date": "2027-01-01",
    "title": "Desk update 10:52: bitcoin closes 2026 at $49,310 (-43.6%); ETFs on track for first outflow year; daily unlock re-check of 19 rows",
    "did": "4-hourly news update plus the daily unlock loop. 17 unlocks researched (3 batches) and 2 new ones added (FF 29 Jan, TRUTH 1 Jan) from a new-unlock search; all 19 independently re-checked (2 batches: 6 confirmed, 12 partial, 1 contradicted). 0 skipped as can't-short (none in the window marked 'no'). News: two independent source-check rounds (126 claims, 9 removed or reworded, 1 credit corrected). Prices from Binance.US (BTC, SOL) and CryptoSlate (ETH) pages dated 1 Jan; Fear & Greed from CoinMarketCap (14, 03:23 UTC).",
    "found": "Bitcoin's 2026 close was $49,310.01 on Coinbase, down 43.6% (The Defiant), not 'about 42%'. US spot bitcoin ETFs -$7.33B/-$7.34B for 2026 with one session left (SoSoValue); 31 Dec flows not yet on Farside. MemeCore's 12 Jan unlock is contradicted on the day: DefiLlama shows the same tranche on 1 Jan 20:42 UTC. EIGEN's January tranche may have been dated 31 Dec/30 Jan by other trackers. PLAY (31 Jan) found but not added: the date is only inferred. ADI and WPAY January unlocks have no perp we can find.",
