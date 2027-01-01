@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T20:38:46Z",
+ "generatedAt": "2027-01-01T08:38:47Z",
  "rules": {
   "version": "v5",
   "frozenOn": "2026-11-25",
@@ -94,8 +94,8 @@
    "venue": "okx",
    "tradeLink": "https://www.okx.com/trade-swap/sign-usdt-swap",
    "symbol": "SIGN-USDT-SWAP",
-   "pump": -5.7,
-   "pumpTo": "2026-12-30",
+   "pump": -3.3,
+   "pumpTo": "2026-12-31",
    "call": "WATCH",
    "why": "passes so far",
    "practice": null
@@ -113,7 +113,6 @@
    "confidence": "confirmed",
    "source": "https://blockworks.com/token-transparency/filing/ondo",
    "where": [
-    "Binance",
     "OKX",
     "Bitget",
     "Gate",
@@ -123,10 +122,11 @@
    ],
    "alsoListed": [],
    "venueNotes": [],
-   "venue": "binance",
-   "symbol": "ONDOUSDT",
-   "pump": -32.5,
-   "pumpTo": "2026-12-30",
+   "venue": "okx",
+   "tradeLink": "https://www.okx.com/trade-swap/ondo-usdt-swap",
+   "symbol": "ONDO-USDT-SWAP",
+   "pump": -31.7,
+   "pumpTo": "2026-12-31",
    "call": "WATCH",
    "why": "passes so far",
    "practice": null
@@ -144,7 +144,6 @@
    "confidence": "confirmed",
    "source": "https://coinlaunch.space/projects/heyelsa/vesting/",
    "where": [
-    "Binance",
     "Bitget",
     "Gate",
     "KuCoin",
@@ -152,14 +151,15 @@
    ],
    "alsoListed": [],
    "venueNotes": [],
-   "venue": "binance",
+   "venue": "bitget",
+   "tradeLink": "https://www.bitget.com/futures/usdt/ELSAUSDT",
    "symbol": "ELSAUSDT",
-   "pump": -9.5,
-   "pumpTo": "2026-12-30",
+   "pump": -13.7,
+   "pumpTo": "2026-12-31",
    "oiChange": null,
    "oiTo": null,
    "call": "WATCH",
-   "why": "open interest not available yet",
+   "why": "no open-interest history on Bitget",
    "practice": null
   },
   {
@@ -175,7 +175,6 @@
    "confidence": "confirmed",
    "source": "https://coinlaunch.space/projects/sentient/vesting/",
    "where": [
-    "Binance",
     "OKX",
     "Bitget",
     "Gate",
@@ -184,10 +183,11 @@
    ],
    "alsoListed": [],
    "venueNotes": [],
-   "venue": "binance",
-   "symbol": "SENTUSDT",
-   "pump": -1.7,
-   "pumpTo": "2026-12-30",
+   "venue": "okx",
+   "tradeLink": "https://www.okx.com/trade-swap/sent-usdt-swap",
+   "symbol": "SENT-USDT-SWAP",
+   "pump": 6.6,
+   "pumpTo": "2026-12-31",
    "oiChange": null,
    "oiTo": null,
    "call": "WATCH",
@@ -209,12 +209,15 @@
    "where": [
     "Binance",
     "Bitget",
-    "Gate",
     "KuCoin",
     "Bybit"
    ],
-   "alsoListed": [],
-   "venueNotes": [],
+   "alsoListed": [
+    "Gate"
+   ],
+   "venueNotes": [
+    "Gate: can't confirm it's the same token"
+   ],
    "venue": "binance",
    "symbol": "MAGMAUSDT",
    "pump": -12.1,
@@ -236,8 +239,8 @@
      "7": 0.20726,
      "14": 3.41705
     },
-    "lastClose": 3.41705,
-    "asOf": "2026-12-30",
+    "lastClose": 2.87984,
+    "asOf": "2026-12-31",
     "shadowPartial": {
      "status": "closed",
      "pct": -12.6,
@@ -262,7 +265,7 @@
    "alsoListed": [],
    "venueNotes": [],
    "venueCheck": {
-    "at": "2026-12-31 20:38 UTC",
+    "at": "2027-01-01 08:38 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -317,9 +320,11 @@
      "-7": 2.3281,
      "-3": 2.6679
     },
-    "exits": {},
-    "lastClose": 2.4046,
-    "asOf": "2026-12-30",
+    "exits": {
+     "1": 2.4161
+    },
+    "lastClose": 2.4161,
+    "asOf": "2026-12-31",
     "shadowPartial": {
      "status": "closed",
      "pct": -12.6,
