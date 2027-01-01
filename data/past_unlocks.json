@@ -22628,6 +22628,72 @@
       "confidence": 62,
       "scoredAt": "2026-12-01T16:08:50Z"
      }
+    },
+    {
+     "date": "2026-12-31",
+     "timeUTC": null,
+     "amountTokens": 271060000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.108,
+      "investors": 0.666,
+      "community": 0,
+      "ecosystem": 0.226,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CoinGecko GUNZ, Tokenomist widget: next unlock 31 Dec, 271.06M GUN ($311K) = Private B 111.11M, Private A 69.44M, Treasury 36.11M, Advisors 29.39M, GUNZ Foundation 25M; '9 hours away' (capture time not shown); API ID gunz",
+       "url": "https://coingecko.com/en/coins/gunz/usd",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinGlass GUN vesting: next unlock 2026-12-31 ('today'), 284.95M GUN, mainly Private B and Private A; no time",
+       "url": "https://www.coinglass.com/currencies/GUN/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "date"
+       ]
+      },
+      {
+       "label": "DefiLlama Gunz unlocks (read now): only upcoming event is 29 Jan 2027 19:19 UTC with the same five lines (271.05M total); no past events shown. Earlier pass (29 Dec) showed the December event at 30 Dec 08:50 UTC",
+       "url": "https://defillama.com/unlocks/gunz",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DropsTab GUNZ vesting (stored 30 Dec 04:01 UTC): ~258.36M GUN 'tomorrow' (Private B 105.27M, Private A 65.79M, Treasury 35.14M, Advisors 27.84M, Foundation 24.32M); Founders & Team not yet unlocking (next in 457 days)",
+       "url": "https://dropstab.com/coins/gunz/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients"
+       ]
+      },
+      {
+       "label": "tokenomics.com GUNZ unlocks (stored 29 Dec): 28 Dec 2026 258,354,770 GUN (Private Investors 66.2%, Foundation 23.0%, Insiders 10.8%); previous 28 Nov 2026; next 28 Jan 2027; TGE 31 Mar 2025",
+       "url": "https://app.tokenomics.com/tokenomics/gunz/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 2.77,
+      "confidence": 62,
+      "scoredAt": "2027-01-01T08:14:17Z"
+     }
     }
    ],
    "gaps": "CoinGecko (gunz) confirms Gunz / GUN, max 10B. Tokenomics.com TGE 2025-03-31, so the 'Mar 30-31' unlock is the first anniversary; the exact day is still uncertain.",
