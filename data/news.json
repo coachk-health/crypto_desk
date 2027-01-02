@@ -1,97 +1,100 @@
 {
   "date": "2027-01-02",
-  "updated": "2027-01-02T04:20:53Z",
-  "headline": "Bitcoin fell about 4% toward $47,000 after new US and Israeli strikes on Iran, while Relay now puts its New Year's Day hack loss at about $12 million.",
+  "updated": "2027-01-02T08:04:15Z",
+  "headline": "Bitcoin slipped below $47,000 as the US-Israeli strikes on Iran continued and Trump said Iran's supreme leader may have been killed; BitMEX co-founder Arthur Hayes says he sold his whole portfolio.",
   "market": {
-    "asOf": "BTC from CoinDesk's markets story (updated 02:45 UTC 2 Jan); ETH and SOL from CoinDesk's price bar, read about 04:35 UTC 2 Jan. Use the live prices on this page for the current level.",
+    "asOf": "BTC and SOL from CoinGecko, ETH from CoinMarketCap, read about 08:00 UTC 2 Jan. Use the live prices on this page for the current level.",
     "btc": {
-      "price": 47200,
-      "chg24h": -4.0
+      "price": 46934.49,
+      "chg24h": -4.8
     },
     "eth": {
-      "price": 1539.52,
-      "chg24h": -3.08
+      "price": 1518.38,
+      "chg24h": -5.01
     },
     "sol": {
-      "price": 57.93,
-      "chg24h": -3.27
+      "price": 57.35,
+      "chg24h": -4.6
     },
-    "fearGreed": "CoinMarketCap's Crypto Fear and Greed Index: 12, 'Extreme Fear' (updated 03:23 UTC 2 Jan; 13 the day before). Alternative.me's index showed 19, 'Extreme Fear', for 1 Jan."
+    "fearGreed": "CoinGecko's Fear and Greed Index: 18, 'Extreme Fear', down from 25 the day before (read about 07:00 UTC 2 Jan)."
   },
   "stories": [
     {
-      "title": "Bitcoin drops about 4% after new US and Israeli strikes on Iran",
+      "title": "Bitcoin slips below $47,000 as strikes on Iran continue",
       "mood": "bearish",
-      "summary": "The US launched new strikes on Iran on Friday evening US time, and Iran fired missiles at Israel in response. US stock markets were closed for New Year's Day, so crypto took the first hit, and bitcoin fell toward $47,000. President Trump has a press conference set for 9am ET Saturday.",
+      "summary": "The US and Israel struck targets across Iran on Friday, and Iran fired missiles at Israel. President Trump told the New York Times there was a '50-50, maybe 70-30' chance that Iran's supreme leader Mojtaba Khamenei was killed, and said 'We'll know maybe within 24 or 48 hours.' Trump's news conference at Mar-a-Lago is set for 9am ET Saturday.",
       "points": [
-        "CoinDesk says bitcoin fell by more than $2,500 to $46,600 before recovering to about $47,200, down 4% in 24 hours; BeInCrypto had it at $47,279, down from nearly $49,600 earlier on Friday.",
-        "Ether was at $1,549, down 3% (BeInCrypto).",
-        "About $305 million of leveraged bets were forcibly closed across 17 exchanges since midnight New York time, about $265 million of them bets on rising prices (BeInCrypto).",
-        "Of the top 100 coins, 79 were up at 7am ET but only 11 by 6pm ET (BeInCrypto).",
-        "Brent crude traded around $95 a barrel on Hyperliquid's oil perpetual, up from a prior close just above $90, and S&P 500 perpetual futures were down about 0.9% (CoinDesk)."
+        "Bitcoin was about $49,600 early Friday, fell to $47,279 (BeInCrypto via Yahoo Finance) and hit an intraday low of $46,346 (TokenPost).",
+        "Bitcoin.com, citing CoinGlass, counted more than $465 million of leveraged bets forcibly closed in 24 hours across 92,515 traders, nearly $400 million of them bets on rising prices.",
+        "Trump told Fox the attacks are 'not finished by a long shot' (Bitcoin.com).",
+        "The Israeli military banned non-essential activities until 8pm local time on Sunday 3 Jan, and Saudi Arabia says it intercepted five Iranian missiles headed toward al-Kharj (CBS News).",
+        "Brent crude settled at $90.33 on 31 Dec, up 7.1%; one analyst expects it to approach $95 a barrel in the coming days (The National)."
       ],
       "sources": [
         {
-          "label": "CoinDesk",
-          "url": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran"
+          "label": "Yahoo Finance (BeInCrypto)",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/us-israel-strikes-iran-wipe-233623931.html"
         },
         {
-          "label": "BeInCrypto",
-          "url": "https://beincrypto.com/bitcoin-price-crash-us-israel-iran-strikes-2027"
+          "label": "Bitcoin.com",
+          "url": "https://news.bitcoin.com/crypto-news/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/"
         },
         {
-          "label": "CoinGape",
-          "url": "https://coingape.com/bitcoin-falls-as-u-s-iran-war-resumes-with-fresh-u-s-israeli-strikes/"
+          "label": "TokenPost",
+          "url": "https://tokenpost.com/news/investing/85307"
+        },
+        {
+          "label": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+        },
+        {
+          "label": "The National",
+          "url": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/"
         }
       ]
     },
     {
-      "title": "Relay puts its hack loss at about $12 million and promises a post-mortem",
+      "title": "Arthur Hayes says he sold his entire crypto portfolio",
       "mood": "bearish",
-      "summary": "Relay, a service for moving and swapping tokens between blockchains, now says the New Year's Day attack cost about $12 million, mostly from the 'solver' funds it uses to complete swaps. Service is back on most chains. Relay says a detailed post-mortem will come as soon as possible; it has not yet named a cause or a repayment plan.",
+      "summary": "BitMEX co-founder Arthur Hayes, one of crypto's best-known bulls, posted on 2 Jan that he has sold his whole portfolio and will hold short-term US Treasury bills until the market's direction is clearer. He did not say how big the portfolio was or which coins he sold. It is one trader's decision, not a signal, but it shows how much the Iran escalation has shaken the mood.",
       "points": [
-        "Relay says transfers completed before the pause were unaffected and users do not need to revoke token approvals; TON and XRP still had performance problems (Odaily via KuCoin News).",
-        "Loss estimates differ: about $12 million (Relay), about $10.9 million on EVM chains (ZachXBT, via MLQ), and 6,662.8 ETH or $10.77 million sitting in two attacker wallets (PeckShield, via Cryptopolitan).",
-        "Revoke.cash says the attacker drained both Relay's deposit contract and its solver wallet, with funds leaving across at least 17 blockchains between 06:42 and 07:58 UTC on 1 Jan (Cryptopolitan).",
-        "A researcher flagged the withdrawal-signing setup in July 2026; Relay closed the issue in August as a 'documented trust assumption'. Whether it is linked to the hack is not known (Cryptopolitan)."
+        "Hayes wrote: 'I have no clue what will happen next in the tragic US-Iran war after this escalation' (crypto.news).",
+        "He said he would stay in short-term US Treasuries until the market's direction becomes clearer (Coin-Turk).",
+        "Coin-Turk reports that nine days earlier he was buying and calling for $70,000-$90,000 bitcoin in the first quarter."
       ],
       "sources": [
         {
-          "label": "KuCoin News (Odaily)",
-          "url": "https://kucoin.com/news/flash/relay-security-incident-causes-12m-loss-most-services-restored"
+          "label": "crypto.news",
+          "url": "https://crypto.news/arthur-hayes-dumps-entire-portfolio-iran-war/"
         },
         {
-          "label": "ChainCatcher",
-          "url": "https://chaincatcher.com/en/article/2316800"
-        },
+          "label": "Coin-Turk",
+          "url": "https://en.coin-turk.com/bitcoin-falls-below-47000-after-iran-tensions-arthur-hayes-exits-market/"
+        }
+      ]
+    },
+    {
+      "title": "Privacy-pool warning: Privacy Pools pauses v1 deposits; no theft reported",
+      "mood": "volatile",
+      "summary": "Ethereum Foundation researcher Justin Drake has urged users to withdraw from Tornado Cash, RAILGUN and Privacy Pools, warning the older cryptography they use (the BN254 curve) may be breakable. He admits there is no public evidence. 0xbow has now suspended new Privacy Pools v1 deposits as a 'precautionary step'; withdrawals still work. No theft has been confirmed.",
+      "points": [
+        "ETHBEAT data put $416.6 million in the pools on 1 Jan: Tornado Cash $328.8 million, RAILGUN $78.7 million, Privacy Pools v1 $7.6 million and v2 $1.5 million; net outflows since 6 Dec were $183.81 million (Cryptopolitan).",
+        "Drake: 'Assume BN254 is cooked', while admitting the evidence 'boils down to \"trust me bro\"' (Tom's Hardware).",
+        "Tornado Cash contracts cannot be upgraded, so each user has to move their own money (CryptoSlate).",
+        "A proof from researcher Antonio Sanso is reportedly expected around 9 Jan 2027 (Mallory)."
+      ],
+      "sources": [
         {
           "label": "Cryptopolitan",
-          "url": "https://cryptopolitan.com/relay-bridge-hack-takes-10-9m-from-deposit-contract-and-solver-wallet"
+          "url": "https://www.cryptopolitan.com/0xbow-freezes-privacy-pools-v1-deposits-after-500m-ethereum-security-warning/"
         },
         {
-          "label": "MLQ",
-          "url": "https://mlq.ai/news/relay-pauses-swaps-on-every-chain-after-a-suspected-109m-exploit/"
-        }
-      ]
-    },
-    {
-      "title": "Privacy-pool warning: no theft reported yet, with a proof expected around 9 Jan",
-      "mood": "volatile",
-      "summary": "On 31 Dec, Ethereum Foundation researcher Justin Drake urged people to withdraw from Tornado Cash, RAILGUN and Privacy Pools, saying about $500 million built on older cryptography (the BN254 curve) could be drained within 'days or weeks'. He called it his personal view and shared no public proof. No theft has been confirmed.",
-      "points": [
-        "Drake called RAILGUN's roughly one-month plan to move to a stronger curve 'too little, too late'; Privacy Pools turned off V1 deposits, and its co-founder says users can still withdraw (Cointelegraph).",
-        "ETHBEAT data on 31 Dec showed about $336.7 million in Tornado Cash, $82.4 million in RAILGUN and $9.2 million in Privacy Pools (CoinGabbar).",
-        "A proof from researcher Antonio Sanso is expected around 9 Jan 2027 (Mallory).",
-        "Not everyone agrees: research reported by Tom's Hardware rates BN254 at 100-bit security, and Ledger's CTO questioned a lower '78-bit' estimate (Mallory)."
-      ],
-      "sources": [
-        {
-          "label": "Cointelegraph",
-          "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk"
+          "label": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/ethereum-foundation-researcher-warns-crypto-privacy-pools-with-half-a-billion-dollars-are-ticking-time-bombs-claims-pools-could-be-drained-in-days-bn254-hashing-cooked-even-burnt-to-a-crisp"
         },
         {
-          "label": "CoinGabbar",
-          "url": "https://www.coingabbar.com/en/justin-drake-issues-fresh-warning-bn254-privacy-pools"
+          "label": "CryptoSlate",
+          "url": "https://cryptoslate.com/the-feature-that-helped-tornado-cash-users-beat-us-sanctions-now-leaves-them-to-move-their-own-money"
         },
         {
           "label": "Mallory",
@@ -102,44 +105,39 @@
   ],
   "briefs": [
     {
-      "title": "Bitcoin ETFs' first losing year",
-      "summary": "US spot bitcoin ETFs had $7.29 billion of net outflows in 2026, their first calendar year of outflows, after taking in more than $56 billion in their first two years (Farside data via The Defiant).",
-      "url": "https://thedefiant.io/news/markets/us-spot-bitcoin-etfs-post-first-year-of-net-outflows"
+      "title": "Alby Hub wallet service hacked",
+      "summary": "Lightning wallet provider Alby says attackers got into some of its systems and hosted Alby Hub instances are affected; it took systems offline. One address had received about 4.3 BTC across 449 traced transfers; Alby has not given a total.",
+      "url": "https://cryptoadventure.com/alby-hub-hack-forces-shutdown-as-users-report-bitcoin-losses/"
     },
     {
-      "title": "2026 set a record for crypto hacks",
-      "summary": "DefiLlama counted about $9.04 billion lost across more than 462 incidents through early December, over three times 2025; about $6.36 billion of it was the 29 Oct Binance theft (The Block).",
-      "url": "https://theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701"
+      "title": "Relay puts hack loss at about $12 million",
+      "summary": "Relay says the New Year's Day attack cost about $12 million, mostly funds for the 'solvers' that complete swaps. Most chains are back, users need not revoke approvals, and a post-mortem is promised 'as soon as possible'.",
+      "url": "https://www.kucoin.com/news/flash/relay-security-incident-preliminary-update-estimated-loss-of-12m-mostly-solver-funds"
     },
     {
-      "title": "Bittensor promises refunds after $39 million hack",
-      "summary": "91,000 TAO ($14.3 million) has been recovered, and co-founder Jacob Steeves says he is committed to repaying users in TAO over the coming weeks (Cointelegraph).",
-      "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack"
-    },
-    {
-      "title": "Crypto.com customer data exposed at a vendor",
-      "summary": "Crypto.com says some Exchange customers' transaction data may have been exposed in a hack at database vendor ScyllaDB, and that customer funds were never at risk; watch for phishing.",
-      "url": "https://cryptodnes.bg/en/crypto-com-scylladb-transaction-data-phishing"
-    },
-    {
-      "title": "iPhone users urged to update",
-      "summary": "Binance is telling iPhone users to update after the 'd0wnp0ur' Safari exploit, which can steal logged-in sessions on iOS 27.0 to 27.2.1; Apple patched it on 14 Dec.",
-      "url": "https://en.coin-turk.com/binance-urges-iphone-users-to-update-after-d0wnp0ur-exploit-threatens-crypto-accounts"
+      "title": "Bets on Iranian leadership change jump",
+      "summary": "Polymarket's 'Iran leadership change by 31 Jan' contract was about 74%, up about 67 points in 24 hours, on $35.6 million of volume (Crypto Times, 05:45 UTC).",
+      "url": "https://www.cryptotimes.io/2027/01/02/mojtaba-khamenei-death-reports-and-mother-of-all-bombs-strike-fuel-polymarket-iran-bets/"
     },
     {
       "title": "Markets expect another Fed hike",
-      "summary": "Prediction markets priced about a 90% chance of a rate hike at the 27 Jan Fed meeting (Polymarket 90.5 cents, Kalshi 89.5 cents) as of 31 Dec.",
-      "url": "https://defirate.com/odds/fed-decision/"
-    },
-    {
-      "title": "Polish crypto firms turn to Latvia",
-      "summary": "With Poland's president having vetoed three crypto bills, Autopay got an EU (MiCA) licence through its Latvian affiliate (Cointelegraph).",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today"
+      "summary": "Kalshi showed a 91% chance of a quarter-point rate hike at the 27 Jan Fed meeting and 9% for a hold, as of 6:21pm ET on 1 Jan.",
+      "url": "https://kalshi.com/economics/fed-rate-odds"
     },
     {
       "title": "US stablecoin law takes effect 18 Jan",
-      "summary": "The GENIUS Act starts on 18 Jan 2027, but anti-money-laundering rules for stablecoin issuers are still not final (Crypto Briefing).",
-      "url": "https://cryptobriefing.com/genius-act-takes-effect-rules-unfinished/"
+      "summary": "Under the GENIUS Act, issuers must be able to freeze coins and cannot pay yield; the ban on exchanges selling unapproved stablecoins to US users starts 18 July 2028 (Cryptonews).",
+      "url": "https://cryptonews.net/news/legal/33972227"
+    },
+    {
+      "title": "Oil's big year",
+      "summary": "Brent ended 2026 about 48% higher, its biggest annual gain in five years. Kpler puts Strait of Hormuz traffic at about 10.9 million barrels a day, about two-thirds of the pre-war 17.1 million.",
+      "url": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/"
+    },
+    {
+      "title": "Large trader adds to bitcoin long",
+      "summary": "Lookonchain says wallet 0x212d holds a 1,506 BTC ($70.2 million) long, with orders to add 1,000 BTC at $45,000 and $46,000.",
+      "url": "https://www.lookonchain.com/feeds/88464"
     }
   ],
   "calendar": [
@@ -154,10 +152,10 @@
     {
       "et": "Sat 2 Jan · 9:00am",
       "bkk": "Sat 2 · 21:00",
-      "event": "President Trump press conference after the Iran strikes",
+      "event": "President Trump news conference on the Iran strikes",
       "impact": "volatile",
       "key": true,
-      "note": "Announced after Friday's US strikes on Iran (CoinDesk)."
+      "note": "At Mar-a-Lago (JBizNews); the 9am ET time is from CoinDesk."
     },
     {
       "et": "Mon 4 Jan · 10:00am",
@@ -165,7 +163,7 @@
       "event": "Construction spending (November)",
       "impact": "neutral",
       "key": false,
-      "note": "Forecast +0.5%, prior +1.7% (Finviz). Fed Governor Barr speaks on an AI panel at 8:00am (Federal Reserve); the S&P Global manufacturing PMI is at 9:45am (prior 52.2, TD Economics). Six 21Shares crypto ETFs, including 2x HYPE, SUI and DOGE funds, have their last trading day (Coinspeaker)."
+      "note": "Forecast +0.5%, prior +1.7% (Finviz). Fed Governor Barr speaks on an AI panel at 8:00am and Governor Cook at 2:30pm (Federal Reserve); the S&P Global manufacturing PMI is at 9:45am (prior 52.2, TD Economics). Six 21Shares crypto ETFs have their last trading day (Coinspeaker)."
     },
     {
       "et": "Tue 5 Jan · 10:00am",
@@ -173,7 +171,7 @@
       "event": "ISM manufacturing (December) and JOLTS job openings (November)",
       "impact": "neutral",
       "key": false,
-      "note": "ISM forecast 55.1 (Finviz) or 54.7 (TD Economics consensus), prior 55.4. JOLTS forecast 7.75 million, prior 7.739 million (Finviz)."
+      "note": "ISM forecast 55.1 (Finviz) or 54.7 (Bloomberg consensus on TD Economics' table), prior 55.4. JOLTS forecast 7.75 million, prior 7.739 million (Finviz)."
     },
     {
       "et": "Tue 5 Jan",
@@ -181,7 +179,7 @@
       "event": "CFTC deadline to comply with the stock-perpetuals court order",
       "impact": "volatile",
       "key": false,
-      "note": "Judge Lorna Schofield (SDNY) suspended the CFTC's approvals of single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial on 29 Dec. The CFTC appealed to the Second Circuit on 30 Dec; an appeal alone does not lift the order (Cryptonews)."
+      "note": "Judge Lorna Schofield (SDNY) suspended the CFTC's approvals of single-stock perpetual futures on 29 Dec and gave it 7 days to comply (Markets Media)."
     },
     {
       "et": "Wed 6 Jan · 8:15am",
@@ -189,7 +187,7 @@
       "event": "ADP private payrolls (December); Richmond Fed President Barkin speaks at 8:30am",
       "impact": "neutral",
       "key": false,
-      "note": "ADP forecast +45,000, prior +76,000 (Finviz). Barkin speaks at the Raleigh Chamber's Economic Forecast event (Richmond Fed). S&P Global services PMI (December) follows at 9:45am; prior 51.7 (TD Economics)."
+      "note": "ADP forecast +45,000, prior +76,000 (Finviz). Barkin speaks at the Raleigh Chamber's Economic Forecast event (Richmond Fed). S&P Global services PMI follows at 9:45am; prior 51.7 (TD Economics)."
     },
     {
       "et": "Wed 6 Jan · 1:00pm",
@@ -197,7 +195,7 @@
       "event": "San Francisco Fed President Daly speaks",
       "impact": "neutral",
       "key": false,
-      "note": "Keynote on monetary policy at the Commonwealth Club at 10:00am Pacific, then a conversation with Bloomberg Television's Lisa Abramowicz (San Francisco Fed)."
+      "note": "Remarks on monetary policy at the Commonwealth Club at 10:00am Pacific (San Francisco Fed)."
     },
     {
       "et": "Thu 7 Jan · 1:27am",
@@ -205,7 +203,7 @@
       "event": "Ethereum pauses automatic attester slashing",
       "impact": "neutral",
       "key": false,
-      "note": "At epoch 501,248 (06:27 UTC), a precaution against possible signature forgery; node operators must update their software first (Crypto Briefing)."
+      "note": "At epoch 501,248 (06:27 UTC), until a post-quantum signature upgrade expected in Q1 2027; proposer slashing carries on (Crypto Briefing)."
     },
     {
       "et": "Thu 7 Jan · 10:00am",
@@ -213,15 +211,15 @@
       "event": "ISM services (December); jobless claims and trade balance at 8:30am",
       "impact": "neutral",
       "key": false,
-      "note": "ISM services forecast 55.3, prior 55.8. Jobless claims forecast 185,000, prior 188,000. Trade balance forecast -$117.5 billion, prior -$120.3 billion (all Finviz)."
+      "note": "ISM services forecast 55.3, prior 55.8. Jobless claims forecast 185,000, prior 188,000. Trade balance forecast -$117.5 billion, prior -$120.3 billion (all Finviz). Fed Vice Chair Jefferson speaks at noon (Federal Reserve)."
     },
     {
-      "et": "Fri 8 Jan",
-      "bkk": "Fri 8",
-      "event": "Bitcoin weekly options expiry",
+      "et": "Fri 8 Jan · 3:00am",
+      "bkk": "Fri 8 · 15:00",
+      "event": "Bitcoin weekly options expiry (Deribit, 08:00 UTC)",
       "impact": "neutral",
       "key": false,
-      "note": "About $598 million of open interest (12,069 BTC), put/call ratio 0.88, max pain $49,000 (TokenPost, 1 Jan)."
+      "note": "Sources differ: Optionly (Deribit + Derive) shows $657 million open interest, put/call 0.98; Castle Labs (Deribit, 1 Jan) shows $551.9 million, put/call 0.76. Both put max pain at $49,000."
     },
     {
       "et": "Fri 8 Jan · 8:30am",
@@ -229,7 +227,7 @@
       "event": "US jobs report (December)",
       "impact": "volatile",
       "key": true,
-      "note": "Payrolls forecast +70,000 (Finviz) or +95,000 (TD Economics consensus), prior -6,000; unemployment forecast 4.1%, prior 4.0%. University of Michigan sentiment follows at 10:00am (forecast 55, prior 56.4, Finviz)."
+      "note": "Payrolls forecast +70,000 (Finviz) or +95,000 (Bloomberg consensus on TD Economics' table), prior -6,000; unemployment forecast 4.1%, prior 4.0%. University of Michigan sentiment follows at 10:00am (forecast 55, prior 56.4, Finviz)."
     },
     {
       "et": "Wed 27 Jan",
@@ -242,9 +240,9 @@
   ],
   "breaking": [],
   "verification": {
-    "checkedAt": "2027-01-02T04:20:53Z",
-    "claimsChecked": 137,
-    "claimsRemoved": 9,
+    "checkedAt": "2027-01-02T08:04:15Z",
+    "claimsChecked": 105,
+    "claimsRemoved": 6,
     "rounds": 2,
     "method": "Independent source check: every claim re-opened at its cited URL"
   }
