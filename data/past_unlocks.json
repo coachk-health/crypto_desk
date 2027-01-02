@@ -15846,6 +15846,65 @@
       "confidence": 55,
       "scoredAt": "2026-11-02T08:14:10Z"
      }
+    },
+    {
+     "date": "2027-01-01",
+     "timeUTC": null,
+     "amountTokens": 36820000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.464,
+      "investors": 0.536,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Eigen Foundation docs: transferable 30 Sep 2024; investor and core contributor EIGEN locked 1 year, then 4% per month, fully unlocked ~3 years after transferable date",
+       "url": "https://docs.eigenfoundation.org/eigen-token/token",
+       "kind": "primary",
+       "confirms": [
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinLaunch EIGEN vesting (stored 31 Dec 04:00 UTC): next 1 Jan 2027, Investors 19.75M + Early Contributors 17.07M; past 36.82M on 1 Oct, 1 Nov, 1 Dec 2026",
+       "url": "https://coinlaunch.space/projects/eigenlayer/vesting/?timeStatus=past",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinGlass EIGEN vesting (stored 1 Jan 01:24 UTC): next 2027-01-01 ('today'), 36.82M, Investors and Early Contributors",
+       "url": "https://www.coinglass.com/currencies/EIGEN/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DefiLlama EigenCloud (stored 31 Dec 12:27 UTC): no event 31 Dec-1 Jan; next 30 Jan 2027 20:42 UTC, 36.82M (Investors 19.75M, Early Contributors 17.07M)",
+       "url": "https://defillama.com/unlocks/eigenlayer",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Moderate",
+      "points": 2.46,
+      "confidence": 67,
+      "scoredAt": "2027-01-02T08:04:16Z"
+     }
     }
    ],
    "gaps": "First insider unlock (cliff end, 4%) was 30 Sep/1 Oct 2025, before the window, so all window events are routine tranches. Trackers disagree on tranche size: Tokenomist 36.82M flat; DefiLlama emissions model varies (37.8-39.5M, investors 20.19M = 4% of 504.73M). Foundation service providers share the same lock but their allocation is not published separately. Time of day differs by tracker (00:00, 04:00, ~05:30 UTC). Tokenomist/DefiLlama pages were not reachable directly this pass (allowlist), so their figures come via Bitrue/KuCoin/PANews. listed 2024-10 rests on transferability 30 Sep 2024 (KuCoin) with exchange trading from 1 Oct 2024. CoinGecko id 'eigenlayer' (web slug now also 'eigencloud' after rebrand).",
@@ -34191,6 +34250,55 @@
       }
      ],
      "gaps": "recipientsMix is APPROXIMATE: the primary doc gives no per-category split; mix taken from tokenomics.com's modelled tranche (whose total is ~6-15% larger than the primary figure). Community = Liquidity Mining & Airdrops + Public Goods Fund; ecosystem = Foundation/Treasury. Doc table is the published schedule; whether foundation/liquidity-mining tokens actually moved on-chain that day is not verified."
+    },
+    {
+     "date": "2027-01-01",
+     "timeUTC": null,
+     "amountTokens": 36920000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.187,
+      "investors": 0.813,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Maverick docs: all unlocks on the 1st of the month; cumulative unlocked 54.2462% (1 Dec 2026) -> 56.7032% (1 Jan 2027) = ~49.14M of 2B vs ~12.85M in ordinary months; Investors 18%, Advisors 4.15%, Team 19%",
+       "url": "https://docs.mav.xyz/mav-token/mav-token-and-tokenomics",
+       "kind": "primary",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      },
+      {
+       "label": "DropsTab MAV vesting: Investors 330M of 360M and Advisors 76.08M of 83M unlocked; remaining 30M + 6.92M = 36.92M as next event (countdown inconsistent: 0 days vs 86 days)",
+       "url": "https://dropstab.com/pl/coins/maverick-protocol/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Tokenomist MAV unlock events (stored 17 Oct 2026): next unlock 1 Jan 2027 to Advisors; amounts paywalled",
+       "url": "https://tokenomist.ai/maverick-protocol/unlock-events",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Moderate",
+      "points": 2.19,
+      "confidence": 70,
+      "scoredAt": "2027-01-02T08:04:16Z"
+     }
     }
    ],
    "continuous": null,
@@ -50888,6 +50996,56 @@
       "confidence": 37,
       "scoredAt": "2026-12-02T20:09:15Z"
      }
+    },
+    {
+     "date": "2027-01-01",
+     "timeUTC": "02:46",
+     "amountTokens": 12840000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": null,
+     "sources": [
+      {
+       "label": "Tokenomist Sui unlock events (updated 01/01/27 03:57 UTC): 1 Jan 2027, $7.05M, +0.31% release, 3 allocations; recipients named for 1 Feb as Early Contributors, Community Reserve, Mysten Labs Treasury",
+       "url": "https://www.tokenomist.ai/sui/unlock-events",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      },
+      {
+       "label": "DefiLlama SUI / Sui Foundation unlocks (stored 1 Jan 01:14 UTC): 1 Jan 2027 02:46 UTC, 7.15M SUI Early Contributors cliff; no other events 30 Dec-1 Feb",
+       "url": "https://defillama.com/unlocks/sui",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "time",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Coinranking (25 Nov, updated 2 Dec 2026): 1 Jan 2027 = 7.15M early contributors + 6.50M stake subsidies; treasury/community reserve tranches fall at month end",
+       "url": "https://coinranking.com/news/suis-december-vesting-unlock-releases-about-14-million-sui",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinGlass SUI vesting (stored 31 Dec 11:49 UTC): next unlock 3 Jan 2027, 20.47M SUI, Stake Subsidies and Early Contributors",
+       "url": "https://www.coinglass.com/currencies/SUI/vesting",
+       "kind": "aggregator",
+       "confirms": []
+      }
+     ],
+     "predicted": {
+      "grade": "Low",
+      "points": 0,
+      "confidence": 55,
+      "scoredAt": "2027-01-02T08:04:16Z"
+     }
     }
    ],
    "gaps": "coingeckoId was not confirmed from a CoinGecko URL in this session; the likely id is 'sui' (unverified). Dec 2025 and Feb 2026 token counts are unconfirmed. March, June and July 2026 bucket splits were not found. Monthly totals here follow Tokenomist (via PANews/BeInCrypto) and exclude stake subsidies. Max supply comes from Tokenomist and sui.io. 'listed' comes from Tokenomist's listing feed (10 May 2023) and Sui mainnet on 3 May 2023.",
@@ -58379,6 +58537,76 @@
       }
      ],
      "gaps": "Net addition to float is about 300M XRP (~0.47% of 63.7B circulating), not the gross 1B; the relocked 700M is the year-level figure from CryptoSlate, not an on-chain check for this month. Recipient is Ripple (the company), bucketed as other. Time of day not published."
+    },
+    {
+     "date": "2027-01-01",
+     "timeUTC": "00:00",
+     "amountTokens": 1000000000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0,
+      "community": 0,
+      "ecosystem": 0,
+      "other": 1.0
+     },
+     "sources": [
+      {
+       "label": "CryptoSlate (17 Dec 2026): three escrows of 500M/300M/200M (1B) eligible 00:00 UTC 1 Jan 2027; 2026: 12B completed, 8.4B re-escrowed, 3.6B net",
+       "url": "https://cryptoslate.com/ripple-released-3-6-billion-xrp-during-one-of-the-tokens-toughest-years/",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "time",
+        "amount"
+       ]
+      },
+      {
+       "label": "KuCoin News (18 Dec 2026): three contracts, combined 1B XRP (500M/300M/200M), eligible 1 Jan",
+       "url": "https://www.kucoin.com/news/flash/ripple-releases-3-6-billion-xrp-from-escrow-in-2026",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      },
+      {
+       "label": "Finbold (27 Dec 2026): first 2027 escrow release, 1B XRP across three contracts at 00:00 UTC 1 Jan 2027, goes to Ripple",
+       "url": "https://finbold.com/ripple-will-unlock-1-billion-xrp-on-january-1-what-to-expect-2/",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "time",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Coinpaper (22 Dec 2026): another 1B eligible 1 Jan; unlocked XRP can stay in Ripple's corporate wallets; 97 escrow objects / 8 accounts",
+       "url": "https://coinpaper.com/41043/ripple-s-xrp-escrow-what-happens-to-30-8-billion-locked-xrp-in-2027",
+       "kind": "news",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "Altcoinbuzz (1 Dec 2026, XRP Insights data): Dec release executed 00:00:10 UTC, 1B in four EscrowFinish txs; median delay 10s over 12 months",
+       "url": "https://www.altcoinbuzz.io/ripple-frees-1b-xrp-in-four-escrow-finishes-30-1b-still-locked",
+       "kind": "news",
+       "confirms": [
+        "time"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "Moderate",
+      "points": 2.5,
+      "confidence": 77,
+      "scoredAt": "2027-01-02T08:04:16Z"
+     }
     }
    ],
    "continuous": null,
@@ -60496,6 +60724,66 @@
       "points": 2.86,
       "confidence": 37,
       "scoredAt": "2026-12-02T20:09:15Z"
+     }
+    },
+    {
+     "date": "2027-01-01",
+     "timeUTC": null,
+     "amountTokens": 44260000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0.297,
+      "investors": 0.211,
+      "community": 0.084,
+      "ecosystem": 0.408,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "Tokenomist ZetaChain: next unlock 1 Jan 2027, 44.26M ZETA (~$1.01M, 2.53% of released), six recipient groups named; previous 1 Dec 2026 44.3M cliff",
+       "url": "https://tokenomist.ai/zetachain",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinGecko ZetaChain, Tokenomist widget (same feed, counted once; stored 31 Dec 10:46 UTC): 1 Jan, 44.26M = Core Contributors 13.13M, Protocol Treasury 12.83M, Purchasers & Advisors 9.33M, Ecosystem Growth 5.25M, User Growth 2.63M, Liquidity 1.09M; API ID zetachain",
+       "url": "https://www.coingecko.com/coins/zetachain",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "CoinLaunch ZetaChain vesting: 1 Jan 2027 48.55M = same six groups (same amounts) + Validator Incentives 4.29M; TGE 1 Feb 2024",
+       "url": "https://coinlaunch.space/projects/zetachain/vesting/?page=1",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      },
+      {
+       "label": "DropsTab ZetaChain vesting: Protocol Treasury 12.49M, Ecosystem 5.25M, User Growth 2.63M, Liquidity 1.09M 'in 31 days' (no calendar date)",
+       "url": "https://dropstab.com/coins/zetachain/vesting",
+       "kind": "aggregator",
+       "confirms": [
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 2.68,
+      "confidence": 62,
+      "scoredAt": "2027-01-02T08:04:16Z"
      }
     }
    ],
@@ -63240,6 +63528,55 @@
       "points": 3.0,
       "confidence": 47,
       "scoredAt": "2026-12-29T08:05:45Z"
+     }
+    }
+   ],
+   "harvested": true
+  },
+  {
+   "token": "TRUTH",
+   "name": "Swarm Network",
+   "coingeckoId": "swarm-network-2",
+   "events": [
+    {
+     "date": "2027-01-01",
+     "timeUTC": null,
+     "amountTokens": 105270000,
+     "amountHow": "from the live page's researched row",
+     "type": "cliff",
+     "recipientsMix": {
+      "team": 0,
+      "investors": 0.305,
+      "community": 0.268,
+      "ecosystem": 0.427,
+      "other": 0
+     },
+     "sources": [
+      {
+       "label": "CryptoRank token unlock list",
+       "url": "https://cryptorank.io/token-unlock",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount"
+       ]
+      },
+      {
+       "label": "tokenomics.com Swarm Network unlocks",
+       "url": "https://app.tokenomics.com/tokenomics/swarm-network/unlocks",
+       "kind": "aggregator",
+       "confirms": [
+        "date",
+        "amount",
+        "recipients"
+       ]
+      }
+     ],
+     "predicted": {
+      "grade": "High",
+      "points": 3.36,
+      "confidence": 58,
+      "scoredAt": "2027-01-02T08:04:16Z"
      }
     }
    ],

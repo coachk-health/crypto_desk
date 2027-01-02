@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T09:59:08Z",
+ "generatedAt": "2027-01-02T09:31:02Z",
  "playbook": {
   "entry": -7,
   "exit": 7,
@@ -2849,7 +2849,7 @@
     "7": -0.06,
     "14": 1.1
    },
-   "edgeVsRandom": -4.04,
+   "edgeVsRandom": -3.98,
    "priceSource": "binance-futures",
    "live": true,
    "check": "confirmed",
@@ -2892,7 +2892,7 @@
     "7": 8.45,
     "14": -1442.77
    },
-   "edgeVsRandom": 10.61,
+   "edgeVsRandom": 10.62,
    "priceSource": "binance-futures",
    "live": true,
    "check": null,
@@ -2935,7 +2935,7 @@
     "7": -9.34,
     "14": -30.92
    },
-   "edgeVsRandom": -3.75,
+   "edgeVsRandom": -3.77,
    "priceSource": "binance-futures",
    "live": true,
    "check": null,
@@ -2978,7 +2978,7 @@
     "7": 10.1,
     "14": 16.04
    },
-   "edgeVsRandom": 6.25,
+   "edgeVsRandom": 6.35,
    "priceSource": "binance-futures",
    "live": true,
    "check": null,
@@ -3021,7 +3021,7 @@
     "7": 12.55,
     "14": -5.76
    },
-   "edgeVsRandom": 7.91,
+   "edgeVsRandom": 7.99,
    "priceSource": "binance-futures",
    "live": true,
    "check": null,
@@ -3064,7 +3064,7 @@
     "7": 32.72,
     "14": 30.19
    },
-   "edgeVsRandom": 29.74,
+   "edgeVsRandom": 29.61,
    "priceSource": "binance-futures",
    "live": true,
    "check": null,
@@ -3107,7 +3107,7 @@
     "7": 43.56,
     "14": 47.85
    },
-   "edgeVsRandom": 37.63,
+   "edgeVsRandom": 37.61,
    "priceSource": "binance-futures",
    "live": true,
    "check": null,
@@ -3150,7 +3150,7 @@
     "7": 0.97,
     "14": 0.79
    },
-   "edgeVsRandom": 1.54,
+   "edgeVsRandom": 1.46,
    "priceSource": "coingecko",
    "live": true,
    "check": null,
@@ -3187,7 +3187,7 @@
     "7": -72.94,
     "14": -40.28
    },
-   "edgeVsRandom": -73.76,
+   "edgeVsRandom": -73.7,
    "priceSource": "binance-futures",
    "live": false,
    "check": "partial",
@@ -3230,7 +3230,7 @@
     "7": 83.88,
     "14": 81.87
    },
-   "edgeVsRandom": 77.13,
+   "edgeVsRandom": 77.1,
    "priceSource": "binance-futures",
    "live": true,
    "check": null,
@@ -3273,7 +3273,7 @@
     "7": -16.52,
     "14": -36.87
    },
-   "edgeVsRandom": -21.2,
+   "edgeVsRandom": -21.32,
    "priceSource": "binance-futures",
    "live": false,
    "check": "partial",
@@ -3316,7 +3316,7 @@
     "7": 7.5,
     "14": 7.76
    },
-   "edgeVsRandom": 8.08,
+   "edgeVsRandom": 8.0,
    "priceSource": "coingecko",
    "live": true,
    "check": null,
@@ -4337,7 +4337,7 @@
     "7": -2.21,
     "14": 3.76
    },
-   "edgeVsRandom": -8.45,
+   "edgeVsRandom": -8.35,
    "priceSource": "binance-futures",
    "live": false,
    "check": "partial",
@@ -4900,7 +4900,7 @@
     "7": 42.73,
     "14": 37.79
    },
-   "edgeVsRandom": 45.66,
+   "edgeVsRandom": 45.97,
    "priceSource": "binance-futures",
    "live": false,
    "check": "partial",
@@ -6082,7 +6082,7 @@
     "7": 65.73,
     "14": 66.34
    },
-   "edgeVsRandom": 60.02,
+   "edgeVsRandom": 60.13,
    "priceSource": "binance-futures",
    "live": false,
    "check": "partial",
@@ -8609,7 +8609,7 @@
     "7": -5.93,
     "14": -20.31
    },
-   "edgeVsRandom": -9.41,
+   "edgeVsRandom": -9.57,
    "priceSource": "binance-futures",
    "live": false,
    "check": "partial",
@@ -16497,7 +16497,8 @@
   "ZRO": "layerzero",
   "KNTQ": "kinetiq",
   "VVV": "venice-token",
-  "DGAI": "dgrid-ai"
+  "DGAI": "dgrid-ai",
+  "TRUTH": "swarm-network-2"
  },
  "method": "Fixed playbook applied to every past unlock in the track record. Entry and exit use CoinGecko daily prices at 00:00 UTC; day 0 is the unlock date. Profit is for a short: positive when the price fell. Costs assumed: 0.10% fees for the round trip and 0.03% funding per day held. The 'with stop' version covers at the first daily close 20% above entry, so a real stop-loss order could fill earlier or later. The account curve books $1,000 per trade on its exit date. Trades are skipped when the token rose 30% or more from 30 days before the unlock to the entry day; that guard was chosen after seeing the worst losses, so results are shown with and without it. Rules were chosen from published research and this same year of data, so the first-half and second-half results and the live-tracked trades are the fairer test."
 }
