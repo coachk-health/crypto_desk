@@ -1,149 +1,130 @@
 {
   "date": "2027-01-02",
-  "updated": "2027-01-01T20:07:01Z",
-  "headline": "Relay has brought back 45 of the 67 blockchains it paused after the $10.9 million New Year's Day hack, while bitcoin holds just under $50,000.",
+  "updated": "2027-01-02T00:07:22Z",
+  "headline": "Relay is running again on most blockchains after its $10.9 million New Year's Day hack, while an Ethereum researcher's warning puts about $500 million in crypto privacy tools under pressure.",
   "market": {
-    "asOf": "Read by this desk about 19:59 UTC 1 Jan from Bybit's crypto price page. Use the live prices on this page for the current level.",
+    "asOf": "Read by this desk about 23:57-23:59 UTC 1 Jan: BTC from CoinGecko, ETH from Coinbase, SOL from CoinMarketCap. Use the live prices on this page for the current level.",
     "btc": {
-      "price": 49089.0,
-      "chg24h": -0.4
+      "price": 47344.37,
+      "chg24h": -3.9
     },
     "eth": {
-      "price": 1611.89,
-      "chg24h": 1.46
+      "price": 1547.31,
+      "chg24h": -3.38
     },
     "sol": {
-      "price": 60.87,
-      "chg24h": 2.41
+      "price": 58.55,
+      "chg24h": -1.92
     },
-    "fearGreed": "Alternative.me's Crypto Fear and Greed Index: 19, 'Extreme Fear' (read by this desk about 19:58 UTC 1 Jan). CoinGecko's own index: 25, 'Extreme Fear'."
+    "fearGreed": "Alternative.me's Crypto Fear and Greed Index: 19, 'Extreme Fear' (its 1 Jan reading). CoinMarketCap's own index showed 14, 'Extreme Fear', on 1 Jan."
   },
   "stories": [
     {
-      "title": "Relay restores most of its networks after the $10.9 million hack, but Ethereum and Solana are still down",
+      "title": "Relay is back on most blockchains after the $10.9 million hack, with no official cause yet",
       "mood": "bearish",
-      "summary": "Relay, a service people use to move and swap tokens between blockchains, paused everything on New Year's Day after a suspected hack of about $10.9 million. It began restoring service in stages in the afternoon; by 17:19 UTC, 45 of the 67 affected chains were working again, but big ones such as Ethereum, Base, Solana and Bitcoin were not.",
+      "summary": "Relay, a service people use to move and swap tokens between blockchains, paused everything on New Year's Day after a suspected hack of about $10.9 million. It restarted in stages and by 17:46 UTC said service was back on most chains. Relay has not published an official cause or a repayment plan.",
       "points": [
-        "Relay paused at 08:02 UTC; on-chain investigator ZachXBT flagged a possible exploit of about $10.9 million at 08:25 UTC; restoration began at 15:28 UTC (The Crypto Times).",
-        "By 17:19 UTC, 45 of 67 chains, including Arbitrum, Optimism and Polygon, were operational; 22, including Ethereum, Base, Solana and Bitcoin, were still down (Unchained).",
-        "Relay told users not to send funds to old Relay deposit addresses and to get a new address once service returns (Crypto Reporter).",
-        "Relay says revoking token approvals is unnecessary; Binance Wallet advises users to revoke them and has suspended its Relay route (Crypto Reporter).",
-        "In July 2026 a researcher warned on GitHub that one compromised private key could expose funds on more than 25 chains; a Relay developer replied 'Not a bug'. Relay has not linked that warning to this hack (The Crypto Times)."
+        "Relay paused at 08:02 UTC on 1 Jan and began restarting at 15:28 UTC; at 17:19 UTC 45 of 67 components were back, but Ethereum, Base, Solana and Bitcoin were still offline (crypto-news-flash).",
+        "Loss estimates differ: about $10.9 million (ZachXBT), about 6,662 ETH or $10.78 million in six transfers (ChangeNOW), and about 6,365 ETH or $10.2 million held in three attacker wallets (AMBCrypto).",
+        "Former NEAR developer Vadim says several Relay contracts trusted the same withdrawal-signing key, letting the attacker fake about 208 deposits of about 30 ETH each; Relay has not confirmed this (KuCoin News).",
+        "A GitHub warning filed in July 2026 that one compromised key could drain the contracts was closed by Relay as 'not a bug' (crypto-news-flash).",
+        "Users are told not to send funds to old Relay deposit addresses and to get a new one; Relay says revoking token approvals is not needed (ChangeNOW)."
       ],
       "sources": [
+        {
+          "label": "crypto-news-flash",
+          "url": "https://www.crypto-news-flash.com/relay-protocol-exploit-2027/"
+        },
+        {
+          "label": "ChangeNOW",
+          "url": "https://changenow.io/blog/relay-protocol-hack"
+        },
+        {
+          "label": "AMBCrypto",
+          "url": "https://ambcrypto.com/is-relays-11m-hack-to-kick-off-2027-good-or-bad-news-for-the-sector/"
+        },
+        {
+          "label": "KuCoin News",
+          "url": "https://www.kucoin.com/news/flash/relay-hacked-for-10-9m-due-to-shared-withdrawal-key-vulnerability"
+        }
+      ]
+    },
+    {
+      "title": "Ethereum researcher urges users to pull out of Tornado Cash and other privacy pools",
+      "mood": "bearish",
+      "summary": "On 31 Dec, Ethereum Foundation researcher Justin Drake told users of privacy tools built on an older type of cryptography (the BN254 curve) to withdraw, saying funds could be drained within 'days or weeks'. He called it his personal view and has not shared public proof. No theft has been reported.",
+      "points": [
+        "Drake puts about $500 million at risk; Tornado Cash and Privacy Pools v1 cannot upgrade their underlying cryptography (Cointelegraph).",
+        "RAILGUN plans a move to a newer curve that will take about a month, which Drake called 'too little, too late'; Privacy Pools (0xbow) disabled v1 deposits as a precaution (Cointelegraph).",
+        "ETHBEAT showed about $429 million in Ethereum privacy protocols using the curve, including $337 million in Tornado Cash (Unchained).",
+        "Not everyone agrees: IoTeX co-founder Raullen Chai estimated an attack would cost about $200 million in computing and said funds are 'safe today' (Unchained)."
+      ],
+      "sources": [
+        {
+          "label": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk"
+        },
         {
           "label": "Unchained",
-          "url": "https://unchainedcrypto.com/relay-starts-restoring-cross-chain-swaps-in-stages-after-new-years-day-shutdown/"
-        },
-        {
-          "label": "Crypto Reporter",
-          "url": "https://www.crypto-reporter.com/news/relay-begins-restoring-swaps-and-bridges-warns-users-against-reusing-deposit-addresses-135017/"
-        },
-        {
-          "label": "The Crypto Times",
-          "url": "https://www.cryptotimes.io/2027/01/01/relay-dismissed-security-warning-months-before-10-9m-hack-alert/"
-        },
-        {
-          "label": "Cointelegraph",
-          "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit"
+          "url": "https://unchainedcrypto.com/justin-drake-doubles-down-on-tornado-cash-warning-says-its-cryptography-is-burnt-to-a-crisp"
         }
       ]
     },
     {
-      "title": "Bitcoin starts 2027 below $50,000 as Iran talk lifts oil and bond yields",
+      "title": "US bitcoin ETFs closed 2026 with their first year of net outflows",
       "mood": "bearish",
-      "summary": "Bitcoin spent New Year's Day just under $50,000 after losing 43.6% in 2026. Oil jumped on the last trading day of 2026 as President Trump kept the option of new strikes on Iran open, and US 10-year bond yields ended the year above 5%.",
+      "summary": "US spot bitcoin funds ended 2026 with more money leaving than arriving, their first full year of net outflows since they launched in January 2024. US markets were shut on 1 Jan, so 31 Dec is still the latest day of flow data.",
       "points": [
-        "Bitcoin was near its 2027 opening level of about $49,300 on Bitstamp, Cryptonomist reported at 16:08 UTC on 1 Jan; it lost 43.6% in 2026 (Cryptonomist).",
-        "Bitcoin briefly reached $51,648 on 31 Dec before slipping back (Cointelegraph).",
-        "Brent crude rose 7.1% to $90.33 and US crude 5.9% to $80.87; the 10-year Treasury yield ended 2026 near 5.21%, its first yearly close above 5% since 2001 (crypto.news).",
-        "Minutes of the Fed's 8-9 Dec meeting showed almost all officials saw further rate rises as appropriate (crypto.news).",
-        "Trump said 'Nothing imminent, but Iran is misbehaving' and that he would not say if he planned to strike (The Company Chronicle)."
+        "31 Dec: net outflow of $32.4 million, led by Fidelity's FBTC (-$25.7 million) and BlackRock's IBIT (-$6.7 million), after a $53.2 million inflow on 30 Dec (Farside data via crypto.news).",
+        "Full-year 2026 outflow estimates differ: $7.29 billion (FinScans) and $7.4 billion (AltcoinBuzz).",
+        "FinScans breaks it down as GBTC -$3.29 billion, IBIT -$2.39 billion and FBTC -$2.05 billion.",
+        "The Coinbase premium, a gauge of US buying, was -0.13% and has been below zero for 100 straight days since 23 Sep (crypto.news)."
       ],
       "sources": [
-        {
-          "label": "Cryptonomist (16:08 UTC)",
-          "url": "https://en.cryptonomist.ch/2027/01/01/bitcoin-price-decline-5/"
-        },
         {
           "label": "crypto.news",
-          "url": "https://crypto.news/why-bitcoin-price-down-today-january-1/"
+          "url": "https://crypto.news/bitcoin-price-50000-etf-outflows/"
         },
         {
-          "label": "The Company Chronicle",
-          "url": "https://thecompanychronicle.com/story/trump-nothing-imminent-iran-strikes-oil-january-1-2027"
+          "label": "FinScans",
+          "url": "https://finscans.com/news/2027/01/01/us-bitcoin-etfs-record-729b-in-annual-outflows-as-price"
         },
         {
-          "label": "Cointelegraph",
-          "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session"
-        }
-      ]
-    },
-    {
-      "title": "US bitcoin ETFs close 2026 with their first year of net outflows",
-      "mood": "bearish",
-      "summary": "US spot bitcoin funds lost about $32 million more on the last trading day of 2026, closing their first calendar year of net outflows since they launched in January 2024. Most of the money that came in during 2024 and 2025 is still in the funds.",
-      "points": [
-        "The funds had a net outflow of $32.4 million on 31 Dec, led by Fidelity's FBTC (-$25.7 million) and BlackRock's IBIT (-$6.7 million), by Farside's count (The Crypto Basic).",
-        "2026 net outflows were about $7.3 billion through 30 Dec, by SoSoValue's count (HedgeCo).",
-        "Net inflows since the January 2024 launch are still positive, at $49.28 billion (HedgeCo).",
-        "The funds took in $53 million on 30 Dec, the second-to-last trading day of the year (Cointelegraph)."
-      ],
-      "sources": [
-        {
-          "label": "The Crypto Basic",
-          "url": "https://thecryptobasic.com/2027/01/01/bitcoin-etfs-end-2026-with-32-4-million-in-outflows-as-fidelity-leads-withdrawals/"
-        },
-        {
-          "label": "HedgeCo",
-          "url": "https://hedgeco.net/news/us-spot-bitcoin-etfs-close-2026-with-first-year-of-net-outflows-after-about-7-3-billion-in-withdrawals"
-        },
-        {
-          "label": "Cointelegraph",
-          "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026"
+          "label": "AltcoinBuzz",
+          "url": "https://altcoinbuzz.io/why-is-crypto-down-today-bitcoin-fed"
         }
       ]
     }
   ],
   "briefs": [
     {
-      "title": "Brazil starts a 24-hour hold on some crypto transfers",
-      "summary": "From 1 Jan, Brazilian firms must hold newly deposited funds for 24 hours before customers can send them to overseas crypto platforms or self-custody wallets, for transfers over the equivalent of $10,000 in a day, stablecoins included (crypto.news).",
-      "url": "https://crypto.news/brazil-crypto-regulation-24-hour-transfer-hold/"
+      "title": "2026 scorecard: big coins all fell hard",
+      "summary": "Bitcoin fell nearly 44% in 2026, ether 46%, Solana 52% and XRP nearly 60% (Investing.com).",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-pinned-below-50k-2027-092226352.html"
     },
     {
-      "title": "Brasil Bitcoin exchange still offline after breach",
-      "summary": "The exchange, hacked on 29 Dec, says customers 'will not suffer any financial losses' but gave no reopening date; loss estimates range from about $1.83 million (SlowMist) to over $6.5 million (GoPlus).",
-      "url": "https://crypto.news/brasil-bitcoin-pledges-no-customer-losses-security-breach/"
+      "title": "Hyperliquid keeps buying back HYPE",
+      "summary": "Its Assistance Fund bought about 63,170 HYPE for $4.44 million on 1 Jan, taking its total purchases to about 50.74 million HYPE (crypto.news).",
+      "url": "https://crypto.news/hyperliquid-price-72-hype-buybacks/"
     },
     {
-      "title": "Seized Iranian crypto to pay US terror victims",
-      "summary": "US Central Command says nearly $475 million of Iranian crypto seized in 2026 will go to more than 1,300 US servicemembers, contractors and Gold Star families hurt in Iran-sponsored attacks.",
-      "url": "https://thenationaldesk.com/news/americas-news-now/centcom-475-million-seized-in-iranian-cryptocurrency-in-2026-given-to-terrorism-victims-president-trump-israel-rrt"
+      "title": "Ripple's monthly 1 billion XRP escrow opens",
+      "summary": "The January release became eligible at 00:00 UTC on 1 Jan; in 2026 Ripple released 12 billion XRP and re-locked 8.4 billion (crypto.news).",
+      "url": "https://crypto.news/xrp-price-075-1-billion-escrow-release/"
     },
     {
-      "title": "Coinbase's Christmas Day bug cost it $87.5 million",
-      "summary": "A bug in Coinbase's Solana deposit software let an attacker attempt 298 fake deposits across 54 accounts; Coinbase says no customer funds or accounts were affected (Decrypt).",
-      "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug"
+      "title": "Fake Android VPN app steals wallet keys",
+      "summary": "Kaspersky found a fake VPN app, spread through phishing, that can read crypto wallet private keys; Android's November 2026 security patch closes the flaw it uses.",
+      "url": "https://cryptoticker.io/en/crypto-market-january-1-2027/"
     },
     {
-      "title": "Coinbase delists 10 tokens next week",
-      "summary": "Trading ends on 4 Jan for AXIS, AST, NOICE, SHDW and HONEY, and on 7 Jan for GFI, AERGO, VOXEL, 00 and INV (CryptoTicker).",
-      "url": "https://cryptoticker.io/en/coinbase-delisting-ten-tokens-january/"
-    },
-    {
-      "title": "Bittensor exploit tied to a possible serial hacker",
-      "summary": "The $39 million Bittensor exploit's wallets are linked to 19 incidents since September on at least 12 chains (Cointelegraph).",
-      "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents"
-    },
-    {
-      "title": "Crypto theft hit a record $10 billion in 2026",
-      "summary": "Chainalysis counts more than $10 billion stolen in 2026, over double 2025's $4.34 billion, with about 86% blamed on suspected North Korean hackers (Decrypt).",
-      "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea"
+      "title": "Polish crypto firms seek EU licences in Latvia",
+      "summary": "After President Nawrocki vetoed all three Polish crypto bills, Poland has no regulator that can issue EU (MiCA) licences, so firms are turning to Latvia (Cointelegraph).",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today"
     },
     {
       "title": "US stablecoin law takes effect 18 Jan",
-      "summary": "The GENIUS Act takes effect on 18 Jan 2027 while anti-money-laundering rules for issuers are still not final (Crypto Briefing).",
+      "summary": "The GENIUS Act starts on 18 Jan 2027, but anti-money-laundering rules for stablecoin issuers are still not final (Crypto Briefing).",
       "url": "https://cryptobriefing.com/genius-act-takes-effect-rules-unfinished/"
     }
   ],
@@ -159,17 +140,17 @@
     {
       "et": "Mon 4 Jan · 10:00am",
       "bkk": "Mon 4 · 22:00",
-      "event": "Construction spending (November); S&P Global manufacturing PMI (December) at 9:45am",
+      "event": "Construction spending (November)",
       "impact": "neutral",
       "key": false,
-      "note": "Construction forecast +0.5%, prior +1.7% (Finviz). Manufacturing PMI prior 52.2 (TD Economics)."
+      "note": "Forecast +0.5%, prior +1.7% (Finviz; the Census Bureau confirms the date and time). Fed Governor Barr speaks on a panel at 8:00am (Federal Reserve)."
     },
     {
       "et": "Tue 5 Jan · 10:00am",
       "bkk": "Tue 5 · 22:00",
       "event": "ISM manufacturing (December) and JOLTS job openings (November)",
       "impact": "neutral",
-      "key": false,
+      "key": true,
       "note": "ISM forecast 55.1 (Finviz) or 54.7 (TD Economics), prior 55.4. JOLTS forecast 7.75 million, prior 7.739 million (Finviz); BLS confirms the 10:00am release."
     },
     {
@@ -178,7 +159,7 @@
       "event": "CFTC deadline to comply with the stock-perpetuals court order",
       "impact": "volatile",
       "key": false,
-      "note": "The 29 Dec order from Judge Lorna Schofield (SDNY) stays the CFTC's approvals of single-stock perpetual futures at Kalshi, Coinbase and Bitnomial and gives the agency until 5 Jan to comply (ctol.digital; Decrypt says seven days). CFTC Chairman Selig has said he will appeal."
+      "note": "On 29 Dec Judge Lorna Schofield (SDNY) suspended the CFTC's approvals of single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial and gave the agency until 5 Jan to comply. Cryptonews reports the CFTC appealed to the Second Circuit on 30 Dec; an appeal alone does not lift the order."
     },
     {
       "et": "Wed 6 Jan · 8:15am",
@@ -186,15 +167,15 @@
       "event": "ADP private payrolls (December); Richmond Fed President Barkin speaks at 8:30am",
       "impact": "neutral",
       "key": false,
-      "note": "ADP forecast +45,000, prior +76,000 (Finviz). Barkin speaks at the Raleigh Chamber's Economic Forecast 2027 event, with audience Q&A (Richmond Fed). S&P Global services PMI (December) follows at 9:45am; previous reading 51.7 (TD Economics)."
+      "note": "ADP forecast +45,000, prior +76,000 (Finviz). Barkin speaks at the Raleigh Chamber's Economic Forecast 2027 event (Richmond Fed). S&P Global services PMI (December) follows at 9:45am; prior 51.7 (TD Economics)."
     },
     {
       "et": "Wed 6 Jan · 1:00pm",
       "bkk": "Thu 7 · 01:00",
-      "event": "San Francisco Fed President Daly speaks on monetary policy",
+      "event": "San Francisco Fed President Daly speaks",
       "impact": "neutral",
       "key": false,
-      "note": "Keynote at the Commonwealth Club at 10:00am Pacific, followed by a moderated conversation with Bloomberg Television's Lisa Abramowicz (San Francisco Fed)."
+      "note": "Keynote at the Commonwealth Club at 10:00am Pacific, then a conversation with Bloomberg Television's Lisa Abramowicz (San Francisco Fed)."
     },
     {
       "et": "Thu 7 Jan · 10:00am",
@@ -202,7 +183,15 @@
       "event": "ISM services (December); jobless claims and trade balance at 8:30am",
       "impact": "neutral",
       "key": false,
-      "note": "ISM services forecast 55.3, prior 55.8 (Finviz). Trade balance forecast -$117.5 billion, prior -$120.3 billion (Finviz)."
+      "note": "ISM services forecast 55.3, prior 55.8. Jobless claims forecast 185,000, prior 188,000. Trade balance forecast -$117.5 billion, prior -$120.3 billion (all Finviz)."
+    },
+    {
+      "et": "Fri 8 Jan",
+      "bkk": "Fri 8",
+      "event": "Bitcoin weekly options expiry",
+      "impact": "neutral",
+      "key": false,
+      "note": "A small expiry: about $598 million of open interest (12,069 BTC), put/call ratio 0.88 (TokenPost, 1 Jan)."
     },
     {
       "et": "Fri 8 Jan · 8:30am",
@@ -213,19 +202,27 @@
       "note": "BLS confirms the date and time. Payrolls forecast +70,000 (Finviz) or +95,000 (TD Economics), prior -6,000; unemployment forecast 4.1%, prior 4.0%. University of Michigan sentiment follows at 10:00am (forecast 55, prior 56.4, Finviz)."
     },
     {
+      "et": "Mon 18 Jan",
+      "bkk": "Mon 18 Jan",
+      "event": "US stablecoin law (GENIUS Act) takes effect",
+      "impact": "neutral",
+      "key": false,
+      "note": "Anti-money-laundering rules for issuers are still not final (Crypto Briefing)."
+    },
+    {
       "et": "Wed 27 Jan",
       "bkk": "Wed 27 – Thu 28 Jan",
       "event": "Next Fed decision (26-27 Jan meeting)",
       "impact": "volatile",
       "key": true,
-      "note": "The Fed lists 26-27 January as its next meeting. The range is 4.00-4.25% after a 12-0 vote to raise it on 9 Dec; the minutes of that meeting showed almost all officials saw further rises as appropriate (Federal Reserve; crypto.news)."
+      "note": "The Fed lists 26-27 January as its next meeting. The range is 4.00-4.25% after a 12-0 vote to raise it on 9 Dec (Federal Reserve)."
     }
   ],
   "breaking": [],
   "verification": {
-    "checkedAt": "2027-01-01T20:07:01Z",
-    "claimsChecked": 95,
-    "claimsRemoved": 2,
+    "checkedAt": "2027-01-02T00:07:22Z",
+    "claimsChecked": 92,
+    "claimsRemoved": 5,
     "rounds": 2,
     "method": "Independent source check: every claim re-opened at its cited URL"
   }
