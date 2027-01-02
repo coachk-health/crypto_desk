@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T20:58:27Z",
+ "generatedAt": "2027-01-02T07:57:47Z",
  "rules": {
   "version": "v5",
   "frozenOn": "2026-11-25",
@@ -94,11 +94,18 @@
    "venue": "okx",
    "tradeLink": "https://www.okx.com/trade-swap/sign-usdt-swap",
    "symbol": "SIGN-USDT-SWAP",
-   "pump": -3.3,
-   "pumpTo": "2026-12-31",
+   "pump": 0.0,
+   "pumpTo": "2027-01-01",
    "call": "WATCH",
    "why": "passes so far",
-   "practice": null
+   "practice": {
+    "entries": {
+     "-14": 0.008263
+    },
+    "exits": {},
+    "lastClose": 0.008016,
+    "asOf": "2027-01-01"
+   }
   },
   {
    "token": "ONDO",
@@ -109,9 +116,9 @@
    "pctCirculating": 39.83,
    "firstInsider": false,
    "setup": "Big unlock",
-   "recipients": "Annual cliff: Protocol Development 825M (core contributors such as Ondo Finance, per Blockworks filing), Ecosystem Growth 792.05M, Private Sales (equity-round investors) 322.56M.",
+   "recipients": "Annual cliff: Protocol Development 825M, Ecosystem Growth 792.05M, Private Sales (equity-round investors) 322.56M.",
    "confidence": "confirmed",
-   "source": "https://blockworks.com/token-transparency/filing/ondo",
+   "source": "https://coingecko.com/en/coins/ondo-finance",
    "where": [
     "OKX",
     "Bitget",
@@ -125,8 +132,8 @@
    "venue": "okx",
    "tradeLink": "https://www.okx.com/trade-swap/ondo-usdt-swap",
    "symbol": "ONDO-USDT-SWAP",
-   "pump": -31.7,
-   "pumpTo": "2026-12-31",
+   "pump": -38.1,
+   "pumpTo": "2027-01-01",
    "call": "WATCH",
    "why": "passes so far",
    "practice": null
@@ -154,8 +161,8 @@
    "venue": "bitget",
    "tradeLink": "https://www.bitget.com/futures/usdt/ELSAUSDT",
    "symbol": "ELSAUSDT",
-   "pump": -13.7,
-   "pumpTo": "2026-12-31",
+   "pump": -16.0,
+   "pumpTo": "2027-01-01",
    "oiChange": null,
    "oiTo": null,
    "call": "WATCH",
@@ -171,7 +178,7 @@
    "pctCirculating": 7.08,
    "firstInsider": true,
    "setup": "First insider unlock",
-   "recipients": "End of the 1-year cliff for Team (22%, then 6-yr linear) and Investors (12.45%, then 4-yr linear), plus the routine monthly community/ecosystem tranche. Mix below uses the 512.5M model.",
+   "recipients": "End of the 1-year cliff for Team (22%) and Investors (12.45%), plus the routine monthly community/ecosystem tranche. Mix below uses the 512.5M linear model; on the lump model the tranche is ~100% team + investors (Team 56%, Investors 44% of 1.94B).",
    "confidence": "confirmed",
    "source": "https://coinlaunch.space/projects/sentient/vesting/",
    "where": [
@@ -186,65 +193,13 @@
    "venue": "okx",
    "tradeLink": "https://www.okx.com/trade-swap/sent-usdt-swap",
    "symbol": "SENT-USDT-SWAP",
-   "pump": 6.6,
-   "pumpTo": "2026-12-31",
+   "pump": -4.3,
+   "pumpTo": "2027-01-01",
    "oiChange": null,
    "oiTo": null,
    "call": "WATCH",
    "why": "open interest not available yet",
    "practice": null
-  },
-  {
-   "token": "MAGMA",
-   "name": "Magma Finance",
-   "unlockDate": "2026-12-16",
-   "entryDate": "2026-12-09",
-   "coverDate": "2026-12-30",
-   "pctCirculating": 11.9,
-   "firstInsider": true,
-   "setup": "First insider unlock",
-   "recipients": "Monthly Ecosystem Reserve tranche plus, per tokenomics.com's schedule, the first monthly slices for Contributors and Investors as their 12-month cliff ends; then 24 months of monthly vesting (no catch-up lump stated).",
-   "confidence": "confirmed",
-   "source": "https://cryptorank.io/price/magma-finance/vesting",
-   "where": [
-    "Binance",
-    "Bitget",
-    "Gate",
-    "KuCoin",
-    "Bybit"
-   ],
-   "alsoListed": [],
-   "venueNotes": [],
-   "venue": "binance",
-   "symbol": "MAGMAUSDT",
-   "pump": -12.1,
-   "pumpTo": "2026-12-07",
-   "oiChange": 6.6,
-   "oiTo": "2026-12-07",
-   "call": "SKIP",
-   "why": "open interest +7% (needs to fall 10%+)",
-   "lateCall": false,
-   "practice": {
-    "entries": {
-     "-14": 0.2524,
-     "-7": 0.23148,
-     "-3": 0.20658
-    },
-    "exits": {
-     "1": 0.20513,
-     "3": 0.1978,
-     "7": 0.20726,
-     "14": 3.41705
-    },
-    "lastClose": 2.87984,
-    "asOf": "2026-12-31",
-    "shadowPartial": {
-     "status": "closed",
-     "pct": -12.6,
-     "why": "stopped",
-     "day": 11
-    }
-   }
   },
   {
    "token": "KNTQ",
@@ -262,7 +217,7 @@
    "alsoListed": [],
    "venueNotes": [],
    "venueCheck": {
-    "at": "2027-01-01 20:58 UTC",
+    "at": "2027-01-02 07:57 UTC",
     "reached": [
      "Binance (data files)",
      "OKX",
@@ -320,8 +275,8 @@
     "exits": {
      "1": 2.4161
     },
-    "lastClose": 2.4161,
-    "asOf": "2026-12-31",
+    "lastClose": 2.3617,
+    "asOf": "2027-01-01",
     "shadowPartial": {
      "status": "closed",
      "pct": -12.6,

@@ -1488,10 +1488,10 @@
    "worstAgainst": 7.89,
    "note": "no price data yet",
    "mark": {
-    "date": "2026-12-31",
-    "price": 0.147405,
-    "pnl": 15.56,
-    "r": 1.23
+    "date": "2027-01-01",
+    "price": 0.14021,
+    "pnl": 19.63,
+    "r": 1.55
    }
   },
   {
@@ -1753,6 +1753,47 @@
    "r": 2.75
   },
   {
+   "id": "STRN-2027-01-08",
+   "token": "STRN",
+   "name": "Saturn",
+   "coingeckoId": "saturn",
+   "unlockDate": "2027-01-08",
+   "checkDate": "2026-12-31",
+   "entryDate": "2027-01-01",
+   "coverDate": "2027-01-22",
+   "rules": [
+    "big"
+   ],
+   "setup": "B",
+   "history": [
+    {
+     "at": "2027-01-02T07:56:02+00:00",
+     "event": "check day: missed (not logged before its entry day, so not counted)"
+    }
+   ],
+   "decision": {
+    "confidence": 54,
+    "pctCirculating": 19.35,
+    "investorsShare": 0.0,
+    "firstInsiderUnlock": false,
+    "usdM": 1.18,
+    "amount": "30M STRN (14M ecosystem + 16M reserves)",
+    "frozenAt": "2027-01-02T07:56:02+00:00"
+   },
+   "plan": {
+    "stop": 12,
+    "target": 35,
+    "cover": 14,
+    "zone": 1.0,
+    "rr": 2.92,
+    "riskPct": 12.66,
+    "pumpPct": 30.0,
+    "fromSignals": "2027-01-01T09:59:08Z"
+   },
+   "status": "missed",
+   "skipReason": "not logged before its entry day, so not counted"
+  },
+  {
    "id": "UB-2027-01-12",
    "token": "UB",
    "name": "Unibase",
@@ -1777,6 +1818,22 @@
    "checkDate": "2027-01-07",
    "entryDate": "2027-01-08",
    "coverDate": "2027-01-29",
+   "rules": [
+    "big"
+   ],
+   "setup": "B",
+   "history": [],
+   "status": "watching"
+  },
+  {
+   "id": "MAGMA-2027-01-16",
+   "token": "MAGMA",
+   "name": "Magma Finance",
+   "coingeckoId": "magma-finance",
+   "unlockDate": "2027-01-16",
+   "checkDate": "2027-01-08",
+   "entryDate": "2027-01-09",
+   "coverDate": "2027-01-30",
    "rules": [
     "big"
    ],
@@ -1897,7 +1954,7 @@
    "status": "watching"
   }
  ],
- "updatedAt": "2027-01-01T20:56:27Z",
+ "updatedAt": "2027-01-02T07:56:02Z",
  "summary": {
   "closed": 10,
   "won": 3,
@@ -1906,7 +1963,7 @@
   "totalUsd": 3,
   "open": 1,
   "skipped": 9,
-  "watching": 9,
+  "watching": 10,
   "byTag": {
    "strong": {
     "closed": 2,
